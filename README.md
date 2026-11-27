@@ -11,6 +11,21 @@ Od 27.11.2026 repozytorium nie zawiera strony (MyAAC), patchy do niej ani notate
 ich wczesniejsze wersje zostaja w historii. Nie ma tu tez bazy danych: `engine/schema.sql` to
 sam uklad tabel, bez kont i postaci.
 
+## Launcher - kazdy serwer buduje wlasny
+
+Pelne zrodla launchera sa w `client/otcv8-dev-master/launcher/`: `Launcher.cs` (wersja 1.3.2),
+`FlashTheme.cs`, grafiki w `Theme/`, `app.manifest`, ikona i przykladowy `launcher.ini` w `bin/`,
+skrypt budujacy `build-launcher.ps1` oraz `server/news.php` (panel aktualnosci po stronie WWW).
+Gotowego exe tu nie ma - launcher jest zwiazany z jednym serwerem, wiec kazdy buduje swoj:
+
+1. w `Launcher.cs` ustawic wlasne adresy (`ManifestUrl`, `NewsUrl`, `Website`, `Register`),
+2. wygenerowac wlasny klucz podpisu aktualizacji i wpisac jego modul publiczny do `UpdateKeys`
+   (launcher odrzuca manifest bez poprawnego podpisu; klucz prywatny zostaje u wlasciciela serwera),
+3. zbudowac na Windowsie: `build-launcher.ps1`,
+4. pliki klienta i podpisany manifest wystawia `client/publish-client.py`.
+
+Szczegoly, konfiguracja `launcher.ini` i diagnostyka: `client/otcv8-dev-master/launcher/README.md`.
+
 ## Czego tu nie ma i jak to uzupelnic
 
 Repozytorium nie zawiera zadnych hasel ani kluczy prywatnych. Zeby postawic z niego
