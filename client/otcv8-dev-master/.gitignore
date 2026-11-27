@@ -128,13 +128,13 @@ _ReSharper*/
 *.[Rr]e[Ss]harper
 
 ########################################################
-## tfs1098: wyjatki dla tego repozytorium (nadpisuja reguly powyzej)
+## tfs1098: exceptions for this repository (they override the rules above)
 ########################################################
 !data/things/
 !data/things/1098/items.xml
 !data/things/1098/items.otb
 !data/things/1098/Tibia.dat
-# Tibia.spr (500 MB) zostaje wyciety - GitHub nie przyjmuje plikow > 100 MB
+# Tibia.spr (500 MB) stays excluded - GitHub does not accept files > 100 MB
 data/things/1098/Tibia.spr
 !launcher/bin/
 launcher/bin/*.exe

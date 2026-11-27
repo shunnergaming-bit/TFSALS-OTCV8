@@ -5,7 +5,7 @@
 *.cpp eol=lf 
 *.h   eol=lf 
 
-# tfs1098: binaria, ktorych nie wolno normalizowac (nadpisuja "*.ot* eol=lf" wyzej)
+# tfs1098: binaries that must not be normalised (they override "*.ot* eol=lf" above)
 *.otb  binary
 *.otbm binary
 *.dat  binary

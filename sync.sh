@@ -1,27 +1,26 @@
 #!/usr/bin/env bash
-# Przenosi biezacy stan drzew z ~/tfs1098 do tego repozytorium.
+# Copies the current state of the trees from ~/tfs1098 into this repository.
 #   ~/tfs1098/client         -> client/
 #   ~/tfs1098/server         -> engine/
-#   ~/tfs1098/myaac          -> page/           (strona MyAAC, juz z patchami hasel)
-#   ~/tfs1098/myaac-patches  -> myaac-patches/  (patche hasel PBKDF2 do ponownego wpiecia po aktualizacji MyAAC)
+#   ~/tfs1098/myaac          -> page/           (MyAAC website, already with the password patches)
+#   ~/tfs1098/myaac-patches  -> myaac-patches/  (PBKDF2 password patches to re-apply after a MyAAC update)
 #   ~/tfs1098/notes          -> notes/
-# Do 27.10.2026 strona byla na ZnoteX (~/tfs1098/znotex) - ta wersja zostaje w historii repozytorium.
 #
-# Repozytorium jest do pokazywania ludziom, wiec domyslnie NIE trafiaja do niego:
-#   - pliki z haslami i kluczami prywatnymi,
-#   - notatki opisujace maszyne i jej zabezpieczenia oraz raporty audytow
-#     (lista otwartych bledow i luk to instrukcja dla kogos, kto chce je wykorzystac),
-#   - cache, kopie zapasowe, artefakty builda i pliki ponad limit GitHuba (100 MB).
-# Prywatna kopia ze wszystkimi notatkami: WITH_PRIVATE_NOTES=1 ./sync.sh
-# (tylko do repozytorium, ktore zostaje prywatne).
+# The repository is meant to be shown to people, so by default it does NOT receive:
+#   - files with passwords and private keys,
+#   - notes describing the machine and its security, and audit reports
+#     (a list of open bugs and holes is a manual for anyone who wants to use them),
+#   - caches, backups, build artifacts and files above the GitHub limit (100 MB).
+# Private copy with all notes: WITH_PRIVATE_NOTES=1 ./sync.sh
+# (only for a repository that stays private).
 #
-# Inny katalog zrodlowy albo docelowy: SRC=... DST=... ./sync.sh
+# Different source or destination directory: SRC=... DST=... ./sync.sh
 #
-# Ktore drzewa ida do repozytorium, mowi zmienna WANT. Od 27.11.2026 kopia publiczna to
-# sam silnik i klient z launcherem (decyzja wlasciciela: "bez strony, silnik + client + launcher",
-# bez bazy i danych wrazliwych) - strona, patche MyAAC i notatki zostaja na serwerze.
-# Katalog drzewa, ktorego nie ma w WANT, jest z repozytorium USUWANY, zeby nie zostala w nim
-# stara kopia. Wszystko jak dawniej: WANT="client engine page myaac-patches notes" ./sync.sh
+# The WANT variable says which trees go into the repository. Since 2026-11-27 the public copy
+# is only the engine and the client with its launcher (owner's decision: no website, no database,
+# no sensitive data) - the website, the MyAAC patches and the notes stay on the server.
+# The directory of a tree that is not listed in WANT is REMOVED from the repository, so that no
+# stale copy is left behind. Everything, as before: WANT="client engine page myaac-patches notes" ./sync.sh
 set -euo pipefail
 
 SRC="${SRC:-$HOME/tfs1098}"
@@ -29,14 +28,14 @@ DST="${DST:-$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)}"
 WITH_PRIVATE_NOTES="${WITH_PRIVATE_NOTES:-0}"
 WANT="${WANT:-client engine}"
 want() { case " $WANT " in *" $1 "*) return 0 ;; esac; return 1; }
-drop() { # drzewo spoza WANT znika z kopii
+drop() { # a tree outside WANT disappears from the copy
   if [ -e "$DST/$1" ]; then
     rm -rf "${DST:?}/$1"
-    echo "==> $1/ pominiete (nie ma go w WANT) - usuniete z kopii"
+    echo "==> $1/ skipped (not listed in WANT) - removed from the copy"
   fi
 }
 
-# Wykluczone z kazdego drzewa. Wzorce bez "./" pasuja do nazwy pliku na dowolnej glebokosci.
+# Excluded from every tree. Patterns without "./" match a file name at any depth.
 common=(
   --exclude=__pycache__
   --exclude='*.pyc'
@@ -50,7 +49,7 @@ common=(
   --exclude='*.swp'
   --exclude=.DS_Store
   --exclude=Thumbs.db
-  # sekrety i klucze - niezaleznie od tego, w ktorym drzewie ktos je polozy
+  # secrets and keys - no matter which tree somebody puts them in
   --exclude=.env
   --exclude='.env.*'
   --exclude='*.pfx'
@@ -62,7 +61,7 @@ common=(
   --exclude='ADMIN-CREDENTIALS*'
 )
 
-copy() { # copy <katalog-zrodlowy> <katalog-docelowy> [dodatkowe wykluczenia...]
+copy() { # copy <source-directory> <destination-directory> [extra excludes...]
   local from="$1" to="$2"; shift 2
   rm -rf "$to"; mkdir -p "$to"
   tar -C "$from" -cf - "${common[@]}" "$@" . | tar -C "$to" -xf -
@@ -89,13 +88,13 @@ fi
 
 if want engine; then
 echo "==> engine/"
-# Zrzuty pamieci po crashu (~310 MB) laduja w katalogu glownym serwera jako "core"
-# albo "core.<pid>". Wzorce musza byc zakotwiczone w "./": gole 'core.*' lapalo tez
-# data/lib/core/core.lua, czyli loader calej biblioteki.
-# key.pem to PRYWATNY klucz RSA serwera (od 09.10.2026 wlasny, nie domyslny z TFS) -
-# zostaje tylko na serwerze. data/reports to zgloszenia graczy, data/logs - log komend.
-# tests/audit_*: testy pisane przy audytach - odtwarzaja krok po kroku bledy, ktore moga byc
-# jeszcze nienaprawione (np. audit_w01_storage_collision.lua). Zostaja u wlasciciela projektu.
+# Core dumps after a crash (~310 MB) land in the server's main directory as "core" or
+# "core.<pid>". The patterns must be anchored with "./": a bare 'core.*' also caught
+# data/lib/core/core.lua, i.e. the loader of the whole library.
+# key.pem is the server's PRIVATE RSA key (the server's own, not the TFS default) - it stays
+# on the server only. data/reports holds player reports, data/logs the command log.
+# tests/audit_*: tests written during audits - they reproduce, step by step, bugs that may
+# still be unfixed. They stay with the project owner.
 copy "$SRC/server" "$DST/engine" \
   --exclude=./config.lua \
   --exclude=./key.pem \
@@ -110,10 +109,10 @@ fi
 
 if want page; then
 echo "==> page/"
-# system/cache, php_sessions i logs to dane z dzialajacej strony: cache ustawien (bywa w nim
-# haslo SMTP z panelu admina), sesje graczy, logi. Wycinamy je w calosci, a w repozytorium
-# zostaja same katalogi z index.html - MyAAC wymaga, zeby istnialy.
-# install.lock/ip.txt naleza do tej jednej instalacji, launcher/*.zip to zbudowany launcher (exe).
+# system/cache, php_sessions and logs are data of the running website: the settings cache
+# (it may hold the SMTP password from the admin panel), player sessions, logs. They are cut
+# out completely and only the directories with index.html stay - MyAAC requires them to exist.
+# install.lock/ip.txt belong to this one installation, launcher/*.zip is the built launcher (exe).
 copy "$SRC/myaac" "$DST/page" \
   --exclude='./client/files' \
   --exclude='./client/manifest.json' \
@@ -148,14 +147,14 @@ if ! want notes; then
 else
 echo "==> notes/"
 if [ "$WITH_PRIVATE_NOTES" = "1" ]; then
-  echo "    (WITH_PRIVATE_NOTES=1: razem z opisem infrastruktury i raportami audytow)"
+  echo "    (WITH_PRIVATE_NOTES=1: including the infrastructure description and the audit reports)"
   copy "$SRC/notes" "$DST/notes"
 else
-  # 01-infrastruktura: porty, firewall, konta i klucze na maszynie.
-  # security-*, audit-server-*, fix-notes: ustalenia audytow - w tym rzeczy jeszcze otwarte.
-  # audit-*/differences i items-semantic.json: 12 MB diffow, ktore dubluja kod z repo.
-  # 33-audyt-zakres: mapa wszystkich systemow z numerami storage i lista klas bledow do
-  # szukania - zlecenie dla audytu, czyli przewodnik po slabych miejscach.
+  # 01-infrastruktura: ports, firewall, accounts and keys on the machine.
+  # security-*, audit-server-*, fix-notes: audit findings - including things still open.
+  # audit-*/differences and items-semantic.json: 12 MB of diffs that duplicate code from the repo.
+  # 33-audyt-zakres: a map of all systems with storage numbers and a list of bug classes to
+  # look for - the audit brief, i.e. a guide to the weak spots.
   copy "$SRC/notes" "$DST/notes" \
     --exclude='./01-infrastruktura.md' \
     --exclude='./fix-notes.md' \
@@ -165,56 +164,56 @@ else
     --exclude='./audit-*/differences' \
     --exclude='./audit-*/items-semantic.json'
 
-  # Spis tresci streszcza w wierszach wycietych plikow ich zawartosc (np. otwarte znaleziska
-  # audytu). Wiersze tabeli, ktorych pierwsza komorka wskazuje wyciety plik, znikaja z kopii.
+  # The index summarises, in the rows of the excluded files, what they contain (e.g. open audit
+  # findings). Table rows whose first cell points to an excluded file are removed from the copy.
   sed -i -E '/^\| *\[[^]]*\]\((audit-server-|security-|fix-notes\.md|01-infrastruktura\.md|33-audyt-zakres\.md)/d' \
     "$DST/notes/README.md"
 
-  # W notatkach zostaja polecenia z adresem maszyny (scp/ssh do budowania klienta).
-  # W publicznej kopii adres zastepuje znacznik.
+  # The notes keep commands with the machine's address (scp/ssh for building the client).
+  # In the public copy the address is replaced with a placeholder.
   { grep -rlIF '164.132.243.133' "$DST/notes" 2>/dev/null || true; } \
     | while IFS= read -r file; do sed -i 's/164\.132\.243\.133/<VPS>/g' "$file"; done
 
-  # Spis tresci notatek wskazuje tez pliki, ktorych w tej kopii nie ma.
+  # The notes index also points to files that are not in this copy.
   cat >> "$DST/notes/README.md" <<'NOTE'
 
 ---
-**Kopia publiczna.** Opis infrastruktury (`01-infrastruktura.md`), `fix-notes.md`, zakres audytu
-(`33-audyt-zakres.md`) oraz katalogi `security-*` i `audit-server-*` zostaja u wlasciciela
-projektu - ich wiersze sa usuniete ze spisu, a pozostale odnosniki do nich prowadza donikad.
+**Public copy.** The infrastructure description (`01-infrastruktura.md`), `fix-notes.md`, the audit
+scope (`33-audyt-zakres.md`) and the `security-*` and `audit-server-*` directories stay with the
+project owner - their rows are removed from the index and the remaining links to them lead nowhere.
 NOTE
 fi
 fi
 
 if want client; then
-# Opis launchera podaje polecenia z adresem maszyny. Kod klienta (init.lua) zostaje bez zmian -
-# tam adres serwera gry jest po prostu konfiguracja.
+# The launcher's README gives commands with the machine's address. The client code (init.lua)
+# stays unchanged - there the game server address is simply configuration.
 if [ "$WITH_PRIVATE_NOTES" != "1" ] && [ -f "$DST/client/otcv8-dev-master/launcher/README.md" ]; then
   sed -i 's/164\.132\.243\.133/<VPS>/g' "$DST/client/otcv8-dev-master/launcher/README.md"
 fi
 
-# Klient niesie .gitignore z upstreamu OTCv8, ktory wycina rzeczy potrzebne w tym
-# repozytorium (data/things, launcher/bin). Dopisujemy wyjatki po kazdej synchronizacji.
+# The client carries the upstream OTCv8 .gitignore, which cuts out things this repository
+# needs (data/things, launcher/bin). The exceptions are appended after every sync.
 cat >> "$DST/client/otcv8-dev-master/.gitignore" <<'GI'
 
 ########################################################
-## tfs1098: wyjatki dla tego repozytorium (nadpisuja reguly powyzej)
+## tfs1098: exceptions for this repository (they override the rules above)
 ########################################################
 !data/things/
 !data/things/1098/items.xml
 !data/things/1098/items.otb
 !data/things/1098/Tibia.dat
-# Tibia.spr (500 MB) zostaje wyciety - GitHub nie przyjmuje plikow > 100 MB
+# Tibia.spr (500 MB) stays excluded - GitHub does not accept files > 100 MB
 data/things/1098/Tibia.spr
 !launcher/bin/
 launcher/bin/*.exe
 GI
 
-# Ten sam problem z .gitattributes: regula "*.ot* eol=lf" z upstreamu lapie tez
-# binarne .otb/.otbm i normalizowalaby w nich konce linii, czyli je psula.
+# The same problem with .gitattributes: the upstream rule "*.ot* eol=lf" also catches the
+# binary .otb/.otbm files and would normalise their line endings, i.e. corrupt them.
 cat >> "$DST/client/otcv8-dev-master/.gitattributes" <<'GA'
 
-# tfs1098: binaria, ktorych nie wolno normalizowac (nadpisuja "*.ot* eol=lf" wyzej)
+# tfs1098: binaries that must not be normalised (they override "*.ot* eol=lf" above)
 *.otb  binary
 *.otbm binary
 *.dat  binary
@@ -222,51 +221,51 @@ cat >> "$DST/client/otcv8-dev-master/.gitattributes" <<'GA'
 GA
 fi
 
-# Ostatnia kontrola: w skopiowanych drzewach nie moze byc klucza prywatnego ani pliku
-# z haslami. Jesli cos sie znajdzie, synchronizacja konczy sie bledem - NIE commituj.
-echo "==> kontrola sekretow"
+# Final check: the copied trees must not contain a private key or a file with passwords.
+# If anything is found, the sync ends with an error - do NOT commit.
+echo "==> secret check"
 TREES=()
 for tree in client engine page myaac-patches notes; do
   if want "$tree"; then TREES+=("$DST/$tree"); fi
 done
-[ ${#TREES[@]} -gt 0 ] || { echo "WANT nie wskazuje zadnego drzewa." >&2; exit 1; }
+[ ${#TREES[@]} -gt 0 ] || { echo "WANT does not name any tree." >&2; exit 1; }
 problems=0
 while IFS= read -r file; do
-  echo "  KLUCZ PRYWATNY: $file"; problems=1
+  echo "  PRIVATE KEY: $file"; problems=1
 done < <(grep -rIlE -- '-----BEGIN [A-Z ]*PRIVATE KEY-----' "${TREES[@]}" 2>/dev/null || true)
 while IFS= read -r file; do
-  echo "  PLIK Z HASLAMI: $file"; problems=1
+  echo "  FILE WITH PASSWORDS: $file"; problems=1
 done < <(find "${TREES[@]}" \
   \( -name '.env' -o -name 'config.local.php' -o -name 'ADMIN-CREDENTIALS*' -o -name '*.pfx' -o -name 'key.pem' \
      -o -name 'update-signing-key*' -o -name 'sess_*' -o -name 'install.lock' \) -print 2>/dev/null
   [ -e "$DST/engine/config.lua" ] && echo "$DST/engine/config.lua")
-# Ustalenia audytow nie moga wyjsc w kopii publicznej (przy WITH_PRIVATE_NOTES=1 ida celowo).
+# Audit findings must not leave in the public copy (with WITH_PRIVATE_NOTES=1 they go on purpose).
 if [ "$WITH_PRIVATE_NOTES" != "1" ]; then
   while IFS= read -r file; do
-    echo "  USTALENIA AUDYTU: $file"; problems=1
+    echo "  AUDIT FINDINGS: $file"; problems=1
   done < <(find "${TREES[@]}" \
     \( -name 'audit_*' -o -name '33-audyt-zakres.md' -o -name 'fix-notes.md' -o -name '01-infrastruktura.md' \
        -o -path '*/notes/audit-server-*' -o -path '*/notes/security-*' \) -print 2>/dev/null)
   while IFS= read -r file; do
-    echo "  WIERSZ O AUDYCIE W SPISIE: $file"; problems=1
+    echo "  AUDIT ROW IN THE INDEX: $file"; problems=1
   done < <(want notes && grep -lE '^\| *\[[^]]*\]\((audit-server-|security-|33-audyt-zakres\.md)' "$DST/notes/README.md" 2>/dev/null || true)
 fi
-# Haslo bazy z serwera nie moze wystapic w zadnym pliku (np. wklejone do configu albo notatki).
+# The server's database password must not appear in any file (e.g. pasted into a config or a note).
 DB_ENV="$HOME/.uroborous-db.env"
 if [ -f "$DB_ENV" ]; then
   db_pass=$(sed -n 's/^DB_PASS=//p' "$DB_ENV")
   if [ -n "$db_pass" ]; then
     while IFS= read -r file; do
-      echo "  HASLO BAZY W PLIKU: $file"; problems=1
+      echo "  DATABASE PASSWORD IN FILE: $file"; problems=1
     done < <(grep -rlF -- "$db_pass" "${TREES[@]}" 2>/dev/null || true)
   fi
 fi
 if [ "$problems" -ne 0 ]; then
-  echo "!!! Znaleziono pliki, ktore nie moga trafic do repozytorium. Przerwano." >&2
+  echo "!!! Found files that must not go into the repository. Aborted." >&2
   exit 1
 fi
-echo "    czysto"
+echo "    clean"
 
 echo
-echo "Gotowe. Rozmiar:"
+echo "Done. Size:"
 du -sh "${TREES[@]}"
