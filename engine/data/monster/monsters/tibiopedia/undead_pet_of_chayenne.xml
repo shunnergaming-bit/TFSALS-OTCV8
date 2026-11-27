@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Undead_Pet_of_Chayenne), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Undead Pet of Chayenne" nameDescription="an undead pet of chayenne" race="undead" experience="0" speed="220">
+	<health now="8350" max="8350" />
+	<look type="231" corpse="6307" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-370" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-120" max="-240">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-150" max="-300">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="33" defense="35" />
+</monster>

@@ -1,0 +1,10 @@
+Module
+  name: game_fate
+  description: Drzewko rozwoju postaci - Fate (tfs1098)
+  author: tfs1098
+  sandboxed: true
+  scripts: [ fate_links, fate_planner, fate ]
+  @onLoad: init()
+  @onUnload: terminate()
+  dependencies:
+    - game_interface

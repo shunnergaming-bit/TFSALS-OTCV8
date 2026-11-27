@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sorcerer_Rival), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Sorcerer Rival" nameDescription="a sorcerer rival" race="blood" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="130" head="114" body="19" legs="117" feet="114" addons="1" corpse="20554" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8" />
+</monster>

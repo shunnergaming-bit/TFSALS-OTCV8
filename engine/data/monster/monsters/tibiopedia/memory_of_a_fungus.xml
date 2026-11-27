@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Memory_of_a_Fungus), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Memory of a Fungus" nameDescription="a memory of a fungus" race="blood" experience="1660" speed="260">
+	<health now="3580" max="3580" />
+	<look type="488" corpse="18382" />
+	<targetchange interval="4000" chance="15" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-150" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-50" max="-150">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+		<attack name="poisonfield" interval="2000" chance="20" radius="4" target="0" />
+		<attack name="poisoncondition" interval="2000" chance="10" length="8" spread="0" min="-150" max="-150">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="10" length="5" spread="0" min="-80" max="-130">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="10" range="7" radius="3" target="0" min="-180" max="-180">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="70" defense="0">
+		<defense name="healing" interval="2000" chance="10" min="225" max="380">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="invisible" interval="2000" chance="15" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="La La La Laaa La" />
+		<voice sentence="Munch munch munch!" />
+		<voice sentence="La La Laa Laaaaaah!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="7590" countmax="2" chance="4960" /><!-- great mana potion -->
+		<item id="7588" countmax="2" chance="5040" /><!-- strong health potion -->
+		<item id="18397" countmax="3" chance="17130" /><!-- mushroom pie -->
+		<item id="7591" countmax="2" chance="4950" /><!-- great health potion -->
+		<item id="40681" chance="5155" /><!-- candy floss -->
+		<item id="2154" chance="4000" /><!-- yellow gem -->
+	</loot>
+</monster>

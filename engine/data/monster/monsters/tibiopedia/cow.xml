@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cow), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Cow" nameDescription="a cow" race="blood" experience="400" speed="190">
+	<health now="700" max="700" />
+	<look type="1253" corpse="34744" />
+	<targetchange interval="4000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-85" />
+		<attack name="earth" interval="2000" chance="15" radius="3" target="0" min="-75" max="-120">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+	</attacks>
+	<defenses armor="28" defense="28">
+		<defense name="speed" interval="2000" chance="10" speedchange="300" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<loot>
+		<item id="2666" countmax="25" chance="15900" /><!-- meat -->
+		<item id="34665" chance="7010" /><!-- veal -->
+		<item id="34667" chance="540" /><!-- milk churn -->
+		<item id="34666" chance="1080" /><!-- meat hammer -->
+		<item id="34668" chance="20000" /><!-- cow bell -->
+	</loot>
+</monster>

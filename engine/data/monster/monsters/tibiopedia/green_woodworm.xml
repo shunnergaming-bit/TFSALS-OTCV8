@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Green_Woodworm), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Green Woodworm" nameDescription="a green woodworm" race="venom" experience="0" speed="0">
+	<health now="100" max="100" />
+	<look type="1923" corpse="15354" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8" />
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity holy="1" />
+		<immunity ice="1" />
+		<immunity physical="1" />
+	</immunities>
+</monster>

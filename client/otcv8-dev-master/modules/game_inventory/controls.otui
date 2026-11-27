@@ -1,0 +1,6 @@
+ControlsWindow
+  id: controlsWindow
+  !text: tr('Controls')
+  @onClose: modules.game_inventory.onControlsWindowClose()
+  &save: true
+  &autoOpen: 4

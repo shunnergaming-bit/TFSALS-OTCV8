@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Redeemed_Soul), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Redeemed Soul" nameDescription="a redeemed soul" race="undead" experience="0" speed="140">
+	<health now="250" max="250" />
+	<look type="714" corpse="24634" />
+	<targetchange interval="60000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="250" />
+		<flag isboss="1" />
+	</flags>
+	<defenses armor="12" defense="15">
+		<defense name="speed" interval="2000" chance="8" speedchange="240" duration="20000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+		<defense name="healing" interval="2000" chance="100" min="200" max="250">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="invisible" interval="2000" chance="15" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="60" />
+		<element energyPercent="20" />
+	</elements>
+	<immunities>
+		<immunity holy="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ting-a-ling." />
+		<voice sentence="Free ... finally." />
+	</voices>
+</monster>

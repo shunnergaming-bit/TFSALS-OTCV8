@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Arbaziloth), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Arbaziloth" nameDescription="Arbaziloth" race="fire" experience="500000" speed="320">
+	<health now="360000" max="360000" />
+	<look type="1802" corpse="55020" />
+	<targetchange interval="5000" chance="40" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-1520" max="-2000" />
+	</attacks>
+	<defenses armor="80" defense="145">
+		<defense name="healing" interval="2000" chance="5" min="200" max="600">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Overcharged Demon" interval="2000" chance="12" max="2" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="I am superior!" yell="1" />
+		<voice sentence="You are mad to challange a demon prince!" yell="1" />
+		<voice sentence="You can't stop me or my plans!" yell="1" />
+		<voice sentence="Pesky humans!" yell="1" />
+		<voice sentence="This insolence!" yell="1" />
+		<voice sentence="Nobody can stop me!" yell="1" />
+		<voice sentence="All will have to bow to me!" yell="1" />
+		<voice sentence="With this power I can crush everyone!" yell="1" />
+		<voice sentence="All that energy is mine!" yell="1" />
+		<voice sentence="Face the power of hell!" yell="1" />
+		<voice sentence="AHHH! THE POWER!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="3" chance="5000" /><!-- crystal coin -->
+		<item id="2152" countmax="100" chance="5000" /><!-- platinum coin -->
+		<item id="7589" countmax="20" chance="3500" /><!-- strong mana potion -->
+		<item id="7590" countmax="15" chance="3000" /><!-- great mana potion -->
+		<item id="8472" countmax="6" chance="2900" /><!-- great spirit potion -->
+		<item id="26029" countmax="40" chance="3000" /><!-- ultimate mana potion -->
+		<item id="8473" countmax="20" chance="3500" /><!-- ultimate health potion -->
+		<item id="26031" countmax="10" chance="2900" /><!-- supreme health potion -->
+		<item id="26030" countmax="14" chance="3500" /><!-- ultimate spirit potion -->
+		<item id="2158" countmax="2" chance="2900" /><!-- blue gem -->
+		<item id="2156" countmax="2" chance="2500" /><!-- red gem -->
+		<item id="2154" countmax="2" chance="2000" /><!-- yellow gem -->
+		<item id="6300" chance="1900" /><!-- death ring -->
+		<item id="2462" chance="1800" /><!-- devil helmet -->
+		<item id="2432" chance="1700" /><!-- fire axe -->
+		<item id="2392" chance="1600" /><!-- fire sword -->
+		<item id="2393" chance="1500" /><!-- giant sword -->
+		<item id="2179" chance="1400" /><!-- gold ring -->
+		<item id="2418" chance="1300" /><!-- golden sickle -->
+		<item id="2396" chance="1200" /><!-- ice rapier -->
+		<item id="2168" chance="1150" /><!-- life ring -->
+		<item id="7890" chance="1100" /><!-- magma amulet -->
+		<item id="7894" chance="1050" /><!-- magma legs -->
+		<item id="2164" chance="1890" /><!-- might ring -->
+		<item id="2171" chance="1000" /><!-- platinum amulet -->
+		<item id="1982" chance="1000" /><!-- purple tome -->
+		<item id="2214" chance="1300" /><!-- ring of healing -->
+		<item id="2170" chance="1000" /><!-- silver amulet -->
+		<item id="2436" chance="1000" /><!-- skull staff -->
+		<item id="11355" chance="1300" /><!-- spellweaver's robe -->
+		<item id="2197" chance="900" /><!-- stone skin amulet -->
+		<item id="2479" chance="1000" /><!-- strange helmet -->
+		<item id="8910" chance="1600" /><!-- underworld rod -->
+		<item id="2187" chance="1600" /><!-- wand of inferno -->
+		<item id="55058" chance="900" /><!-- Arbaziloth shoulder piece -->
+		<item id="2520" chance="900" /><!-- demon shield -->
+		<item id="2136" chance="900" /><!-- demonbone amulet -->
+		<item id="7382" chance="900" /><!-- demonrage sword -->
+		<item id="35278" chance="900" /><!-- giant amethyst -->
+		<item id="32716" chance="900" /><!-- giant emerald -->
+		<item id="32715" chance="900" /><!-- giant ruby -->
+		<item id="32717" chance="900" /><!-- giant sapphire -->
+		<item id="2470" chance="900" /><!-- golden legs -->
+		<item id="2472" chance="900" /><!-- magic plate armor -->
+		<item id="55051" chance="100" /><!-- demon claws -->
+		<item id="55052" chance="100" /><!-- demon skull -->
+		<item id="55055" chance="90" /><!-- demon in a green box -->
+		<item id="54513" chance="100" /><!-- inferniarch arbalest -->
+		<item id="54514" chance="100" /><!-- inferniarch battleaxe -->
+		<item id="54518" chance="100" /><!-- inferniarch blade -->
+		<item id="54511" chance="100" /><!-- inferniarch bow -->
+		<item id="54516" chance="100" /><!-- inferniarch flail -->
+		<item id="54515" chance="100" /><!-- inferniarch greataxe -->
+		<item id="54520" chance="100" /><!-- inferniarch rod -->
+		<item id="54521" chance="100" /><!-- inferniarch slayer -->
+		<item id="54519" chance="100" /><!-- inferniarch wand -->
+		<item id="54517" chance="100" /><!-- inferniarch warhammer -->
+		<item id="54522" chance="100" /><!-- maliceforged helmet -->
+		<item id="54523" chance="100" /><!-- hellstalker visor -->
+		<item id="54524" chance="100" /><!-- dreadfire headpiece -->
+		<item id="54525" chance="100" /><!-- demonfang mask -->
+	</loot>
+</monster>

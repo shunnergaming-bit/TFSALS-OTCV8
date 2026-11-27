@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Werehyaena_Shaman), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Werehyaena Shaman" nameDescription="a werehyaena shaman" race="blood" experience="2200" speed="220">
+	<health now="2500" max="2500" />
+	<look type="1300" legs="94" feet="95" corpse="36845" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="30" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-260" />
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-280" max="-325">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="earth" interval="2000" chance="17" range="5" radius="4" target="1" min="-280" max="-315">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="5" radius="1" target="1" min="-370" max="-430">
+			<attribute key="shootEffect" value="death" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="13" length="3" spread="0" min="-280" max="-325">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="0">
+		<defense name="speed" interval="2000" chance="15" speedchange="200" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="40" />
+		<element firePercent="25" />
+		<element holyPercent="5" />
+		<element deathPercent="-5" />
+		<element icePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity bleed="1" />
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" chance="100000" /><!-- platinum coin -->
+		<item id="7590" chance="20070" /><!-- great mana potion -->
+		<item id="36599" chance="15550" /><!-- werehyaena nose -->
+		<item id="2150" chance="10840" /><!-- small amethyst -->
+		<item id="18416" chance="9120" /><!-- green crystal splinter -->
+		<item id="2183" chance="6430" /><!-- hailstorm rod -->
+		<item id="2485" chance="5390" /><!-- doublet -->
+		<item id="18417" chance="5030" /><!-- brown crystal splinter -->
+		<item id="8920" chance="4920" /><!-- wand of starstorm -->
+		<item id="7761" chance="4630" /><!-- small enchanted emerald -->
+		<item id="2207" chance="4490" /><!-- sword ring -->
+		<item id="8922" chance="3990" /><!-- wand of voodoo -->
+		<item id="2200" chance="2660" /><!-- protection amulet -->
+		<item id="36600" chance="650" /><!-- werehyaena talisman -->
+		<item id="24739" chance="610" /><!-- moonlight crystals -->
+		<item id="36875" chance="140" /><!-- werehyaena trophy -->
+	</loot>
+</monster>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Arctic_Faun), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Arctic Faun" nameDescription="an arctic faun" race="blood" experience="300" speed="210">
+	<health now="300" max="300" />
+	<look type="980" head="85" feet="85" corpse="31467" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+		<attack name="physical" interval="1000" chance="15" range="7" min="0" max="-180">
+			<attribute key="shootEffect" value="snowball" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="energy" interval="1000" chance="12" length="3" spread="0" min="0" max="-175">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30" />
+	<elements>
+		<element icePercent="80" />
+		<element earthPercent="70" />
+		<element holyPercent="30" />
+		<element deathPercent="20" />
+		<element physicalPercent="10" />
+		<element energyPercent="-10" />
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Dance with me!" />
+		<voice sentence="In vino veritas! Hahaha!" />
+		<voice sentence="Wine, women and song!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="5" chance="100000" /><!-- gold coin -->
+		<item id="28351" chance="14870" /><!-- dandelion seeds -->
+		<item id="7588" chance="11760" /><!-- strong health potion -->
+		<item id="28348" chance="10290" /><!-- fresh fruit -->
+		<item id="28349" chance="9330" /><!-- shimmering beetles -->
+		<item id="28391" countmax="3" chance="8720" /><!-- leaf star -->
+		<item id="2760" chance="7280" /><!-- goat grass -->
+		<item id="2687" countmax="5" chance="6150" /><!-- cookie -->
+		<item id="2681" chance="5400" /><!-- grapes -->
+		<item id="28393" countmax="2" chance="5260" /><!-- rainbow quartz -->
+		<item id="1294" countmax="2" chance="5260" /><!-- small stone -->
+		<item id="2074" chance="4510" /><!-- panpipes -->
+		<item id="7591" chance="3590" /><!-- great health potion -->
+		<item id="2664" chance="820" /><!-- wood cape -->
+		<item id="9928" chance="340" /><!-- leaf legs -->
+		<item id="28355" chance="210" /><!-- wooden spellbook -->
+		<item id="5792" chance="140" /><!-- die -->
+	</loot>
+</monster>

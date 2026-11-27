@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cursed_Book), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Cursed Book" nameDescription="a cursed book" race="venom" experience="13345" speed="440">
+	<health now="20000" max="20000" />
+	<look type="1061" head="79" body="81" legs="93" corpse="31246" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-200" />
+		<attack name="physical" interval="1000" chance="15" range="7" min="-400" max="-680">
+			<attribute key="shootEffect" value="eartharrow" />
+		</attack>
+		<attack name="lifedrain" interval="1000" chance="10" length="5" spread="0" min="-400" max="-575">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="physical" interval="1000" chance="12" range="7" radius="3" target="0" min="-230" max="-880">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="40" />
+	<elements>
+		<element energyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="All indruders must be cursed!" />
+	</voices>
+	<loot>
+		<item id="31225" countmax="3" chance="10000" /><!-- book page -->
+		<item id="2152" countmax="10" chance="10000" /><!-- platinum coin -->
+		<item id="31222" countmax="3" chance="10000" /><!-- silken bookmark -->
+		<item id="2145" countmax="7" chance="10000" /><!-- small diamond -->
+		<item id="1294" countmax="7" chance="10000" /><!-- small stone -->
+		<item id="9970" countmax="7" chance="10000" /><!-- small topaz -->
+		<item id="2200" chance="10000" /><!-- protection amulet -->
+		<item id="7886" chance="350" /><!-- terra boots -->
+		<item id="7903" chance="600" /><!-- terra hood -->
+		<item id="7387" chance="600" /><!-- diamond sceptre -->
+		<item id="7884" chance="250" /><!-- terra mantle -->
+		<item id="7885" chance="250" /><!-- terra legs -->
+		<item id="7887" chance="500" /><!-- terra amulet -->
+		<item id="2197" chance="350" /><!-- stone skin amulet -->
+		<item id="8912" chance="350" /><!-- springsprout rod -->
+		<item id="10219" chance="350" /><!-- sacred tree amulet -->
+		<item id="8880" chance="250" /><!-- swamplair armor -->
+	</loot>
+</monster>

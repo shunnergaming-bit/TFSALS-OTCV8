@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Corrupted_Skeleton), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Corrupted Skeleton" nameDescription="a corrupted skeleton" race="undead" experience="34" speed="130">
+	<health now="45" max="45" />
+	<look type="298" corpse="5972" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-12" />
+		<attack name="death" interval="2000" chance="40" range="7" min="-1" max="-8">
+			<attribute key="shootEffect" value="suddendeath" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8" />
+	<elements>
+		<element deathPercent="10" />
+		<element firePercent="-10" />
+		<element icePercent="-10" />
+		<element holyPercent="-25" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Clirr!" />
+		<voice sentence="Srng!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2787" countmax="2" chance="19530" /><!-- white mushroom -->
+		<item id="7618" chance="25810" /><!-- health potion -->
+		<item id="2230" chance="2790" /><!-- bone -->
+		<item id="23839" countmax="13" chance="1400" /><!-- simple arrow -->
+		<item id="2449" chance="4880" /><!-- bone club -->
+		<item id="2660" chance="230" /><!-- ranger's cloak -->
+		<item id="2481" chance="20000" /><!-- soldier helmet -->
+		<item id="8819" chance="20000" /><!-- magician's robe -->
+		<item id="55248" chance="20000" /><!-- plain monk robe -->
+		<item id="2197" chance="20000" /><!-- stone skin amulet -->
+		<item id="2148" countmax="15" chance="100000" /><!-- gold coin -->
+	</loot>
+</monster>

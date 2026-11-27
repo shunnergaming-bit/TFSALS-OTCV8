@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Morshabaal), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Morshabaal" nameDescription="Morshabaal" race="blood" experience="3000000" speed="1060">
+	<health now="1000000" max="1000000" />
+	<look type="1468" corpse="40852" />
+	<targetchange interval="2000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-2625" />
+		<attack name="physical" interval="2000" chance="15" length="8" spread="0" min="0" max="-5500">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="ice" interval="2000" chance="15" min="-4000" max="-30000">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="manadrain" interval="1000" chance="7" range="7" min="-100" max="-1000">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="drunk" interval="1000" chance="7" range="7" duration="5000">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="lifedrain" interval="1000" chance="13" radius="8" target="0" min="-400" max="-700">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+		<attack name="manadrain" interval="1000" chance="10" radius="8" target="0" min="-400" max="-700">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+		<attack name="speed" interval="1000" chance="12" radius="6" target="0" speedchange="-1000" duration="60000">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="outfit" interval="1000" chance="2" radius="8" target="0" duration="5000" monster="demon">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+		<attack name="outfit" interval="1000" chance="2" radius="8" target="0" duration="5000" item="2174">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+		<attack name="fire" interval="1000" chance="34" range="7" radius="7" target="1" min="-100" max="-900">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="lifedrain" interval="1000" chance="15" length="8" spread="0" min="-500" max="-850">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="160" defense="160">
+		<defense name="healing" interval="1000" chance="15" min="5000" max="10000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="healing" interval="1000" chance="25" min="2000" max="3000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="1000" chance="8" speedchange="1901" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="invisible" interval="1000" chance="4" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="invisible" interval="1000" chance="17" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="outfit" interval="1000" chance="2" duration="7000" item="2046">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Revenge for my little brother!" />
+		<voice sentence="You are starting to annoy me!" />
+		<voice sentence="I will restore our family honor!" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="35" chance="60000" /><!-- crystal coin -->
+		<item id="2152" countmax="69" chance="100000" /><!-- platinum coin -->
+		<item id="26029" countmax="100" chance="40000" /><!-- ultimate mana potion -->
+		<item id="8473" countmax="100" chance="30000" /><!-- ultimate health potion -->
+		<item id="26030" countmax="100" chance="30000" /><!-- ultimate spirit potion -->
+		<item id="40958" chance="100000" /><!-- Morshabaal's extract -->
+		<item id="36436" chance="100000" /><!-- watermelon tourmaline -->
+		<item id="36435" chance="100000" /><!-- watermelon tourmaline -->
+		<item id="35281" chance="40000" /><!-- amber with a dragonfly -->
+		<item id="32710" chance="20000" /><!-- unicorn figurine -->
+		<item id="33979" chance="20000" /><!-- sea horse figurine -->
+		<item id="40760" chance="10000" /><!-- Morshabaal's mask -->
+		<item id="32716" chance="10000" /><!-- giant emerald -->
+		<item id="15515" chance="10000" /><!-- bar of gold -->
+		<item id="40762" chance="6666" /><!-- Morshabaal's brain -->
+		<item id="40757" chance="6666" /><!-- green demon armor -->
+		<item id="40758" chance="6666" /><!-- green demon helmet -->
+		<item id="40756" chance="6666" /><!-- green demon legs -->
+		<item id="40759" chance="6666" /><!-- green demon slippers -->
+		<item id="32709" chance="6666" /><!-- dragon figurine -->
+		<item id="2421" chance="6666" /><!-- thunder hammer -->
+	</loot>
+</monster>

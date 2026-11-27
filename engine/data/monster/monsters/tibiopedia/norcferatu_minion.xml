@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Norcferatu_Minion), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Norcferatu Minion" nameDescription="a norcferatu minion" race="blood" experience="0" speed="220">
+	<health now="35" max="35" />
+	<look type="1852" corpse="6002" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-23" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-10" max="-20">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="5" defense="5" />
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity holy="1" />
+		<immunity ice="1" />
+		<immunity physical="1" />
+		<immunity invisible="1" />
+	</immunities>
+</monster>

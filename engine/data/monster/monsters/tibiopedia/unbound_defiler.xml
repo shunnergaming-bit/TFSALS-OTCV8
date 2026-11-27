@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Unbound_Defiler), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Unbound Defiler" nameDescription="an unbound defiler" race="venom" experience="3700" speed="160">
+	<health now="3650" max="3650" />
+	<look type="238" corpse="6532" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="85" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-240" poison="150" />
+		<attack name="earth" interval="2000" chance="20" range="7" min="-160" max="-270">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="15" range="7" radius="7" target="0" min="-640" max="-640">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" radius="3" target="0" min="-120" max="-170">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="10" length="8" spread="3" min="-1000" max="-1000">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+		<attack name="speed" interval="2000" chance="15" length="8" spread="3" speedchange="-700" duration="15000">
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="20">
+		<defense name="healing" interval="2000" chance="10" min="280" max="350">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Arthei), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Arthei" nameDescription="Arthei" race="undead" experience="4000" speed="220">
+	<health now="4200" max="4200" />
+	<look type="287" corpse="8937" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-500" />
+	</attacks>
+	<defenses armor="30" defense="33">
+		<defense name="invisible" interval="2000" chance="10" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="-10" />
+		<element holyPercent="-5" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+	</immunities>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="12405" chance="20000" /><!-- blood preservation -->
+		<item id="7588" chance="20000" /><!-- strong health potion -->
+		<item id="2214" chance="20000" /><!-- ring of healing -->
+		<item id="2534" chance="20000" /><!-- vampire shield -->
+		<item id="7419" chance="20000" /><!-- dreaded cleaver -->
+	</loot>
+</monster>

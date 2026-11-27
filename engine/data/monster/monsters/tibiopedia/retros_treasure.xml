@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Retros_Treasure), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Retros Treasure" nameDescription="Retros Treasure" race="undead" experience="0" speed="0">
+	<health now="100" max="100" />
+	<look type="92" corpse="1740" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-10" max="-20">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8">
+		<defense name="healing" interval="2000" chance="10" min="10" max="20">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="7591" chance="20000" /><!-- great health potion -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="2155" chance="20000" /><!-- green gem -->
+		<item id="2153" chance="20000" /><!-- violet gem -->
+		<item id="35278" chance="20000" /><!-- giant amethyst -->
+		<item id="32715" chance="20000" /><!-- giant ruby -->
+		<item id="32717" chance="20000" /><!-- giant sapphire -->
+		<item id="35279" chance="20000" /><!-- giant topaz -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="35280" chance="20000" /><!-- amber with a bug -->
+		<item id="40549" chance="20000" /><!-- wind-up key -->
+		<item id="40686" chance="20000" /><!-- changing backpack -->
+		<item id="40753" chance="20000" /><!-- brass button -->
+		<item id="40754" chance="20000" /><!-- decorative plume -->
+	</loot>
+</monster>

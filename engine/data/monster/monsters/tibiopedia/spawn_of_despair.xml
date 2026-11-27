@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Spawn_of_Despair), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Spawn of Despair" nameDescription="a spawn of despair" race="blood" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="322" corpse="9923" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="physical" interval="2000" chance="15" range="7" min="-650" max="-650">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8" />
+	<elements>
+		<element firePercent="40" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Tibia will suffer and writhe today!" />
+		<voice sentence="Times of darkness are at hand" />
+		<voice sentence="The light weakens! The darkness grows stronger!" />
+		<voice sentence="YOU CALLED US! HERE WE ARE!" yell="1" />
+		<voice sentence="The world will end today" />
+		<voice sentence="HRAAAAAAAAAAH" yell="1" />
+		<voice sentence="OUR DAY HAS COME!" yell="1" />
+		<voice sentence="HIDE YOU WEAKLINGS!" yell="1" />
+		<voice sentence="Give it up. You fragile beings cannot have hope to defeat us demons." />
+	</voices>
+</monster>

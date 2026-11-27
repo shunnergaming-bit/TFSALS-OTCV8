@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Guardian_of_Tales), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Guardian of Tales" nameDescription="a guardian of tales" race="venom" experience="10600" speed="420">
+	<health now="15000" max="15000" />
+	<look type="1063" head="92" body="52" feet="79" addons="3" corpse="31426" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-200" max="-550" />
+		<attack name="energy" interval="2000" chance="13" radius="3" target="0" min="-200" max="-605">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="10" length="5" spread="0" min="-375" max="-500">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="fire" interval="2000" chance="12" radius="3" target="0" min="-400" max="-775">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="77" defense="40" />
+	<elements>
+		<element deathPercent="50" />
+		<element icePercent="-12" />
+	</elements>
+	<immunities>
+		<immunity fire="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="One upon a time... YOU DIED!" />
+		<voice sentence="Let me tell you a story where YOU are the protagonist!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="10" chance="10000" /><!-- platinum coin -->
+		<item id="31225" countmax="5" chance="10000" /><!-- book page -->
+		<item id="2239" countmax="5" chance="10000" /><!-- burnt scroll -->
+		<item id="31226" countmax="5" chance="10000" /><!-- glowing rune -->
+		<item id="2145" countmax="5" chance="10000" /><!-- small diamond -->
+		<item id="2432" chance="250" /><!-- fire axe -->
+		<item id="5944" countmax="5" chance="260" /><!-- soul orb -->
+		<item id="8901" chance="250" /><!-- spellbook of warding -->
+		<item id="2187" chance="250" /><!-- wand of inferno -->
+		<item id="2392" chance="250" /><!-- fire sword -->
+		<item id="7899" chance="350" /><!-- magma coat -->
+		<item id="7894" chance="250" /><!-- magma legs -->
+		<item id="10581" countmax="5" chance="500" /><!-- piece of hellfire armor -->
+		<item id="13757" countmax="5" chance="10000" /><!-- coal -->
+	</loot>
+</monster>

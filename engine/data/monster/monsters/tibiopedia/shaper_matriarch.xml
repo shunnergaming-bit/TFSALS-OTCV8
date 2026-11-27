@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Shaper_Matriarch), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Shaper Matriarch" nameDescription="a shaper matriarch" race="blood" experience="1650" speed="260">
+	<health now="2000" max="2000" />
+	<look type="933" corpse="27727" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="15" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-32" />
+		<attack name="physical" interval="2000" chance="35" range="7" min="-35" max="-160">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="physical" interval="2000" chance="35" radius="3" target="0" min="-35" max="-160">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="physical" interval="2000" chance="35" length="6" spread="3" min="0" max="-400">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40">
+		<defense name="healing" interval="2000" chance="15" min="400" max="500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="40" />
+		<element holyPercent="30" />
+		<element icePercent="20" />
+		<element deathPercent="15" />
+		<element physicalPercent="-5" />
+		<element energyPercent="-5" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Tar Marra Zik Tazz!" />
+	</voices>
+	<loot>
+		<item id="27046" chance="6000" /><!-- ancient coin -->
+		<item id="2144" chance="2500" /><!-- black pearl -->
+		<item id="27039" countmax="2" chance="18000" /><!-- cave turnip -->
+		<item id="27041" chance="15000" /><!-- cracked alabaster vase -->
+		<item id="2792" chance="6800" /><!-- dark mushroom -->
+		<item id="27048" chance="4300" /><!-- gemmed figurine -->
+		<item id="2148" countmax="100" chance="50320" /><!-- gold coin -->
+		<item id="2148" countmax="50" chance="50320" /><!-- gold coin -->
+		<item id="2152" countmax="2" chance="80000" /><!-- platinum coin -->
+		<item id="27618" chance="2800" /><!-- prismatic quartz -->
+		<item id="27042" chance="20000" /><!-- rhino horn carving -->
+		<item id="2214" chance="1300" /><!-- ring of healing -->
+		<item id="9822" chance="4500" /><!-- rusty helmet -->
+		<item id="2229" chance="10000" /><!-- skull -->
+		<item id="2147" chance="4000" /><!-- small ruby -->
+		<item id="2197" chance="1500" /><!-- stone skin amulet -->
+		<item id="7589" chance="15000" /><!-- strong mana potion -->
+		<item id="27043" chance="15000" /><!-- tarnished rhino figurine -->
+		<item id="2188" chance="2000" /><!-- wand of decay -->
+		<item id="8922" chance="800" /><!-- wand of voodoo -->
+		<item id="2031" chance="2000" /><!-- waterskin -->
+	</loot>
+</monster>

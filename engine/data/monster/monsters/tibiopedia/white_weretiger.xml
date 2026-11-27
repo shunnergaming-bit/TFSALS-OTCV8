@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/White_Weretiger), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="White Weretiger" nameDescription="a white weretiger" race="blood" experience="5200" speed="240">
+	<health now="6100" max="6100" />
+	<look type="1646" head="19" body="59" legs="113" feet="94" addons="2" corpse="48660" />
+	<targetchange interval="5000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-585" />
+		<attack name="ice" interval="3700" chance="20" radius="3" target="0" min="-300" max="-425">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="energy" interval="4300" chance="40" radius="3" target="0" min="-300" max="-425">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="ice" interval="2300" chance="15" radius="2" target="0" min="-200" max="-375">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="83" defense="30">
+		<defense name="healing" interval="2000" chance="25" min="50" max="100">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="60" />
+		<element icePercent="40" />
+		<element holyPercent="25" />
+		<element physicalPercent="-5" />
+		<element firePercent="-15" />
+		<element earthPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="20" chance="100000" /><!-- platinum coin -->
+		<item id="48721" chance="13400" /><!-- weretiger tooth -->
+		<item id="3962" chance="3970" /><!-- beastslayer axe -->
+		<item id="2671" countmax="2" chance="5500" /><!-- ham -->
+		<item id="24739" chance="7000" /><!-- moonlight crystals -->
+		<item id="35425" chance="1650" /><!-- white gem -->
+		<item id="48723" chance="2000" /><!-- silver moon coin -->
+		<item id="2656" chance="1160" /><!-- blue robe -->
+		<item id="48727" chance="660" /><!-- moon pin -->
+		<item id="2445" chance="500" /><!-- crystal mace -->
+		<item id="48906" chance="610" /><!-- weretiger trophy -->
+	</loot>
+</monster>

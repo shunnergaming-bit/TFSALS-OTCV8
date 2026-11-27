@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Radiant_Warden), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Radiant Warden" nameDescription="a radiant warden" race="blood" experience="35540" speed="440">
+	<health now="38500" max="38500" />
+	<look type="1964" corpse="24673" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1350" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-400" max="-800">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-500" max="-1000">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="130" defense="130" />
+	<elements>
+		<element firePercent="30" />
+		<element deathPercent="20" />
+		<element icePercent="10" />
+		<element physicalPercent="10" />
+		<element earthPercent="-5" />
+		<element energyPercent="-10" />
+		<element holyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Maintaining order is mandatory!" />
+		<voice sentence="Deviation is intolerable!" />
+		<voice sentence="You do not belong here!" />
+	</voices>
+	<loot>
+		<item id="7385" chance="5700" /><!-- crimson sword -->
+		<item id="59346" chance="4650" /><!-- tatty robe -->
+		<item id="59353" chance="180" /><!-- gilded bell -->
+	</loot>
+</monster>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sopping_Carcass), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Sopping Carcass" nameDescription="a sopping carcass" race="undead" experience="23425" speed="420">
+	<health now="32700" max="32700" />
+	<look type="1658" corpse="48823" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1100" />
+		<attack name="death" interval="2000" chance="24" radius="5" target="0" min="-1400" max="-1500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="ice" interval="2500" chance="15" radius="5" target="0" min="-1200" max="-1400">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="25" radius="5" target="0" min="-900" max="-1400">
+			<attribute key="areaEffect" value="bigplants" />
+		</attack>
+		<attack name="death" interval="2000" chance="25" length="8" spread="5" min="-1100" max="-1550">
+			<attribute key="areaEffect" value="blacksmoke" />
+		</attack>
+		<attack name="ice" interval="3000" chance="15" range="7" min="-1200" max="-1500">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="109" defense="109" />
+	<elements>
+		<element icePercent="50" />
+		<element deathPercent="50" />
+		<element energyPercent="35" />
+		<element firePercent="-5" />
+		<element earthPercent="-15" />
+		<element holyPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="*Fsssh...!*" />
+	</voices>
+	<loot>
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="5944" chance="20000" /><!-- soul orb -->
+		<item id="48837" chance="20000" /><!-- decayed finger bone -->
+		<item id="48840" chance="20000" /><!-- rotten roots -->
+		<item id="2197" chance="20000" /><!-- stone skin amulet -->
+		<item id="3964" chance="20000" /><!-- ripper lance -->
+		<item id="8910" chance="20000" /><!-- underworld rod -->
+	</loot>
+</monster>

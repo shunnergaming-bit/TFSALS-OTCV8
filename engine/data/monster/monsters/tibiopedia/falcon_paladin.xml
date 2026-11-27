@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Falcon_Paladin), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Falcon Paladin" nameDescription="a falcon paladin" race="blood" experience="6900" speed="220">
+	<health now="8500" max="8500" />
+	<look type="1071" head="57" body="96" legs="38" feet="105" addons="2" corpse="31517" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-250" />
+		<attack name="physical" interval="2000" chance="50" range="5" min="-400" max="-550">
+			<attribute key="shootEffect" value="royalspear" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" range="5" min="-200" max="500">
+			<attribute key="shootEffect" value="bolt" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" range="7" radius="2" target="1" min="-350" max="-450">
+			<attribute key="shootEffect" value="powerbolt" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" length="5" spread="0" min="-250" max="-350">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="50" />
+	<elements>
+		<element deathPercent="50" />
+		<element physicalPercent="10" />
+		<element holyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Uuunngh!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="5" chance="90000" /><!-- platinum coin -->
+		<item id="2145" countmax="2" chance="41000" /><!-- small diamond -->
+		<item id="8472" countmax="2" chance="41000" /><!-- great spirit potion -->
+		<item id="2149" countmax="2" chance="40000" /><!-- small emerald -->
+		<item id="2150" countmax="3" chance="40000" /><!-- small amethyst -->
+		<item id="7368" countmax="10" chance="25700" /><!-- assassin star -->
+		<item id="2147" countmax="2" chance="20700" /><!-- small ruby -->
+		<item id="9970" countmax="2" chance="20100" /><!-- small topaz -->
+		<item id="7365" countmax="15" chance="14000" /><!-- onyx arrow -->
+		<item id="2156" countmax="3" chance="7500" /><!-- red gem -->
+		<item id="2155" chance="4880" /><!-- green gem -->
+		<item id="2153" chance="4180" /><!-- violet gem -->
+		<item id="7633" chance="2260" /><!-- giant shimmering pearl -->
+		<item id="31478" chance="1120" /><!-- damaged armor plates -->
+		<item id="31479" chance="730" /><!-- falcon crest -->
+		<item id="2466" chance="310" /><!-- golden armor -->
+		<item id="2514" chance="310" /><!-- mastermind shield -->
+	</loot>
+</monster>

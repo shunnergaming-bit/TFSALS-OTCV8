@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mimar_Haffar), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Mimar Haffar" nameDescription="Mimar Haffar" race="blood" experience="3500000" speed="220">
+	<health now="250000" max="250000" />
+	<look type="1953" corpse="22489" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-2500" />
+		<attack name="energy" interval="2000" chance="15" range="7" min="-600" max="-1200">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" radius="3" target="0" min="-750" max="-1500">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="750" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="SUCH A FOOL!" yell="1" />
+		<voice sentence="MY POWER WILL END YOU!" yell="1" />
+		<voice sentence="WE WILL TAKE OVER!" yell="1" />
+		<voice sentence="Gu'Marash Katu'Tuvoret." />
+	</voices>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="2155" chance="20000" /><!-- green gem -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="32716" chance="20000" /><!-- giant emerald -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="7589" chance="20000" /><!-- strong mana potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="26029" chance="20000" /><!-- ultimate mana potion -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="26030" chance="20000" /><!-- ultimate spirit potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="26031" chance="20000" /><!-- supreme health potion -->
+		<item id="7443" chance="20000" /><!-- bullseye potion -->
+		<item id="7439" chance="20000" /><!-- berserk potion -->
+		<item id="7440" chance="20000" /><!-- mastermind potion -->
+		<item id="54262" chance="20000" /><!-- transcendence potion -->
+		<item id="35280" chance="20000" /><!-- amber with a bug -->
+		<item id="35281" chance="20000" /><!-- amber with a dragonfly -->
+		<item id="9971" chance="20000" /><!-- gold ingot -->
+		<item id="2179" chance="20000" /><!-- gold ring -->
+		<item id="2127" chance="20000" /><!-- emerald bangle -->
+		<item id="32709" chance="20000" /><!-- dragon figurine -->
+		<item id="12412" chance="20000" /><!-- dirty turban -->
+		<item id="2663" chance="20000" /><!-- mystic turban -->
+		<item id="8920" chance="20000" /><!-- wand of starstorm -->
+		<item id="18390" chance="20000" /><!-- wand of defiance -->
+		<item id="8902" chance="20000" /><!-- spellbook of mind control -->
+		<item id="28355" chance="20000" /><!-- wooden spellbook -->
+		<item id="2466" chance="20000" /><!-- golden armor -->
+		<item id="2470" chance="20000" /><!-- golden legs -->
+		<item id="7407" chance="20000" /><!-- haunted blade -->
+		<item id="7417" chance="20000" /><!-- runed sword -->
+		<item id="59259" chance="20000" /><!-- figurine of Mimar Haffar -->
+	</loot>
+</monster>

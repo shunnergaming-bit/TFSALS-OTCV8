@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Memory_of_a_Carnisylvan), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Memory of a Carnisylvan" nameDescription="a memory of a carnisylvan" race="blood" experience="1850" speed="104">
+	<health now="3800" max="3800" />
+	<look type="1418" head="23" body="98" legs="22" feet="61" addons="1" corpse="39546" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-100" />
+		<attack name="earth" interval="2000" chance="40" range="5" radius="4" target="1" min="0" max="-100">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" range="5" min="0" max="-100">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="37" defense="37">
+		<defense name="speed" interval="2000" chance="8" speedchange="250" duration="5000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="*slouch*" />
+		<voice sentence="Ssssssh!" />
+		<voice sentence="Ssstinnnge!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="75" chance="70000" /><!-- gold coin -->
+		<item id="2127" chance="4970" /><!-- emerald bangle -->
+		<item id="9970" countmax="2" chance="6810" /><!-- small topaz -->
+	</loot>
+</monster>

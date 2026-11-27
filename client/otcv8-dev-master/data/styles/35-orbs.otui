@@ -1,0 +1,124 @@
+// Kule HP/many w stylu Diablo. Grafika: data/images/game/orbs (generator:
+// client/make-orbs.py). Kula ma staly rozmiar 128x128, bo poziom plynu ustawiamy
+// przez image-clip/image-rect na oryginalnych pikselach tekstury.
+StatOrb < UIWidget
+  size: 128 128
+  phantom: true
+  focusable: false
+
+  UIWidget
+    id: orbBack
+    anchors.fill: parent
+    phantom: true
+
+  UIWidget
+    id: orbFill
+    anchors.fill: parent
+    phantom: true
+
+  UIWidget
+    id: orbSurface
+    anchors.left: parent.left
+    anchors.top: parent.top
+    size: 8 7
+    image-source: /images/game/orbs/orb_surface
+    image-smooth: true
+    visible: false
+    phantom: true
+
+  // Energy shield zajmuje prawa polowe kuli (hp zwiezia sie wtedy do lewej), zeby
+  // jedno nie zaslanialo drugiego. Rosnie od dolu, tak samo jak plyn hp.
+  // Pod szklem i obwodka, zeby kula dalej wygladala jak kula.
+  UIWidget
+    id: orbShield
+    anchors.fill: parent
+    image-source: /images/game/orbs/orb_shield
+    opacity: 0.78
+    visible: false
+    phantom: true
+
+  UIWidget
+    id: orbShieldSurface
+    anchors.left: parent.left
+    anchors.top: parent.top
+    size: 8 7
+    image-source: /images/game/orbs/orb_surface
+    image-smooth: true
+    visible: false
+    phantom: true
+
+  UIWidget
+    id: orbGlass
+    anchors.fill: parent
+    image-source: /images/game/orbs/orb_glass
+    phantom: true
+
+  UIWidget
+    id: orbFrame
+    anchors.fill: parent
+    image-source: /images/game/orbs/orb_frame
+    phantom: true
+
+  UIWidget
+    id: orbText
+    anchors.fill: parent
+    text-align: center
+    font: verdana-11px-rounded
+    color: #ffffff
+    // czarny cien pod cyframi - bez niego liczby gina na jasnym plynie
+    shadow: true
+    phantom: true
+
+
+// Pasek doswiadczenia z kolkiem poziomu - lezy NAD paskami akcji, miedzy kulami
+// (widok rozszerzony). Tworzy go game_healthinfo jako dziecko gameRootPanel, bo jest
+// przypiety do paskow akcji (gameBottomActionPanel), a kotwica dziala tylko miedzy
+// rodzenstwem. Wysokosc musi sie zgadzac z bottomHudConfig.expHeight w
+// game_interface/gameinterface.lua - o tyle wyzej stoi pasek cooldownow.
+// Grafika: client/make-hud.py.
+ExperienceHud < UIWidget
+  height: 32
+  focusable: false
+  anchors.left: gameBottomActionPanel.left
+  anchors.right: gameBottomActionPanel.right
+  anchors.bottom: gameBottomActionPanel.top
+
+  // ciemne koryto pod wypelnieniem
+  UIWidget
+    id: expTrack
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    height: 12
+    background-color: #08080acc
+    phantom: true
+
+  // Wypelnienie to prostokat tla (UIProgressBar skraca go wedlug procentu), ramka to
+  // border, a polysk to grafika rysowana na wierzchu obu - kolejnosc rysowania
+  // widgetu: tlo, ramka, grafika. background-border odsuwa wypelnienie od ramki.
+  UIProgressBar
+    id: expBar
+    anchors.fill: expTrack
+    background-color: #c9962e
+    background-border: 2
+    border-width: 1
+    border-color: #6a5a36
+    image-source: /images/game/orbs/exp_gloss
+    phantom: true
+
+  // Kolko z numerem poziomu na srodku paska.
+  UIWidget
+    id: levelRing
+    anchors.centerIn: parent
+    size: 32 32
+    image-source: /images/game/orbs/level_ring
+    phantom: true
+
+    UIWidget
+      id: levelText
+      anchors.fill: parent
+      text-align: center
+      font: verdana-11px-rounded
+      color: #f4e6b8
+      shadow: true
+      phantom: true

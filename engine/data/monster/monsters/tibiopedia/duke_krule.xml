@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Duke_Krule), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Duke Krule" nameDescription="Duke Krule" race="venom" experience="55000" speed="250">
+	<health now="290000" max="290000" />
+	<look type="1221" head="8" body="8" legs="19" feet="79" addons="3" corpse="34255" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+		<attack name="physical" interval="3500" chance="37" length="7" spread="0" min="-700" max="-1200">
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+		<attack name="physical" interval="2500" chance="20" length="7" spread="0" min="-400" max="-1000">
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+		<attack name="fire" interval="4200" chance="40" radius="9" target="0" min="-300" max="-500">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="78" defense="25">
+		<defense name="healing" interval="2000" chance="14" min="150" max="350">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="4">
+		<summon name="Soul Scourge" interval="2000" chance="20" max="4" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="In death I'm more powerful then you can even imagine!" />
+		<voice sentence="You will die in agony!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="2160" countmax="2" chance="50000" /><!-- crystal coin -->
+		<item id="26031" countmax="6" chance="35000" /><!-- supreme health potion -->
+		<item id="26029" countmax="20" chance="32000" /><!-- ultimate mana potion -->
+		<item id="26030" countmax="20" chance="32000" /><!-- ultimate spirit potion -->
+		<item id="7443" countmax="10" chance="12000" /><!-- bullseye potion -->
+		<item id="7440" countmax="10" chance="12000" /><!-- mastermind potion -->
+		<item id="7439" countmax="10" chance="12000" /><!-- berserk potion -->
+		<item id="5889" countmax="3" chance="9000" /><!-- piece of draconian steel -->
+		<item id="2155" countmax="2" chance="12000" /><!-- green gem -->
+		<item id="25172" countmax="2" chance="9500" /><!-- silver token -->
+		<item id="2158" chance="11000" /><!-- blue gem -->
+		<item id="2497" chance="6400" /><!-- crusader helmet -->
+		<item id="9971" chance="10000" /><!-- gold ingot -->
+		<item id="2156" chance="11000" /><!-- red gem -->
+		<item id="7903" chance="7800" /><!-- terra hood -->
+		<item id="2154" chance="9500" /><!-- yellow gem -->
+		<item id="34246" chance="5800" /><!-- young lich worm -->
+		<item id="34234" chance="1800" /><!-- bear skin -->
+		<item id="34251" chance="1100" /><!-- noble amulet -->
+		<item id="34245" chance="1700" /><!-- rotten heart -->
+		<item id="34233" chance="700" /><!-- terra helmet -->
+		<item id="34394" chance="460" /><!-- final judgement -->
+	</loot>
+</monster>

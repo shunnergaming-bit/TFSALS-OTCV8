@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Wrathful_Archivist), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Wrathful Archivist" nameDescription="Wrathful Archivist" race="venom" experience="24000" speed="220">
+	<health now="15000" max="15000" />
+	<look type="194" head="90" body="58" legs="90" feet="57" corpse="20319" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1100" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-400" max="-800">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-500" max="-1000">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="500" max="1000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="THIS KNOWLEDGE IS FORBIDDEN!" yell="1" />
+		<voice sentence="YOU HAVE FAILED, MORTAL." yell="1" />
+		<voice sentence="Everything you do to stop me will only make me stronger, mortal." />
+		<voice sentence="Noooooo, not yet..." />
+		<voice sentence="That’s late already! I got to go..." />
+		<voice sentence="KNOWLEDGE IS THE POWER TO DESTROY!!!" yell="1" />
+		<voice sentence="How many times do I have to repeat? THIS IS A LIBRARY!!!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="68" chance="100000" /><!-- platinum coin -->
+		<item id="7620" countmax="15" chance="32110" /><!-- mana potion -->
+		<item id="7589" countmax="10" chance="31190" /><!-- strong mana potion -->
+		<item id="7590" countmax="5" chance="22940" /><!-- great mana potion -->
+		<item id="26029" chance="13760" /><!-- ultimate mana potion -->
+		<item id="2149" countmax="6" chance="23850" /><!-- small emerald -->
+		<item id="2150" countmax="3" chance="19270" /><!-- small amethyst -->
+		<item id="2146" countmax="6" chance="18350" /><!-- small sapphire -->
+		<item id="2147" countmax="3" chance="15600" /><!-- small ruby -->
+		<item id="18418" countmax="2" chance="12840" /><!-- blue crystal splinter -->
+		<item id="18413" chance="16510" /><!-- blue crystal shard -->
+		<item id="18414" countmax="2" chance="18350" /><!-- violet crystal shard -->
+		<item id="2158" countmax="2" chance="38530" /><!-- blue gem -->
+		<item id="2153" chance="25690" /><!-- violet gem -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="1830" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="2168" chance="40370" /><!-- life ring -->
+		<item id="2169" chance="39450" /><!-- time ring -->
+		<item id="6300" chance="41280" /><!-- death ring -->
+		<item id="7888" chance="3670" /><!-- glacier amulet -->
+		<item id="7887" chance="2750" /><!-- terra amulet -->
+		<item id="7889" chance="3670" /><!-- lightning pendant -->
+		<item id="7890" chance="4590" /><!-- magma amulet -->
+		<item id="2189" chance="3670" /><!-- wand of cosmic energy -->
+		<item id="2187" chance="2750" /><!-- wand of inferno -->
+		<item id="8902" chance="4590" /><!-- spellbook of mind control -->
+		<item id="11355" chance="5500" /><!-- spellweaver's robe -->
+		<item id="56579" chance="7340" /><!-- proficiency catalyst -->
+		<item id="56433" chance="1830" /><!-- blank imbuement scroll -->
+		<item id="56648" chance="4590" /><!-- sand-filled horn -->
+		<item id="2148" countmax="2" chance="32110" /><!-- gold coin -->
+	</loot>
+</monster>

@@ -1,0 +1,6 @@
+Font
+  name: blade2-sans-bold-16px
+  texture: blade2-sans-bold-16px
+  height: 20
+  glyph-size: 23 20
+  space-width: 5

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Stalking_Stalk), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Stalking Stalk" nameDescription="a stalking stalk" race="blood" experience="12440" speed="380">
+	<health now="17100" max="17100" />
+	<look type="1554" head="85" body="1" legs="85" feet="105" addons="3" corpse="44338" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="2" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="fire" interval="4000" chance="40" range="7" min="-800" max="-1050">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="earth" interval="2900" chance="25" radius="4" target="0" min="-850" max="-1130">
+			<attribute key="areaEffect" value="plantattack" />
+		</attack>
+	</attacks>
+	<defenses armor="76" defense="110" />
+	<elements>
+		<element firePercent="25" />
+		<element earthPercent="25" />
+		<element deathPercent="10" />
+		<element icePercent="-10" />
+		<element physicalPercent="-10" />
+		<element energyPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Sizzzle..." />
+	</voices>
+	<loot>
+		<item id="44415" chance="21520" /><!-- stalking seeds -->
+		<item id="2160" countmax="3" chance="16570" /><!-- crystal coin -->
+		<item id="2145" countmax="3" chance="7140" /><!-- small diamond -->
+		<item id="18421" chance="5030" /><!-- green crystal fragment -->
+		<item id="2201" chance="4540" /><!-- dragon necklace -->
+		<item id="24850" countmax="2" chance="3960" /><!-- opal -->
+		<item id="7899" chance="2160" /><!-- magma coat -->
+		<item id="2456" chance="2000" /><!-- bow -->
+		<item id="2155" chance="1780" /><!-- green gem -->
+		<item id="15451" chance="1700" /><!-- warrior's axe -->
+		<item id="18411" chance="1310" /><!-- muck rod -->
+	</loot>
+</monster>

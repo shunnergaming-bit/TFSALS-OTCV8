@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Hellhunter_Inferniarch), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Hellhunter Inferniarch" nameDescription="a hellhunter inferniarch" race="fire" experience="8100" speed="350">
+	<health now="11300" max="11300" />
+	<look type="1793" corpse="54985" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="death" interval="2000" chance="15" range="4" min="-219" max="-261">
+			<attribute key="shootEffect" value="bolt" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="73" defense="15" />
+	<elements>
+		<element energyPercent="15" />
+		<element physicalPercent="10" />
+		<element icePercent="5" />
+		<element firePercent="-5" />
+		<element deathPercent="-15" />
+		<element earthPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ardash... El...!" yell="1" />
+		<voice sentence="Urrrglll!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="35" chance="5000" /><!-- platinum coin -->
+		<item id="7368" countmax="10" chance="3000" /><!-- assassin star -->
+		<item id="54900" chance="100" /><!-- demonic core essence -->
+		<item id="55046" chance="1500" /><!-- hellhunter eye -->
+		<item id="2150" countmax="4" chance="3000" /><!-- small amethyst -->
+		<item id="2490" chance="1500" /><!-- dark helmet -->
+		<item id="7364" countmax="5" chance="1500" /><!-- sniper arrow -->
+		<item id="54885" chance="4761" /><!-- demonic matter -->
+		<item id="7365" countmax="5" chance="1000" /><!-- onyx arrow -->
+		<item id="6300" chance="900" /><!-- death ring -->
+		<item id="18419" chance="900" /><!-- cyan crystal fragment -->
+		<item id="54899" chance="155" /><!-- mummified demon finger -->
+	</loot>
+</monster>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Bambucza" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="128" head="95" body="87" legs="105" feet="115" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Ahoy, |PLAYERNAME|! Fresh fish and everything you need to catch your own. Ask me for a {trade}." />
+		<parameter key="message_farewell" value="Tight lines, |PLAYERNAME|!" />
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="fishing rod,2580,150;worm,3976,1;fish,2667,6" />
+		<parameter key="shop_sellable" value="fish,2667,2;northern pike,2669,40;shrimp,2670,2" />
+	</parameters>
+</npc>

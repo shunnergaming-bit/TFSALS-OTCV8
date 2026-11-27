@@ -1,0 +1,181 @@
+<!-- Czary Witch (notes/28-czary-witch.md, lib/core/spells_witch.lua): spellid = 10000 + id w drzewku,
+     rzucane od 1 punktu w oknie Spells. Czary z celownikiem maja mana="0" i krotki cooldown - koszt i
+     wlasciwy cooldown schodza po kliknieciu (WITCH.casts). Pasywy (1606, 1611, 1705, 1708, 1711, 1805,
+     1811) nie maja wpisu. -->
+<!-- Necromancer -->
+<instant group="support" spellid="11601" name="Raise Skeleton" words="raise skeleton" level="1" mana="15" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="witch/raise_skeleton.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="support" spellid="11602" name="Bone Armor" words="bone armor" level="1" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="witch/bone_armor.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11603" name="Corpse Explosion" words="corpse explosion" level="6" mana="0" cooldown="1000" groupcooldown="1000" script="witch/corpse_explosion.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="support" spellid="11604" name="Raise Zombie" words="raise zombie" level="12" mana="30" aggressive="0" selftarget="1" cooldown="6000" groupcooldown="1000" script="witch/raise_zombie.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11605" name="Bone Spear" words="bone spear" level="12" mana="18" selftarget="1" cooldown="3000" groupcooldown="1000" script="witch/bone_spear.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="support" spellid="11607" name="Skeletal Mage" words="skeletal mage" level="24" mana="30" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="witch/skeletal_mage.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11608" name="Bone Prison" words="bone prison" level="24" mana="30" range="6" needtarget="1" blockwalls="1" cooldown="15000" groupcooldown="1000" script="witch/bone_prison.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="support" spellid="11609" name="Army of the Dead" words="army of the dead" level="30" mana="60" aggressive="0" selftarget="1" cooldown="45000" groupcooldown="1000" script="witch/army_of_the_dead.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11610" name="Desecrate" words="desecrate" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="witch/desecrate.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="support" spellid="11612" name="Lord of the Dead" words="lord of the dead" level="42" mana="90" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="witch/lord_of_the_dead.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<!-- Occultist -->
+<instant group="attack" spellid="11701" name="Chaos Bolt" words="chaos bolt" level="1" mana="10" range="7" needtarget="1" blockwalls="1" cooldown="1000" groupcooldown="1000" script="witch/chaos_bolt.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="support" spellid="11702" name="Dark Shroud" words="dark shroud" level="1" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="witch/dark_shroud.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11703" name="Hex" words="hex" level="6" mana="0" cooldown="1000" groupcooldown="1000" script="witch/hex.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11704" name="Vulnerability" words="vulnerability" level="12" mana="0" cooldown="1000" groupcooldown="1000" script="witch/vulnerability.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11706" name="Dark Totem" words="dark totem" level="18" mana="0" cooldown="1000" groupcooldown="1000" script="witch/dark_totem.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11707" name="Void Sphere" words="void sphere" level="24" mana="0" cooldown="1000" groupcooldown="1000" script="witch/void_sphere.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11709" name="Bond of Agony" words="bond of agony" level="30" mana="35" selftarget="1" cooldown="15000" groupcooldown="1000" script="witch/bond_of_agony.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11710" name="Malediction" words="malediction" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="witch/malediction.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="support" spellid="11712" name="Void Gaze" words="void gaze" level="42" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="witch/void_gaze.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<!-- Lich -->
+<instant group="attack" spellid="11801" name="Frost Bolt" words="frost bolt" level="1" mana="10" range="7" needtarget="1" blockwalls="1" cooldown="1000" groupcooldown="1000" script="witch/frost_bolt.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="support" spellid="11802" name="Soul Ward" words="soul ward" level="1" mana="15" aggressive="0" selftarget="1" cooldown="18000" groupcooldown="1000" script="witch/soul_ward.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11803" name="Chilling Touch" words="chilling touch" level="6" mana="15" range="1" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="witch/chilling_touch.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11804" name="Wailing Soul" words="wailing soul" level="12" mana="20" range="7" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="witch/wailing_soul.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="healing" spellid="11806" name="Frozen Soul" words="frozen soul" level="18" mana="20" aggressive="0" selftarget="1" cooldown="12000" groupcooldown="1000" script="witch/frozen_soul.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11807" name="Death Coil" words="death coil" level="24" mana="30" range="7" needtarget="1" blockwalls="1" cooldown="5000" groupcooldown="1000" script="witch/death_coil.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="support" spellid="11808" name="Deathly Chill" words="deathly chill" level="24" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="witch/deathly_chill.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11809" name="Soul Harvest" words="soul harvest" level="30" mana="35" selftarget="1" cooldown="12000" groupcooldown="1000" script="witch/soul_harvest.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="attack" spellid="11810" name="Glacial Tomb" words="glacial tomb" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="witch/glacial_tomb.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>
+<instant group="support" spellid="11812" name="Eternal Lich" words="eternal lich" level="42" mana="90" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="witch/eternal_lich.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+</instant>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Moohtant_Wallbreaker), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Moohtant Wallbreaker" nameDescription="Moohtant Wallbreaker" race="blood" experience="0" speed="220">
+	<health now="120000" max="120000" />
+	<look type="607" corpse="23367" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-170" />
+	</attacks>
+	<defenses armor="55" defense="65" />
+	<elements>
+		<element firePercent="85" />
+		<element holyPercent="85" />
+		<element icePercent="85" />
+		<element physicalPercent="85" />
+		<element earthPercent="80" />
+		<element energyPercent="80" />
+		<element deathPercent="20" />
+	</elements>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2147" chance="20000" /><!-- small ruby -->
+		<item id="2145" chance="20000" /><!-- small diamond -->
+		<item id="9971" chance="20000" /><!-- gold ingot -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="23570" chance="20000" /><!-- giant pacifier -->
+		<item id="7591" chance="20000" /><!-- great health potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="2666" chance="20000" /><!-- meat -->
+		<item id="23571" chance="20000" /><!-- moohtant horn -->
+		<item id="23573" chance="20000" /><!-- mooh'tah shell -->
+		<item id="2214" chance="20000" /><!-- ring of healing -->
+		<item id="5911" chance="20000" /><!-- red piece of cloth -->
+		<item id="23544" chance="20000" /><!-- moohtant cudgel -->
+		<item id="12649" chance="20000" /><!-- blade of corruption -->
+		<item id="24267" chance="20000" /><!-- roll of covering -->
+	</loot>
+</monster>

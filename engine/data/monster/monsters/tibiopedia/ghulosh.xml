@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ghulosh), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ghulosh" nameDescription="Ghulosh" race="blood" experience="45000" speed="100">
+	<health now="300000" max="300000" />
+	<look type="1062" head="78" body="113" legs="94" feet="18" addons="3" corpse="8721" />
+	<targetchange interval="2000" chance="4" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="98" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1000" min="0" max="-2240" />
+		<attack name="death" interval="2000" chance="12" length="8" spread="0" min="-900" max="-1500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="12" length="8" spread="0" min="-210" max="-600">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="12" range="7" radius="3" target="0" min="-210" max="-600">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="12" range="7" radius="3" target="0" min="-1500" max="-2000">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="53" chance="90000" /><!-- platinum coin -->
+		<item id="2160" countmax="12" chance="90000" /><!-- crystal coin -->
+		<item id="8472" countmax="8" chance="90000" /><!-- great spirit potion -->
+		<item id="26031" countmax="8" chance="90000" /><!-- supreme health potion -->
+		<item id="26029" countmax="10" chance="90000" /><!-- ultimate mana potion -->
+		<item id="26030" countmax="8" chance="90000" /><!-- ultimate spirit potion -->
+		<item id="25172" countmax="6" chance="90000" /><!-- silver token -->
+		<item id="7443" chance="90000" /><!-- bullseye potion -->
+		<item id="5954" chance="90000" /><!-- demon horn -->
+		<item id="5904" chance="90000" /><!-- magic sulphur -->
+		<item id="2156" chance="90000" /><!-- red gem -->
+		<item id="2197" chance="90000" /><!-- stone skin amulet -->
+		<item id="2154" chance="90000" /><!-- yellow gem -->
+		<item id="8922" chance="90000" /><!-- wand of voodoo -->
+		<item id="7440" countmax="2" chance="30000" /><!-- mastermind potion -->
+		<item id="54262" countmax="2" chance="30000" /><!-- transcendence potion -->
+		<item id="24849" countmax="12" chance="30000" /><!-- onyx chip -->
+		<item id="2145" countmax="12" chance="30000" /><!-- small diamond -->
+		<item id="2149" countmax="12" chance="30000" /><!-- small emerald -->
+		<item id="2147" countmax="12" chance="30000" /><!-- small ruby -->
+		<item id="9970" countmax="12" chance="30000" /><!-- small topaz -->
+		<item id="2158" chance="30000" /><!-- blue gem -->
+		<item id="26173" chance="30000" /><!-- solid rage -->
+		<item id="25377" chance="1000" /><!-- gold token -->
+		<item id="7412" chance="1000" /><!-- butcher's axe -->
+		<item id="7419" chance="1000" /><!-- dreaded cleaver -->
+		<item id="7386" chance="1000" /><!-- mercenary sword -->
+		<item id="31449" chance="500" /><!-- epaulette -->
+		<item id="32716" chance="500" /><!-- giant emerald -->
+		<item id="31487" chance="500" /><!-- unliving demonbone -->
+	</loot>
+</monster>

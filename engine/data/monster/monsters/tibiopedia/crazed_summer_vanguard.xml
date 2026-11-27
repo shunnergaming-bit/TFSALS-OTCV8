@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Crazed_Summer_Vanguard), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Crazed Summer Vanguard" nameDescription="a crazed summer vanguard" race="blood" experience="5000" speed="390">
+	<health now="5500" max="5500" />
+	<look type="1137" head="114" body="93" legs="3" feet="83" addons="1" corpse="32733" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="fire" interval="2500" chance="15" length="3" spread="0" min="-100" max="-300">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="3000" chance="15" radius="1" target="0" min="-100" max="-300">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="3500" chance="20" range="7" min="-250" max="-300">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+		<attack name="lifedrain" interval="4000" chance="20" radius="3" target="1" min="-100" max="-300">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="energy" interval="4500" chance="20" range="7" min="-100" max="-250">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="77" defense="20" />
+	<elements>
+		<element firePercent="50" />
+		<element holyPercent="20" />
+		<element icePercent="-30" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I see colours, all colours! Or are these just illusions?" />
+		<voice sentence="La di da di doo!!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="13" chance="85000" /><!-- platinum coin -->
+		<item id="12421" countmax="2" chance="30000" /><!-- elven astral observer -->
+		<item id="32661" chance="8600" /><!-- dream essence egg -->
+		<item id="8872" chance="9500" /><!-- belted cape -->
+		<item id="2377" chance="7400" /><!-- two handed sword -->
+		<item id="7732" chance="8600" /><!-- seeds -->
+		<item id="2419" chance="6800" /><!-- scimitar -->
+		<item id="2403" chance="6600" /><!-- knife -->
+		<item id="2201" chance="7150" /><!-- dragon necklace -->
+		<item id="7890" chance="5500" /><!-- magma amulet -->
+		<item id="2191" chance="4800" /><!-- wand of dragonbreath -->
+		<item id="8921" chance="4800" /><!-- wand of draconia -->
+		<item id="7891" chance="2900" /><!-- magma boots -->
+		<item id="32651" chance="900" /><!-- sun fruit -->
+		<item id="7443" chance="300" /><!-- bullseye potion -->
+	</loot>
+</monster>

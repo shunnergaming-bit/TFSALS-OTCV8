@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Bride_of_Night), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Bride of Night" nameDescription="a bride of night" race="blood" experience="450" speed="250">
+	<health now="275" max="275" />
+	<look type="58" corpse="20583" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-43" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-3" max="-9">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" range="7" min="-4" max="-5">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="15" defense="15" />
+	<elements>
+		<element energyPercent="15" />
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="The darkness is coming!" />
+		<voice sentence="The light will be extinguished!" />
+		<voice sentence="Embrace the night!" />
+	</voices>
+	<loot>
+		<item id="10531" chance="3310" /><!-- midnight shard -->
+	</loot>
+</monster>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Vibrant_Phantom), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Vibrant Phantom" nameDescription="a vibrant phantom" race="undead" experience="19700" speed="460">
+	<health now="27000" max="27000" />
+	<look type="1298" head="85" body="85" legs="88" feet="91" corpse="36469" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-800" />
+		<attack name="energy" interval="2000" chance="15" range="7" min="-500" max="-600">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="3000" chance="20" range="7" radius="4" target="0" min="-800" max="-1200">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="energy" interval="3000" chance="20" range="7" radius="4" target="1" min="-1000" max="-1200">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="holy" interval="2000" chance="25" range="7" min="-1050" max="-1300">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="2000" chance="15" range="7" min="-1030" max="-1250">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<elements>
+		<element energyPercent="20" />
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element physicalPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="All this beautiful lightning." />
+		<voice sentence="Feel the vibration!" />
+	</voices>
+	<loot>
+		<item id="2160" chance="66670" /><!-- crystal coin -->
+		<item id="8473" countmax="5" chance="27960" /><!-- ultimate health potion -->
+		<item id="2181" chance="13980" /><!-- terra rod -->
+		<item id="2153" chance="8600" /><!-- violet gem -->
+		<item id="36799" chance="6450" /><!-- vibrant heart -->
+		<item id="7632" chance="6450" /><!-- giant shimmering pearl -->
+		<item id="9971" chance="4300" /><!-- gold ingot -->
+		<item id="18413" chance="4300" /><!-- blue crystal shard -->
+		<item id="36800" chance="3230" /><!-- vibrant robe -->
+		<item id="8912" chance="3230" /><!-- springsprout rod -->
+		<item id="2158" chance="3230" /><!-- blue gem -->
+		<item id="2183" chance="3230" /><!-- hailstorm rod -->
+		<item id="8910" chance="2150" /><!-- underworld rod -->
+		<item id="18414" chance="1080" /><!-- violet crystal shard -->
+		<item id="26185" chance="1080" /><!-- ring of blue plasma -->
+		<item id="2155" chance="1080" /><!-- green gem -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

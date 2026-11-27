@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Iks_Yapunac), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Iks Yapunac" nameDescription="an iks yapunac" race="blood" experience="2340" speed="240">
+	<health now="3125" max="3125" />
+	<look type="1702" corpse="5972" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-250" />
+		<attack name="physical" interval="2000" chance="20" length="7" spread="3" min="-175" max="-300">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="death" interval="2000" chance="17" range="5" min="-140" max="-260">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="45" />
+	<elements>
+		<element physicalPercent="15" />
+		<element holyPercent="15" />
+		<element firePercent="10" />
+		<element earthPercent="10" />
+		<element icePercent="-5" />
+		<element energyPercent="-10" />
+		<element deathPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="MIT-MAH!" />
+		<voice sentence="Grrrmh..." />
+		<voice sentence="CHAHAAAR!!!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="10" chance="100000" /><!-- platinum coin -->
+		<item id="2148" countmax="50" chance="100000" /><!-- gold coin -->
+		<item id="7632" chance="14830" /><!-- giant shimmering pearl -->
+		<item id="7591" chance="14530" /><!-- great health potion -->
+		<item id="27617" chance="4820" /><!-- tiger eye -->
+		<item id="18416" chance="4190" /><!-- green crystal splinter -->
+		<item id="18417" chance="4160" /><!-- brown crystal splinter -->
+		<item id="24850" countmax="2" chance="3450" /><!-- opal -->
+		<item id="23541" chance="3150" /><!-- gearwheel chain -->
+		<item id="24849" chance="2490" /><!-- onyx chip -->
+		<item id="45519" chance="2410" /><!-- ritual tooth -->
+		<item id="7452" chance="1700" /><!-- spiked squelcher -->
+		<item id="12470" chance="1500" /><!-- colourful feather -->
+	</loot>
+</monster>

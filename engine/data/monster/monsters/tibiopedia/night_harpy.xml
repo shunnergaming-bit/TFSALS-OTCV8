@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Night_Harpy), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Night Harpy" nameDescription="a night harpy" race="blood" experience="21000" speed="380">
+	<health now="14000" max="14000" />
+	<look type="1899" corpse="57668" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-350" />
+		<attack name="energy" interval="2000" chance="15" radius="3" target="0" min="-850" max="-930">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="7" min="-570" max="-860">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" length="7" spread="3" min="-570" max="-870">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="7" min="-610" max="-810">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="90" defense="90" />
+	<elements>
+		<element earthPercent="40" />
+		<element firePercent="30" />
+		<element deathPercent="-9" />
+		<element holyPercent="-9" />
+		<element icePercent="-12" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="WHEEE!!! WHEEE!!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="7589" countmax="12" chance="8820" /><!-- strong mana potion -->
+		<item id="7590" countmax="12" chance="10820" /><!-- great mana potion -->
+		<item id="8472" countmax="8" chance="9740" /><!-- great spirit potion -->
+		<item id="57624" countmax="10" chance="540" /><!-- night harpy feathers -->
+		<item id="32716" chance="210" /><!-- giant emerald -->
+		<item id="32717" chance="40" /><!-- giant sapphire -->
+		<item id="32715" chance="130" /><!-- giant ruby -->
+		<item id="35279" chance="130" /><!-- giant topaz -->
+		<item id="35278" chance="20000" /><!-- giant amethyst -->
+	</loot>
+</monster>

@@ -1,0 +1,197 @@
+	<!-- Czary Sorcerera (notes/28-czary-sorcerer.md, lib/core/spells_sorcerer.lua): rzucane od 1 punktu
+	     w drzewku (PROFESSION_SPELLS.checkCast); spellid = 10000 + id czaru w drzewku. Pasywy (Cascade, Golemsmith,
+	     Eye of the Storm, Hellblood) nie maja wpisu. Infernalist placi zyciem (mana="0", koszt w skrypcie).
+	     Czary z celownikiem (Confluence, Tempest, Flame Wall, Meteor) maja mana="0" i cooldown 1 s - koszt i cooldown
+	     schodza po wskazaniu kratki i ladowaniu (SORCERER.aimed). -->
+	<instant group="attack" spellid="11901" name="Prismatic Bolt" words="prismatic bolt" level="1" mana="10" range="5" needtarget="1" blockwalls="1" cooldown="1000" groupcooldown="1000" script="sorcerer/prismatic_bolt.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11902" name="Elemental Ward" words="elemental ward" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="sorcerer/elemental_ward.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11903" name="Flame Golem" words="flame golem" level="6" mana="40" aggressive="0" selftarget="1" cooldown="10000" groupcooldown="1000" script="sorcerer/flame_golem.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="11904" name="Earthen Wave" words="earthen wave" level="12" mana="25" direction="1" cooldown="5000" groupcooldown="1000" script="sorcerer/earthen_wave.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11905" name="Stone Golem" words="stone golem" level="12" mana="40" aggressive="0" selftarget="1" cooldown="10000" groupcooldown="1000" script="sorcerer/stone_golem.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11907" name="Lightning Golem" words="lightning golem" level="24" mana="40" aggressive="0" selftarget="1" cooldown="10000" groupcooldown="1000" script="sorcerer/lightning_golem.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11908" name="Prismatic Shield" words="prismatic shield" level="24" mana="30" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="sorcerer/prismatic_shield.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="11909" name="Confluence" words="confluence" level="30" mana="0" cooldown="1000" groupcooldown="1000" script="sorcerer/confluence.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="11910" name="Golem Onslaught" words="golem onslaught" level="36" mana="35" range="5" needtarget="1" blockwalls="1" cooldown="12000" groupcooldown="1000" script="sorcerer/golem_onslaught.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11912" name="Elemental Avatar" words="elemental avatar" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="sorcerer/elemental_avatar.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12001" name="Spark" words="spark" level="1" mana="8" range="5" needtarget="1" blockwalls="1" cooldown="1000" groupcooldown="1000" script="sorcerer/spark.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12002" name="Static Field" words="static field" level="1" mana="20" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="sorcerer/static_field.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12003" name="Chain Lightning" words="chain lightning" level="6" mana="18" range="5" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="sorcerer/chain_lightning.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12004" name="Thunderhead" words="thunderhead" level="12" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="sorcerer/thunderhead.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12005" name="Storm Shield" words="storm shield" level="12" mana="30" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="sorcerer/storm_shield.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12006" name="Ball Lightning" words="ball lightning" level="18" mana="30" direction="1" cooldown="6000" groupcooldown="1000" script="sorcerer/ball_lightning.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12007" name="Lightning Nova" words="lightning nova" level="24" mana="35" cooldown="8000" groupcooldown="1000" script="sorcerer/lightning_nova.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12009" name="Thunderstorm" words="thunderstorm" level="30" mana="40" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="sorcerer/thunderstorm.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12010" name="Tempest" words="tempest" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="sorcerer/tempest.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12012" name="Storm Incarnate" words="storm incarnate" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="sorcerer/storm_incarnate.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12101" name="Fireball" words="fireball" level="1" mana="0" range="5" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="sorcerer/fireball.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12102" name="Ember Skin" words="ember skin" level="1" mana="0" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="sorcerer/ember_skin.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12103" name="Flame Wall" words="flame wall" level="6" mana="0" cooldown="1000" groupcooldown="1000" script="sorcerer/flame_wall.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12104" name="Summon Imp" words="summon imp" level="12" mana="0" aggressive="0" selftarget="1" cooldown="4000" groupcooldown="1000" script="sorcerer/summon_imp.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12105" name="Infernal Shield" words="infernal shield" level="12" mana="0" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="sorcerer/infernal_shield.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12106" name="Meteor" words="meteor" level="18" mana="0" cooldown="1000" groupcooldown="1000" script="sorcerer/meteor.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12107" name="Demonic Pact" words="demonic pact" level="24" mana="0" aggressive="0" selftarget="1" cooldown="45000" groupcooldown="1000" script="sorcerer/demonic_pact.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12108" name="Pact of Embers" words="pact of embers" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="sorcerer/pact_of_embers.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12109" name="Meteor Shower" words="meteor shower" level="30" mana="0" cooldown="1000" groupcooldown="1000" script="sorcerer/meteor_shower.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12110" name="Summon Demon" words="summon demon" level="36" mana="0" aggressive="0" selftarget="1" cooldown="60000" groupcooldown="1000" script="sorcerer/summon_demon.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12112" name="Archfiend" words="archfiend" level="42" mana="0" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="sorcerer/archfiend.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12011" name="Summon Lightning Golem" words="summon lightning golem" level="36" mana="40" aggressive="0" selftarget="1" cooldown="10000" groupcooldown="1000" script="sorcerer/summon_lightning_golem.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>

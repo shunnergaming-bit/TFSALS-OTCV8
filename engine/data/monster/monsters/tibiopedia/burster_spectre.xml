@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Burster_Spectre), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Burster Spectre" nameDescription="a burster spectre" race="blood" experience="6000" speed="400">
+	<health now="6500" max="6500" />
+	<look type="1122" head="9" body="10" legs="86" feet="79" corpse="32819" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="ice" interval="2700" chance="25" range="5" radius="1" target="1" min="-250" max="-400">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="ice" interval="3500" chance="25" range="5" radius="5" target="1" min="-300" max="-400">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="ice" interval="3900" chance="20" range="5" min="-300" max="-400">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="4400" chance="27" length="4" spread="2" min="-300" max="-450">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="lifedrain" interval="5500" chance="47" radius="3" target="0" min="-300" max="-400">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="70" defense="70">
+		<defense name="healing" interval="2000" chance="30" min="150" max="200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element icePercent="70" />
+		<element firePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity physical="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="We came tooo thiiiiss wooorld to... get youuu!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="7" chance="100000" /><!-- platinum coin -->
+		<item id="8472" countmax="3" chance="100000" /><!-- great spirit potion -->
+		<item id="2200" chance="15000" /><!-- protection amulet -->
+		<item id="2177" chance="12050" /><!-- life crystal -->
+		<item id="2170" chance="15000" /><!-- silver amulet -->
+		<item id="8922" chance="11050" /><!-- wand of voodoo -->
+		<item id="2189" chance="11800" /><!-- wand of cosmic energy -->
+		<item id="2201" chance="16600" /><!-- dragon necklace -->
+		<item id="2197" chance="8860" /><!-- stone skin amulet -->
+		<item id="32738" chance="15600" /><!-- blue ectoplasm -->
+		<item id="7888" chance="16890" /><!-- glacier amulet -->
+		<item id="2176" chance="18980" /><!-- orb -->
+		<item id="2183" chance="17550" /><!-- hailstorm rod -->
+		<item id="2198" chance="1800" /><!-- elven amulet -->
+		<item id="2199" chance="2640" /><!-- garlic necklace -->
+		<item id="2171" chance="2600" /><!-- platinum amulet -->
+		<item id="2178" chance="1800" /><!-- mind stone -->
+		<item id="18412" chance="520" /><!-- glacial rod -->
+		<item id="10221" chance="620" /><!-- shockwave amulet -->
+		<item id="2174" chance="720" /><!-- strange symbol -->
+		<item id="32836" chance="480" /><!-- hexagonal ruby -->
+	</loot>
+</monster>

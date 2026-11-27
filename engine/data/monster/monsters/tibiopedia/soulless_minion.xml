@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Soulless_Minion), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Soulless Minion" nameDescription="a soulless minion" race="blood" experience="0" speed="220">
+	<health now="2000" max="2000" />
+	<look type="68" corpse="6006" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="30" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="lifedrain" interval="2000" chance="20" range="1" min="-50" max="-350">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30">
+		<defense name="outfit" interval="4000" chance="10" duration="5000" monster="bat">
+			<attribute key="areaEffect" value="groundshaker" />
+		</defense>
+		<defense name="healing" interval="2000" chance="35" min="350" max="550">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

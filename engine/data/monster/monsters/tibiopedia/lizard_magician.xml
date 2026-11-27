@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lizard_Magician), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Lizard Magician" nameDescription="a lizard magician" race="blood" experience="75" speed="160">
+	<health now="62" max="62" />
+	<look type="1928" head="117" body="5" legs="37" feet="76" corpse="58073" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-50" />
+		<attack name="earth" interval="2000" chance="25" range="7" min="-18" max="-36">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="1" defense="1" />
+	<elements>
+		<element earthPercent="20" />
+		<element energyPercent="5" />
+		<element deathPercent="-5" />
+		<element icePercent="-5" />
+		<element firePercent="-5" />
+		<element physicalPercent="-10" />
+	</elements>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="7620" chance="33580" /><!-- mana potion -->
+		<item id="5876" chance="370" /><!-- lizard leather -->
+		<item id="5881" chance="920" /><!-- lizard scale -->
+		<item id="57994" chance="3690" /><!-- lizard tail -->
+		<item id="2654" chance="6640" /><!-- cape -->
+		<item id="3971" chance="920" /><!-- charmer's tiara -->
+		<item id="2148" countmax="14" chance="65129" /><!-- gold coin -->
+	</loot>
+</monster>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Timira_the_Many-Headed), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Timira the Many-Headed" nameDescription="Timira the Many-Headed" race="blood" experience="35000" speed="240">
+	<health now="75000" max="75000" />
+	<look type="1542" addons="3" corpse="44703" />
+	<targetchange interval="2000" chance="25" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-600" />
+		<attack name="fire" interval="3500" chance="50" radius="3" target="0" min="-360" max="-425">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="death" interval="2500" chance="30" range="7" min="-190" max="-225">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="manadrain" interval="2500" chance="20" range="7" min="-100" max="-130">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</attack>
+		<attack name="physical" interval="4200" chance="40" radius="3" target="0" min="-350" max="-560">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="5500" chance="45" length="6" spread="2" min="-580" max="-620">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="energy" interval="5000" chance="60" range="1" radius="1" target="1" min="-230" max="-450">
+			<attribute key="shootEffect" value="energyball" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="60" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Harmony is just a vain illusion! " />
+		<voice sentence=" I'm ashamed of my former self! " />
+		<voice sentence=" You won't lead me astray!" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="22" chance="100000" /><!-- crystal coin -->
+		<item id="26029" countmax="14" chance="32653" /><!-- ultimate mana potion -->
+		<item id="8473" countmax="14" chance="30612" /><!-- ultimate health potion -->
+		<item id="7443" countmax="5" chance="24490" /><!-- bullseye potion -->
+		<item id="7439" countmax="5" chance="22449" /><!-- berserk potion -->
+		<item id="7440" countmax="5" chance="18367" /><!-- mastermind potion -->
+		<item id="44746" chance="12245" /><!-- naga basin -->
+		<item id="54262" countmax="5" chance="18367" /><!-- transcendence potion -->
+		<item id="44431" chance="10204" /><!-- piece of Timira's sensors -->
+		<item id="35278" chance="6122" /><!-- giant amethyst -->
+		<item id="32715" chance="4082" /><!-- giant ruby -->
+		<item id="32716" chance="4082" /><!-- giant emerald -->
+		<item id="44430" chance="2041" /><!-- one of Timira's many heads -->
+		<item id="32717" chance="2041" /><!-- giant sapphire -->
+		<item id="35279" chance="2041" /><!-- giant topaz -->
+		<item id="44195" chance="200" /><!-- dawnfire sherwani -->
+		<item id="44197" chance="200" /><!-- dawnfire pantaloons -->
+		<item id="44189" chance="200" /><!-- frostflower boots -->
+		<item id="44192" chance="200" /><!-- feverbloom boots -->
+		<item id="44264" chance="200" /><!-- enchanted turtle amulet -->
+		<item id="44196" chance="200" /><!-- midnight tunic -->
+		<item id="44198" chance="200" /><!-- midnight sarong -->
+		<item id="44191" chance="200" /><!-- naga quiver -->
+		<item id="44186" chance="200" /><!-- naga sword -->
+		<item id="44187" chance="200" /><!-- naga axe -->
+		<item id="44188" chance="200" /><!-- naga club -->
+		<item id="44193" chance="200" /><!-- naga wand -->
+		<item id="44194" chance="200" /><!-- naga rod -->
+		<item id="44190" chance="200" /><!-- naga crossbow -->
+		<item id="55253" chance="200" /><!-- naga tanko -->
+	</loot>
+</monster>

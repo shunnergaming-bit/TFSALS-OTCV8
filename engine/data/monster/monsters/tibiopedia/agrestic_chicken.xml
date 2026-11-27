@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Agrestic_Chicken), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Agrestic Chicken" nameDescription="an agrestic chicken" race="blood" experience="0" speed="128">
+	<health now="15" max="15" />
+	<look type="111" corpse="6042" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="15" />
+	</flags>
+	<defenses armor="1" defense="5" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2666" countmax="2" chance="2120" /><!-- meat -->
+		<item id="2328" countmax="2" chance="980" /><!-- egg -->
+		<item id="3976" countmax="3" chance="11000" /><!-- worm -->
+		<item id="5890" countmax="2" chance="19000" /><!-- chicken feather -->
+	</loot>
+</monster>

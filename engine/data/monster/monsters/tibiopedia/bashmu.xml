@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Bashmu), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Bashmu" nameDescription="a bashmu" race="blood" experience="5000" speed="300">
+	<health now="8200" max="8200" />
+	<look type="1408" body="50" legs="42" feet="79" addons="3" corpse="39460" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-600" />
+		<attack name="energy" interval="2000" chance="50" length="4" spread="0" min="-400" max="-800">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="40" range="3" radius="3" target="0" min="-400" max="-500">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" range="7" min="-400" max="-800">
+			<attribute key="shootEffect" value="eartharrow" />
+		</attack>
+	</attacks>
+	<defenses armor="72" defense="72">
+		<defense name="healing" interval="2000" chance="15" min="250" max="500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="340" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="20" />
+		<element physicalPercent="5" />
+		<element energyPercent="5" />
+		<element icePercent="-5" />
+		<element deathPercent="-10" />
+		<element holyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="24" chance="69350" /><!-- platinum coin -->
+		<item id="2427" chance="9160" /><!-- guardian halberd -->
+		<item id="39479" chance="5320" /><!-- bashmu feather -->
+		<item id="39477" chance="4950" /><!-- bashmu tongue -->
+		<item id="10219" chance="4280" /><!-- sacred tree amulet -->
+		<item id="8472" countmax="4" chance="3840" /><!-- great spirit potion -->
+		<item id="18415" countmax="3" chance="3470" /><!-- green crystal shard -->
+		<item id="18413" countmax="3" chance="2950" /><!-- blue crystal shard -->
+		<item id="2145" countmax="6" chance="2950" /><!-- small diamond -->
+		<item id="2153" chance="2730" /><!-- violet gem -->
+		<item id="39476" chance="2070" /><!-- bashmu fang -->
+		<item id="28393" chance="1770" /><!-- rainbow quartz -->
+		<item id="7887" chance="1770" /><!-- terra amulet -->
+		<item id="7888" chance="960" /><!-- glacier amulet -->
+		<item id="7454" chance="810" /><!-- glorious axe -->
+		<item id="26200" chance="660" /><!-- collar of red plasma -->
+		<item id="7407" chance="590" /><!-- haunted blade -->
+		<item id="7890" chance="520" /><!-- magma amulet -->
+		<item id="26198" chance="440" /><!-- collar of blue plasma -->
+	</loot>
+</monster>

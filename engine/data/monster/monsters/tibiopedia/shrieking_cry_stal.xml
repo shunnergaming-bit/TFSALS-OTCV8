@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Shrieking_Cry-Stal), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Shrieking Cry-Stal" nameDescription="a shrieking cry-stal" race="energy" experience="14580" speed="414">
+	<health now="20650" max="20650" />
+	<look type="1560" head="85" body="1" legs="85" feet="105" addons="3" corpse="44362" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="energy" interval="5000" chance="47" range="6" min="-650" max="-900">
+			<attribute key="shootEffect" value="energyball" />
+		</attack>
+		<attack name="death" interval="3500" chance="30" radius="6" target="0" min="-500" max="-700">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" range="7" min="-425" max="-550">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="3000" chance="30" length="5" spread="2" min="-700" max="-1000">
+			<attribute key="areaEffect" value="purplenote" />
+		</attack>
+	</attacks>
+	<defenses armor="95" defense="110" />
+	<elements>
+		<element physicalPercent="20" />
+		<element energyPercent="10" />
+		<element icePercent="5" />
+		<element firePercent="5" />
+		<element earthPercent="-5" />
+	</elements>
+	<immunities>
+		<immunity holy="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="La-la-la..AAAHHHH!!!" />
+		<voice sentence="SCREEECH..." yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="2" chance="23440" /><!-- crystal coin -->
+		<item id="8472" chance="20760" /><!-- great spirit potion -->
+		<item id="44425" countmax="2" chance="12560" /><!-- cry-stal -->
+		<item id="2145" countmax="3" chance="6020" /><!-- small diamond -->
+		<item id="18421" chance="4290" /><!-- green crystal fragment -->
+		<item id="7886" chance="4290" /><!-- terra boots -->
+		<item id="2200" chance="2270" /><!-- protection amulet -->
+		<item id="2153" chance="1250" /><!-- violet gem -->
+		<item id="2179" chance="600" /><!-- gold ring -->
+		<item id="2155" chance="420" /><!-- green gem -->
+		<item id="2123" chance="210" /><!-- ring of the sky -->
+	</loot>
+</monster>

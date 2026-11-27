@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ghulosh'_Deathgaze), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ghulosh' Deathgaze" nameDescription="Ghulosh' Deathgaze" race="undead" experience="0" speed="30">
+	<health now="300000" max="300000" />
+	<look type="1063" head="57" body="57" legs="57" feet="57" corpse="31254" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+		<attack name="death" interval="2000" chance="25" min="-1200" max="-1800">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="28" defense="33" />
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity holy="1" />
+		<immunity ice="1" />
+		<immunity physical="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="FEEL MY WRATH!" yell="1" />
+	</voices>
+</monster>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Imperial), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Imperial" nameDescription="an imperial" race="blood" experience="0" speed="196" manacost="260">
+	<health now="100" max="100" />
+	<look type="1914" corpse="57833" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="1" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="1" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="2" defense="2" />
+	<loot>
+		<item id="2666" chance="20000" /><!-- meat -->
+		<item id="2671" chance="20000" /><!-- ham -->
+		<item id="57627" chance="20000" /><!-- tender venison -->
+		<item id="11214" chance="20000" /><!-- antlers -->
+	</loot>
+</monster>

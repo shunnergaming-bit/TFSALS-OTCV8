@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Last_Lore_Keeper), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Last Lore Keeper" nameDescription="the last lore keeper" race="undead" experience="45000" speed="450">
+	<health now="750000" max="750000" />
+	<look type="939" corpse="9923" />
+	<targetchange interval="2000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="340" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-600" />
+		<attack name="physical" interval="2000" chance="7" length="8" spread="0" min="-650" max="-900">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="20" length="10" spread="0" min="-850" max="-2260">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="20" radius="5" target="0" min="-640" max="-800">
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" length="8" spread="0" min="-420" max="-954">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" radius="5" target="1" min="-640" max="-800">
+			<attribute key="areaEffect" value="stones" />
+		</attack>
+		<attack name="speed" interval="2000" chance="20" range="7" speedchange="-600" duration="8000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="50" defense="50">
+		<defense name="healing" interval="2000" chance="25" min="1500" max="3000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="20" />
+		<element physicalPercent="20" />
+		<element icePercent="20" />
+		<element energyPercent="-10" />
+		<element earthPercent="-10" />
+		<element holyPercent="-10" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="18413" countmax="3" chance="3000" /><!-- blue crystal shard -->
+		<item id="2148" countmax="100" chance="50320" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="50320" /><!-- gold coin -->
+		<item id="2152" countmax="35" chance="50320" /><!-- platinum coin -->
+		<item id="25377" countmax="3" chance="3000" /><!-- gold token -->
+		<item id="5909" countmax="4" chance="3000" /><!-- white piece of cloth -->
+		<item id="18414" countmax="3" chance="3000" /><!-- violet crystal shard -->
+		<item id="7632" chance="500" /><!-- giant shimmering pearl -->
+		<item id="2154" chance="1000" /><!-- yellow gem -->
+		<item id="2149" countmax="20" chance="3000" /><!-- small emerald -->
+		<item id="7450" chance="150" /><!-- hammer of prophecy -->
+		<item id="5880" countmax="2" chance="3000" /><!-- iron ore -->
+		<item id="10549" chance="1000" /><!-- ancient stone -->
+		<item id="2466" chance="1000" /><!-- golden armor -->
+		<item id="8472" countmax="10" chance="3000" /><!-- great spirit potion -->
+		<item id="22413" chance="400" /><!-- crude umbral hammer -->
+		<item id="24849" chance="3000" /><!-- onyx chip -->
+		<item id="10577" chance="1000" /><!-- mystical hourglass -->
+		<item id="5887" chance="1000" /><!-- piece of royal steel -->
+		<item id="26189" chance="3000" /><!-- ring of red plasma -->
+		<item id="8473" countmax="5" chance="3000" /><!-- ultimate health potion -->
+		<item id="25172" countmax="4" chance="10000" /><!-- silver token -->
+		<item id="7590" countmax="10" chance="70000" /><!-- great mana potion -->
+		<item id="2146" countmax="20" chance="250" /><!-- small sapphire -->
+		<item id="2156" chance="9300" /><!-- red gem -->
+		<item id="9971" countmax="2" chance="7692" /><!-- gold ingot -->
+		<item id="24850" countmax="2" chance="2200" /><!-- opal -->
+		<item id="2155" countmax="2" chance="12800" /><!-- green gem -->
+		<item id="9970" countmax="20" chance="2680" /><!-- small topaz -->
+		<item id="2147" countmax="20" chance="2030" /><!-- small ruby -->
+		<item id="5904" chance="3000" /><!-- magic sulphur -->
+		<item id="2150" countmax="20" chance="14700" /><!-- small amethyst -->
+		<item id="5891" chance="7692" /><!-- enchanted chicken wing -->
+		<item id="2436" chance="8300" /><!-- skull staff -->
+		<item id="2153" chance="2340" /><!-- violet gem -->
+		<item id="7437" chance="14000" /><!-- sapphire hammer -->
+		<item id="8857" chance="700" /><!-- silkweaver bow -->
+		<item id="8879" chance="200" /><!-- voltage armor -->
+		<item id="2518" chance="900" /><!-- bonelord shield -->
+		<item id="8904" chance="2500" /><!-- spellscroll of prophecies -->
+		<item id="7418" chance="380" /><!-- nightmare blade -->
+		<item id="18450" chance="620" /><!-- crystalline sword -->
+		<item id="5809" chance="820" /><!-- soul stone -->
+		<item id="27627" chance="500" /><!-- forbidden tome -->
+		<item id="27628" chance="800" /><!-- key to knowledge -->
+		<item id="22414" chance="400" /><!-- umbral hammer -->
+		<item id="27610" chance="400" /><!-- part of a rune -->
+		<item id="26031" countmax="5" chance="3000" /><!-- supreme health potion -->
+	</loot>
+</monster>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Walking_Dread), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Walking Dread" nameDescription="a walking dread" race="undead" experience="18000" speed="450">
+	<health now="25000" max="25000" />
+	<look type="1886" corpse="5972" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-950" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-320" max="-640">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-400" max="-800">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="120" defense="120" />
+	<elements>
+		<element firePercent="12" />
+		<element earthPercent="9" />
+		<element deathPercent="-3" />
+		<element physicalPercent="-9" />
+		<element energyPercent="-9" />
+		<element icePercent="-12" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Haaarrgh!" />
+		<voice sentence="Uuuhmmm!" />
+	</voices>
+	<loot>
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="2146" chance="20000" /><!-- small sapphire -->
+		<item id="18419" chance="20000" /><!-- cyan crystal fragment -->
+		<item id="18413" chance="20000" /><!-- blue crystal shard -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="57697" chance="20000" /><!-- toe nails -->
+		<item id="57710" chance="20000" /><!-- crystallized death -->
+		<item id="57696" chance="20000" /><!-- necromantic core -->
+	</loot>
+</monster>

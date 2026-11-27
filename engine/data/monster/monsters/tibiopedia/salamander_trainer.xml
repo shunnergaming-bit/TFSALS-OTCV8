@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Salamander_Trainer), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Salamander Trainer" nameDescription="a salamander trainer" race="blood" experience="64" speed="290">
+	<health now="220" max="220" />
+	<look type="15" corpse="5960" />
+	<targetchange interval="2000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-25" />
+	</attacks>
+	<defenses armor="7" defense="13">
+		<defense name="healing" interval="2000" chance="25" min="10" max="25">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="50" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="10606" chance="1050" /><!-- bunch of troll hair -->
+		<item id="2148" countmax="12" chance="65300" /><!-- gold coin -->
+		<item id="2666" chance="15200" /><!-- meat -->
+		<item id="2120" chance="7960" /><!-- rope -->
+		<item id="2389" countmax="3" chance="12970" /><!-- spear -->
+	</loot>
+</monster>

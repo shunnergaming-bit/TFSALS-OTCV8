@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Gralvalon), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Gralvalon" nameDescription="Gralvalon" race="blood" experience="24000" speed="220">
+	<health now="33000" max="33000" />
+	<look type="1793" corpse="55035" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1100" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-400" max="-800">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-500" max="-1000">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="500" max="1000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2150" chance="20000" /><!-- small amethyst -->
+		<item id="24850" chance="20000" /><!-- opal -->
+		<item id="18419" chance="20000" /><!-- cyan crystal fragment -->
+		<item id="35425" chance="20000" /><!-- white gem -->
+		<item id="7365" chance="20000" /><!-- onyx arrow -->
+		<item id="7364" chance="20000" /><!-- sniper arrow -->
+		<item id="7368" chance="20000" /><!-- assassin star -->
+		<item id="54885" chance="20000" /><!-- demonic matter -->
+		<item id="54900" chance="20000" /><!-- demonic core essence -->
+		<item id="6300" chance="20000" /><!-- death ring -->
+		<item id="2490" chance="20000" /><!-- dark helmet -->
+		<item id="54883" chance="20000" /><!-- skin of Gralvalon -->
+	</loot>
+</monster>

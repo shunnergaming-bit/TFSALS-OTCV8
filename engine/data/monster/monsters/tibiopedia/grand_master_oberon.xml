@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Grand_Master_Oberon), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Grand Master Oberon" nameDescription="Grand Master Oberon" race="blood" experience="26000" speed="230">
+	<health now="30000" max="30000" />
+	<look type="1072" head="21" body="96" legs="21" feet="105" addons="1" corpse="31281" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1400" />
+		<attack name="holy" interval="3000" chance="40" length="8" min="-800" max="-1200">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="earth" interval="4250" chance="35" radius="5" target="0" min="-500" max="-1000">
+			<attribute key="areaEffect" value="blackspark" />
+		</attack>
+		<attack name="death" interval="5000" chance="37" range="7" min="-500" max="-1000">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="60">
+		<defense name="speed" interval="1000" chance="10" speedchange="180" duration="4000">
+			<attribute key="areaEffect" value="poff" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="The world will suffer for its idle laziness" />
+		<voice sentence="People fall at my feet when they see me coming!" />
+		<voice sentence="I will remove you from this plane of existence!" />
+		<voice sentence="ULTAH SALID'AR, ESDO LO!" yell="1" />
+		<voice sentence="Dragons will soon rule this world, I am their herald!" />
+		<voice sentence="I lead the most honourable and formidable following of knights" />
+		<voice sentence="You appear like a worm among men!" />
+		<voice sentence="This will be the end of mortal men!" />
+		<voice sentence="The true virtues of chivalry are my belief!" />
+	</voices>
+	<loot>
+		<item id="2230" chance="30000" /><!-- bone -->
+		<item id="2511" chance="30000" /><!-- brass shield -->
+		<item id="31509" chance="25000" /><!-- Spatial Warp Almanac -->
+		<item id="2473" chance="23000" /><!-- viking helmet -->
+		<item id="31380" chance="500" /><!-- falcon battleaxe -->
+		<item id="31379" chance="500" /><!-- falcon longsword -->
+		<item id="31381" chance="500" /><!-- falcon mace -->
+		<item id="31480" chance="500" /><!-- grant of arms -->
+		<item id="31374" chance="350" /><!-- falcon bow -->
+		<item id="31370" chance="350" /><!-- falcon circlet -->
+		<item id="31371" chance="350" /><!-- falcon coif -->
+		<item id="31372" chance="350" /><!-- falcon rod -->
+		<item id="31373" chance="350" /><!-- falcon wand -->
+		<item id="55152" chance="300" /><!-- falcon sai -->
+		<item id="31377" chance="200" /><!-- falcon shield -->
+		<item id="31376" chance="200" /><!-- falcon greaves -->
+		<item id="31375" chance="200" /><!-- falcon plate -->
+	</loot>
+</monster>

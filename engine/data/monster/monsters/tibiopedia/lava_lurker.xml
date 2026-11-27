@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lava_Lurker), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Lava Lurker" nameDescription="a lava lurker" race="fire" experience="4000" speed="116">
+	<health now="5900" max="5900" />
+	<look type="1041" corpse="9963" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonfire="1" />
+		<flag lightlevel="5" />
+		<flag lightcolor="192" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+		<attack name="fire" interval="1000" chance="15" range="7" length="3" spread="0" min="-70" max="-300">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="1000" chance="12" range="7" length="6" spread="0" min="0" max="-100">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="33" />
+	<immunities>
+		<immunity fire="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<loot>
+		<item id="7760" countmax="2" chance="14620" /><!-- small enchanted ruby -->
+	</loot>
+</monster>

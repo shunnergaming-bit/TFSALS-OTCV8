@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Percht), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Percht" nameDescription="a percht" race="blood" experience="600" speed="270">
+	<health now="620" max="620" />
+	<look type="1161" head="95" body="42" legs="21" feet="20" addons="1" corpse="32952" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="50" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-200" />
+		<attack name="ice" interval="2000" chance="70" range="7" min="-100" max="-125">
+			<attribute key="shootEffect" value="snowball" />
+		</attack>
+		<attack name="ice" interval="2000" chance="50" length="3" spread="0" min="-90" max="-250">
+			<attribute key="areaEffect" value="giantice" />
+		</attack>
+		<attack name="fire" interval="2000" chance="50" radius="3" target="1" min="-100" max="-250">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="50" radius="4" target="0" min="-100" max="-250">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="2000" chance="50" length="3" spread="0" min="-100" max="-250">
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40" />
+	<elements>
+		<element holyPercent="10" />
+		<element firePercent="10" />
+		<element icePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Krikik krikik!" />
+		<voice sentence="Shzzzp shzzzp shzzp!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="60" chance="100000" /><!-- gold coin -->
+		<item id="32864" chance="12360" /><!-- fireworks capsule -->
+		<item id="32842" chance="9790" /><!-- percht horns -->
+		<item id="32841" chance="5390" /><!-- broken bell -->
+		<item id="32981" chance="3190" /><!-- dark bell -->
+		<item id="7890" chance="1320" /><!-- magma amulet -->
+		<item id="7899" chance="1320" /><!-- magma coat -->
+		<item id="7900" chance="950" /><!-- magma monocle -->
+		<item id="7894" chance="510" /><!-- magma legs -->
+	</loot>
+</monster>

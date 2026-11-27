@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sea_Captain), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Sea Captain" nameDescription="a sea captain" race="blood" experience="280" speed="184">
+	<health now="190" max="190" />
+	<look type="98" corpse="58110" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-120" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-36" max="-72">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="4" defense="4" />
+	<elements>
+		<element physicalPercent="5" />
+		<element holyPercent="5" />
+		<element icePercent="5" />
+		<element energyPercent="-5" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="7618" countmax="4" chance="20240" /><!-- health potion -->
+		<item id="7620" countmax="3" chance="35710" /><!-- mana potion -->
+		<item id="57996" chance="11900" /><!-- sailor's burn cure -->
+		<item id="57993" chance="20240" /><!-- gold tooth -->
+		<item id="2385" chance="9520" /><!-- sabre -->
+		<item id="5462" chance="2380" /><!-- pirate boots -->
+		<item id="5553" chance="20000" /><!-- rum flask -->
+		<item id="5926" chance="1190" /><!-- pirate backpack -->
+		<item id="5927" chance="1190" /><!-- pirate bag -->
+		<item id="6096" chance="2380" /><!-- pirate hat -->
+		<item id="2114" chance="20000" /><!-- piggy bank -->
+		<item id="2148" countmax="30" chance="100000" /><!-- gold coin -->
+	</loot>
+</monster>

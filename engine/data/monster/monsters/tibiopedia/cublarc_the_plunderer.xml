@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cublarc_the_Plunderer), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Cublarc the Plunderer" nameDescription="Cublarc the Plunderer" race="blood" experience="400" speed="220">
+	<health now="400" max="400" />
+	<look type="342" corpse="11251" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-110" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-48" max="-96">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-60" max="-120">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="25">
+		<defense name="healing" interval="2000" chance="10" min="60" max="120">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<voices interval="5000" chance="10">
+		<voice sentence="Orc arga Huummmak!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2666" chance="20000" /><!-- meat -->
+		<item id="11324" chance="20000" /><!-- shaggy tail -->
+		<item id="11113" chance="20000" /><!-- orc tooth -->
+		<item id="2428" chance="20000" /><!-- orcish axe -->
+		<item id="2456" chance="20000" /><!-- bow -->
+		<item id="2425" chance="20000" /><!-- obsidian lance -->
+		<item id="2455" chance="20000" /><!-- crossbow -->
+		<item id="11338" chance="1000" /><!-- disgusting trophy -->
+		<item id="8857" chance="1000" /><!-- silkweaver bow -->
+		<item id="21400" chance="1000" /><!-- silver raid token -->
+	</loot>
+</monster>

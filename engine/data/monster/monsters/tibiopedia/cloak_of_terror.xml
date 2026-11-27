@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cloak_of_Terror), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Cloak of Terror" nameDescription="a cloak of terror" race="undead" experience="19700" speed="500">
+	<health now="28000" max="28000" />
+	<look type="1295" corpse="36457" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1000" />
+		<attack name="energy" interval="4000" chance="15" range="7" min="-1100" max="-1350">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="3000" chance="20" range="7" radius="4" target="1" min="-1150" max="-1300">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="holy" interval="2000" chance="14" range="7" min="-1000" max="-1300">
+			<attribute key="shootEffect" value="powerbolt" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="2000" chance="24" range="7" radius="3" target="1" min="-800" max="-1200">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="yellowenergy" />
+		</attack>
+	</attacks>
+	<defenses armor="107" defense="107" />
+	<elements>
+		<element energyPercent="60" />
+		<element holyPercent="40" />
+		<element earthPercent="-5" />
+		<element deathPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Power up!" />
+		<voice sentence="Shocked to meet you." />
+		<voice sentence="You should be more positive!" />
+	</voices>
+	<loot>
+		<item id="2160" chance="54460" /><!-- crystal coin -->
+		<item id="8473" countmax="6" chance="12380" /><!-- ultimate health potion -->
+		<item id="9971" chance="12380" /><!-- gold ingot -->
+		<item id="8920" chance="5450" /><!-- wand of starstorm -->
+		<item id="36590" chance="5450" /><!-- telescope eye -->
+		<item id="36591" chance="4460" /><!-- crown -->
+		<item id="2153" chance="3960" /><!-- violet gem -->
+		<item id="2187" chance="3960" /><!-- wand of inferno -->
+		<item id="7901" chance="3960" /><!-- lightning headband -->
+		<item id="2155" chance="3960" /><!-- green gem -->
+		<item id="8922" chance="3960" /><!-- wand of voodoo -->
+		<item id="2158" chance="1490" /><!-- blue gem -->
+		<item id="36679" chance="1490" /><!-- brooch of embracement -->
+		<item id="18390" chance="990" /><!-- wand of defiance -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

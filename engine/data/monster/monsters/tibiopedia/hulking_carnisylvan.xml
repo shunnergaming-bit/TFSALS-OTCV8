@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Hulking_Carnisylvan), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Hulking Carnisylvan" nameDescription="a hulking carnisylvan" race="blood" experience="4700" speed="200">
+	<health now="8600" max="8600" />
+	<look type="1418" head="21" body="3" legs="20" feet="57" corpse="39537" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="earth" interval="2000" chance="60" range="5" min="-350" max="-450">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="physical" interval="2000" chance="40" radius="4" target="0" min="-600" max="-800">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="physical" interval="2000" chance="30" length="4" spread="0" min="-350" max="-400">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+	</attacks>
+	<defenses armor="51" defense="51" />
+	<elements>
+		<element earthPercent="20" />
+		<element energyPercent="15" />
+		<element deathPercent="10" />
+		<element icePercent="-10" />
+		<element firePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="30" chance="70000" /><!-- platinum coin -->
+		<item id="2230" chance="27670" /><!-- bone -->
+		<item id="7591" countmax="4" chance="14990" /><!-- great health potion -->
+		<item id="39462" chance="12100" /><!-- carnisylvan bark -->
+		<item id="39461" countmax="2" chance="10090" /><!-- carnisylvan finger -->
+		<item id="7903" chance="7200" /><!-- terra hood -->
+		<item id="7886" chance="4900" /><!-- terra boots -->
+		<item id="2430" chance="3460" /><!-- knight axe -->
+		<item id="7901" chance="3460" /><!-- lightning headband -->
+		<item id="7430" chance="5190" /><!-- dragonbone staff -->
+		<item id="7387" chance="4320" /><!-- diamond sceptre -->
+		<item id="2438" chance="2590" /><!-- epee -->
+		<item id="2391" chance="3750" /><!-- war hammer -->
+		<item id="39463" chance="580" /><!-- human teeth -->
+	</loot>
+</monster>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sir_Nictros), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Sir Nictros" nameDescription="Sir Nictros" race="venom" experience="55000" speed="250">
+	<health now="75000" max="75000" />
+	<look type="1222" head="101" body="79" addons="2" corpse="34255" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+		<attack name="physical" interval="3100" chance="37" length="7" spread="0" min="-400" max="-1000">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2500" chance="35" range="5" min="-350" max="-625">
+			<attribute key="shootEffect" value="whirlwindaxe" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="death" interval="2700" chance="30" range="1" min="-180" max="-250">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="78" defense="25">
+		<defense name="healing" interval="2000" chance="35" min="350" max="550">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="3">
+		<summon name="Squire of Nictros" interval="2000" chance="20" max="3" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="What a splendid training for us!" />
+		<voice sentence="Almost like in the old times, my brother!" />
+		<voice sentence="Now it's your chance for entertainment, dear brother!" />
+		<voice sentence="This rabble fight like street thugs!" />
+	</voices>
+	<loot>
+		<item id="55251" chance="20000" /><!-- death oyoroi -->
+	</loot>
+</monster>

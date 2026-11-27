@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Fletcher Ilse" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="137" head="78" body="101" legs="120" feet="115" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Hello, |PLAYERNAME|. Arrows, bolts and everything that flies. Ask me for a {trade}." />
+		<parameter key="message_farewell" value="Aim true, |PLAYERNAME|." />
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="arrow,2544,3;bolt,2543,4;spear,2389,10;throwing knife,2410,25;throwing star,2399,42;bow,2456,400;crossbow,2455,500" />
+		<parameter key="shop_sellable" value="bow,2456,100;crossbow,2455,120;spear,2389,3" />
+	</parameters>
+</npc>

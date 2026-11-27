@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lizard_Swordmaster), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Lizard Swordmaster" nameDescription="a lizard swordmaster" race="blood" experience="80" speed="152">
+	<health now="68" max="68" />
+	<look type="1929" head="117" body="23" legs="57" feet="23" corpse="58077" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-50" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-14" max="-28">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="3" defense="3" />
+	<elements>
+		<element earthPercent="20" />
+		<element firePercent="-10" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Thizz will be your end!" />
+		<voice sentence="My zzword will guide me!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="7618" chance="20420" /><!-- health potion -->
+		<item id="2544" countmax="14" chance="15780" /><!-- arrow -->
+		<item id="57994" chance="6500" /><!-- lizard tail -->
+		<item id="5876" chance="930" /><!-- lizard leather -->
+		<item id="5881" chance="1160" /><!-- lizard scale -->
+		<item id="3963" chance="700" /><!-- templar scytheblade -->
+		<item id="3975" chance="1860" /><!-- salamander shield -->
+		<item id="2148" countmax="22" chance="67520" /><!-- gold coin -->
+	</loot>
+</monster>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Winged_Jaracal), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Winged Jaracal" nameDescription="a winged jaracal" race="blood" experience="7830" speed="360">
+	<health now="8200" max="8200" />
+	<look type="1961" head="113" body="40" legs="95" feet="95" addons="1" corpse="5994" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-660" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-320" max="-640">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-400" max="-800">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="75" defense="75" />
+	<elements>
+		<element firePercent="15" />
+		<element deathPercent="10" />
+		<element holyPercent="10" />
+		<element physicalPercent="5" />
+		<element energyPercent="-5" />
+		<element earthPercent="-5" />
+		<element icePercent="-10" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Grrrr!" />
+		<voice sentence="Roarrr!" />
+		<voice sentence="Rawww!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="16" chance="88990" /><!-- platinum coin -->
+		<item id="2160" chance="3670" /><!-- crystal coin -->
+		<item id="7588" chance="17430" /><!-- strong health potion -->
+		<item id="2671" chance="3670" /><!-- ham -->
+		<item id="2165" chance="1830" /><!-- stealth ring -->
+		<item id="3962" chance="5500" /><!-- beastslayer axe -->
+		<item id="2521" chance="20000" /><!-- dark shield -->
+		<item id="24741" chance="20000" /><!-- fur armor -->
+		<item id="7432" chance="9170" /><!-- furry club -->
+		<item id="8889" chance="920" /><!-- skullcracker armor -->
+	</loot>
+</monster>

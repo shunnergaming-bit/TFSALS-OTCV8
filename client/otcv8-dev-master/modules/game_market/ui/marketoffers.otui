@@ -1,0 +1,155 @@
+Panel
+
+  Panel
+    id: leftTabContent
+    width: 180
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    border-width: 1
+    border-color: #11161c
+
+  Panel
+    id: rightTabContent
+    anchors.top: parent.top
+    anchors.left: leftTabContent.right
+    anchors.right: parent.right
+    anchors.bottom: listingSeparator.top
+    margin-left: 8
+    margin-bottom: 10
+    border-width: 1
+    border-color: #11161c
+
+  HorizontalSeparator
+    id: listingSeparator
+    anchors.left: listingPanel.left
+    anchors.right: parent.right
+    anchors.bottom: listingPanel.top
+    margin-bottom: 10
+
+  Panel
+    id: listingPanel
+    anchors.left: leftTabContent.right
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-left: 8
+    height: 154
+    padding: 10
+    background-color: #202832bb
+    border-width: 1
+    border-color: #414c57
+
+    Label
+      id: createLabel
+      !text: tr('Sell an item')
+      font: verdana-11px-rounded
+      color: #e2cfa3
+      anchors.top: parent.top
+      anchors.left: parent.left
+
+    CheckBox
+      id: anonymousCheckBox
+      !text: tr('Anonymous')
+      !tooltip: tr('Hide your character name on this offer')
+      anchors.right: parent.right
+      anchors.top: parent.top
+      height: 16
+      width: 102
+      @onSetup: self:setChecked(false)
+
+    UIWidget
+      id: dropArea
+      anchors.top: createLabel.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 8
+      height: 54
+      focusable: false
+      background-color: #151c24bb
+      border-width: 1
+      border-color: #465361
+
+      $hover:
+        border-color: #889bad
+
+      Item
+        id: selectedItem
+        virtual: true
+        phantom: true
+        size: 36 36
+        padding: 2
+        font: verdana-11px-rounded
+        text-align: bottomright
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 8
+
+      Label
+        id: nameLabel
+        !text: tr('Drag an item here')
+        font: verdana-11px-rounded
+        color: #cdd7e1
+        text-wrap: false
+        phantom: true
+        anchors.top: parent.top
+        anchors.left: selectedItem.right
+        anchors.right: parent.right
+        margin-top: 9
+        margin-left: 10
+        margin-right: 8
+
+      Label
+        id: listingHintLabel
+        !text: tr('From your inventory, backpack or depot')
+        color: #99a7b5
+        phantom: true
+        anchors.top: nameLabel.bottom
+        anchors.left: nameLabel.left
+        anchors.right: nameLabel.right
+        margin-top: 5
+
+    Label
+      id: priceLabel
+      !text: tr('Price')
+      font: verdana-11px-rounded
+      anchors.left: parent.left
+      anchors.verticalCenter: priceEdit.verticalCenter
+      width: 38
+
+    SpinBox
+      id: priceEdit
+      anchors.top: dropArea.bottom
+      anchors.left: parent.left
+      margin-top: 10
+      margin-left: 45
+      width: 142
+      height: 24
+      minimum: 1
+      maximum: 999999999
+      focusable: true
+      mouse-scroll: false
+      buttons: false
+
+    Label
+      !text: tr('gold')
+      color: #d8bd7c
+      anchors.left: priceEdit.right
+      anchors.verticalCenter: priceEdit.verticalCenter
+      margin-left: 7
+
+    Button
+      id: createOfferButton
+      !text: tr('List Item')
+      anchors.right: parent.right
+      anchors.verticalCenter: priceEdit.verticalCenter
+      width: 122
+      height: 26
+      enabled: false
+
+    Label
+      id: feeLabel
+      !text: tr('Listing fee: --')
+      color: #99a7b5
+      anchors.top: priceEdit.bottom
+      anchors.left: priceEdit.left
+      margin-top: 5

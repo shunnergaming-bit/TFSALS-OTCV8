@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ripper_Spectre), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ripper Spectre" nameDescription="a ripper spectre" race="blood" experience="3500" speed="380">
+	<health now="3800" max="3800" />
+	<look type="1122" head="81" body="78" legs="61" feet="94" corpse="32682" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-370" />
+		<attack name="earth" interval="2000" chance="18" radius="4" target="0" min="-200" max="-425">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="physical" interval="2800" chance="25" radius="3" target="0" min="-350" max="-450">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="3500" chance="37" length="3" spread="2" min="-250" max="-375">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="69" defense="69">
+		<defense name="healing" interval="2000" chance="10" min="150" max="200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="70" />
+		<element earthPercent="20" />
+		<element energyPercent="-10" />
+		<element firePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Aaaaaaaaaaaahh!!!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="8472" countmax="2" chance="30910" /><!-- great spirit potion -->
+		<item id="2377" chance="16500" /><!-- two handed sword -->
+		<item id="2181" chance="4780" /><!-- terra rod -->
+		<item id="2134" chance="15190" /><!-- silver brooch -->
+		<item id="2127" chance="14740" /><!-- emerald bangle -->
+		<item id="11309" chance="1170" /><!-- twin hooks -->
+		<item id="8912" chance="1210" /><!-- springsprout rod -->
+		<item id="32739" chance="1890" /><!-- green ectoplasm -->
+		<item id="27047" chance="1330" /><!-- coral brooch -->
+		<item id="2409" chance="1950" /><!-- serpent sword -->
+		<item id="32836" chance="800" /><!-- hexagonal ruby -->
+		<item id="7404" chance="970" /><!-- assassin dagger -->
+		<item id="2383" chance="530" /><!-- spike sword -->
+		<item id="7408" chance="120" /><!-- wyvern fang -->
+	</loot>
+</monster>

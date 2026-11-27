@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Pixie), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Pixie" nameDescription="a pixie" race="blood" experience="700" speed="240" manacost="450">
+	<health now="770" max="770" />
+	<look type="982" corpse="28467" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="20" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-250" />
+		<attack name="energy" interval="2000" chance="15" range="7" min="-85" max="-135">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="speed" interval="2000" chance="11" length="4" spread="2" speedchange="-440" duration="7000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+		<attack name="energy" interval="2000" chance="30" range="4" min="0" max="-100">
+			<attribute key="shootEffect" value="greenstar" />
+		</attack>
+	</attacks>
+	<defenses armor="50" defense="45">
+		<defense name="healing" interval="2000" chance="25" min="40" max="75">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="60" />
+		<element earthPercent="60" />
+		<element deathPercent="30" />
+		<element physicalPercent="-5" />
+		<element icePercent="-5" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Glamour, glitter, glistering things! Do you have any of those?" />
+		<voice sentence="Sweet dreams!" />
+		<voice sentence="You might be a threat! I'm sorry but I can't allow you to linger here." />
+		<voice sentence="Let's try a step or two!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="90" chance="30000" /><!-- gold coin -->
+		<item id="28354" chance="492" /><!-- butterfly ring -->
+		<item id="28355" chance="92" /><!-- wooden spellbook -->
+		<item id="28356" chance="92" /><!-- dream blossom staff -->
+		<item id="2162" chance="492" /><!-- magic light wand -->
+		<item id="2796" chance="492" /><!-- green mushroom -->
+		<item id="7762" countmax="2" chance="492" /><!-- small enchanted amethyst -->
+		<item id="9970" countmax="2" chance="592" /><!-- small topaz -->
+		<item id="28393" countmax="3" chance="719" /><!-- rainbow quartz -->
+		<item id="28352" chance="719" /><!-- colourful snail shell -->
+		<item id="2800" chance="719" /><!-- star herb -->
+		<item id="28391" countmax="5" chance="10000" /><!-- leaf star -->
+		<item id="2744" chance="30100" /><!-- red rose -->
+		<item id="7589" chance="6800" /><!-- strong mana potion -->
+		<item id="28347" chance="5155" /><!-- wild flowers -->
+		<item id="7590" chance="591" /><!-- great mana potion -->
+		<item id="28351" chance="5800" /><!-- dandelion seeds -->
+		<item id="28348" countmax="2" chance="3400" /><!-- fresh fruit -->
+	</loot>
+</monster>

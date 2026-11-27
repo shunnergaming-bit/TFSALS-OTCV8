@@ -1,0 +1,428 @@
+MainWindow
+  id: characterInfoWindow
+  !text: tr('Info')
+  // Wyzsze o sekcje Elemental i nowe wiersze w Offensive/Defensive: lewa kolumna
+  // konczy sie teraz na ~510 px, a dziecko wystajace poza rodzica przestaje sie
+  // rysowac bez zadnego bledu.
+  // Szersze o kolumne Fate Bonuses (200 + 20 px) i o 20 px kolumny ekwipunku (25.11.2026).
+  size: 1310 640
+  @onEscape: self:hide()
+
+  // Wszystkie aktywne bonusy z drzewka Fate (applyBonusLists), na lewo od ekwipunku.
+  Panel
+    id: fateColumn
+    width: 200
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.bottom: closeButton.top
+
+    Panel
+      id: bonusesHeader
+      height: 18
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+
+      HorizontalSeparator
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      SkillPointsSectionTitle
+        id: bonusesTitle
+        !text: tr('Fate Bonuses')
+        width: 100
+
+    // Lista rosnie razem z drzewkiem (do ok. 45 linii) - dziecko wystajace poza rodzica
+    // przestaje sie rysowac, wiec lista musi sie przewijac.
+    VerticalScrollBar
+      id: bonusesScroll
+      anchors.top: bonusesHeader.bottom
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 12
+      step: 34
+      pixels-scroll: true
+
+    ScrollablePanel
+      id: bonusesPanel
+      anchors.top: bonusesHeader.bottom
+      anchors.left: parent.left
+      anchors.right: bonusesScroll.left
+      anchors.bottom: parent.bottom
+      margin-top: 12
+      margin-right: 4
+      vertical-scrollbar: bonusesScroll
+      layout:
+        type: verticalBox
+        spacing: 3
+
+  Panel
+    id: equipmentColumn
+    width: 170
+    anchors.top: parent.top
+    anchors.left: fateColumn.right
+    anchors.bottom: closeButton.top
+    margin-left: 20
+
+    Panel
+      id: equipmentHeader
+      height: 18
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+
+      HorizontalSeparator
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      SkillPointsSectionTitle
+        id: equipmentTitle
+        !text: tr('Equipment')
+
+    Panel
+      id: equipmentPanel
+      anchors.top: equipmentHeader.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 200
+      margin-top: 12
+
+      HeadSlot
+        virtual: true
+        draggable: false
+        anchors.top: parent.top
+        anchors.horizontalCenter: parent.horizontalCenter
+        margin-top: 3
+
+      BodySlot
+        virtual: true
+        draggable: false
+        anchors.top: prev.bottom
+        anchors.horizontalCenter: prev.horizontalCenter
+        margin-top: 3
+
+      BeltSlot
+        virtual: true
+        draggable: false
+        anchors.top: slot4.bottom
+        anchors.horizontalCenter: slot4.horizontalCenter
+        margin-top: 3
+
+      LegSlot
+        virtual: true
+        draggable: false
+        anchors.top: prev.bottom
+        anchors.horizontalCenter: prev.horizontalCenter
+        margin-top: 3
+
+      FeetSlot
+        virtual: true
+        draggable: false
+        anchors.top: prev.bottom
+        anchors.horizontalCenter: prev.horizontalCenter
+        margin-top: 3
+
+      NeckSlot
+        virtual: true
+        draggable: false
+        anchors.top: slot1.top
+        anchors.right: slot1.left
+        margin-top: 13
+        margin-right: 5
+
+      LeftSlot
+        virtual: true
+        draggable: false
+        anchors.top: prev.bottom
+        anchors.horizontalCenter: prev.horizontalCenter
+        margin-top: 3
+
+      FingerSlot
+        virtual: true
+        draggable: false
+        anchors.top: prev.bottom
+        anchors.horizontalCenter: prev.horizontalCenter
+        margin-top: 3
+        
+      BackSlot
+        virtual: true
+        draggable: false
+        anchors.top: slot1.top
+        anchors.left: slot1.right
+        margin-top: 13
+        margin-left: 5
+
+      RightSlot
+        virtual: true
+        draggable: false
+        anchors.top: prev.bottom
+        anchors.horizontalCenter: prev.horizontalCenter
+        margin-top: 3
+
+      SecondFingerSlot
+        virtual: true
+        draggable: false
+        anchors.top: prev.bottom
+        anchors.horizontalCenter: prev.horizontalCenter
+        margin-top: 3
+
+      ExtraSlot1
+        virtual: true
+        draggable: false
+        anchors.top: slot9.bottom
+        margin-top: 3
+        anchors.horizontalCenter: slot9.horizontalCenter
+
+      ExtraSlot3
+        virtual: true
+        draggable: false
+        anchors.top: slot10.bottom
+        margin-top: 3
+        anchors.horizontalCenter: slot10.horizontalCenter
+
+    Button
+      id: inspectFateButton
+      !text: tr('Fate')
+      !tooltip: tr("View this player's allocated Fate tree")
+      size: 100 22
+      anchors.top: equipmentPanel.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 10
+
+    // Pod ekwipunkiem: bonusy z gemow i stale efekty unikatow (applyBonusLists). W oknie Info
+    // przycisk Fate jest usuwany, a w Inspect stoi nad ta czescia - stad odstep od ekwipunku.
+    // Przewijane z tego samego powodu, co lista Fate: przy wielu gemach listy nie mieszcza sie
+    // w kolumnie, a to, co wystaje poza rodzica, przestaje sie rysowac.
+    VerticalScrollBar
+      id: equipmentBonusesScroll
+      anchors.top: equipmentPanel.bottom
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 44
+      step: 34
+      pixels-scroll: true
+
+    ScrollablePanel
+      id: equipmentBonusesArea
+      anchors.top: equipmentPanel.bottom
+      anchors.left: parent.left
+      anchors.right: equipmentBonusesScroll.left
+      anchors.bottom: parent.bottom
+      margin-top: 44
+      margin-right: 4
+      vertical-scrollbar: equipmentBonusesScroll
+      layout: verticalBox
+
+      Panel
+        height: 18
+        margin-bottom: 6
+
+        HorizontalSeparator
+          anchors.left: parent.left
+          anchors.right: parent.right
+          anchors.verticalCenter: parent.verticalCenter
+
+        SkillPointsSectionTitle
+          id: gemBonusesTitle
+          !text: tr('Gem Bonuses')
+          width: 100
+
+      Panel
+        id: gemBonusesPanel
+        layout:
+          type: verticalBox
+          fit-children: true
+          spacing: 3
+
+      Panel
+        height: 18
+        margin-top: 12
+        margin-bottom: 6
+
+        HorizontalSeparator
+          anchors.left: parent.left
+          anchors.right: parent.right
+          anchors.verticalCenter: parent.verticalCenter
+
+        SkillPointsSectionTitle
+          id: specialBonusesTitle
+          !text: tr('Special Bonuses')
+          width: 116
+
+      Panel
+        id: specialBonusesPanel
+        layout:
+          type: verticalBox
+          fit-children: true
+          spacing: 3
+
+  Panel
+    id: leftColumn
+    anchors.top: parent.top
+    anchors.left: equipmentColumn.right
+    width: 292
+    margin-left: 20
+    anchors.bottom: closeButton.top
+    margin-right: 12
+    margin-bottom: 10
+    layout: verticalBox
+
+    // Kreska z nazwa sekcji - napis siedzi na separatorze, dlatego separator
+    // jest tu dzieckiem wiersza, a nie osobnym widgetem w kolumnie.
+    Panel
+      height: 18
+      margin-top: 4
+      margin-bottom: 4
+
+      HorizontalSeparator
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      SkillPointsSectionTitle
+        id: offensiveTitle
+        !text: tr('Offensive')
+
+    Panel
+      id: offensivePanel
+      layout:
+        type: verticalBox
+        fit-children: true
+
+    // Kreska z nazwa sekcji - napis siedzi na separatorze, dlatego separator
+    // jest tu dzieckiem wiersza, a nie osobnym widgetem w kolumnie.
+    Panel
+      height: 18
+      margin-top: 4
+      margin-bottom: 4
+
+      HorizontalSeparator
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      SkillPointsSectionTitle
+        id: defensiveTitle
+        !text: tr('Defensive')
+
+    Panel
+      id: defensivePanel
+      layout:
+        type: verticalBox
+        fit-children: true
+
+    Panel
+      height: 18
+      margin-top: 4
+      margin-bottom: 4
+
+      HorizontalSeparator
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      SkillPointsSectionTitle
+        id: resistancesTitle
+        !text: tr('Resistances')
+
+    Panel
+      id: resistancesPanel
+      layout:
+        type: verticalBox
+        fit-children: true
+
+  Panel
+    id: rightColumn
+    anchors.top: parent.top
+    anchors.left: leftColumn.right
+    width: 292
+    anchors.bottom: closeButton.top
+    margin-left: 24
+    margin-bottom: 10
+    layout: verticalBox
+
+    // Kreska z nazwa sekcji - napis siedzi na separatorze, dlatego separator
+    // jest tu dzieckiem wiersza, a nie osobnym widgetem w kolumnie.
+    Panel
+      height: 18
+      margin-top: 4
+      margin-bottom: 4
+
+      HorizontalSeparator
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      SkillPointsSectionTitle
+        id: utilityTitle
+        !text: tr('Utility')
+
+    Panel
+      id: utilityPanel
+      layout:
+        type: verticalBox
+        fit-children: true
+
+    // Procenty obrazen zywiolem i konwersje - dzis wylacznie z drzewka Fate.
+    Panel
+      height: 18
+      margin-top: 4
+      margin-bottom: 4
+
+      HorizontalSeparator
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      SkillPointsSectionTitle
+        id: elementalTitle
+        !text: tr('Elemental')
+
+    Panel
+      id: elementalPanel
+      layout:
+        type: verticalBox
+        fit-children: true
+
+  Panel
+    id: spellsColumn
+    anchors.top: parent.top
+    anchors.left: rightColumn.right
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-left: 24
+    margin-bottom: 10
+    layout: verticalBox
+
+    Panel
+      height: 18
+      margin-top: 4
+      margin-bottom: 4
+
+      HorizontalSeparator
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      SkillPointsSectionTitle
+        id: spellsTitle
+        !text: tr('Spells')
+
+    // Wybrane drzewko z okna Spells i czary z punktami (applySpellTree).
+    Panel
+      id: spellsPanel
+      layout:
+        type: verticalBox
+        fit-children: true
+
+  Button
+    id: closeButton
+    !text: tr('Close')
+    size: 80 20
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    @onClick: self:getParent():hide()

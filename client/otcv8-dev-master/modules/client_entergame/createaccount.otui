@@ -1,0 +1,102 @@
+CreateAccountLabel < Label
+  font: verdana-11px-antialised
+  color: #dfdfdf
+  text-auto-resize: true
+
+StaticMainWindow
+  id: createAccountWindow
+  !text: tr('Create Account')
+  size: 280 312
+  visible: false
+  @onEnter: CreateAccount.submit()
+  @onEscape: CreateAccount.hide()
+
+  CreateAccountLabel
+    !text: tr('Account name')
+    anchors.left: parent.left
+    anchors.top: parent.top
+
+  TextEdit
+    id: accountName
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 2
+    max-length: 32
+
+  CreateAccountLabel
+    !text: tr('Password')
+    anchors.left: parent.left
+    anchors.top: prev.bottom
+    margin-top: 8
+
+  PasswordTextEdit
+    id: password
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 2
+    max-length: 29
+
+  CreateAccountLabel
+    !text: tr('Repeat password')
+    anchors.left: parent.left
+    anchors.top: prev.bottom
+    margin-top: 8
+
+  PasswordTextEdit
+    id: passwordRepeat
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 2
+    max-length: 29
+
+  CreateAccountLabel
+    !text: tr('Email')
+    anchors.left: parent.left
+    anchors.top: prev.bottom
+    margin-top: 8
+
+  TextEdit
+    id: email
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 2
+    max-length: 255
+
+  HorizontalSeparator
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 10
+
+  Label
+    id: infoLabel
+    font: verdana-11px-rounded
+    color: #e7c766
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 6
+    height: 30
+    text-align: topLeft
+    text-wrap: true
+    !text: tr('Your account name and password are what you log in with.')
+
+  Button
+    id: createButton
+    !text: tr('Create')
+    width: 100
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    @onClick: CreateAccount.submit()
+
+  Button
+    id: cancelButton
+    !text: tr('Cancel')
+    width: 100
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    @onClick: CreateAccount.hide()

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cream_Blob), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Cream Blob" nameDescription="a cream blob" race="undead" experience="21" speed="270">
+	<health now="76" max="76" />
+	<look type="1757" corpse="31467" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="76" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1" />
+	</attacks>
+	<defenses armor="7" defense="5" />
+	<elements>
+		<element earthPercent="25" />
+		<element icePercent="15" />
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element firePercent="-15" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Just taking a walk, friend." />
+		<voice sentence="Work in the Chocolate Mines? No, no, leave it to the sugar cubes." />
+		<voice sentence="Nothing better than to lie on the vanilla sugar beach on a sunny day." />
+	</voices>
+</monster>

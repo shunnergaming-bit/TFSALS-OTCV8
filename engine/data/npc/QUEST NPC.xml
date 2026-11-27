@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="QUEST NPC" script="quest_npc.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="130" head="39" body="122" legs="125" feet="57" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Hello |PLAYERNAME|." />
+		<!-- wlasne okno dialogu z przyjeciem questa (quest_npc.lua) zamiast wspolnego (lib/npc.lua) -->
+		<parameter key="dialog_window" value="custom" />
+	</parameters>
+</npc>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Essence_of_Malice), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Essence of Malice" nameDescription="Essence of Malice" race="undead" experience="150000" speed="320">
+	<health now="250000" max="250000" />
+	<look type="351" corpse="11362" />
+	<targetchange interval="4000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="366" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="4" />
+		<flag lightcolor="119" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-603" />
+		<attack name="poisoncondition" interval="2000" chance="10" range="5" min="-780" max="-780">
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="15" range="7" min="-80" max="-230">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" length="8" spread="0" min="-120" max="-250">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" radius="4" target="0" min="-110" max="-180">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="speed" interval="2000" chance="20" range="7" speedchange="-800" duration="30000">
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35" />
+	<elements>
+		<element energyPercent="-50" />
+		<element earthPercent="-50" />
+		<element firePercent="-50" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Your demised will please me!" />
+		<voice sentence="You will suffer!" />
+	</voices>
+	<loot>
+		<item id="25172" chance="2732" /><!-- silver token -->
+		<item id="25377" chance="1530" /><!-- gold token -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="57" chance="29840" /><!-- platinum coin -->
+		<item id="7895" chance="8723" /><!-- lightning legs -->
+		<item id="2154" chance="29460" /><!-- yellow gem -->
+		<item id="2520" chance="2270" /><!-- demon shield -->
+		<item id="10221" chance="15100" /><!-- shockwave amulet -->
+		<item id="10570" chance="9510" /><!-- witch hat -->
+		<item id="26165" chance="100000" /><!-- mysterious remains -->
+		<item id="2150" countmax="10" chance="14700" /><!-- small amethyst -->
+		<item id="2150" countmax="10" chance="12259" /><!-- small amethyst -->
+		<item id="26166" chance="100000" /><!-- odd organ -->
+		<item id="26191" countmax="3" chance="16872" /><!-- energy bar -->
+		<item id="26185" chance="8762" /><!-- ring of blue plasma -->
+		<item id="8473" countmax="10" chance="27652" /><!-- ultimate health potion -->
+		<item id="12649" chance="3775" /><!-- blade of corruption -->
+	</loot>
+</monster>

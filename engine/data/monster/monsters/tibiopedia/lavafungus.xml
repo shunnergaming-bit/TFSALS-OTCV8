@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lavafungus), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Lavafungus" nameDescription="a lavafungus" race="blood" experience="6200" speed="230">
+	<health now="7200" max="7200" />
+	<look type="1405" corpse="39420" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="3" />
+		<flag lightcolor="192" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-810" />
+		<attack name="death" interval="2000" chance="50" length="6" spread="0" min="-560" max="-650">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="fire" interval="2750" chance="40" range="5" min="-490" max="-720">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+		<attack name="death" interval="2750" chance="30" range="5" min="-720" max="-810">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="20" radius="3" target="0" min="-450" max="-610">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" length="7" spread="3" min="-640" max="-730">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="70" defense="70">
+		<defense name="healing" interval="2000" chance="15" min="270" max="530">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="20" />
+		<element firePercent="10" />
+		<element icePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Grahahuaa!" />
+		<voice sentence="*squaaaaash*" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="22" chance="70000" /><!-- platinum coin -->
+		<item id="2181" chance="41860" /><!-- terra rod -->
+		<item id="39442" countmax="4" chance="9300" /><!-- lavafungus ring -->
+		<item id="2156" chance="9300" /><!-- red gem -->
+		<item id="2183" chance="4650" /><!-- hailstorm rod -->
+		<item id="18413" chance="4000" /><!-- blue crystal shard -->
+		<item id="2153" chance="4650" /><!-- violet gem -->
+		<item id="2187" chance="4650" /><!-- wand of inferno -->
+		<item id="2155" chance="9300" /><!-- green gem -->
+		<item id="39441" chance="4650" /><!-- lavafungus head -->
+		<item id="18419" chance="4650" /><!-- cyan crystal fragment -->
+		<item id="18414" chance="3650" /><!-- violet crystal shard -->
+		<item id="18420" chance="4650" /><!-- red crystal fragment -->
+		<item id="28393" chance="6980" /><!-- rainbow quartz -->
+		<item id="24849" chance="4650" /><!-- onyx chip -->
+		<item id="2154" chance="2330" /><!-- yellow gem -->
+		<item id="18421" chance="9300" /><!-- green crystal fragment -->
+		<item id="23540" chance="6980" /><!-- metal spats -->
+		<item id="8901" chance="2500" /><!-- spellbook of warding -->
+		<item id="7890" chance="2330" /><!-- magma amulet -->
+		<item id="8871" chance="2330" /><!-- focus cape -->
+		<item id="8920" chance="2330" /><!-- wand of starstorm -->
+		<item id="2445" chance="1700" /><!-- crystal mace -->
+		<item id="2213" chance="2330" /><!-- dwarven ring -->
+	</loot>
+</monster>

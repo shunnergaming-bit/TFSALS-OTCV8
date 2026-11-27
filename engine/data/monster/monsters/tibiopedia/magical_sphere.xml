@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Magical_Sphere), zrodla: canary, ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Magical Sphere" nameDescription="Magical Sphere" race="energy" experience="0" speed="0">
+	<health now="20000" max="20000" />
+	<look type="979" corpse="22489" />
+	<targetchange interval="5000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag canwalkonfire="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-660" />
+		<attack name="energy" interval="2000" chance="15" range="7" min="-320" max="-640">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" radius="3" target="0" min="-400" max="-800">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

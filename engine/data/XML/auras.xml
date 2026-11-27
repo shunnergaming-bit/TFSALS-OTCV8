@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Aury outfitu: kosmetyczna grafika rysowana przez klienta razem z postacia
+	(notes/22-aury-i-sztandary.md). To NIE sa czary przelaczane z lib/core/auras.lua.
+
+	id        stale id aury, 1..999. Siedzi w storage gracza (70000 + id), wiec nie wolno go
+	          zmieniac ani uzyc ponownie po usunietej aurze.
+	clientid  looktype aury w Tibia.dat klienta (kategoria creature), unikalny w tym pliku.
+	          Serwer nie umie sprawdzic, czy klient ma taki looktype: wpis wolno dodac dopiero
+	          wtedy, gdy grafika jest juz opublikowana graczom.
+	name      nazwa w oknie outfitow (po angielsku).
+	premium   1 = tylko dla kont premium.
+
+	Po zmianie: /reload auras. Odblokowanie graczowi: player:addAura(id) albo /addaura.
+
+	Przyklad wpisu:
+	<aura id="1" clientid="1500" name="Ember Aura" premium="0" />
+-->
+<auras>
+</auras>

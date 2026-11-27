@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mean_Lost_Soul), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Mean Lost Soul" nameDescription="a mean lost soul" race="undead" experience="5580" speed="500">
+	<health now="5000" max="5000" />
+	<look type="1268" body="14" feet="83" corpse="35266" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-500" />
+		<attack name="earth" interval="1700" chance="15" radius="3" target="1" min="-300" max="-550">
+			<attribute key="shootEffect" value="envenomedarrow" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="energy" interval="1700" chance="25" length="4" spread="0" min="-300" max="-550">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="death" interval="1700" chance="35" radius="3" target="0" min="-300" max="-550">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="80" defense="40" />
+	<elements>
+		<element physicalPercent="55" />
+		<element energyPercent="30" />
+		<element earthPercent="20" />
+		<element holyPercent="-30" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="zz zzz zzz" />
+		<voice sentence="Bzzzz. Bzzzzzzzz!" />
+	</voices>
+	<loot>
+		<item id="2152" chance="56040" /><!-- platinum coin -->
+		<item id="34883" chance="36220" /><!-- lost soul -->
+		<item id="35359" chance="4890" /><!-- death toll -->
+		<item id="2436" chance="4540" /><!-- skull staff -->
+		<item id="2420" chance="3520" /><!-- machete -->
+		<item id="35354" chance="2760" /><!-- ensouled essence -->
+		<item id="2432" chance="1400" /><!-- fire axe -->
+		<item id="35429" chance="1200" /><!-- ivory comb -->
+		<item id="7386" chance="1050" /><!-- mercenary sword -->
+		<item id="7407" chance="960" /><!-- haunted blade -->
+		<item id="15451" chance="730" /><!-- warrior's axe -->
+		<item id="12613" chance="310" /><!-- twiceslicer -->
+	</loot>
+</monster>

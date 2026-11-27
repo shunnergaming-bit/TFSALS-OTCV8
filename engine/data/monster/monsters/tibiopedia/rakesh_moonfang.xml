@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Rakesh_Moonfang), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Rakesh Moonfang" nameDescription="Rakesh Moonfang" race="blood" experience="25500" speed="220">
+	<health now="25500" max="25500" />
+	<look type="1648" body="10" legs="71" feet="47" corpse="48749" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1100" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-600" max="-1200">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-750" max="-1500">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="750" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="2666" chance="20000" /><!-- meat -->
+		<item id="9970" chance="20000" /><!-- small topaz -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="27048" chance="20000" /><!-- gemmed figurine -->
+		<item id="48722" chance="20000" /><!-- werepanther claw -->
+		<item id="7889" chance="20000" /><!-- lightning pendant -->
+		<item id="7901" chance="20000" /><!-- lightning headband -->
+		<item id="2418" chance="20000" /><!-- golden sickle -->
+		<item id="3964" chance="20000" /><!-- ripper lance -->
+		<item id="24741" chance="20000" /><!-- fur armor -->
+		<item id="48908" chance="20000" /><!-- werepanther trophy -->
+	</loot>
+</monster>

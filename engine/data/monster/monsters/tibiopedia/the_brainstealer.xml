@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Brainstealer), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Brainstealer" nameDescription="The Brainstealer" race="undead" experience="72000" speed="850">
+	<health now="300000" max="300000" />
+	<look type="1412" head="94" body="88" legs="88" feet="114" corpse="39499" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+		<attack name="death" interval="2000" chance="20" range="7" radius="4" target="1" min="-1200" max="-1900">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="20" radius="4" target="0" min="-700" max="-1000">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="10" length="8" spread="0" min="-1200" max="-1600">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="78" defense="78">
+		<defense name="healing" interval="2000" chance="15" min="1450" max="5350">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="brain parasite" interval="4000" chance="20" max="1" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Feel the power of death unleashed!" />
+		<voice sentence="I will rule again and my realm of death will span the world!" />
+		<voice sentence="My lich-knights will conquer this world for me!" />
+	</voices>
+	<loot>
+		<item id="2152" chance="100000" /><!-- platinum coin -->
+		<item id="2160" chance="100000" /><!-- crystal coin -->
+		<item id="2153" chance="50000" /><!-- violet gem -->
+		<item id="7440" chance="50000" /><!-- mastermind potion -->
+		<item id="54262" chance="50000" /><!-- transcendence potion -->
+		<item id="35427" chance="50000" /><!-- moonstone -->
+		<item id="26030" chance="50000" /><!-- ultimate spirit potion -->
+		<item id="35425" chance="50000" /><!-- white gem -->
+		<item id="39450" chance="6000" /><!-- Brainstealer's tissue -->
+		<item id="39451" chance="5000" /><!-- Brainstealer's brain -->
+		<item id="39452" chance="2500" /><!-- Brainstealer's brainwave -->
+		<item id="39323" chance="180" /><!-- eldritch breeches -->
+		<item id="55257" chance="180" /><!-- eldritch monk boots -->
+		<item id="39326" chance="240" /><!-- eldritch cowl -->
+		<item id="39327" chance="225" /><!-- eldritch hood -->
+		<item id="39320" chance="210" /><!-- eldritch bow -->
+		<item id="39322" chance="250" /><!-- eldritch quiver -->
+		<item id="39313" chance="130" /><!-- eldritch claymore -->
+		<item id="39317" chance="110" /><!-- eldritch greataxe -->
+		<item id="39315" chance="320" /><!-- eldritch warmace -->
+		<item id="55160" chance="150" /><!-- eldritch crescent moon spade -->
+		<item id="39312" chance="180" /><!-- eldritch shield -->
+		<item id="39319" chance="160" /><!-- eldritch cuirass -->
+		<item id="39328" chance="170" /><!-- eldritch folio -->
+		<item id="39329" chance="190" /><!-- eldritch tome -->
+		<item id="39330" chance="200" /><!-- eldritch rod -->
+		<item id="39324" chance="180" /><!-- eldritch wand -->
+		<item id="39314" chance="140" /><!-- gilded eldritch claymore -->
+		<item id="39318" chance="120" /><!-- gilded eldritch greataxe -->
+		<item id="39316" chance="100" /><!-- gilded eldritch warmace -->
+		<item id="39325" chance="80" /><!-- gilded eldritch wand -->
+		<item id="39331" chance="60" /><!-- gilded eldritch rod -->
+		<item id="39321" chance="50" /><!-- gilded eldritch bow -->
+		<item id="55161" chance="60" /><!-- gilded eldritch crescent moon spade -->
+		<item id="39491" chance="30" /><!-- eldritch crystal -->
+	</loot>
+</monster>

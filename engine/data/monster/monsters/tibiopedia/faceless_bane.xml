@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Faceless_Bane), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Faceless Bane" nameDescription="Faceless Bane" race="blood" experience="14000" speed="250">
+	<health now="17000" max="17000" />
+	<look type="1119" body="2" legs="95" feet="97" corpse="32669" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-575" />
+		<attack name="fire" interval="2000" chance="65" radius="3" target="0" min="-350" max="-500">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="death" interval="2000" chance="45" radius="4" target="0" min="-335" max="-450">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="25" length="7" min="-330" max="-380">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="35" range="4" radius="4" target="1" min="-300" max="-410">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" range="4" radius="1" target="1" min="-385" max="-535">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="10" defense="5" />
+	<elements>
+		<element deathPercent="50" />
+		<element physicalPercent="50" />
+		<element firePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2156" chance="16670" /><!-- red gem -->
+		<item id="2158" chance="2630" /><!-- blue gem -->
+		<item id="31227" chance="880" /><!-- book backpack -->
+		<item id="2416" chance="16670" /><!-- crowbar -->
+		<item id="18419" chance="13160" /><!-- cyan crystal fragment -->
+		<item id="2379" chance="48250" /><!-- dagger -->
+		<item id="28356" chance="1750" /><!-- dream blossom staff -->
+		<item id="32086" chance="1750" /><!-- ectoplasmic shield -->
+		<item id="33000" chance="1750" /><!-- enchanted pendulet -->
+		<item id="7633" chance="880" /><!-- giant shimmering pearl -->
+		<item id="9971" chance="8330" /><!-- gold ingot -->
+		<item id="18415" chance="4390" /><!-- green crystal shard -->
+		<item id="2155" chance="8330" /><!-- green gem -->
+		<item id="2183" chance="9650" /><!-- hailstorm rod -->
+		<item id="32836" chance="880" /><!-- hexagonal ruby -->
+		<item id="2396" chance="18420" /><!-- ice rapier -->
+		<item id="2403" chance="12280" /><!-- knife -->
+		<item id="2177" chance="10530" /><!-- life crystal -->
+		<item id="7889" chance="2630" /><!-- lightning pendant -->
+		<item id="2186" chance="5260" /><!-- moonlight rod -->
+		<item id="2185" chance="2630" /><!-- necrotic rod -->
+		<item id="2176" chance="2630" /><!-- orb -->
+		<item id="2152" countmax="19" chance="83330" /><!-- platinum coin -->
+		<item id="18420" chance="16670" /><!-- red crystal fragment -->
+		<item id="2146" countmax="4" chance="33330" /><!-- small sapphire -->
+		<item id="2182" chance="7020" /><!-- snakebite rod -->
+		<item id="2389" countmax="3" chance="16670" /><!-- spear -->
+		<item id="32087" chance="1750" /><!-- spirit guide -->
+		<item id="8912" chance="880" /><!-- springsprout rod -->
+		<item id="2161" chance="2630" /><!-- strange talisman -->
+		<item id="2181" chance="22810" /><!-- terra rod -->
+		<item id="11309" chance="13160" /><!-- twin hooks -->
+		<item id="8910" chance="3510" /><!-- underworld rod -->
+		<item id="18414" chance="2630" /><!-- violet crystal shard -->
+		<item id="2153" chance="1750" /><!-- violet gem -->
+		<item id="18409" chance="880" /><!-- wand of everblazing -->
+		<item id="2154" chance="16670" /><!-- yellow gem -->
+	</loot>
+</monster>

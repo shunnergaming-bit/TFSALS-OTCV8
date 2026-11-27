@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Psychic_Spirit_Elemental), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Psychic Spirit Elemental" nameDescription="a psychic spirit elemental" race="undead" experience="1300" speed="250">
+	<health now="1400" max="1400" />
+	<look type="1840" addons="1" corpse="6003" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonfire="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-15" />
+		<attack name="physical" interval="2000" chance="10" range="7" min="0" max="-25">
+			<attribute key="shootEffect" value="arrow" />
+		</attack>
+	</attacks>
+	<defenses armor="6" defense="10" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="100" chance="44000" /><!-- gold coin -->
+		<item id="2148" countmax="20" chance="44000" /><!-- gold coin -->
+		<item id="20130" chance="10800" /><!-- holy ash -->
+		<item id="9970" countmax="2" chance="4500" /><!-- small topaz -->
+		<item id="56267" chance="2100" /><!-- spirited soil -->
+		<item id="2186" chance="1935" /><!-- moonlight rod -->
+	</loot>
+</monster>

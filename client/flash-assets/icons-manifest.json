@@ -1,0 +1,921 @@
+{
+  "description": "Flash icon mapping from the user-supplied Image.7z",
+  "resize": "supplied art: Pillow LANCZOS; shared pixel art: native size, centered in RGBA 20x20",
+  "entries": [
+    {
+      "target": "layouts/mobile/images/topbuttons/attributes.png",
+      "source": "Image/image 110.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "4f1d6b9038f442dcfded1ae8ff9b1863e2f4cc93c76c06f8f6e58cdbf45613fc",
+      "output_sha256": "c102a0bf197cbc1b1ead48210c0f3952fe07b39fe964a34d6cf117d75c6ad237",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "character window: connected character attributes",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/battle.png",
+      "source": "Image/image 102.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "b97a31070f1a4fdf9bb3e3b43979397c3db0a37bc9396aecfbbd2a39629d9c7b",
+      "output_sha256": "86f6d2060d2791d9bbd67c55c1a0fd9223b4967f1008dae55b007b3690247b7f",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "sword and opponent list",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/buttons.png",
+      "source": "Image/image 259.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "70b54d43f64101ea708fb897b664e07b761916ec31a4888c21b8460be4a9c8c0",
+      "output_sha256": "8261f6d5cda7bd5e1567d2cf4ee1bd9da7b941ee9ff142c14c1e0e71880dde06",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "general controls list",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/combatcontrols.png",
+      "source": "Image/image 141.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "9436bcf154d3738111d256beb5bd6f97b89e31e5e8e7bcde0d17046f1c217335",
+      "output_sha256": "35d9d7aa5864910b0202797233375aa2ebba8a34b3335fa13dc1c8e5fe3f8da4",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "combat sword",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/healthinfo.png",
+      "source": "Image/image 205.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "295dda7c95c1f12a3e1cb7f94c8f1608056e1fa4305bdb609c2d66ae92e0c045",
+      "output_sha256": "3f80d5336e3cd4115ce27fa8b63a6e62cda101d1926c8e2a2693a20255918d67",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "health information list",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/hotkeys.png",
+      "source": "Image/image 214.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "e85cfa117e1a761b23f4000c5781845aef487f220192285733c04419643455f2",
+      "output_sha256": "843a07b34173488e926fc6972b9d868eca6aed8351d263316445a8088a078629",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "action grid",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/inventory.png",
+      "source": "Image/image 268.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "030aa45f88d38a2bd140029715f607d08d44f2257a0026de9189a2065732fa18",
+      "output_sha256": "d45556c9c10cc00255970fdc6c3ffe016dbf1ffb4890763adaca271d6c02979c",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "containers",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/minimap.png",
+      "source": "Image/image 327.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "2f74109f1962864b2c2586755a1d050a66a2b69601b2dfabd501d9f6f4cfcc6b",
+      "output_sha256": "04884bb739b7ee32b4a88bec65cd75b39ae0d8bc2d45a11de4d17f0daf036478",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "folded map",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/questlog.png",
+      "source": "Image/image 93.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "bb29e0ace38b2458d01171ac4bfca5c90ab6b7cca35f84580242c7b2aec0685a",
+      "output_sha256": "9c1655a8be013f285a3c4a512930d014701d991793491ac5aee16fb17b559df2",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "written quest journal",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/skills.png",
+      "source": "Image/image 328.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "77309d86df4d7a15cf35395ec78b19b199256bdf75be93b5b0dfeb53863d2915",
+      "output_sha256": "50a46179cee100d4814aff7dca22f7fef854cf36f34ac595269571f6dfd419e2",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "character statistics",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/viplist.png",
+      "source": "Image/image 175.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "9c4b7504920b542521e677f4d924fb83fe69e2ff09b389e23e05cd5ce568fc27",
+      "output_sha256": "29cd4dd6079fbd09a723e9190ca9f8dddde1ae284c746c8e87938f08daea2d40",
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "social contacts",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/analyzers.png",
+      "source": "data/images/topbuttons/analyzers.png",
+      "source_type": "shared_client",
+      "source_sha256": "77bca85503dd186d2bd6c884692883c82d6277a1c9f53d7ff72b1295266f2771",
+      "output_sha256": "d0fe6f6db067593e1af725c046cad524b207e16d8823c6c507021114118c5351",
+      "source_size": [
+        20,
+        20
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "analyzers original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/audio.png",
+      "source": "data/images/topbuttons/audio.png",
+      "source_type": "shared_client",
+      "source_sha256": "ed6e047174d5d65781ecdb3b7d7c28175597b20eb8ff1271c9b639c284614539",
+      "output_sha256": "3770d00f410d1b83cc6fa5f9830551f1162940f68f557c494afaac999179d421",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "audio original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/audio_mute.png",
+      "source": "data/images/topbuttons/audio_mute.png",
+      "source_type": "shared_client",
+      "source_sha256": "d1947be0aab843420933d10fd953398eb7c8761f73b9bf4b226c60e4137304f7",
+      "output_sha256": "dedbb9d42f3faa13baeb9e68c0e5069fad5b0b84a6df5e116f735f5c9a21d2c4",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "audio_mute original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/bot.png",
+      "source": "data/images/topbuttons/bot.png",
+      "source_type": "shared_client",
+      "source_sha256": "1dfcd81a4ce8b859a0881cca57c718db75077baa57916d58652adf73ff2921ad",
+      "output_sha256": "8b1c01a59f61b82011fe12b01b73c665567453f649fea741dd9ce894ad40c224",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "bot original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/cooldowns.png",
+      "source": "data/images/topbuttons/cooldowns.png",
+      "source_type": "shared_client",
+      "source_sha256": "1d65c4bad28c0117a9ab66e35933c57c886a50ae652b966d245f75b08e97cfe3",
+      "output_sha256": "531a10732f2a9a31135a5939a90e83f3716ba7c079f97db99b30d97948469dbd",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "cooldowns original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/debug.png",
+      "source": "data/images/topbuttons/debug.png",
+      "source_type": "shared_client",
+      "source_sha256": "948be14579b7324b6b8ea773ca74190a1957c2b470b83e925ab57568fac4bc5c",
+      "output_sha256": "df873f145f804242cf058a41796aee24f7b5caf4743e4a36f2f4a0aa8fb8d9c5",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "debug original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/keypad.png",
+      "source": "data/images/topbuttons/keypad.png",
+      "source_type": "shared_client",
+      "source_sha256": "7cf0b2e3d8a3dc98a8a8b0319e252eb325f26b33b96010a63595c0b175dd2ce0",
+      "output_sha256": "7bdde71d5fac1b13222a2cf6bf179b2a185b53cbde4aecfba40f50cc11d03912",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "keypad original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/login.png",
+      "source": "data/images/topbuttons/login.png",
+      "source_type": "shared_client",
+      "source_sha256": "19363b1d0b10b9f3937bae4f30c3594a720c870c9ac88e8216422427edcb088d",
+      "output_sha256": "d9cd3179c2c123b028388e00a85f0cccf5e5ab0eba2ab6c688327fe22e1722d9",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "login original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/logout.png",
+      "source": "data/images/topbuttons/logout.png",
+      "source_type": "shared_client",
+      "source_sha256": "9937a46cb68d18d039cb538cd56b018623d8dda69ad55cf094c60fd74fb86185",
+      "output_sha256": "95a8a6ca1d80472520b4cf8ac850b4b0d27013cbaac871837a770e1caa7c97a8",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "logout original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/modulemanager.png",
+      "source": "data/images/topbuttons/modulemanager.png",
+      "source_type": "shared_client",
+      "source_sha256": "d03595e1affda1ce6e59acb511c08d9d300666dda22b52933122198a08a6eb56",
+      "output_sha256": "eb884053e9fcb83c28e291b109029b8a858fefaa7cac4f3691a0ccd34d6e30f5",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "modulemanager original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/motd.png",
+      "source": "data/images/topbuttons/motd.png",
+      "source_type": "shared_client",
+      "source_sha256": "395d5c7938699da2870beb913e83112c1f92d6cc5b47d5c753a993feb26185df",
+      "output_sha256": "cb6c57cedd8dd691e25a77214c1211e5440c31cdc4dd5fc245d93f44f843cd22",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "motd original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/options.png",
+      "source": "data/images/topbuttons/options.png",
+      "source_type": "shared_client",
+      "source_sha256": "98c702bc4780d10f194ee483ff5ed4795622a28f71b00975667c21cf473ff47f",
+      "output_sha256": "e39e3d7000eb393eabf35491644957a8d7a909574ce3eb5a4516e6fff2bdddd0",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "options original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/particles.png",
+      "source": "data/images/topbuttons/particles.png",
+      "source_type": "shared_client",
+      "source_sha256": "8339f5aba0f3793a611562a0c94057c2bfdf8c6d8810c8c947b766ec820b7622",
+      "output_sha256": "c867b5d72e3eb28456aae40aa3c5c1616b1dcb1e04b49b5fd75c500187f0fa51",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "particles original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/prey.png",
+      "source": "data/images/topbuttons/prey.png",
+      "source_type": "shared_client",
+      "source_sha256": "c310774645aec92ec704ebee367033401670d8a93fd5b1120095d1fccd4676a4",
+      "output_sha256": "a50eb3cdc142976d7634d4a62a32c75e3e4ef0e0a969a912f06c2acd222df535",
+      "source_size": [
+        20,
+        20
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "prey original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/prey_window.png",
+      "source": "data/images/topbuttons/prey_window.png",
+      "source_type": "shared_client",
+      "source_sha256": "847054afcf2ff118de60d5c24d1300a87d1d805868675d2c3b12acd0a95ad6fc",
+      "output_sha256": "45feeb6f4683bec4b32fa00ed92333261caf6bb4538ab17695e5dc2c4089b694",
+      "source_size": [
+        20,
+        20
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "prey_window original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/quest_tracker.png",
+      "source": "data/images/topbuttons/quest_tracker.png",
+      "source_type": "shared_client",
+      "source_sha256": "4e4a3730f403f16dd8d3ba19802ce7b93b47fad1ce7a1288ab7857fe8f8b81f4",
+      "output_sha256": "a461bbfb5f5b3827da53ec1e217c9e3fdd56d35e6157fc171837f55c935db903",
+      "source_size": [
+        20,
+        20
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "quest_tracker original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/shop.png",
+      "source": "data/images/topbuttons/shop.png",
+      "source_type": "shared_client",
+      "source_sha256": "0d0502e13a05202749f4f1a04b73eccb1bd54c7e2997206e1544658ac761ec58",
+      "output_sha256": "c6d5184466b357fc45cdbc4ffaf7bad5695ad974c0021035be4dfae446b04f68",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "shop original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/spelllist.png",
+      "source": "data/images/topbuttons/spelllist.png",
+      "source_type": "shared_client",
+      "source_sha256": "bb75dd98f037178b023213371324677f89be175f7a38c326ba9edcd079a89ff4",
+      "output_sha256": "ca4e4cadaf2066001b802b0fb9011f3519d3d71e9f4ddd0d247a61874b13caa4",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "spelllist original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/terminal.png",
+      "source": "data/images/topbuttons/terminal.png",
+      "source_type": "shared_client",
+      "source_sha256": "7149e5de5e87d94aa2ab3b0aa42170239f98fd0ec3c61053412ea5d5752efa53",
+      "output_sha256": "4f04c5b07d160950c85c91979b89bd93d5bbe64a71d924b97cbae28cba2ad9f7",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "terminal original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/unjustifiedpoints.png",
+      "source": "data/images/topbuttons/unjustifiedpoints.png",
+      "source_type": "shared_client",
+      "source_sha256": "00e3c9a7b05bf79ef5d0f22da9373b28222832b6561a9b57fb45690bf09c7974",
+      "output_sha256": "302d61577fb81e2c8a3df937cbf0fb7c4925b7929cec1b22cfe4ed53103f757a",
+      "source_size": [
+        11,
+        11
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "unjustifiedpoints original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/zoomin.png",
+      "source": "data/images/topbuttons/zoomin.png",
+      "source_type": "shared_client",
+      "source_sha256": "9239cd2adac0dab1a67e32851ee4f4f3a4063f80d9ba47a1475b0b00a3ab97f0",
+      "output_sha256": "4f15af7cc6257af885cb21f5075a4683f612c2020d7e62523ffcca392f0c0f08",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "zoomin original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/topbuttons/zoomout.png",
+      "source": "data/images/topbuttons/zoomout.png",
+      "source_type": "shared_client",
+      "source_sha256": "e1158cedddac07fe6e686e128663d0ca918a8e1caa7b3fc95b124b698335d41a",
+      "output_sha256": "0d79eaacedd408f2f6cb78500d7bfbd6d4b85febb8abb57187a66a9c5e217074",
+      "source_size": [
+        16,
+        16
+      ],
+      "size": [
+        20,
+        20
+      ],
+      "meaning": "zoomout original client symbol",
+      "normalization": "native-size centered on transparent 20x20; shrink only if necessary",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/ammo.png",
+      "source": "Image/image 326.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "3d8f343bd0623c10b07fc5152e7d720c996a387ce1fde4e52bc4813ccd988ebf",
+      "output_sha256": "5752fc1174ce016d6e8a784cf744510c4cdfd150190fe16b385eb6dd2449ddcc",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "ammo equipment slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/ammo-blessed.png",
+      "source": "Image/image 326.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "3d8f343bd0623c10b07fc5152e7d720c996a387ce1fde4e52bc4813ccd988ebf",
+      "output_sha256": "1b81e1ff3fa559baa61b147d083f53f0122bab41d36352cb5623fdacee3ee733",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "ammo equipment slot, blessed",
+      "blessed_outline": true
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/back.png",
+      "source": "Image/image 166.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "08b993d6141fc51f028932fcdba464ef752f499aaeb1699e801eeb8cf0ae0bad",
+      "output_sha256": "7118aff0069c71f18eb3bfeeffa858dcc7c62e053ffef8dd65407ed6b40472d1",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "back equipment slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/back-blessed.png",
+      "source": "Image/image 166.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "08b993d6141fc51f028932fcdba464ef752f499aaeb1699e801eeb8cf0ae0bad",
+      "output_sha256": "def2431d1a5f84bfd6dc051cd352947b2c0b8a25f748d21267f482a55dc82e3c",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "back equipment slot, blessed",
+      "blessed_outline": true
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/body.png",
+      "source": "Image/image 309.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "9db4532ecd1d9a1ce8d1dd276e81c84b47f77e1e905a18f5129fb4176729eacf",
+      "output_sha256": "bec595c8238b965b0100125745e13473823ad937da5dfdc1e4ab23229cc3b5ae",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "body equipment slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/body-blessed.png",
+      "source": "Image/image 309.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "9db4532ecd1d9a1ce8d1dd276e81c84b47f77e1e905a18f5129fb4176729eacf",
+      "output_sha256": "20b7fb754df2e0440b4c1c4d913a4a8210ee56d0ede2aaaf536415b7bb5bbe23",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "body equipment slot, blessed",
+      "blessed_outline": true
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/feet.png",
+      "source": "Image/image 276.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "abb940a4e40c77c14e3acd907a4ecdb1ad94d28582c113211341c381ebffc1b9",
+      "output_sha256": "47905cd879df682663bb30fa35c27f3bc4604078a6bd0a4796fb06612c12b6b6",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "feet equipment slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/feet-blessed.png",
+      "source": "Image/image 276.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "abb940a4e40c77c14e3acd907a4ecdb1ad94d28582c113211341c381ebffc1b9",
+      "output_sha256": "23fc9a8f9ced3d6ea39466b821a08560bc2a42841c6e5022924da5b7769173c4",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "feet equipment slot, blessed",
+      "blessed_outline": true
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/finger.png",
+      "source": "Image/image 94.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "e731fda6e248fdfff3f71cc9c14547fab9b4083f2a8c955359819f3d827a47c8",
+      "output_sha256": "d2ffea7aa0c1274570c44d5b5ef7c8d81d4c6c8504cd990969c267fbe3a92d1a",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "finger equipment slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/finger-blessed.png",
+      "source": "Image/image 94.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "e731fda6e248fdfff3f71cc9c14547fab9b4083f2a8c955359819f3d827a47c8",
+      "output_sha256": "e5906c08bb121c4f73833cacc9ddc7f6f47b3201b5426f9130d7294cbcf9b7aa",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "finger equipment slot, blessed",
+      "blessed_outline": true
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/head.png",
+      "source": "Image/image 269.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "bc1cf21a0720099dec1dca35dbe8d0c91043021bc6b71238a680e26dc179054a",
+      "output_sha256": "2bb6f705833fd0fc6029e878c5dce8e1869efcaeee23b35fb79c7c82b97bfe56",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "head equipment slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/head-blessed.png",
+      "source": "Image/image 269.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "bc1cf21a0720099dec1dca35dbe8d0c91043021bc6b71238a680e26dc179054a",
+      "output_sha256": "bc851a71e5f6dda0410b8ccdc382c0bf28d6cc2a910ab3f577d6592136fff04d",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "head equipment slot, blessed",
+      "blessed_outline": true
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/left-hand.png",
+      "source": "Image/image 294.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "8a63f4c38ee79b458644cbc01b7441977bdbde2c81691c10cd8e823a90f9f87a",
+      "output_sha256": "4374874e12ff96bacdeefac4eac428d2c386dd91bd4495b763c268320739eef6",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "left-hand equipment slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/left-hand-blessed.png",
+      "source": "Image/image 294.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "8a63f4c38ee79b458644cbc01b7441977bdbde2c81691c10cd8e823a90f9f87a",
+      "output_sha256": "56e30e30a60d6c807aed6f0f60a9dde72b21b1dc1edb6e8f22fc14edfc52e5ba",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "left-hand equipment slot, blessed",
+      "blessed_outline": true
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/legs.png",
+      "source": "Image/image 85.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "42073795ae9a12017a52b2ac4acc5aab84e8f91e11fc56ab16d380e6c3445ba7",
+      "output_sha256": "527ae653f5ccf7215189e81ff5e509450fc596ab7e72cb6da3137105714bb6de",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "legs equipment slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/legs-blessed.png",
+      "source": "Image/image 85.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "42073795ae9a12017a52b2ac4acc5aab84e8f91e11fc56ab16d380e6c3445ba7",
+      "output_sha256": "ab0b7c88687063e713858bad8ef84cf2e1d21a0a17542f4a017ff6c33e0f99b8",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "legs equipment slot, blessed",
+      "blessed_outline": true
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/neck.png",
+      "source": "Image/image 187.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "75a297680d49e7ba4f4b4c41e5d8ba03bd8581e9ab9908daae9e62b62f9d5c62",
+      "output_sha256": "5b9c787120ba2a1ee1d04bae7600ba10a6bc37c28ffec5ceba1086fed32b8f58",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "neck equipment slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/neck-blessed.png",
+      "source": "Image/image 187.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "75a297680d49e7ba4f4b4c41e5d8ba03bd8581e9ab9908daae9e62b62f9d5c62",
+      "output_sha256": "5d687f9e96a223f49db0bd7f1d0481f2555166176664738192b952c8324f9997",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "neck equipment slot, blessed",
+      "blessed_outline": true
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/right-hand.png",
+      "source": "Image/image 105.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "080ca5f2bf5a64dcd76f5375c34eb752377dd525cabfe6b7af85c769156febe7",
+      "output_sha256": "a242d2ea24cc20ea9f5c20a7565364462608c4ee516b511fde845fc59b71bdf6",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "right-hand equipment slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/game/slots/right-hand-blessed.png",
+      "source": "Image/image 105.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "080ca5f2bf5a64dcd76f5375c34eb752377dd525cabfe6b7af85c769156febe7",
+      "output_sha256": "6954ab34ac3737bd5a5507122fcface6b57a5d27ecd67ee296b6e5163ab35112",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "right-hand equipment slot, blessed",
+      "blessed_outline": true
+    },
+    {
+      "target": "layouts/mobile/images/ui/item.png",
+      "source": "Image/image 304.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "c83aa0bed24017ad260e8f822861a279bdcb28695aed258702bab8af79341df3",
+      "output_sha256": "12841484a72806f77b470e869740cc4ebaa6ad82a7e01adf20b759e97323261a",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "generic occupied or untyped item slot",
+      "blessed_outline": false
+    },
+    {
+      "target": "layouts/mobile/images/ui/item-blessed.png",
+      "source": "Image/image 304.png",
+      "source_type": "supplied_archive",
+      "source_sha256": "c83aa0bed24017ad260e8f822861a279bdcb28695aed258702bab8af79341df3",
+      "output_sha256": "d63a59bd34ab66643f0c57705c1f1c45a3b3bc5d3bc7a87a6601dae4527ddf4b",
+      "size": [
+        34,
+        34
+      ],
+      "meaning": "generic item slot, blessed",
+      "blessed_outline": true
+    }
+  ],
+  "shared_fallback": {
+    "topbuttons": [],
+    "game/slots": [
+      "belt-placeholder.png",
+      "coins.png",
+      "gold_coin_ui.png",
+      "purse.png",
+      "soulcap.png"
+    ],
+    "game/combatmodes": [
+      "chasemode.png",
+      "fightbalanced.png",
+      "fightdefensive.png",
+      "fightoffensive.png",
+      "mount.png",
+      "pvp.png",
+      "redfistmode.png",
+      "safefight.png",
+      "whitedovemode.png",
+      "whitehandmode.png",
+      "yellowhandmode.png"
+    ]
+  },
+  "corrected_shared_topbuttons": {
+    "options.png": "normalized shared settings wrench; supplied character artwork belongs to attributes.png",
+    "spelllist.png": "normalized shared spell book; image 198.png is an ice effect, not a spell-list symbol"
+  },
+  "shared_combat_identical_to_supplied_art": [
+    {
+      "shared_atlas": "data/images/game/combatmodes/chasemode.png",
+      "normal_source": "Image/image 284.png",
+      "checked_source": "Image/image 117.png",
+      "size": [
+        20,
+        40
+      ],
+      "pixel_identical": true
+    },
+    {
+      "shared_atlas": "data/images/game/combatmodes/fightbalanced.png",
+      "normal_source": "Image/image 316.png",
+      "checked_source": "Image/image 64.png",
+      "size": [
+        20,
+        40
+      ],
+      "pixel_identical": true
+    },
+    {
+      "shared_atlas": "data/images/game/combatmodes/fightdefensive.png",
+      "normal_source": "Image/image 95.png",
+      "checked_source": "Image/image 155.png",
+      "size": [
+        20,
+        40
+      ],
+      "pixel_identical": true
+    },
+    {
+      "shared_atlas": "data/images/game/combatmodes/fightoffensive.png",
+      "normal_source": "Image/image 274.png",
+      "checked_source": "Image/image 154.png",
+      "size": [
+        20,
+        40
+      ],
+      "pixel_identical": true
+    },
+    {
+      "shared_atlas": "data/images/game/combatmodes/mount.png",
+      "normal_source": "Image/image 306.png",
+      "checked_source": "Image/image 238.png",
+      "size": [
+        20,
+        40
+      ],
+      "pixel_identical": true
+    },
+    {
+      "shared_atlas": "data/images/game/combatmodes/safefight.png",
+      "normal_source": "Image/image 97.png",
+      "checked_source": "Image/image 287.png",
+      "size": [
+        20,
+        40
+      ],
+      "pixel_identical": true
+    }
+  ],
+  "inventory_frame": "image 164.png deliberately unused: its 176x154 layout does not fit the extended equipment slots"
+}

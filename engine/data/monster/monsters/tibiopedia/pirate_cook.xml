@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Pirate_Cook), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Pirate Cook" nameDescription="a pirate cook" race="blood" experience="105" speed="140">
+	<health now="90" max="90" />
+	<look type="96" corpse="58104" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-60" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-18" max="-36">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="15" defense="15" />
+	<elements>
+		<element icePercent="5" />
+		<element deathPercent="-5" />
+		<element earthPercent="-5" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Five-second rule" />
+		<voice sentence="Munch munch..." />
+		<voice sentence="Ooooops!" />
+		<voice sentence="YUMMYYY!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="7618" chance="25300" /><!-- health potion -->
+		<item id="57993" chance="6570" /><!-- gold tooth -->
+		<item id="5710" chance="1220" /><!-- light shovel -->
+		<item id="5553" chance="1220" /><!-- rum flask -->
+		<item id="5918" chance="970" /><!-- pirate knee breeches -->
+		<item id="6097" chance="20000" /><!-- hook -->
+		<item id="6098" chance="20000" /><!-- eye patch -->
+		<item id="6126" chance="20000" /><!-- peg leg -->
+		<item id="2148" countmax="14" chance="66670" /><!-- gold coin -->
+	</loot>
+</monster>

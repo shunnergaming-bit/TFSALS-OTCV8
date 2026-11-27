@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Freakish_Lost_Soul), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Freakish Lost Soul" nameDescription="a freakish lost soul" race="undead" experience="7020" speed="520">
+	<health now="7000" max="7000" />
+	<look type="1268" body="74" feet="83" corpse="35266" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-500" />
+		<attack name="earth" interval="1700" chance="15" radius="3" target="1" min="-300" max="-550">
+			<attribute key="shootEffect" value="envenomedarrow" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="energy" interval="1700" chance="25" length="4" spread="0" min="-150" max="-550">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="death" interval="1700" chance="35" radius="4" target="0" min="-150" max="-550">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="energy" interval="1700" chance="20" radius="4" target="0" min="-150" max="-550">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="85" defense="40" />
+	<elements>
+		<element earthPercent="70" />
+		<element physicalPercent="60" />
+		<element energyPercent="35" />
+		<element holyPercent="-40" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="wee wee weeoo!" />
+		<voice sentence="pruzz, pruuuuzz!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="3" chance="10000" /><!-- platinum coin -->
+		<item id="34883" chance="45240" /><!-- lost soul -->
+		<item id="35359" chance="6250" /><!-- death toll -->
+		<item id="2127" chance="5980" /><!-- emerald bangle -->
+		<item id="27048" chance="3800" /><!-- gemmed figurine -->
+		<item id="35354" chance="2720" /><!-- ensouled essence -->
+		<item id="26185" chance="1220" /><!-- ring of blue plasma -->
+		<item id="35428" chance="1090" /><!-- silver hand mirror -->
+		<item id="15644" chance="1090" /><!-- ornate crossbow -->
+		<item id="18453" chance="270" /><!-- crystal crossbow -->
+	</loot>
+</monster>

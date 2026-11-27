@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Bound_Cave_Spider), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Bound Cave Spider" nameDescription="a bound cave spider" race="venom" experience="0" speed="220">
+	<health now="2000" max="2000" />
+	<look type="1344" corpse="2807" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-190" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-120" max="-240">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" radius="3" target="0" min="-150" max="-300">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="25" />
+</monster>

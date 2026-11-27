@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Animated_Feather), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Animated Feather" nameDescription="an animated feather" race="venom" experience="9860" speed="420">
+	<health now="13000" max="13000" />
+	<look type="1058" corpse="31234" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="4" />
+		<flag lightcolor="179" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-200" />
+		<attack name="ice" interval="1000" chance="15" range="7" min="-100" max="-200">
+			<attribute key="shootEffect" value="ice" />
+		</attack>
+		<attack name="ice" interval="1000" chance="10" range="7" min="-200" max="-780">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="1000" chance="10" length="3" spread="2" min="-200" max="-275">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="1000" chance="12" range="7" radius="3" target="0" min="-230" max="-680">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="icetornado" />
+		</attack>
+	</attacks>
+	<defenses armor="79" defense="40" />
+	<elements>
+		<element firePercent="-18" />
+	</elements>
+	<immunities>
+		<immunity ice="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="scribble scribble" />
+		<voice sentence="*scraaaatch*" />
+	</voices>
+	<loot>
+		<item id="2146" countmax="5" chance="8700" /><!-- small sapphire -->
+		<item id="2152" countmax="50" chance="87000" /><!-- platinum coin -->
+		<item id="31226" countmax="10" chance="500" /><!-- glowing rune -->
+		<item id="2167" chance="8700" /><!-- energy ring -->
+		<item id="7441" chance="4000" /><!-- ice cube -->
+		<item id="7290" countmax="3" chance="250" /><!-- shard -->
+		<item id="7902" chance="250" /><!-- glacier mask -->
+		<item id="2183" chance="250" /><!-- hailstorm rod -->
+		<item id="2177" chance="8700" /><!-- life crystal -->
+		<item id="7590" countmax="6" chance="900" /><!-- great mana potion -->
+		<item id="2033" chance="500" /><!-- golden mug -->
+		<item id="31226" countmax="10" chance="500" /><!-- glowing rune -->
+		<item id="2167" chance="8700" /><!-- energy ring -->
+		<item id="31223" chance="250" /><!-- quill -->
+		<item id="2145" countmax="5" chance="500" /><!-- small diamond -->
+	</loot>
+</monster>

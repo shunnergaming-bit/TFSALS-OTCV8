@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Werepanther), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Werepanther" nameDescription="a werepanther" race="blood" experience="3550" speed="250">
+	<health now="4200" max="4200" />
+	<look type="1648" head="114" body="114" legs="67" feet="122" addons="1" corpse="48749" />
+	<targetchange interval="5000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-75" max="-525" />
+		<attack name="fire" interval="3700" chance="40" radius="3" target="0" min="-265" max="-400">
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+		<attack name="physical" interval="2700" chance="20" range="4" radius="3" target="1" min="-275" max="-375">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="2300" chance="15" radius="2" target="0" min="-200" max="-375">
+			<attribute key="areaEffect" value="yellowsmoke" />
+		</attack>
+		<attack name="death" interval="3300" chance="15" range="4" radius="2" target="1" min="-175" max="-300">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="72" defense="30">
+		<defense name="healing" interval="2000" chance="25" min="50" max="100">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="20" />
+		<element deathPercent="20" />
+		<element earthPercent="10" />
+		<element energyPercent="-10" />
+		<element icePercent="-15" />
+		<element holyPercent="-25" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Grrr" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="80" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="11" chance="100000" /><!-- platinum coin -->
+		<item id="48722" countmax="2" chance="13820" /><!-- werepanther claw -->
+		<item id="2418" chance="6720" /><!-- golden sickle -->
+		<item id="2666" countmax="2" chance="5500" /><!-- meat -->
+		<item id="2147" countmax="3" chance="8470" /><!-- small ruby -->
+		<item id="24739" chance="2550" /><!-- moonlight crystals -->
+		<item id="2156" chance="1240" /><!-- red gem -->
+		<item id="7900" chance="3080" /><!-- magma monocle -->
+		<item id="3964" chance="850" /><!-- ripper lance -->
+		<item id="27048" chance="1770" /><!-- gemmed figurine -->
+		<item id="7890" chance="2770" /><!-- magma amulet -->
+		<item id="24741" chance="2620" /><!-- fur armor -->
+		<item id="48908" chance="650" /><!-- werepanther trophy -->
+	</loot>
+</monster>

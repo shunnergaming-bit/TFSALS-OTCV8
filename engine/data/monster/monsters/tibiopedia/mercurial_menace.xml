@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mercurial_Menace), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Mercurial Menace" nameDescription="a mercurial menace" race="blood" experience="13000" speed="380">
+	<health now="18500" max="18500" />
+	<look type="1561" head="85" body="1" legs="85" feet="105" addons="3" corpse="44366" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+		<attack name="physical" interval="2000" chance="75" range="4" min="0" max="-750">
+			<attribute key="shootEffect" value="smallstone" />
+		</attack>
+		<attack name="energy" interval="3000" chance="40" range="3" min="-800" max="-1500">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="physical" interval="4500" chance="37" radius="3" target="0" min="-500" max="-700">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="91" defense="110" />
+	<elements>
+		<element firePercent="20" />
+		<element icePercent="10" />
+		<element physicalPercent="5" />
+		<element deathPercent="-5" />
+		<element earthPercent="-10" />
+		<element energyPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity holy="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Shwooo..." />
+	</voices>
+	<loot>
+		<item id="2160" countmax="2" chance="24890" /><!-- crystal coin -->
+		<item id="44426" chance="21500" /><!-- mercurial wing -->
+		<item id="7886" chance="4250" /><!-- terra boots -->
+		<item id="2134" chance="2700" /><!-- silver brooch -->
+		<item id="2181" chance="1660" /><!-- terra rod -->
+		<item id="18390" chance="1230" /><!-- wand of defiance -->
+		<item id="28356" chance="1090" /><!-- dream blossom staff -->
+		<item id="27047" chance="1030" /><!-- coral brooch -->
+		<item id="7893" chance="1000" /><!-- lightning boots -->
+		<item id="2189" chance="860" /><!-- wand of cosmic energy -->
+		<item id="27048" chance="830" /><!-- gemmed figurine -->
+		<item id="28354" chance="800" /><!-- butterfly ring -->
+	</loot>
+</monster>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Tinker Mott" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="128" head="58" body="68" legs="101" feet="95" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Need tools, |PLAYERNAME|? Rope, shovel, pick - ask me for a {trade}." />
+		<parameter key="message_farewell" value="Do not lose your rope, |PLAYERNAME|." />
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="rope,2120,50;shovel,2554,20;pick,2553,50;machete,2420,35;scythe,2550,50;torch,2050,2;bag,1987,5;backpack,1988,20;fishing rod,2580,150" />
+		<parameter key="shop_sellable" value="rope,2120,15;shovel,2554,8;pick,2553,15;machete,2420,6;scythe,2550,10" />
+	</parameters>
+</npc>

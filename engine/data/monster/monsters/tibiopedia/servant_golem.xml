@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Servant_Golem), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Servant Golem" nameDescription="a servant golem" race="undead" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="304" corpse="9801" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8" />
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity holy="1" />
+		<immunity ice="1" />
+		<immunity physical="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="How are you, Sir or Ma'am?" />
+		<voice sentence="How may I serve you Sir or Ma'am?" />
+		<voice sentence="I hope i am not annoying Sir or Ma'am?" />
+		<voice sentence="Scan result: dusty human! Cleansing initiated!" />
+		<voice sentence="Is that love or do you have magnet in your pocket?" />
+		<voice sentence="Everything is working as intended!" />
+		<voice sentence="Rrrtttarrrttarrrtta" />
+		<voice sentence="Can I help you?" />
+		<voice sentence="May I call you meatbag Sir or Ma'am?" />
+		<voice sentence="Move on! There is nothing to see!" />
+		<voice sentence="Is there anything I can do for you Sir or Ma'am?" />
+		<voice sentence="Washing procedure initiated!" />
+	</voices>
+</monster>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Distorted_Phantom), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Distorted Phantom" nameDescription="a distorted phantom" race="undead" experience="18870" speed="480">
+	<health now="26000" max="26000" />
+	<look type="1298" head="113" body="94" legs="132" feet="76" corpse="36789" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-750" />
+		<attack name="holy" interval="4000" chance="33" radius="4" target="0" min="-1000" max="-1250">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="ice" interval="5000" chance="44" range="7" radius="4" target="1" min="-1050" max="-1300">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="icetornado" />
+		</attack>
+		<attack name="ice" interval="10000" chance="59" range="7" min="-1100" max="-1300">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="holy" interval="3000" chance="18" range="7" min="-1050" max="-1250">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="4000" chance="25" range="7" radius="4" target="1" min="-900" max="-1100">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="10000" chance="59" range="7" min="-400" max="-700">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<elements>
+		<element earthPercent="50" />
+		<element physicalPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I'm not here. I am there." />
+		<voice sentence="The night is coming for you." />
+		<voice sentence="Too late... No turning back now." />
+	</voices>
+	<loot>
+		<item id="2160" chance="74920" /><!-- crystal coin -->
+		<item id="8472" countmax="5" chance="27010" /><!-- great spirit potion -->
+		<item id="36798" chance="6750" /><!-- distorted heart -->
+		<item id="26185" chance="4820" /><!-- ring of blue plasma -->
+		<item id="8910" chance="4820" /><!-- underworld rod -->
+		<item id="36805" chance="4500" /><!-- distorted robe -->
+		<item id="2153" chance="4180" /><!-- violet gem -->
+		<item id="8912" chance="3860" /><!-- springsprout rod -->
+		<item id="26189" chance="3540" /><!-- ring of red plasma -->
+		<item id="9971" chance="2890" /><!-- gold ingot -->
+		<item id="8901" chance="2890" /><!-- spellbook of warding -->
+		<item id="26187" chance="1930" /><!-- ring of green plasma -->
+		<item id="18412" chance="1290" /><!-- glacial rod -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

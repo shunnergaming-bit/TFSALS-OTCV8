@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Moonlight_Aster), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="The Moonlight Aster" nameDescription="The Moonlight Aster" race="blood" experience="9250" speed="220">
+	<health now="4500" max="4500" />
+	<look type="150" body="114" legs="90" feet="90" addons="1" corpse="20462" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-715" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-320" max="-640">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-400" max="-800">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="45">
+		<defense name="healing" interval="2000" chance="10" min="400" max="800">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element icePercent="20" />
+		<element firePercent="20" />
+		<element energyPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="2146" chance="20000" /><!-- small sapphire -->
+		<item id="2144" chance="20000" /><!-- black pearl -->
+		<item id="18413" chance="20000" /><!-- blue crystal shard -->
+		<item id="9971" chance="20000" /><!-- gold ingot -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="35425" chance="20000" /><!-- white gem -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="2134" chance="20000" /><!-- silver brooch -->
+		<item id="24630" chance="20000" /><!-- golden lotus brooch -->
+		<item id="6500" chance="20000" /><!-- demonic essence -->
+		<item id="43675" chance="20000" /><!-- peacock feather -->
+		<item id="24631" chance="20000" /><!-- peacock feather fan -->
+		<item id="2170" chance="20000" /><!-- silver amulet -->
+		<item id="2186" chance="20000" /><!-- moonlight rod -->
+		<item id="2185" chance="20000" /><!-- necrotic rod -->
+		<item id="2189" chance="20000" /><!-- wand of cosmic energy -->
+		<item id="8889" chance="20000" /><!-- skullcracker armor -->
+		<item id="3967" chance="20000" /><!-- tribal mask -->
+		<item id="2656" chance="20000" /><!-- blue robe -->
+		<item id="6300" chance="20000" /><!-- death ring -->
+		<item id="24637" chance="20000" /><!-- oriental shoes -->
+		<item id="8902" chance="20000" /><!-- spellbook of mind control -->
+	</loot>
+</monster>

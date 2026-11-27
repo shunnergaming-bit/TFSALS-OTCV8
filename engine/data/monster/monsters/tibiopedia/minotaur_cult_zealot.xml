@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Minotaur_Cult_Zealot), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Minotaur Cult Zealot" nameDescription="a minotaur cult zealot" race="blood" experience="1350" speed="250">
+	<health now="1800" max="1800" />
+	<look type="29" corpse="5983" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-340" />
+		<attack name="physical" interval="2000" chance="20" range="7" min="-90" max="-320">
+			<attribute key="shootEffect" value="whirlwindaxe" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="30" />
+	<elements>
+		<element firePercent="20" />
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="The world is ours!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="50" chance="100000" /><!-- gold coin -->
+		<item id="2182" chance="11670" /><!-- snakebite rod -->
+		<item id="7425" chance="5360" /><!-- taurus mace -->
+		<item id="10556" chance="9200" /><!-- cultish robe -->
+		<item id="12429" chance="16230" /><!-- purple robe -->
+		<item id="7589" countmax="3" chance="10660" /><!-- strong mana potion -->
+		<item id="2147" countmax="2" chance="2030" /><!-- small ruby -->
+		<item id="9970" countmax="2" chance="2680" /><!-- small topaz -->
+		<item id="2154" chance="220" /><!-- yellow gem -->
+		<item id="2152" countmax="3" chance="39350" /><!-- platinum coin -->
+		<item id="2149" countmax="2" chance="2540" /><!-- small emerald -->
+		<item id="2146" countmax="2" chance="2170" /><!-- small sapphire -->
+		<item id="2145" countmax="2" chance="2900" /><!-- small diamond -->
+		<item id="2150" countmax="2" chance="2610" /><!-- small amethyst -->
+		<item id="5911" chance="2460" /><!-- red piece of cloth -->
+		<item id="2156" chance="70" /><!-- red gem -->
+		<item id="5878" chance="4780" /><!-- minotaur leather -->
+		<item id="12428" countmax="2" chance="2320" /><!-- minotaur horn -->
+	</loot>
+</monster>

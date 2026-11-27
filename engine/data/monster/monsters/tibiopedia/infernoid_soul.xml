@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Infernoid_Soul), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Infernoid Soul" nameDescription="an infernoid soul" race="undead" experience="115" speed="184">
+	<health now="95" max="95" />
+	<look type="242" corpse="58116" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-70" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-18" max="-36">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="2" defense="2" />
+	<elements>
+		<element firePercent="30" />
+		<element deathPercent="5" />
+		<element energyPercent="-10" />
+		<element icePercent="-15" />
+	</elements>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2795" chance="3050" /><!-- fire mushroom -->
+		<item id="7620" chance="15990" /><!-- mana potion -->
+		<item id="2546" countmax="9" chance="18020" /><!-- burst arrow -->
+		<item id="13757" chance="250" /><!-- coal -->
+		<item id="57995" chance="8630" /><!-- infernoid ember -->
+		<item id="2050" chance="510" /><!-- torch -->
+		<item id="2164" chance="20000" /><!-- might ring -->
+		<item id="2148" countmax="15" chance="60660" /><!-- gold coin -->
+	</loot>
+</monster>

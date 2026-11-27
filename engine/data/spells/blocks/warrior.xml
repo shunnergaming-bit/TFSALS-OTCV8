@@ -1,0 +1,172 @@
+<!-- Czary Warriora (notes/28-czary-warrior.md, lib/core/spells_warrior.lua): spellid = 10000 + id
+     w drzewku, nauka z drzewka w onSpellCheck (needlearn="0"). Pasywy (405, 411, 505, 511, 611) nie maja
+     wpisu; sztandary 602/605/608 to wpisy 210/211/213 poza blokiem. Czary z celownikiem: mana="0" i
+     cooldown="1000" - koszt i prawdziwy cooldown schodza przy skutku (WARRIOR.aim). -->
+<instant group="attack" spellid="10401" name="Heavy Slam" words="heavy slam" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="warrior/heavy_slam.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10402" name="Titanic Hide" words="titanic hide" level="1" mana="20" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="warrior/titanic_hide.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10403" name="Repelling Stomp" words="repelling stomp" level="6" mana="15" cooldown="6000" groupcooldown="1000" script="warrior/repelling_stomp.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10404" name="Boulder Toss" words="boulder toss" level="12" mana="0" cooldown="1000" groupcooldown="1000" script="warrior/boulder_toss.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10406" name="Wrecking Blow" words="wrecking blow" level="18" mana="30" range="1" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="warrior/wrecking_blow.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10407" name="Upheaval" words="upheaval" level="24" mana="35" cooldown="8000" groupcooldown="1000" script="warrior/upheaval.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10408" name="Mountain Stance" words="mountain stance" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="warrior/mountain_stance.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10409" name="Giant's Grip" words="giant's grip" level="30" mana="0" cooldown="1000" groupcooldown="1000" script="warrior/giants_grip.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10410" name="Avalanche" words="avalanche" level="36" mana="50" cooldown="12000" groupcooldown="1000" script="warrior/avalanche.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10412" name="Wrath of the Titan" words="wrath of the titan" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="warrior/wrath_of_the_titan.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10501" name="War Cry" words="war cry" level="1" mana="15" cooldown="6000" groupcooldown="1000" script="warrior/war_cry.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10502" name="Jade Totem" words="jade totem" level="1" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="warrior/jade_totem.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10503" name="Deafening Shout" words="deafening shout" level="6" mana="20" cooldown="15000" groupcooldown="1000" script="warrior/deafening_shout.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10504" name="Bellow" words="bellow" level="12" mana="20" aggressive="0" selftarget="1" cooldown="8000" groupcooldown="1000" script="warrior/bellow.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10506" name="Defiant Roar" words="defiant roar" level="18" mana="25" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="warrior/defiant_roar.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10507" name="Earthbound Totem" words="earthbound totem" level="24" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="warrior/earthbound_totem.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10508" name="Battle Hymn" words="battle hymn" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="warrior/battle_hymn.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10509" name="Shattering Cry" words="shattering cry" level="30" mana="30" cooldown="10000" groupcooldown="1000" script="warrior/shattering_cry.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10510" name="Warbringer's Call" words="warbringer's call" level="36" mana="40" aggressive="0" selftarget="1" cooldown="15000" groupcooldown="1000" script="warrior/warbringers_call.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10512" name="Herald of War" words="herald of war" level="42" mana="80" cooldown="120000" groupcooldown="1000" script="warrior/herald_of_war.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10601" name="Command Strike" words="command strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="warrior/command_strike.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10603" name="Shield Wall" words="shield wall" level="6" mana="25" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="warrior/shield_wall.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10604" name="Flank Attack" words="flank attack" level="12" mana="12" range="1" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="warrior/flank_attack.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10606" name="Battle Orders" words="battle orders" level="18" mana="30" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="warrior/battle_orders.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10607" name="Phalanx" words="phalanx" level="24" mana="35" cooldown="8000" groupcooldown="1000" script="warrior/phalanx.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10609" name="Tactical Retreat" words="tactical retreat" level="30" mana="25" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="warrior/tactical_retreat.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="attack" spellid="10610" name="Warlord's Charge" words="warlord's charge" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="warrior/warlords_charge.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>
+<instant group="support" spellid="10612" name="Supreme Commander" words="supreme commander" level="42" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="warrior/supreme_commander.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+</instant>

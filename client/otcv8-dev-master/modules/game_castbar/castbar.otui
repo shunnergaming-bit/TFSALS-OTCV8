@@ -1,0 +1,91 @@
+// Ladowanie czaru nad postacia: napis i pasek postepu.
+//
+// Widget podpina sie do kratki, na ktorej stoi castujacy (tile:setWidget ->
+// Tile::drawWidget), wiec nie liczymy tu zadnych wspolrzednych ekranu - tak samo
+// robia etykiety lootu. Dzieki temu pasek trzyma sie postaci takze wtedy, gdy to
+// MY chodzimy i cala mapa przesuwa sie pod kamera.
+//
+// auto-draw: false - rysuje go kratka, nie panel mapy. phantom: przez pasek widac
+// mape i przechodza klikniecia.
+
+CastBar < UIWidget
+  phantom: true
+  auto-draw: false
+
+  UIWidget
+    id: text
+    phantom: true
+    height: 14
+    font: verdana-11px-rounded
+    text-align: center
+    color: #ff9a3c
+    // czarny cien pod tekstem - pomaranczowa nazwa czaru ginela na jasnej mapie
+    shadow: true
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+
+  UIWidget
+    id: back
+    phantom: true
+    height: 6
+    background-color: #000000c8
+    border-width: 1
+    border-color: #10141e
+    anchors.top: text.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 1
+
+    UIWidget
+      id: fill
+      phantom: true
+      width: 0
+      background-color: #dff2ff
+      anchors.left: parent.left
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      margin: 1
+
+  UIWidget
+    id: timer
+    phantom: true
+    height: 14
+    font: verdana-11px-rounded
+    text-align: center
+    color: #ffffff
+    background-color: #00000099
+    anchors.top: back.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 1
+    text: 0.0 s
+
+// Pierscien wokol postaci - drugi styl tego samego paska postepu, wlaczany stala
+// STYLE w castbar.lua. Zostaje w module, bo grafika (client/make-castring.py)
+// przyda sie jeszcze do innych rzeczy.
+// Napis MUSI lezec wewnatrz prostokata rodzica - dziecko wystajace poza rodzica
+// nie jest rysowane (UIWidget::drawChildren przycina je do jego rectu). Dlatego
+// pierscien to nie sam obrazek, tylko kontener: napis u gory, obrazek pod nim.
+CastRing < UIWidget
+  phantom: true
+  auto-draw: false
+
+  UIWidget
+    id: text
+    phantom: true
+    height: 14
+    font: verdana-11px-rounded
+    text-align: center
+    color: #ff9a3c
+    // czarny cien pod tekstem - pomaranczowa nazwa czaru ginela na jasnej mapie
+    shadow: true
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+
+  UIWidget
+    id: ring
+    phantom: true
+    image-source: /images/game/castbar/cast_ring
+    image-smooth: true
+    anchors.bottom: parent.bottom
+    anchors.horizontalCenter: parent.horizontalCenter

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Urmahlullu_the_Weakened), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Urmahlullu the Weakened" nameDescription="Urmahlullu the Weakened" race="blood" experience="55000" speed="190">
+	<health now="512000" max="512000" />
+	<look type="1197" corpse="34069" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-50" max="-1100" />
+		<attack name="fire" interval="3000" chance="20" radius="4" target="0" min="-500" max="-800">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="20" radius="3" target="0" min="-550" max="-800">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="18" radius="3" target="0" min="-450" max="-600">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="84" defense="84" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="You will regret this!" />
+		<voice sentence="Now you have to die!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="9" chance="100000" /><!-- platinum coin -->
+		<item id="2155" countmax="2" chance="100000" /><!-- green gem -->
+		<item id="26191" chance="100000" /><!-- energy bar -->
+		<item id="26029" countmax="31" chance="73080" /><!-- ultimate mana potion -->
+		<item id="26031" countmax="28" chance="53850" /><!-- supreme health potion -->
+		<item id="2156" countmax="2" chance="53850" /><!-- red gem -->
+		<item id="7889" chance="30770" /><!-- lightning pendant -->
+		<item id="7439" countmax="15" chance="23080" /><!-- berserk potion -->
+		<item id="7443" countmax="15" chance="23080" /><!-- bullseye potion -->
+		<item id="7899" chance="23080" /><!-- magma coat -->
+		<item id="28415" countmax="100" chance="19230" /><!-- royal star -->
+		<item id="28415" countmax="68" chance="19230" /><!-- royal star -->
+		<item id="7838" countmax="100" chance="19230" /><!-- flash arrow -->
+		<item id="7838" countmax="75" chance="19230" /><!-- flash arrow -->
+		<item id="26030" countmax="8" chance="19230" /><!-- ultimate spirit potion -->
+		<item id="7890" chance="19230" /><!-- magma amulet -->
+		<item id="9971" chance="19230" /><!-- gold ingot -->
+		<item id="2158" chance="15380" /><!-- blue gem -->
+		<item id="7900" chance="15380" /><!-- magma monocle -->
+		<item id="2154" chance="15380" /><!-- yellow gem -->
+		<item id="2160" countmax="5" chance="11540" /><!-- crystal coin -->
+		<item id="25172" countmax="5" chance="7690" /><!-- silver token -->
+		<item id="2153" chance="7690" /><!-- violet gem -->
+		<item id="34280" chance="7690" /><!-- urmahlullu's paw -->
+		<item id="7632" chance="7690" /><!-- giant shimmering pearl -->
+		<item id="7440" chance="3850" /><!-- mastermind potion -->
+		<item id="34270" chance="1850" /><!-- tagralt blade -->
+		<item id="32717" chance="3850" /><!-- giant sapphire -->
+		<item id="33919" chance="3850" /><!-- Ring of Secret Thoughts -->
+		<item id="34230" chance="3850" /><!-- sunray emblem -->
+		<item id="34279" chance="3850" /><!-- Urmahlullu's mane -->
+		<item id="34273" chance="1850" /><!-- winged boots -->
+		<item id="34278" chance="6980" /><!-- Urmahlullu's tail -->
+		<item id="7895" chance="6400" /><!-- lightning legs -->
+		<item id="32716" chance="3490" /><!-- giant emerald -->
+		<item id="32715" chance="3490" /><!-- giant ruby -->
+		<item id="33059" chance="1740" /><!-- enchanted theurgic amulet -->
+		<item id="34229" chance="580" /><!-- sun medal -->
+		<item id="34231" chance="580" /><!-- golden bijou -->
+		<item id="34281" chance="250" /><!-- winged backpack -->
+		<item id="32979" chance="1160" /><!-- rainbow necklace -->
+		<item id="33059" chance="160" /><!-- enchanted theurgic amulet -->
+		<item id="34229" chance="160" /><!-- sun medal -->
+		<item id="34230" chance="160" /><!-- sunray emblem -->
+	</loot>
+</monster>

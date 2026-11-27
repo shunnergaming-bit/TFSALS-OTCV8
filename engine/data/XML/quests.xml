@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+	<quest name="The Beggining" startstorageid="1001" startstoragevalue="1">
+		<mission name="Reach the destination" storageid="1001" startvalue="1" endvalue="2">
+			<missionstate id="1" description="Follow the tracking arrow to Position: 4134, 2948, 6." />
+		</mission>
+	</quest>
+	<quest name="Leave the City" startstorageid="1002" startstoragevalue="1">
+		<mission name="Find the city exit" storageid="1002" startvalue="1" endvalue="2">
+			<missionstate id="1" description="Follow the tracking arrow to Position: 4133, 3066, 6." />
+		</mission>
+	</quest>
+	<quest name="The Begging 2" startstorageid="1003" startstoragevalue="1">
+		<mission name="Test quest tracker" storageid="1003" startvalue="1" endvalue="2">
+			<missionstate id="1" description="Test the quest tracker and follow the arrow to Position: 4133, 3066, 6." />
+		</mission>
+	</quest>
+</quests>

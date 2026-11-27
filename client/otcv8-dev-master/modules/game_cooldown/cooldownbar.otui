@@ -1,0 +1,139 @@
+SpellGroupIcon < UIWidget
+  size: 22 22
+  image-size: 22 22
+  image-source: /images/game/spells/cooldowns
+  focusable: false
+  margin-top: 3
+
+SpellIcon < UIWidget
+  size: 24 24
+  image-size: 24 24
+  focusable: false
+
+  $!first:
+    margin-left: 1
+
+SpellProgressRect < UIProgressRect
+  background: #585858AA
+  percent: 100
+  focusable: false
+
+GroupCooldownParticles < UIParticles
+  effect: groupcooldown-effect
+
+// Cooldowny grup zaklec: srodek dolu ekranu, na mapie - zamiast plywajacego okna.
+// Nad ikonami jest przezroczysta przerwa (statusSeparator), zeby komunikaty
+// statusowe z game_textmessage ("You cannot use this object.") mialy sie o co oprzec
+// i nie kleily sie do ikon.
+//
+// UWAGA: wysokosc tego paska musi byc rowna STATUS_BAR_HEIGHT w
+// game_textmessage/textmessage.lua - inaczej tekst wejdzie na ikony.
+// Pasek jest szerszy niz same cooldowny i symetryczny: ikony grup (97 px = 4 x 22
+// + 3 x 3) siedza dokladnie na jego srodku, a po obu stronach zostaje po 160 px
+// zapasu - z lewej na ikony stanow, z prawej na cooldowny pojedynczych zaklec. Ten zapas jest konieczny, bo UIWidget::drawChildren wycina dzieci lezace
+// poza prostokatem rodzica - panel stanow doklejony z lewej po prostu by sie nie
+// narysowal, gdyby pasek byl waski.
+Panel
+  id: cooldownBar
+  focusable: false
+  size: 417 28
+  // Pasek stoi na linii gameBottomOverlayLine (game_interface/gameinterface.otui),
+  // a nie przy dolnej krawedzi mapy: w widoku klasycznym to gora czatu (wychodzi na
+  // to samo, co dol mapy), w rozszerzonym - gora srodkowego bloku z paskami akcji
+  // miedzy kulami. Ktora to krawedz, ustawia updateBottomLayout w game_interface.
+  anchors.horizontalCenter: gameBottomOverlayLine.horizontalCenter
+  anchors.bottom: gameBottomOverlayLine.top
+
+  // Ikony stanow (PZ, walka, zatrucie...) - na lewo od cooldownow. Sam panel jest
+  // przezroczysty i zwezany do zawartosci (fit-children), wiec bez aktywnych stanow
+  // nie widac go wcale. Wypelnia go game_inventory przez getConditionPanel().
+  Panel
+    id: conditionPanel
+    layout:
+      type: horizontalBox
+      fit-children: true
+    height: 18
+    anchors.right: groupIconAttack.left
+    anchors.bottom: parent.bottom
+    margin-right: 6
+
+  UIWidget
+    id: statusSeparator
+    phantom: true
+    focusable: false
+    height: 6
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: parent.top
+
+  SpellGroupIcon
+    id: groupIconAttack
+    image-clip: 0 0 20 20
+    margin-top: 0
+    anchors.top: statusSeparator.bottom
+    anchors.left: parent.left
+    margin-left: 160
+    $on:
+      image-clip: 0 20 20 20
+
+  SpellProgressRect
+    id: progressRectAttack
+    anchors.fill: groupIconAttack
+    !tooltip: tr('Attack')
+
+  SpellGroupIcon
+    id: groupIconHealing
+    image-clip: 20 0 20 20
+    margin-top: 0
+    margin-left: 3
+    anchors.top: statusSeparator.bottom
+    anchors.left: groupIconAttack.right
+    $on:
+      image-clip: 20 20 20 20
+
+  SpellProgressRect
+    id: progressRectHealing
+    anchors.fill: groupIconHealing
+    !tooltip: tr('Healing')
+
+  SpellGroupIcon
+    id: groupIconSupport
+    image-clip: 40 0 20 20
+    margin-top: 0
+    margin-left: 3
+    anchors.top: statusSeparator.bottom
+    anchors.left: groupIconHealing.right
+    $on:
+      image-clip: 40 20 20 20
+
+  SpellProgressRect
+    id: progressRectSupport
+    anchors.fill: groupIconSupport
+    !tooltip: tr('Support')
+
+  SpellGroupIcon
+    id: groupIconSpecial
+    image-clip: 60 0 20 20
+    margin-top: 0
+    margin-left: 3
+    anchors.top: statusSeparator.bottom
+    anchors.left: groupIconSupport.right
+    $on:
+      image-clip: 60 20 20 20
+
+  SpellProgressRect
+    id: progressRectSpecial
+    anchors.fill: groupIconSpecial
+    !tooltip: tr('Special')
+
+  // Cooldowny konkretnych zaklec - na prawo od ikon grup. Wypelnia je cooldown.lua
+  // (onSpellCooldown), rosna w prawo w miare jak zaklecia wchodza na cooldown.
+  Panel
+    id: cooldownPanel
+    layout:
+      type: horizontalBox
+      fit-children: true
+    height: 24
+    anchors.left: groupIconSpecial.right
+    anchors.bottom: parent.bottom
+    margin-left: 6

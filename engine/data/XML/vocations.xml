@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Wokacje bazowe (id 1-9): Marauder, Warrior, Duelist, Ranger, Shadow, Witch,
+	Sorcerer, Templar, Priest.
+	Podklasy (id 10-36): po 3 na kazda wokacje, fromvoc = id wokacji bazowej.
+	Stare profesje TFS (Sorcerer/Druid/Paladin/Knight + promocje) usuniete 04.09.2026
+	- oryginal w backups-vocations-20260904-184801/vocations.xml.
+	Warrior i Sorcerer dodane 07.09.2026, Witch dostala Licha zamiast Elementalisty
+	(ten przeszedl do Sorcerera), Scion i jego podklasy usuniete
+	- poprzednia wersja w backups-warrior-sorcerer-20260907/.
+	UWAGA: nazwa "Sorcerer" wraca, ale stary content celujacy w nia (spells/weapons/
+	movements) jest w calosci zakomentowany, wiec nic sie samo nie podepnie.
+
+	Staty celowo IDENTYCZNE dla wszystkich (hp 10 / mana 15 / cap 20, wszystkie mnozniki
+	skilli 1.5, manamultiplier 1.4) - do dostrojenia przy projektowaniu drzewka.
+	clientid=3 (sorcerer) dla wszystkich: klient 10.98 zna tylko 0-4, wiec to tylko
+	kwestia wygladu w kliencie - do ustalenia pozniej.
+	Wokacje bazowe maja fromvoc = wlasne id, podklasy fromvoc = wokacja bazowa,
+	wiec Vocation:getBase() / getDemotion() zwracaja profesje wyjsciowa.
+-->
+<vocations>
+	<vocation id="0" clientid="0" name="None" description="none" gaincap="10" gainhp="5" gainmana="5" gainhpticks="6" gainhpamount="1" gainmanaticks="6" gainmanaamount="1" manamultiplier="4.0" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" allowPvp="0" fromvoc="0">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="2.0" />
+		<skill id="2" multiplier="2.0" />
+		<skill id="3" multiplier="2.0" />
+		<skill id="4" multiplier="2.0" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.1" />
+	</vocation>
+
+	<!-- Wokacje bazowe -->
+	<vocation id="1" clientid="3" name="Marauder" description="a marauder" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="1" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<vocation id="2" clientid="3" name="Warrior" description="a warrior" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="2" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<vocation id="3" clientid="3" name="Duelist" description="a duelist" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="3" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<vocation id="4" clientid="3" name="Ranger" description="a ranger" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="4" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<vocation id="5" clientid="3" name="Shadow" description="a shadow" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="5" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<vocation id="6" clientid="3" name="Witch" description="a witch" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="6" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<vocation id="7" clientid="3" name="Sorcerer" description="a sorcerer" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="7" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<vocation id="8" clientid="3" name="Templar" description="a templar" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="8" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<vocation id="9" clientid="3" name="Priest" description="a priest" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="9" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<!-- Podklasy (ascendancies), po 3 na wokacje. fromvoc = wokacja bazowa. -->
+	<!-- Marauder (1) -->
+	<vocation id="10" clientid="3" name="Juggernaut" description="a juggernaut" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="1" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="11" clientid="3" name="Berserker" description="a berserker" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="1" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="12" clientid="3" name="Chieftain" description="a chieftain" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="1" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<!-- Warrior (2) -->
+	<vocation id="13" clientid="3" name="Titan" description="a titan" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="2" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="14" clientid="3" name="Warbringer" description="a warbringer" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="2" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="15" clientid="3" name="Warlord" description="a warlord" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="2" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<!-- Duelist (3) -->
+	<vocation id="16" clientid="3" name="Slayer" description="a slayer" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="3" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="17" clientid="3" name="Gladiator" description="a gladiator" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="3" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="18" clientid="3" name="Champion" description="a champion" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="3" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<!-- Ranger (4) -->
+	<vocation id="19" clientid="3" name="Deadeye" description="a deadeye" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="4" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="20" clientid="3" name="Warden" description="a warden" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="4" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="21" clientid="3" name="Pathfinder" description="a pathfinder" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="4" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<!-- Shadow (5) -->
+	<vocation id="22" clientid="3" name="Assassin" description="an assassin" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="5" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="23" clientid="3" name="Saboteur" description="a saboteur" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="5" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="24" clientid="3" name="Trickster" description="a trickster" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="5" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<!-- Witch (6) -->
+	<vocation id="25" clientid="3" name="Necromancer" description="a necromancer" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="6" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="26" clientid="3" name="Occultist" description="an occultist" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="6" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="27" clientid="3" name="Lich" description="a lich" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="6" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<!-- Sorcerer (7) -->
+	<vocation id="28" clientid="3" name="Elementalist" description="an elementalist" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="7" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="29" clientid="3" name="Stormweaver" description="a stormweaver" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="7" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="30" clientid="3" name="Infernalist" description="an infernalist" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="7" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<!-- Templar (8) -->
+	<vocation id="31" clientid="3" name="Inquisitor" description="an inquisitor" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="8" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="32" clientid="3" name="Hierophant" description="a hierophant" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="8" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="33" clientid="3" name="Guardian" description="a guardian" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="8" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+
+	<!-- Priest (9) -->
+	<vocation id="34" clientid="3" name="Seraph" description="a seraph" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="9" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="35" clientid="3" name="Oracle" description="an oracle" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="9" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+	<vocation id="36" clientid="3" name="Zealot" description="a zealot" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="5" gainmanaticks="4" gainmanaamount="5" manamultiplier="1.4" attackspeed="2000" basespeed="360" soulmax="100" gainsoulticks="120" fromvoc="9" noPongKickTime="40">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+		<skill id="0" multiplier="1.5" />
+		<skill id="1" multiplier="1.5" />
+		<skill id="2" multiplier="1.5" />
+		<skill id="3" multiplier="1.5" />
+		<skill id="4" multiplier="1.5" />
+		<skill id="5" multiplier="1.5" />
+		<skill id="6" multiplier="1.5" />
+	</vocation>
+</vocations>

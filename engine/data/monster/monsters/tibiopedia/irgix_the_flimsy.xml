@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Irgix_the_Flimsy), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Irgix the Flimsy" nameDescription="Irgix The Flimsy" race="undead" experience="18000" speed="284">
+	<health now="24000" max="24000" />
+	<look type="1268" feet="94" corpse="35266" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-500" />
+		<attack name="earth" interval="1500" chance="15" radius="3" target="1" min="-300" max="-500">
+			<attribute key="shootEffect" value="envenomedarrow" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="energy" interval="1500" chance="25" length="4" spread="0" min="-300" max="-650">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="death" interval="1500" chance="35" radius="4" target="0" min="-300" max="-650">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="energy" interval="1500" chance="20" radius="4" target="0" min="-300" max="-650">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="40" />
+	<elements>
+		<element physicalPercent="50" />
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity energy="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="8" chance="10000" /><!-- platinum coin -->
+		<item id="35239" chance="66670" /><!-- skull coin -->
+		<item id="35426" chance="400" /><!-- diamond -->
+		<item id="35428" countmax="2" chance="1000" /><!-- silver hand mirror -->
+		<item id="35425" chance="33333" /><!-- white gem -->
+		<item id="2181" chance="16670" /><!-- terra rod -->
+		<item id="2154" chance="16670" /><!-- yellow gem -->
+		<item id="2156" chance="16670" /><!-- red gem -->
+		<item id="15403" chance="1000" /><!-- necklace of the deep -->
+		<item id="8920" chance="1000" /><!-- wand of starstorm -->
+		<item id="2189" chance="1000" /><!-- wand of cosmic energy -->
+		<item id="35359" chance="1000" /><!-- death toll -->
+		<item id="35275" chance="230" /><!-- pair of nightmare boots -->
+	</loot>
+</monster>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Quara_Looter), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Quara Looter" nameDescription="a quara looter" race="undead" experience="8650" speed="420">
+	<health now="11500" max="11500" />
+	<look type="1741" corpse="53268" />
+	<targetchange interval="2000" chance="11" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-150" max="-450" />
+		<attack name="ice" interval="2000" chance="35" range="7" min="-400" max="-750">
+			<attribute key="shootEffect" value="shiverarrow" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="95" defense="95">
+		<defense name="healing" interval="2000" chance="7" min="600" max="800">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="20" />
+		<element holyPercent="10" />
+		<element deathPercent="5" />
+		<element physicalPercent="5" />
+		<element earthPercent="-10" />
+		<element energyPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity ice="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Krrrck!" />
+		<voice sentence="Tchky!" />
+		<voice sentence="&lt;splatter&gt;" />
+	</voices>
+	<loot>
+		<item id="53499" chance="7040" /><!-- amber souvenir -->
+		<item id="53500" chance="6460" /><!-- resinous fish fin -->
+		<item id="2156" chance="4340" /><!-- red gem -->
+		<item id="2158" chance="2700" /><!-- blue gem -->
+		<item id="7896" chance="940" /><!-- glacier kilt -->
+		<item id="15403" chance="820" /><!-- necklace of the deep -->
+		<item id="18453" chance="470" /><!-- crystal crossbow -->
+		<item id="25383" chance="350" /><!-- rift lance -->
+		<item id="12445" chance="230" /><!-- mantassin tail -->
+		<item id="2152" countmax="25" chance="10000" /><!-- platinum coin -->
+		<item id="7897" chance="1000" /><!-- glacier robe -->
+		<item id="50645" chance="110" /><!-- preserved light blue seed -->
+		<item id="50647" chance="110" /><!-- preserved purple seed -->
+		<item id="50646" chance="110" /><!-- preserved violet seed -->
+	</loot>
+</monster>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Wildly_Glowing_Plant), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Wildly Glowing Plant" nameDescription="a wildly glowing plant" race="venom" experience="0" speed="0">
+	<health now="14000" max="14000" />
+	<look type="221" corpse="6062" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-500" />
+		<attack name="energy" interval="2000" chance="15" range="7" min="-220" max="-440">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" radius="3" target="0" min="-275" max="-550">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40" />
+	<immunities>
+		<immunity energy="1" />
+	</immunities>
+</monster>

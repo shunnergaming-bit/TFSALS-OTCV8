@@ -1,0 +1,197 @@
+	<!-- Czary Priesta (notes/28-czary-priest.md, lib/core/spells_priest.lua): 32 czary aktywne, pasywy
+	     (Angelic Grace, Clairvoyance, Prescience, Conviction) bez wpisu. spellid = 10000 + id w drzewku.
+	     Rzuca sie od 1 punktu w drzewku (PROFESSION_SPELLS.checkCast). mana="0" i cooldown 1000 przy
+	     czarach z celownikiem/klikiem: mane i dlugi cooldown nakladaja skrypty dopiero po kliknieciu
+	     (anulowanie nic nie kosztuje); aury (Blessing, Time Ward, Fervor) placa rezerwacja many. -->
+	<instant group="attack" spellid="12501" name="Holy Light" words="holy light" level="1" mana="12" range="6" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" needlearn="0" script="priest/holy_light.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12502" name="Blessing" words="blessing" level="1" mana="0" aggressive="0" cooldown="3000" groupcooldown="1000" needlearn="0" script="priest/blessing.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12503" name="Mercy" words="mercy" level="6" mana="0" aggressive="0" cooldown="3000" groupcooldown="1000" needlearn="0" script="priest/mercy.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12504" name="Radiance" words="radiance" level="12" mana="30" range="6" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" needlearn="0" script="priest/radiance.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12505" name="Divine Shield" words="divine shield" level="12" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/divine_shield.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12506" name="Light Wings" words="light wings" level="18" mana="30" aggressive="0" cooldown="25000" groupcooldown="1000" needlearn="0" script="priest/light_wings.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12507" name="Sacred Nova" words="sacred nova" level="24" mana="45" cooldown="10000" groupcooldown="1000" needlearn="0" script="priest/sacred_nova.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12508" name="Renewal" words="renewal" level="24" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/renewal.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12510" name="Resurrection" words="resurrection" level="36" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/resurrection.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12511" name="Healing Totem" words="healing totem" level="36" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/healing_totem.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12512" name="Seraphic Ascension" words="seraphic ascension" level="42" mana="80" aggressive="0" cooldown="120000" groupcooldown="1000" needlearn="0" script="priest/seraphic_ascension.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12601" name="Omen Bolt" words="omen bolt" level="1" mana="12" range="6" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" needlearn="0" script="priest/omen_bolt.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12602" name="Time Ward" words="time ward" level="1" mana="0" aggressive="0" cooldown="3000" groupcooldown="1000" needlearn="0" script="priest/time_ward.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12603" name="Prophecy" words="prophecy" level="6" mana="25" aggressive="0" cooldown="15000" groupcooldown="1000" needlearn="0" script="priest/prophecy.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12604" name="Slow Time" words="slow time" level="12" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/slow_time.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12605" name="Stasis" words="stasis" level="12" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/stasis.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12606" name="Mind Blast" words="mind blast" level="18" mana="30" range="6" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" needlearn="0" script="priest/mind_blast.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12607" name="Temporal Shift" words="temporal shift" level="24" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/temporal_shift.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12609" name="Rewind" words="rewind" level="30" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/rewind.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12610" name="Time Stop" words="time stop" level="36" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/time_stop.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12612" name="Eye of Eternity" words="eye of eternity" level="42" mana="80" aggressive="0" cooldown="120000" groupcooldown="1000" needlearn="0" script="priest/eye_of_eternity.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12701" name="Zealous Strike" words="zealous strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" needlearn="0" script="priest/zealous_strike.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12702" name="Fervor" words="fervor" level="1" mana="0" aggressive="0" cooldown="3000" groupcooldown="1000" needlearn="0" script="priest/fervor.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12703" name="Retribution" words="retribution" level="6" mana="20" cooldown="5000" groupcooldown="1000" needlearn="0" script="priest/retribution.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12704" name="Holy Fire" words="holy fire" level="12" mana="20" range="6" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" needlearn="0" script="priest/holy_fire.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12705" name="Martyrdom" words="martyrdom" level="12" mana="10" aggressive="0" cooldown="8000" groupcooldown="1000" needlearn="0" script="priest/martyrdom.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12706" name="Crusade" words="crusade" level="18" mana="35" aggressive="0" cooldown="30000" groupcooldown="1000" needlearn="0" script="priest/crusade.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12707" name="Wrath" words="wrath" level="24" mana="30" cooldown="12000" groupcooldown="1000" needlearn="0" script="priest/wrath.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12708" name="Fanaticism" words="fanaticism" level="24" mana="25" aggressive="0" cooldown="30000" groupcooldown="1000" needlearn="0" script="priest/fanaticism.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12709" name="Penance" words="penance" level="30" mana="20" aggressive="0" cooldown="15000" groupcooldown="1000" needlearn="0" script="priest/penance.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12710" name="Holy War" words="holy war" level="36" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/holy_war.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12712" name="Burning Saint" words="burning saint" level="42" mana="80" aggressive="0" cooldown="120000" groupcooldown="1000" needlearn="0" script="priest/burning_saint.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>

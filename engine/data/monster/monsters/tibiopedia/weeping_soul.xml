@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Weeping_Soul), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Weeping Soul" nameDescription="a weeping soul" race="undead" experience="0" speed="300" manacost="100">
+	<health now="7000" max="7000" />
+	<look type="48" corpse="5993" />
+	<targetchange interval="4000" chance="15" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-220" max="-650" />
+	</attacks>
+	<defenses armor="55" defense="55" />
+	<immunities>
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Count_of_the_Core), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Count of the Core" nameDescription="The Count Of The Core" race="blood" experience="300000" speed="270">
+	<health now="500000" max="500000" />
+	<look type="1046" corpse="30293" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+		<attack name="death" interval="6000" chance="20" range="3" length="9" spread="0" min="0" max="-1500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="4000" chance="20" range="3" length="9" spread="4" min="0" max="-1500">
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+		<attack name="physical" interval="4000" chance="15" radius="8" target="0" min="0" max="-1500">
+			<attribute key="areaEffect" value="blackspark" />
+		</attack>
+		<attack name="death" interval="4000" chance="15" radius="8" target="0" min="0" max="-1500">
+			<attribute key="areaEffect" value="blacksmoke" />
+		</attack>
+	</attacks>
+	<defenses armor="160" defense="160" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Shluush!" />
+		<voice sentence="Sluuurp!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="54" chance="100000" /><!-- platinum coin -->
+		<item id="30369" chance="100000" /><!-- heavy crystal fragment -->
+		<item id="7440" countmax="3" chance="100000" /><!-- mastermind potion -->
+		<item id="2197" chance="100000" /><!-- stone skin amulet -->
+		<item id="7426" chance="100000" /><!-- amber staff -->
+		<item id="8473" countmax="15" chance="80000" /><!-- ultimate health potion -->
+		<item id="7590" countmax="23" chance="60000" /><!-- great mana potion -->
+		<item id="9970" countmax="10" chance="60000" /><!-- small topaz -->
+		<item id="18415" chance="60000" /><!-- green crystal shard -->
+		<item id="2187" chance="60000" /><!-- wand of inferno -->
+		<item id="30283" chance="60000" /><!-- huge spiky snail shell -->
+		<item id="2145" chance="40000" /><!-- small diamond -->
+		<item id="5892" countmax="3" chance="40000" /><!-- huge chunk of crude iron -->
+		<item id="7633" chance="40000" /><!-- giant shimmering pearl -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="25172" chance="20000" /><!-- silver token -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="2392" chance="20000" /><!-- fire sword -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="2155" chance="20000" /><!-- green gem -->
+		<item id="25377" chance="20000" /><!-- gold token -->
+		<item id="5904" chance="40680" /><!-- magic sulphur -->
+		<item id="30282" chance="23730" /><!-- chitinous mouth -->
+		<item id="2158" chance="22030" /><!-- blue gem -->
+		<item id="2149" chance="18640" /><!-- small emerald -->
+		<item id="2147" chance="13560" /><!-- small ruby -->
+		<item id="2150" chance="11860" /><!-- small amethyst -->
+		<item id="12410" chance="8470" /><!-- luminous orb -->
+		<item id="2160" chance="6780" /><!-- crystal coin -->
+		<item id="30281" chance="5080" /><!-- harpoon of a giant snail -->
+		<item id="30306" chance="5080" /><!-- gnome shield -->
+		<item id="30303" chance="3390" /><!-- gnome helmet -->
+		<item id="7899" chance="3390" /><!-- magma coat -->
+		<item id="30307" chance="3390" /><!-- gnome sword -->
+		<item id="2153" chance="3390" /><!-- violet gem -->
+		<item id="8878" chance="1690" /><!-- crystalline armor -->
+		<item id="2393" chance="1690" /><!-- giant sword -->
+		<item id="15454" chance="1690" /><!-- guardian axe -->
+		<item id="12613" chance="1690" /><!-- twiceslicer -->
+		<item id="30312" chance="1690" /><!-- tinged pot -->
+	</loot>
+</monster>

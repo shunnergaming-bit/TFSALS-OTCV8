@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Infernal_Phantom), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Infernal Phantom" nameDescription="an infernal phantom" race="undead" experience="15770" speed="400">
+	<health now="26000" max="26000" />
+	<look type="1298" head="114" body="80" legs="94" feet="78" corpse="36781" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-800" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-950" max="-1300">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" range="7" min="-700" max="-900">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="death" interval="3000" chance="20" radius="4" target="0" min="-900" max="-1350">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" length="6" spread="3" min="-980" max="-1250">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="death" interval="3000" chance="24" range="7" radius="3" target="1" min="-850" max="-1200">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<elements>
+		<element firePercent="80" />
+		<element energyPercent="1" />
+		<element physicalPercent="-10" />
+		<element earthPercent="-10" />
+		<element holyPercent="-20" />
+		<element icePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ashes to ashes." />
+		<voice sentence="Burn, baby! Burn!" />
+	</voices>
+	<loot>
+		<item id="2160" chance="61900" /><!-- crystal coin -->
+		<item id="2181" chance="34070" /><!-- terra rod -->
+		<item id="8473" countmax="4" chance="24400" /><!-- ultimate health potion -->
+		<item id="2183" chance="7460" /><!-- hailstorm rod -->
+		<item id="8912" chance="4640" /><!-- springsprout rod -->
+		<item id="36795" chance="4440" /><!-- infernal heart -->
+		<item id="8910" chance="3830" /><!-- underworld rod -->
+		<item id="2432" chance="3630" /><!-- fire axe -->
+		<item id="8920" chance="3430" /><!-- wand of starstorm -->
+		<item id="7454" chance="3230" /><!-- glorious axe -->
+		<item id="36802" chance="2620" /><!-- infernal robe -->
+		<item id="7427" chance="2420" /><!-- chaos mace -->
+		<item id="7413" chance="2020" /><!-- titan axe -->
+		<item id="8922" chance="1610" /><!-- wand of voodoo -->
+		<item id="2445" chance="1610" /><!-- crystal mace -->
+		<item id="2454" chance="1410" /><!-- war axe -->
+		<item id="15451" chance="1410" /><!-- warrior's axe -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

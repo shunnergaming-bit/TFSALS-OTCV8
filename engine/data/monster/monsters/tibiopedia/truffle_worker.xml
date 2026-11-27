@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Truffle_Worker), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Truffle Worker" nameDescription="a truffle worker" race="blood" experience="0" speed="220">
+	<health now="26" max="26" />
+	<look type="1752" corpse="31467" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-17" />
+		<attack name="holy" interval="2000" chance="15" range="7" min="-12" max="-24">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+	</attacks>
+	<defenses armor="2" defense="2" />
+</monster>

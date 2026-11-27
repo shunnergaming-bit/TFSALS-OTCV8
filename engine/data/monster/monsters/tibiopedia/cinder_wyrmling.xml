@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cinder_Wyrmling), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Cinder Wyrmling" nameDescription="a cinder wyrmling" race="venom" experience="2350" speed="250">
+	<health now="2350" max="2350" />
+	<look type="1850" head="77" body="94" legs="94" feet="79" addons="1" corpse="56498" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-310" />
+		<attack name="fire" interval="2000" chance="15" length="7" spread="3" min="-240" max="-300">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" range="7" min="-260" max="-290">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="38" />
+	<elements>
+		<element firePercent="20" />
+		<element physicalPercent="5" />
+		<element holyPercent="5" />
+		<element earthPercent="-5" />
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Fchchch!" />
+		<voice sentence="Snarrrl!" />
+		<voice sentence="Chirp!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="10" chance="65680" /><!-- platinum coin -->
+		<item id="2147" countmax="4" chance="5810" /><!-- small ruby -->
+		<item id="18420" countmax="3" chance="7230" /><!-- red crystal fragment -->
+		<item id="2156" chance="490" /><!-- red gem -->
+		<item id="56414" chance="3370" /><!-- book with a dragon -->
+		<item id="2516" chance="70" /><!-- dragon shield -->
+		<item id="7900" chance="190" /><!-- magma monocle -->
+		<item id="2191" chance="370" /><!-- wand of dragonbreath -->
+		<item id="7899" chance="340" /><!-- magma coat -->
+		<item id="2148" countmax="100" chance="85460" /><!-- gold coin -->
+	</loot>
+</monster>

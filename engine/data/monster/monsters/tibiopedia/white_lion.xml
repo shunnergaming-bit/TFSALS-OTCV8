@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/White_Lion), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="White Lion" nameDescription="a white lion" race="blood" experience="2300" speed="220">
+	<health now="2700" max="2700" />
+	<look type="1290" corpse="36901" />
+	<targetchange interval="2000" chance="15" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="5" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="holy" interval="2000" chance="15" range="1" min="-300" max="-400">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="holy" interval="2000" chance="15" range="1" radius="2" target="0" min="-250" max="-350">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="100" range="1" radius="2" target="0" min="-250" max="-350">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="40">
+		<defense name="healing" interval="2000" chance="15" min="100" max="150">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="40" />
+		<element earthPercent="30" />
+		<element firePercent="25" />
+		<element icePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="8472" countmax="2" chance="5000" /><!-- great spirit potion -->
+		<item id="10608" chance="5000" /><!-- lion's mane -->
+		<item id="18415" countmax="2" chance="5000" /><!-- green crystal shard -->
+		<item id="18419" chance="1500" /><!-- cyan crystal fragment -->
+		<item id="18421" chance="1500" /><!-- green crystal fragment -->
+		<item id="7886" chance="5000" /><!-- terra boots -->
+		<item id="2386" chance="5000" /><!-- axe -->
+		<item id="2643" chance="5000" /><!-- leather boots -->
+		<item id="11309" chance="5000" /><!-- twin hooks -->
+		<item id="2391" chance="1500" /><!-- war hammer -->
+		<item id="2404" chance="1500" /><!-- combat knife -->
+	</loot>
+</monster>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Raubritter_Marksman), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Raubritter Marksman" nameDescription="a raubritter marksman" race="blood" experience="9025" speed="340">
+	<health now="10500" max="10500" />
+	<look type="1901" head="113" body="38" legs="118" feet="38" corpse="57676" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-350" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-460" max="-500">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" range="7" min="-580" max="-620">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" radius="3" target="0" min="-500" max="-630">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="holy" interval="2000" chance="15" range="7" min="-370" max="-410">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<elements>
+		<element icePercent="15" />
+		<element holyPercent="15" />
+		<element energyPercent="12" />
+		<element firePercent="-12" />
+		<element earthPercent="-12" />
+		<element physicalPercent="-16" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="This is ours now!" />
+		<voice sentence="Gnnnah!!!" />
+		<voice sentence="I'll... hunt you... down!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="12" chance="100000" /><!-- platinum coin -->
+		<item id="18413" chance="2210" /><!-- blue crystal shard -->
+		<item id="18415" chance="1730" /><!-- green crystal shard -->
+		<item id="18414" chance="2190" /><!-- violet crystal shard -->
+		<item id="2158" chance="880" /><!-- blue gem -->
+		<item id="2155" chance="770" /><!-- green gem -->
+		<item id="2153" chance="160" /><!-- violet gem -->
+		<item id="18304" countmax="20" chance="670" /><!-- crystalline arrow -->
+		<item id="57655" countmax="2" chance="2690" /><!-- stag parchment -->
+		<item id="57654" chance="4510" /><!-- cuirass plate -->
+		<item id="26185" chance="510" /><!-- ring of blue plasma -->
+		<item id="7884" chance="770" /><!-- terra mantle -->
+		<item id="8855" chance="480" /><!-- composite hornbow -->
+	</loot>
+</monster>

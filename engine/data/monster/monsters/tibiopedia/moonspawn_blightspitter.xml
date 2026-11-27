@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Moonspawn_Blightspitter), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Moonspawn Blightspitter" nameDescription="a moonspawn blightspitter" race="venom" experience="6670" speed="336">
+	<health now="8500" max="8500" />
+	<look type="1970" corpse="9867" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-480" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-220" max="-440">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" radius="3" target="0" min="-275" max="-550">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+	</attacks>
+	<defenses armor="80" defense="80" />
+	<elements>
+		<element earthPercent="25" />
+		<element deathPercent="15" />
+		<element energyPercent="15" />
+		<element holyPercent="-2" />
+		<element physicalPercent="-5" />
+		<element firePercent="-12" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="&lt;Slushhhh&gt;" />
+		<voice sentence="&lt;Glrrrkk&gt;" />
+		<voice sentence="&lt;Splorch&gt;" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="22" chance="74800" /><!-- platinum coin -->
+		<item id="2155" chance="2170" /><!-- green gem -->
+		<item id="35427" chance="540" /><!-- moonstone -->
+		<item id="2796" chance="3790" /><!-- green mushroom -->
+		<item id="18397" chance="9760" /><!-- mushroom pie -->
+		<item id="59355" chance="4340" /><!-- moonspawn headpiece -->
+		<item id="18411" chance="1360" /><!-- muck rod -->
+		<item id="7887" chance="2980" /><!-- terra amulet -->
+		<item id="7886" chance="1080" /><!-- terra boots -->
+		<item id="7884" chance="1360" /><!-- terra mantle -->
+		<item id="7885" chance="1630" /><!-- terra legs -->
+		<item id="18393" chance="20000" /><!-- mushroom backpack -->
+	</loot>
+</monster>

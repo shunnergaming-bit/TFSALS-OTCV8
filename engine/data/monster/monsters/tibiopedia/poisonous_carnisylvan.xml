@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Poisonous_Carnisylvan), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Poisonous Carnisylvan" nameDescription="a poisonous carnisylvan" race="blood" experience="4400" speed="210">
+	<health now="8000" max="8000" />
+	<look type="1418" head="23" body="98" legs="22" feet="61" addons="1" corpse="39546" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-480" />
+		<attack name="earth" interval="2000" chance="40" range="5" radius="4" target="1" min="-350" max="-520">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" range="5" min="-350" max="-450">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="37" defense="37">
+		<defense name="speed" interval="2000" chance="8" speedchange="250" duration="5000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="25" />
+		<element deathPercent="5" />
+		<element icePercent="-5" />
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="Carnisylvan Sapling" interval="2000" chance="70" max="1" />
+	</summons>
+	<loot>
+		<item id="2152" countmax="17" chance="70000" /><!-- platinum coin -->
+		<item id="39462" countmax="2" chance="12040" /><!-- carnisylvan bark -->
+		<item id="18397" chance="8640" /><!-- mushroom pie -->
+		<item id="39461" countmax="4" chance="8640" /><!-- carnisylvan finger -->
+		<item id="2127" chance="4970" /><!-- emerald bangle -->
+		<item id="8472" countmax="5" chance="6810" /><!-- great spirit potion -->
+		<item id="2427" chance="4970" /><!-- guardian halberd -->
+		<item id="26198" chance="4970" /><!-- collar of blue plasma -->
+		<item id="2181" chance="7330" /><!-- terra rod -->
+		<item id="8910" chance="6280" /><!-- underworld rod -->
+		<item id="7387" chance="4710" /><!-- diamond sceptre -->
+		<item id="2795" chance="3140" /><!-- fire mushroom -->
+		<item id="2430" chance="5760" /><!-- knight axe -->
+		<item id="8920" chance="4710" /><!-- wand of starstorm -->
+		<item id="10219" chance="2880" /><!-- sacred tree amulet -->
+		<item id="7632" chance="2090" /><!-- giant shimmering pearl -->
+		<item id="27048" chance="790" /><!-- gemmed figurine -->
+		<item id="39463" chance="520" /><!-- human teeth -->
+	</loot>
+</monster>

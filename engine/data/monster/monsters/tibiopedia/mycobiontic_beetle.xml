@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mycobiontic_Beetle), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Mycobiontic Beetle" nameDescription="a mycobiontic beetle" race="undead" experience="21175" speed="460">
+	<health now="30200" max="30200" />
+	<look type="1620" corpse="48546" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1600" />
+		<attack name="earth" interval="2500" chance="20" radius="5" target="1" min="-1100" max="-1400">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" length="8" spread="3" min="-1200" max="-1600">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" radius="5" target="0" min="-1400" max="-1700">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" radius="5" target="0" min="-1200" max="-1400">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" radius="3" target="0" min="-900" max="-1300">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+	</attacks>
+	<defenses armor="116" defense="116" />
+	<elements>
+		<element earthPercent="60" />
+		<element firePercent="35" />
+		<element physicalPercent="25" />
+		<element holyPercent="-5" />
+		<element energyPercent="-10" />
+		<element icePercent="-25" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="*Fizzzzz!*" />
+	</voices>
+	<loot>
+		<item id="2160" chance="15540" /><!-- crystal coin -->
+		<item id="8473" countmax="5" chance="43253" /><!-- ultimate health potion -->
+		<item id="2409" chance="32253" /><!-- serpent sword -->
+		<item id="7902" chance="21920" /><!-- glacier mask -->
+		<item id="2146" countmax="3" chance="34560" /><!-- small sapphire -->
+		<item id="48840" chance="25920" /><!-- rotten roots -->
+		<item id="2159" countmax="3" chance="22920" /><!-- scarab coin -->
+		<item id="20109" chance="22920" /><!-- buckle -->
+		<item id="48838" chance="22920" /><!-- rotten vermin ichor -->
+		<item id="2153" chance="18920" /><!-- violet gem -->
+		<item id="2158" chance="15920" /><!-- blue gem -->
+		<item id="2147" countmax="3" chance="24560" /><!-- small ruby -->
+	</loot>
+</monster>

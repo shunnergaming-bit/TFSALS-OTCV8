@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Kroazur), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Kroazur" nameDescription="Kroazur" race="undead" experience="2700" speed="500">
+	<health now="3000" max="3000" />
+	<look type="842" body="114" legs="94" feet="80" addons="2" corpse="6325" />
+	<targetchange interval="2000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="98" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="200" min="0" max="-650" />
+		<attack name="death" interval="200" chance="20" min="-300" max="-500" />
+		<attack name="death" interval="500" chance="10" length="8" spread="0" min="-200" max="-300">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="500" chance="10" radius="8" target="0" min="-250" max="-300">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="3000" chance="35" min="400" max="500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="320" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="80" />
+		<element firePercent="55" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="28350" chance="100000" /><!-- fairy wings -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="65" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="7" chance="100000" /><!-- platinum coin -->
+		<item id="7588" countmax="2" chance="91460" /><!-- strong health potion -->
+		<item id="7591" countmax="3" chance="76330" /><!-- great health potion -->
+		<item id="7762" countmax="5" chance="53560" /><!-- small enchanted amethyst -->
+		<item id="27046" countmax="3" chance="46980" /><!-- ancient coin -->
+		<item id="27048" chance="32030" /><!-- gemmed figurine -->
+		<item id="7761" countmax="5" chance="11003" /><!-- small enchanted emerald -->
+		<item id="7760" chance="2000" /><!-- small enchanted ruby -->
+		<item id="25172" chance="10140" /><!-- silver token -->
+		<item id="22396" chance="19960" /><!-- cluster of solace -->
+		<item id="18420" chance="9960" /><!-- red crystal fragment -->
+		<item id="7759" chance="8900" /><!-- small enchanted sapphire -->
+		<item id="7368" chance="8540" /><!-- assassin star -->
+		<item id="25377" chance="6580" /><!-- gold token -->
+		<item id="9971" chance="6410" /><!-- gold ingot -->
+		<item id="7418" chance="3020" /><!-- nightmare blade -->
+	</loot>
+</monster>

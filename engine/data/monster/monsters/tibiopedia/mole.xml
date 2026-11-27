@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mole), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Mole" nameDescription="a mole" race="blood" experience="100" speed="160">
+	<health now="200" max="200" />
+	<look type="1048" corpse="30302" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+	</attacks>
+	<defenses armor="20" defense="5" />
+	<elements>
+		<element earthPercent="40" />
+		<element deathPercent="40" />
+		<element energyPercent="10" />
+		<element physicalPercent="5" />
+		<element holyPercent="-10" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="78" chance="10000" /><!-- gold coin -->
+	</loot>
+</monster>

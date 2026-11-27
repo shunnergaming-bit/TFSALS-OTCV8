@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Goshnar's_Hatred), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Goshnar's Hatred" nameDescription="Goshnar's Hatred" race="undead" experience="75000" speed="300">
+	<health now="300000" max="300000" />
+	<look type="1307" corpse="36531" />
+	<targetchange interval="2000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-5000" />
+		<attack name="death" interval="2000" chance="30" range="7" radius="5" target="1" min="-1350" max="-1700">
+			<attribute key="shootEffect" value="death" />
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" length="8" spread="0" min="-1400" max="-2200">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="6000" chance="40" range="7" min="-1700" max="-2500">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="160" defense="160">
+		<defense name="speed" interval="1000" chance="20" speedchange="500" duration="10000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="healing" interval="2000" chance="25" min="1250" max="3250">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2160" countmax="75" chance="55000" /><!-- crystal coin -->
+		<item id="7632" chance="1150" /><!-- giant shimmering pearl -->
+		<item id="32717" chance="10000" /><!-- giant sapphire -->
+		<item id="35279" chance="10000" /><!-- giant topaz -->
+		<item id="2153" chance="6000" /><!-- violet gem -->
+		<item id="2158" countmax="3" chance="10000" /><!-- blue gem -->
+		<item id="2156" countmax="3" chance="10000" /><!-- red gem -->
+		<item id="2155" countmax="3" chance="10000" /><!-- green gem -->
+		<item id="2154" countmax="3" chance="10000" /><!-- yellow gem -->
+		<item id="35425" countmax="3" chance="6000" /><!-- white gem -->
+		<item id="32709" chance="10000" /><!-- dragon figurine -->
+		<item id="7443" countmax="25" chance="15000" /><!-- bullseye potion -->
+		<item id="7440" countmax="25" chance="15000" /><!-- mastermind potion -->
+		<item id="54262" countmax="25" chance="15000" /><!-- transcendence potion -->
+		<item id="7439" countmax="25" chance="15000" /><!-- berserk potion -->
+		<item id="26029" countmax="100" chance="18000" /><!-- ultimate mana potion -->
+		<item id="26031" countmax="100" chance="18000" /><!-- supreme health potion -->
+		<item id="26030" countmax="100" chance="18000" /><!-- ultimate spirit potion -->
+		<item id="36583" chance="25000" /><!-- vial of Hatred -->
+		<item id="36676" chance="400" /><!-- figurine of hatred -->
+		<item id="36728" chance="400" /><!-- spectral horseshoe -->
+		<item id="36730" chance="400" /><!-- spectral horse tack -->
+		<item id="36732" chance="400" /><!-- bracelet of strengthening -->
+		<item id="36765" chance="100" /><!-- bag you desire -->
+	</loot>
+</monster>

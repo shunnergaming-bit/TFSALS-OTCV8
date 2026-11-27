@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Memory_of_a_Werelion), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Memory of a Werelion" nameDescription="a memory of a werelion" race="blood" experience="1800" speed="210">
+	<health now="3880" max="3880" />
+	<look type="1301" head="58" body="2" legs="94" addons="3" corpse="36481" />
+	<targetchange interval="2000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="5" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-100" />
+		<attack name="physical" interval="2000" chance="20" length="7" spread="3" min="-50" max="-150">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="holy" interval="2000" chance="10" range="3" min="-50" max="-150">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="holy" interval="2000" chance="10" range="3" min="-50" max="-100">
+			<attribute key="shootEffect" value="holy" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40">
+		<defense name="healing" interval="2000" chance="20" min="100" max="150">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="We overcame the curse!" />
+		<voice sentence="Roarrr!" />
+		<voice sentence="Intruder! You must not enter our halls!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="99" chance="100000" /><!-- gold coin -->
+		<item id="2666" countmax="2" chance="5000" /><!-- meat -->
+		<item id="8472" countmax="2" chance="100000" /><!-- great spirit potion -->
+		<item id="24849" chance="1500" /><!-- onyx chip -->
+		<item id="2145" countmax="2" chance="1500" /><!-- small diamond -->
+		<item id="40620" chance="1500" /><!-- special fx box -->
+		<item id="7760" countmax="2" chance="5000" /><!-- small enchanted ruby -->
+	</loot>
+</monster>

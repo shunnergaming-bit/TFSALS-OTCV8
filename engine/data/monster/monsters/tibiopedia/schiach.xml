@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Schiach), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Schiach" nameDescription="a schiach" race="blood" experience="580" speed="280">
+	<health now="600" max="600" />
+	<look type="1162" body="10" legs="38" feet="57" addons="2" corpse="32955" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="50" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-200" />
+		<attack name="ice" interval="2000" chance="70" range="7" min="-100" max="-125">
+			<attribute key="shootEffect" value="snowball" />
+		</attack>
+		<attack name="ice" interval="2000" chance="50" length="3" spread="0" min="-90" max="-250">
+			<attribute key="areaEffect" value="giantice" />
+		</attack>
+		<attack name="fire" interval="2000" chance="50" radius="3" target="1" min="-100" max="-250">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="50" radius="4" target="0" min="-100" max="-250">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="2000" chance="50" length="3" spread="0" min="-100" max="-250">
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+	</attacks>
+	<defenses armor="43" defense="43" />
+	<elements>
+		<element deathPercent="10" />
+		<element icePercent="10" />
+		<element holyPercent="-20" />
+		<element firePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Krik Krik!" />
+		<voice sentence="Psh psh psh!!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="50" chance="100000" /><!-- gold coin -->
+		<item id="32841" chance="11070" /><!-- broken bell -->
+		<item id="32842" chance="3960" /><!-- percht horns -->
+		<item id="32980" chance="2920" /><!-- bright bell -->
+		<item id="7896" chance="1180" /><!-- glacier kilt -->
+		<item id="7897" chance="630" /><!-- glacier robe -->
+	</loot>
+</monster>

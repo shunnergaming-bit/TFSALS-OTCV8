@@ -1,0 +1,191 @@
+	<!-- Czary Shadowa: Assassin, Saboteur, Trickster (notes/28-czary-shadow.md, lib/core/spells_shadow.lua).
+	     spellid = 10000 + id czaru w drzewku; rzucic da sie od 1 punktu w oknie Spells (onSpellCheck).
+	     Czary z celownikiem maja mana="0" i krotki cooldown: koszt i prawdziwy cooldown schodza po kliknieciu
+	     kratki (SHADOW.aimed). Pasywy (Deadly Precision, Opportunist, Chain Reaction, Escape Artist,
+	     Untouchable) nie maja wpisu. -->
+	<instant group="attack" spellid="11301" name="Backstab" words="backstab" level="1" mana="10" range="3" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="shadow/backstab.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11302" name="Nightcloak" words="nightcloak" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="shadow/nightcloak.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11303" name="Twin Fangs" words="twin fangs" level="6" mana="14" range="3" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="shadow/twin_fangs.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11304" name="Ambush" words="ambush" level="12" mana="20" range="3" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" script="shadow/ambush.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11305" name="Vanish" words="vanish" level="12" mana="25" aggressive="0" selftarget="1" cooldown="24000" groupcooldown="1000" script="shadow/vanish.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11306" name="Contract" words="contract" level="18" mana="15" range="7" needtarget="1" blockwalls="1" cooldown="10000" groupcooldown="1000" script="shadow/contract.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11308" name="Smoke Bomb" words="smoke bomb" level="24" mana="30" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="shadow/smoke_bomb.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11309" name="Cut Throat" words="cut throat" level="30" mana="20" range="3" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="shadow/cut_throat.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11310" name="Death Blossom" words="death blossom" level="36" mana="35" cooldown="8000" groupcooldown="1000" script="shadow/death_blossom.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11312" name="Silent Death" words="silent death" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="shadow/silent_death.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11401" name="Blade Trap" words="blade trap" level="1" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/blade_trap.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11402" name="Bear Trap" words="bear trap" level="1" mana="15" aggressive="0" cooldown="6000" groupcooldown="1000" script="shadow/bear_trap.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11403" name="Fire Trap" words="fire trap" level="6" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/fire_trap.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11404" name="Tripwire" words="tripwire" level="12" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/tripwire.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11405" name="Remote Mine" words="remote mine" level="12" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/remote_mine.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11406" name="Detonation" words="detonation" level="18" mana="10" cooldown="2000" groupcooldown="1000" script="shadow/detonation.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11407" name="Shrapnel Charge" words="shrapnel charge" level="24" mana="30" cooldown="6000" groupcooldown="1000" script="shadow/shrapnel_charge.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11408" name="Concussion Mine" words="concussion mine" level="24" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/concussion_mine.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11410" name="Explosive Arsenal" words="explosive arsenal" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/explosive_arsenal.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11411" name="Field Workshop" words="field workshop" level="36" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="shadow/field_workshop.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11412" name="Demolition" words="demolition" level="42" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/demolition.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11501" name="Feint" words="feint" level="1" mana="10" range="3" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="shadow/feint.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11502" name="Mirror Image" words="mirror image" level="1" mana="25" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="shadow/mirror_image.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11503" name="Blink" words="blink" level="6" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="shadow/blink.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11504" name="Cheap Shot" words="cheap shot" level="12" mana="15" range="3" needtarget="1" blockwalls="1" cooldown="4000" groupcooldown="1000" script="shadow/cheap_shot.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11505" name="Blur" words="blur" level="12" mana="20" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="shadow/blur.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11506" name="Misdirection" words="misdirection" level="18" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="shadow/misdirection.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11507" name="Shadow Clone" words="shadow clone" level="24" mana="40" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="shadow/shadow_clone.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11508" name="Distortion" words="distortion" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="shadow/distortion.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11510" name="Grand Illusion" words="grand illusion" level="36" mana="60" cooldown="30000" groupcooldown="1000" script="shadow/grand_illusion.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11512" name="Master of Tricks" words="master of tricks" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="shadow/master_of_tricks.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>

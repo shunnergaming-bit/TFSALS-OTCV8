@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Rootthing_Bug_Tracker), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Rootthing Bug Tracker" nameDescription="a rootthing bug tracker" race="venom" experience="10420" speed="390">
+	<health now="12500" max="12500" />
+	<look type="1763" corpse="9867" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="earth" interval="2000" chance="14" radius="3" target="0" min="-630" max="-840">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" radius="4" target="1" min="-530" max="-720">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" range="6" radius="2" target="1" min="-460" max="-740">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="earth" interval="2000" chance="18" radius="3" target="0" min="-400" max="-625">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+	</attacks>
+	<defenses armor="92" defense="92" />
+	<elements>
+		<element energyPercent="25" />
+		<element physicalPercent="15" />
+		<element deathPercent="-5" />
+		<element icePercent="-5" />
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ktsktskts!" />
+		<voice sentence="BRRRRN!!!" yell="1" />
+		<voice sentence="FRRRRR!!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="44" chance="74620" /><!-- platinum coin -->
+		<item id="2149" chance="6180" /><!-- small emerald -->
+		<item id="53502" chance="4840" /><!-- resin parasite -->
+		<item id="53501" chance="4510" /><!-- demon root -->
+		<item id="8912" chance="3170" /><!-- springsprout rod -->
+		<item id="2664" chance="1170" /><!-- wood cape -->
+		<item id="2155" chance="1170" /><!-- green gem -->
+		<item id="2470" chance="170" /><!-- golden legs -->
+		<item id="8855" chance="170" /><!-- composite hornbow -->
+		<item id="50643" chance="110" /><!-- preserved pink seed -->
+		<item id="50644" chance="110" /><!-- preserved red seed -->
+		<item id="50648" chance="110" /><!-- preserved yellow seed -->
+	</loot>
+</monster>

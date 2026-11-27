@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Branchy_Crawler), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Branchy Crawler" nameDescription="a branchy crawler" race="blood" experience="17324" speed="470">
+	<health now="27000" max="27000" />
+	<look type="1297" corpse="36465" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-950" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-1100" max="-1300">
+			<attribute key="shootEffect" value="piercingbolt" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="earth" interval="2000" chance="22" radius="4" target="1" min="-1000" max="-1280">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+		<attack name="holy" interval="2000" chance="22" radius="4" target="0" min="-1100" max="-1250">
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="2000" chance="15" range="7" min="-1100" max="-1400">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<elements>
+		<element earthPercent="50" />
+		<element holyPercent="40" />
+		<element energyPercent="-5" />
+		<element firePercent="-9" />
+		<element deathPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Bones are just sticks. They break easily." />
+		<voice sentence="Decay!" />
+		<voice sentence="I'll make you crawl, too!" />
+	</voices>
+	<loot>
+		<item id="2160" chance="55480" /><!-- crystal coin -->
+		<item id="9971" chance="9090" /><!-- gold ingot -->
+		<item id="8473" countmax="8" chance="8810" /><!-- ultimate health potion -->
+		<item id="36594" chance="6000" /><!-- roots -->
+		<item id="2158" chance="1900" /><!-- blue gem -->
+		<item id="36638" chance="1450" /><!-- crawler's essence -->
+		<item id="7885" chance="970" /><!-- terra legs -->
+		<item id="2155" chance="800" /><!-- green gem -->
+		<item id="2444" chance="760" /><!-- hammer of wrath -->
+		<item id="2153" chance="650" /><!-- violet gem -->
+		<item id="18453" chance="630" /><!-- crystal crossbow -->
+		<item id="7418" chance="540" /><!-- nightmare blade -->
+		<item id="12613" chance="420" /><!-- twiceslicer -->
+		<item id="18450" chance="390" /><!-- crystalline sword -->
+		<item id="6553" chance="330" /><!-- ruthless axe -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

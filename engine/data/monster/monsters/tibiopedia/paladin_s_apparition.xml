@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Paladin's_Apparition), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Paladin's Apparition" nameDescription="a paladin's apparition" race="blood" experience="21130" speed="470">
+	<health now="25000" max="25000" />
+	<look type="129" head="57" body="42" legs="114" feet="114" corpse="6080" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-850" />
+		<attack name="ice" interval="4000" chance="26" range="7" radius="4" target="1" min="-840" max="-1000">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="ice" interval="5000" chance="20" range="7" min="-1050" max="-1300">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="holy" interval="9500" chance="52" range="7" min="-1050" max="-1300">
+			<attribute key="shootEffect" value="holy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="3000" chance="22" radius="4" target="0" min="-1200" max="-1400">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="physical" interval="4000" chance="23" range="7" radius="4" target="1" min="-900" max="-1350">
+			<attribute key="shootEffect" value="explosion" />
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<elements>
+		<element holyPercent="40" />
+		<element icePercent="30" />
+		<element physicalPercent="20" />
+		<element firePercent="-11" />
+		<element deathPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I could be your evil twin!" />
+		<voice sentence="I'll take your place when you are gone." />
+	</voices>
+	<loot>
+		<item id="2160" chance="81310" /><!-- crystal coin -->
+		<item id="2475" chance="6850" /><!-- warrior helmet -->
+		<item id="2158" chance="6230" /><!-- blue gem -->
+		<item id="8472" chance="4980" /><!-- great spirit potion -->
+		<item id="2153" chance="4670" /><!-- violet gem -->
+		<item id="7902" chance="4670" /><!-- glacier mask -->
+		<item id="7888" chance="4670" /><!-- glacier amulet -->
+		<item id="2155" chance="4670" /><!-- green gem -->
+		<item id="2664" chance="3120" /><!-- wood cape -->
+		<item id="5741" chance="1870" /><!-- skull helmet -->
+		<item id="2197" chance="1560" /><!-- stone skin amulet -->
+		<item id="26198" chance="1250" /><!-- collar of blue plasma -->
+		<item id="26185" chance="1250" /><!-- ring of blue plasma -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

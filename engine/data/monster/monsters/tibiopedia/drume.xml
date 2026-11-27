@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Drume), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Drume" nameDescription="Drume" race="blood" experience="25000" speed="260">
+	<health now="35000" max="35000" />
+	<look type="1317" head="38" body="76" legs="57" feet="114" addons="2" corpse="36629" />
+	<targetchange interval="4000" chance="25" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1100" />
+		<attack name="holy" interval="2700" chance="25" length="8" spread="0" min="-850" max="-1150">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="death" interval="3100" chance="20" range="7" min="-800" max="-1200">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="3300" chance="22" radius="3" target="0" min="-800" max="-1000">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="ice" interval="3700" chance="24" length="4" spread="0" min="-700" max="-900">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="physical" interval="2100" chance="34" range="7" min="-600" max="-1100">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="60">
+		<defense name="healing" interval="4000" chance="40" min="300" max="800">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="50" />
+		<element physicalPercent="35" />
+		<element energyPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="3">
+		<summon name="preceptor lazare" interval="8000" chance="10" max="1" />
+		<summon name="grand commander soeren" interval="8000" chance="10" max="1" />
+		<summon name="grand chaplain gaunder" interval="8000" chance="10" max="1" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="I've studied the Cobras - I wield the secrets of the snake!" />
+		<voice sentence="I am a true knight of the lion, you will never defeat the true order!" />
+		<voice sentence="The Falcons will come to my aid in need!" />
+	</voices>
+	<loot>
+		<item id="26191" chance="100000" /><!-- energy bar -->
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="26031" countmax="20" chance="57831" /><!-- supreme health potion -->
+		<item id="26029" countmax="20" chance="55723" /><!-- ultimate mana potion -->
+		<item id="2154" countmax="2" chance="35843" /><!-- yellow gem -->
+		<item id="2156" countmax="2" chance="35542" /><!-- red gem -->
+		<item id="26030" countmax="6" chance="31627" /><!-- ultimate spirit potion -->
+		<item id="28415" countmax="100" chance="31325" /><!-- royal star -->
+		<item id="7443" countmax="10" chance="22590" /><!-- bullseye potion -->
+		<item id="7439" countmax="10" chance="21988" /><!-- berserk potion -->
+		<item id="54262" countmax="10" chance="21988" /><!-- transcendence potion -->
+		<item id="2158" countmax="2" chance="21687" /><!-- blue gem -->
+		<item id="7440" countmax="10" chance="17771" /><!-- mastermind potion -->
+		<item id="2155" countmax="2" chance="17470" /><!-- green gem -->
+		<item id="7632" chance="15060" /><!-- giant shimmering pearl -->
+		<item id="9971" chance="13253" /><!-- gold ingot -->
+		<item id="2181" chance="11145" /><!-- terra rod -->
+		<item id="2160" chance="10241" /><!-- crystal coin -->
+		<item id="2197" chance="10241" /><!-- stone skin amulet -->
+		<item id="25172" countmax="3" chance="8735" /><!-- silver token -->
+		<item id="7885" chance="8735" /><!-- terra legs -->
+		<item id="7884" chance="7831" /><!-- terra mantle -->
+		<item id="36434" chance="7229" /><!-- raw watermelon tourmaline -->
+		<item id="8922" chance="6024" /><!-- wand of voodoo -->
+		<item id="2153" chance="5723" /><!-- violet gem -->
+		<item id="7903" chance="4819" /><!-- terra hood -->
+		<item id="7887" chance="4518" /><!-- terra amulet -->
+		<item id="32717" chance="4217" /><!-- giant sapphire -->
+		<item id="32715" chance="3012" /><!-- giant ruby -->
+		<item id="8910" chance="2410" /><!-- underworld rod -->
+		<item id="36812" chance="300" /><!-- lion spangenhelm -->
+		<item id="36813" chance="300" /><!-- lion plate -->
+		<item id="36810" chance="300" /><!-- lion shield -->
+		<item id="36811" chance="350" /><!-- lion longsword -->
+		<item id="36910" chance="300" /><!-- lion hammer -->
+		<item id="36909" chance="300" /><!-- lion axe -->
+		<item id="36806" chance="300" /><!-- lion longbow -->
+		<item id="36809" chance="350" /><!-- lion spellbook -->
+		<item id="36808" chance="300" /><!-- lion wand -->
+		<item id="36814" chance="300" /><!-- lion amulet -->
+		<item id="36807" chance="300" /><!-- lion rod -->
+		<item id="55153" chance="300" /><!-- lion claws -->
+	</loot>
+</monster>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Elder Sunna" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="136" head="0" body="86" legs="87" feet="115" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Welcome, |PLAYERNAME|. These lands have troubles of their own. Ask me about a {mission} if you are willing to listen." />
+		<parameter key="message_farewell" value="Walk in peace, |PLAYERNAME|." />
+		<parameter key="module_keywords" value="1" />
+		<parameter key="keywords" value="mission" />
+		<parameter key="keyword_reply1" value="Not today. Let me speak with the others first, and return to me later." />
+	</parameters>
+</npc>

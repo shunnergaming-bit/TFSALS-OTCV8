@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Desperate_Soul), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Desperate Soul" nameDescription="a desperate soul" race="blood" experience="0" speed="670">
+	<health now="15" max="15" />
+	<look type="262" head="69" body="66" legs="69" feet="66" corpse="7338" />
+	<targetchange interval="2000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="15" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<defenses armor="6" defense="7">
+		<defense name="speed" interval="2000" chance="25" speedchange="1200" duration="4000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity death="1" />
+		<immunity drown="1" />
+		<immunity earth="1" />
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity holy="1" />
+		<immunity ice="1" />
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity physical="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="It has to be here somewhere! It has to be!" />
+		<voice sentence="I put it down here somewhere, I am sure of it!" />
+		<voice sentence="I can't get out! I can't get out!" />
+		<voice sentence="No! No! Get away from me!" />
+		<voice sentence="Aaaaaaaaaaahhhh!!" />
+		<voice sentence="Where is it? Where can it be?" />
+		<voice sentence="I don't remember!" />
+		<voice sentence="I lost it!" />
+		<voice sentence="Help!!" />
+	</voices>
+</monster>

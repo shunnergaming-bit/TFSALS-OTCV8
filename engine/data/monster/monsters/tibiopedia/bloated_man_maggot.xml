@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Bloated_Man-Maggot), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Bloated Man-Maggot" nameDescription="a bloated man-maggot" race="undead" experience="21570" speed="390" manacost="305">
+	<health now="31700" max="31700" />
+	<look type="1654" corpse="48807" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="1" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1500" />
+		<attack name="physical" interval="2500" chance="25" radius="5" target="1" min="-1400" max="-1700">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="earth" interval="2500" chance="20" radius="5" target="0" min="-1400" max="-1900">
+			<attribute key="areaEffect" value="bigplants" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" length="8" spread="3" min="-1400" max="-1550">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="fire" interval="2500" chance="15" radius="3" target="0" min="-1400" max="-1800">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="104" defense="104" />
+	<elements>
+		<element physicalPercent="45" />
+		<element earthPercent="40" />
+		<element firePercent="15" />
+		<element deathPercent="5" />
+		<element holyPercent="-5" />
+		<element energyPercent="-15" />
+		<element icePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="CHHOOM!!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" chance="12961" /><!-- crystal coin -->
+		<item id="2164" chance="10020" /><!-- might ring -->
+		<item id="2149" countmax="5" chance="9133" /><!-- small emerald -->
+		<item id="48840" chance="8637" /><!-- rotten roots -->
+		<item id="48847" chance="8133" /><!-- bloated maggot -->
+		<item id="2181" chance="8078" /><!-- terra rod -->
+		<item id="7412" chance="7967" /><!-- butcher's axe -->
+		<item id="2158" chance="7808" /><!-- blue gem -->
+		<item id="2153" chance="7084" /><!-- violet gem -->
+	</loot>
+</monster>

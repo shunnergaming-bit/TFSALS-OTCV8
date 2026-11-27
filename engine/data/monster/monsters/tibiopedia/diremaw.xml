@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Diremaw), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Diremaw" nameDescription="a diremaw" race="blood" experience="2770" speed="300">
+	<health now="3600" max="3600" />
+	<look type="1034" corpse="30150" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="earth" interval="2000" chance="25" range="7" min="-150" max="-200">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="earth" interval="2000" chance="25" range="7" radius="4" target="1" min="-150" max="-250">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="21" radius="4" target="0" min="-310" max="-310">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+	</attacks>
+	<defenses armor="71" defense="5" />
+	<elements>
+		<element earthPercent="20" />
+		<element icePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="uuaarrrrrrrrr" />
+		<voice sentence="clic clic clic" />
+	</voices>
+	<loot>
+		<item id="2671" countmax="4" chance="40080" /><!-- ham -->
+		<item id="30253" chance="24120" /><!-- diremaw brainpan -->
+		<item id="10557" countmax="5" chance="11930" /><!-- poisonous slime -->
+		<item id="18413" chance="9660" /><!-- blue crystal shard -->
+		<item id="18414" chance="8180" /><!-- violet crystal shard -->
+		<item id="18415" chance="8030" /><!-- green crystal shard -->
+		<item id="24849" countmax="4" chance="8560" /><!-- onyx chip -->
+		<item id="30254" countmax="2" chance="9650" /><!-- diremaw legs -->
+		<item id="7761" countmax="2" chance="2940" /><!-- small enchanted emerald -->
+		<item id="2149" countmax="2" chance="5080" /><!-- small emerald -->
+		<item id="9971" chance="2970" /><!-- gold ingot -->
+		<item id="7632" chance="3100" /><!-- giant shimmering pearl -->
+		<item id="30309" chance="600" /><!-- suspicious device -->
+		<item id="18454" chance="200" /><!-- mycological bow -->
+		<item id="18393" chance="1500" /><!-- mushroom backpack -->
+	</loot>
+</monster>

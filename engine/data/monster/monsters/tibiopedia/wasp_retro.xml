@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Wasp_(Retro)), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Wasp (Retro)" nameDescription="a wasp (retro)" race="venom" experience="24" speed="220">
+	<health now="35" max="35" />
+	<look type="923" corpse="2899" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-21" />
+	</attacks>
+	<defenses armor="6" defense="6" />
+</monster>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Kukla treningowa do testow obrazen (prosba usera 24.11.2026): stoi w miejscu, nie atakuje, bez pancerza
+     i odpornosci. Ma 100 mln zycia i co sekunde leczy sie do pelna, wiec nie da sie jej zabic, a zielona
+     liczba leczenia pokazuje obrazenia z ostatniej sekundy. Bez expa i lootu. Opis: notes/08-czary.md. -->
+<monster name="Training Dummy" nameDescription="a training dummy" race="undead" experience="0" speed="0">
+	<health now="100000000" max="100000000" />
+	<look typeex="5787" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="100" />
+		<flag runonhealth="0" />
+	</flags>
+	<defenses armor="0" defense="0">
+		<defense name="healing" interval="1000" chance="100" min="100000000" max="100000000" />
+	</defenses>
+</monster>

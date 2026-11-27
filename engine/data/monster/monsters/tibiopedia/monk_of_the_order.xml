@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Monk_of_the_Order), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Monk of the Order" nameDescription="a monk of the order" race="blood" experience="200" speed="240">
+	<health now="240" max="240" />
+	<look type="57" corpse="20371" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-130" />
+	</attacks>
+	<defenses armor="15" defense="30">
+		<defense name="healing" interval="2000" chance="15" min="30" max="50">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="300" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2689" chance="21780" /><!-- bread -->
+		<item id="2177" chance="990" /><!-- life crystal -->
+		<item id="10563" chance="4950" /><!-- book of prayers -->
+		<item id="12449" chance="2970" /><!-- safety pin -->
+		<item id="12448" chance="3960" /><!-- rope belt -->
+		<item id="2193" chance="3960" /><!-- ankh -->
+		<item id="2642" chance="990" /><!-- sandals -->
+		<item id="2401" chance="990" /><!-- staff -->
+		<item id="1949" chance="1980" /><!-- scroll -->
+		<item id="2148" countmax="18" chance="14850" /><!-- gold coin -->
+	</loot>
+</monster>

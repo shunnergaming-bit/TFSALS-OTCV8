@@ -1,0 +1,113 @@
+MainWindow
+  id: dungeonStone
+  text: Void Dimension Map
+  size: 340 310
+  @onEscape: modules.game_dungeon.closeStone()
+
+  Panel
+    id: leftHalf
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    width: 310
+    phantom: true
+
+  Panel
+    id: rightHalf
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: leftHalf.right
+    anchors.right: parent.right
+    margin-left: 24
+    visible: false
+    phantom: true
+
+  VerticalSeparator
+    id: divider
+    visible: false
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: leftHalf.right
+    margin-left: 12
+    margin-top: 5
+    margin-bottom: 5
+
+  Panel
+    id: leftContent
+    anchors.left: leftHalf.left
+    anchors.right: leftHalf.right
+    anchors.verticalCenter: leftHalf.verticalCenter
+    margin-top: -18
+    height: 190
+    phantom: true
+
+  Label
+    id: hint
+    text: Drag a dungeon map into the slot.
+    anchors.top: leftContent.top
+    anchors.left: leftContent.left
+    anchors.right: leftContent.right
+    text-align: center
+    text-wrap: true
+    height: 30
+
+  Item
+    id: mapSlot
+    size: 48 48
+    anchors.top: hint.bottom
+    anchors.horizontalCenter: leftHalf.horizontalCenter
+    margin-top: 10
+    virtual: true
+    draggable: false
+    &selectable: true
+
+  Label
+    id: mapName
+    anchors.top: mapSlot.bottom
+    anchors.left: leftHalf.left
+    anchors.right: leftHalf.right
+    margin-top: 10
+    height: 38
+    text-align: center
+    text-wrap: true
+    text: No map selected
+
+  Label
+    id: notice
+    anchors.top: mapName.bottom
+    anchors.left: leftHalf.left
+    anchors.right: leftHalf.right
+    margin-top: 6
+    height: 46
+    text-wrap: true
+    text-align: center
+    text: The map is consumed when four portals open.
+
+  Label
+    id: details
+    visible: false
+    anchors.verticalCenter: rightHalf.verticalCenter
+    anchors.left: rightHalf.left
+    anchors.right: rightHalf.right
+    height: 150
+    text-wrap: true
+    text-align: topLeft
+    text: Map modifiers will appear here.
+
+  Button
+    id: enterButton
+    text: Enter
+    width: 100
+    anchors.bottom: parent.bottom
+    anchors.right: leftHalf.horizontalCenter
+    margin-right: 5
+    enabled: false
+    @onClick: modules.game_dungeon.enterStone()
+
+  Button
+    text: Cancel
+    width: 100
+    anchors.bottom: parent.bottom
+    anchors.left: leftHalf.horizontalCenter
+    margin-left: 5
+    @onClick: modules.game_dungeon.closeStone()

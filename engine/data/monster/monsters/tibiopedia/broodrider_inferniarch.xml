@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Broodrider_Inferniarch), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Broodrider Inferniarch" nameDescription="a broodrider inferniarch" race="fire" experience="7400" speed="330">
+	<health now="9600" max="9600" />
+	<look type="1796" corpse="54997" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-167" max="-374" />
+		<attack name="physical" interval="3000" chance="20" range="1" min="-402" max="-426">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="4" min="-219" max="-261">
+			<attribute key="shootEffect" value="bolt" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="20" range="4" min="-400" max="-472">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="70" defense="15" />
+	<elements>
+		<element firePercent="20" />
+		<element deathPercent="15" />
+		<element earthPercent="10" />
+		<element energyPercent="-5" />
+		<element holyPercent="-10" />
+		<element icePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Mah...Hun Hur...!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="25" chance="5000" /><!-- platinum coin -->
+		<item id="18436" countmax="5" chance="900" /><!-- drill bolt -->
+		<item id="55049" chance="1000" /><!-- broodrider saddle -->
+		<item id="54899" chance="155" /><!-- mummified demon finger -->
+		<item id="18418" chance="300" /><!-- blue crystal splinter -->
+		<item id="24849" countmax="3" chance="1500" /><!-- onyx chip -->
+		<item id="7894" chance="800" /><!-- magma legs -->
+		<item id="5803" chance="300" /><!-- arbalest -->
+		<item id="2547" countmax="5" chance="1000" /><!-- power bolt -->
+		<item id="54900" chance="100" /><!-- demonic core essence -->
+		<item id="54885" chance="4761" /><!-- demonic matter -->
+	</loot>
+</monster>

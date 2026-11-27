@@ -1,0 +1,6 @@
+Font
+  name: fontin-sans-verdana-9px-italic
+  texture: fontin-sans-verdana-9px-italic
+  height: 12
+  glyph-size: 12 12
+  space-width: 3

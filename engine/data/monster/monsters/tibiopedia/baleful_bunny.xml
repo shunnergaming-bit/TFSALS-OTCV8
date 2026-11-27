@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Baleful_Bunny), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Baleful Bunny" nameDescription="a baleful bunny" race="blood" experience="450" speed="340">
+	<health now="500" max="500" />
+	<look type="1157" corpse="32964" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-200" />
+		<attack name="physical" interval="2000" chance="1" radius="4" target="1" min="-100" max="-150">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="fire" interval="2000" chance="1" radius="1" target="0" min="-100" max="-150">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="100" radius="4" target="1" min="-100" max="-150">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35" />
+	<elements>
+		<element energyPercent="5" />
+		<element earthPercent="5" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Borborygmus... borborygmus..." />
+	</voices>
+	<loot>
+		<item id="2152" chance="100000" /><!-- platinum coin -->
+		<item id="7887" chance="8480" /><!-- terra amulet -->
+		<item id="2182" chance="7420" /><!-- snakebite rod -->
+		<item id="28391" countmax="2" chance="7120" /><!-- leaf star -->
+		<item id="7889" chance="6820" /><!-- lightning pendant -->
+		<item id="2161" chance="5760" /><!-- strange talisman -->
+		<item id="10219" chance="2730" /><!-- sacred tree amulet -->
+		<item id="32852" chance="450" /><!-- yetislippers -->
+	</loot>
+</monster>

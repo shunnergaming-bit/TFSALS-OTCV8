@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Crape_Man), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Crape Man" nameDescription="a crape man" race="blood" experience="5040" speed="310">
+	<health now="9150" max="9150" />
+	<look type="1601" corpse="47201" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-498" />
+		<attack name="physical" interval="3500" chance="40" range="7" min="-120" max="-320">
+			<attribute key="shootEffect" value="suddendeath" />
+		</attack>
+		<attack name="energy" interval="2500" chance="50" range="7" radius="4" target="1" min="-330" max="-380">
+			<attribute key="shootEffect" value="energyball" />
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+		<attack name="energy" interval="3000" chance="65" length="3" spread="3" min="-311" max="-370">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="80" defense="50" />
+	<elements>
+		<element physicalPercent="15" />
+		<element energyPercent="10" />
+		<element earthPercent="5" />
+		<element icePercent="-5" />
+		<element deathPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ungh! Ungh!" />
+		<voice sentence="Klack klack!" />
+		<voice sentence="Hugah!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="25" chance="71540" /><!-- platinum coin -->
+		<item id="45573" countmax="2" chance="5210" /><!-- crab man claws -->
+		<item id="2155" chance="3010" /><!-- green gem -->
+		<item id="7591" countmax="5" chance="2000" /><!-- great health potion -->
+		<item id="7632" chance="1700" /><!-- giant shimmering pearl -->
+		<item id="2427" chance="2400" /><!-- guardian halberd -->
+		<item id="7895" chance="900" /><!-- lightning legs -->
+		<item id="15453" chance="900" /><!-- warrior's shield -->
+		<item id="7896" chance="750" /><!-- glacier kilt -->
+		<item id="7456" chance="700" /><!-- noble axe -->
+		<item id="2444" chance="400" /><!-- hammer of wrath -->
+		<item id="2123" chance="300" /><!-- ring of the sky -->
+	</loot>
+</monster>

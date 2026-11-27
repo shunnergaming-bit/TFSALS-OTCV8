@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Orclops_Bloodbreaker), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Orclops Bloodbreaker" nameDescription="an orclops bloodbreaker" race="undead" experience="8820" speed="240">
+	<health now="10300" max="10300" />
+	<look type="1854" corpse="56529" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-670" />
+		<attack name="physical" interval="2000" chance="15" radius="3" target="0" min="-370" max="-425">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="15" range="7" min="-430" max="-470">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="68" defense="68">
+		<defense name="speed" interval="2000" chance="10" speedchange="300" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="healing" interval="2000" chance="15" min="200" max="270">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="30" />
+		<element physicalPercent="5" />
+		<element icePercent="-5" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="More ... blood!" />
+		<voice sentence="Giiiive meee bloood!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="43" chance="80000" /><!-- platinum coin -->
+		<item id="18415" chance="5560" /><!-- green crystal shard -->
+		<item id="2155" chance="2780" /><!-- green gem -->
+		<item id="7439" chance="1110" /><!-- berserk potion -->
+		<item id="10602" chance="2220" /><!-- vampire teeth -->
+		<item id="3983" chance="20000" /><!-- bast skirt -->
+		<item id="56476" chance="7780" /><!-- bone fibula -->
+		<item id="27036" chance="2220" /><!-- bone toothpick -->
+		<item id="56468" chance="7780" /><!-- orcish toothbrush -->
+		<item id="56473" chance="6670" /><!-- bloodshot giant eye -->
+		<item id="3953" chance="2220" /><!-- war drum -->
+		<item id="2428" chance="7220" /><!-- orcish axe -->
+		<item id="2197" chance="560" /><!-- stone skin amulet -->
+		<item id="56478" chance="1110" /><!-- norcferatu talisman -->
+	</loot>
+</monster>

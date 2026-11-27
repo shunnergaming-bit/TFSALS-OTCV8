@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Jungle_Moa), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Jungle Moa" nameDescription="a jungle moa" race="blood" experience="1200" speed="210">
+	<health now="1300" max="1300" />
+	<look type="1534" head="85" body="1" legs="85" feet="105" addons="3" corpse="44239" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-216" />
+		<attack name="energy" interval="2000" chance="40" range="5" min="-80" max="-100">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" range="7" radius="4" target="1" min="-60" max="-140">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" length="8" spread="3" min="-130" max="-170">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="110" />
+	<elements>
+		<element physicalPercent="10" />
+		<element energyPercent="10" />
+		<element icePercent="10" />
+		<element earthPercent="-5" />
+		<element deathPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Kreeee. Kreeeee." />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="27" chance="100000" /><!-- gold coin -->
+		<item id="44435" chance="21100" /><!-- jungle moa claw -->
+		<item id="2666" chance="20140" /><!-- meat -->
+		<item id="18419" chance="11410" /><!-- cyan crystal fragment -->
+		<item id="44434" countmax="2" chance="10480" /><!-- jungle moa feather -->
+		<item id="7589" countmax="2" chance="9860" /><!-- strong mana potion -->
+		<item id="44436" chance="8350" /><!-- jungle moa egg -->
+		<item id="2485" chance="4540" /><!-- doublet -->
+		<item id="8900" chance="1790" /><!-- spellbook of enlightenment -->
+	</loot>
+</monster>

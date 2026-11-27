@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ice_Horror), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Ice Horror" nameDescription="Ice Horror" race="undead" experience="259000" speed="220">
+	<health now="550000" max="550000" />
+	<look type="1881" corpse="18466" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-2500" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-600" max="-1200">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="2000" chance="10" radius="3" target="0" min="-750" max="-1500">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="750" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity ice="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="COME HERE!!!" yell="1" />
+		<voice sentence="KRRRRK!" yell="1" />
+		<voice sentence="&lt;SHATER&gt;!" yell="1" />
+		<voice sentence="C’HHRRR!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="32715" chance="20000" /><!-- giant ruby -->
+		<item id="32716" chance="20000" /><!-- giant emerald -->
+		<item id="32717" chance="20000" /><!-- giant sapphire -->
+		<item id="7589" chance="20000" /><!-- strong mana potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="26029" chance="20000" /><!-- ultimate mana potion -->
+		<item id="26030" chance="20000" /><!-- ultimate spirit potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="26031" chance="20000" /><!-- supreme health potion -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="7441" chance="20000" /><!-- ice cube -->
+		<item id="2111" chance="20000" /><!-- snowball -->
+		<item id="10578" chance="20000" /><!-- frosty heart -->
+		<item id="2124" chance="20000" /><!-- crystal ring -->
+		<item id="7459" chance="20000" /><!-- pair of earmuffs -->
+		<item id="2445" chance="20000" /><!-- crystal mace -->
+		<item id="7902" chance="20000" /><!-- glacier mask -->
+		<item id="18412" chance="20000" /><!-- glacial rod -->
+		<item id="2396" chance="20000" /><!-- ice rapier -->
+		<item id="57700" chance="20000" /><!-- cryptic fossil -->
+		<item id="57699" chance="20000" /><!-- fetid heart -->
+		<item id="32935" chance="20000" /><!-- frozen claw -->
+		<item id="57717" chance="20000" /><!-- icy scales -->
+		<item id="57718" chance="20000" /><!-- icy horns -->
+		<item id="57649" chance="20000" /><!-- icy crypt rune -->
+	</loot>
+</monster>

@@ -1,0 +1,16 @@
+{
+  "name": "Fontin Sans",
+  "author": "Jos Buivenga / exljbris",
+  "official_source": "https://www.exljbris.com/fontinsans.html",
+  "download_mirror": "https://www.ffonts.net/Fontin-Sans-Regular.font.zip",
+  "checked_on": "2026-09-17",
+  "reason_for_mirror": "Official download responds with JavaScript challenge HTML; mirror used solely to acquire font files, applicable permissions checked at official rights holder page.",
+  "sha256": {
+    "Fontin_Sans_BI_45b.otf": "a0b646f6e7970162f0df63b779217ce30336d3abc27b50a57dd1ee56ba8f642f",
+    "Fontin_Sans_B_45b.otf": "65d92c5a6f8bc106456664d061f703521a00a65a00882326584a2ff82e49f1cb",
+    "Fontin_Sans_I_45b.otf": "6d95fb08efd2e3d2cdd53cd08aa01d26cdd9e075c26c1087c62f80894af8ebf6",
+    "Fontin_Sans_R_45b.otf": "c50ad9c0b8deb7057fe52376a98062f02d18ba608868e2de5c267e690ef06c58",
+    "Fontin_Sans_SC_45b.otf": "d8faa00705c33242f7839674bcb6cd7318456a298450814c2852a4db2cf05075",
+    "fontin-sans.zip": "8de6bd2fbf332b8ed1262ecd52f1673bd1c54773c575a27e548ea6fc5c7339a5"
+  }
+}

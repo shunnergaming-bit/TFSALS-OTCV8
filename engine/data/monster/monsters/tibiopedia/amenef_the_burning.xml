@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Amenef_the_Burning), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Amenef the Burning" nameDescription="Amenef the Burning" race="blood" experience="21500" speed="230">
+	<health now="26000" max="26000" />
+	<look type="541" head="113" body="114" legs="113" feet="113" addons="1" corpse="34302" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-150" max="-510" />
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-300" max="-600">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" radius="3" target="0" min="-450" max="-750">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="17" radius="2" target="0" min="-300" max="-600">
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" length="3" spread="0" min="-500" max="-750">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="60" />
+	<elements>
+		<element energyPercent="10" />
+		<element firePercent="15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2160" chance="4494" /><!-- crystal coin -->
+		<item id="2427" chance="1139" /><!-- guardian halberd -->
+		<item id="2213" chance="886" /><!-- dwarven ring -->
+		<item id="7440" chance="823" /><!-- mastermind potion -->
+		<item id="2485" chance="633" /><!-- doublet -->
+		<item id="2476" chance="570" /><!-- knight armor -->
+		<item id="26185" chance="506" /><!-- ring of blue plasma -->
+		<item id="2438" chance="443" /><!-- epee -->
+		<item id="8910" chance="443" /><!-- underworld rod -->
+		<item id="2430" chance="380" /><!-- knight axe -->
+		<item id="8912" chance="380" /><!-- springsprout rod -->
+		<item id="2189" chance="316" /><!-- wand of cosmic energy -->
+		<item id="2187" chance="316" /><!-- wand of inferno -->
+		<item id="7632" chance="253" /><!-- giant shimmering pearl -->
+		<item id="8901" chance="253" /><!-- spellbook of warding -->
+		<item id="2153" chance="253" /><!-- violet gem -->
+		<item id="8920" chance="253" /><!-- wand of starstorm -->
+		<item id="7426" chance="190" /><!-- amber staff -->
+		<item id="7404" chance="190" /><!-- assassin dagger -->
+		<item id="2158" chance="190" /><!-- blue gem -->
+		<item id="39659" chance="190" /><!-- eye-embroidered veil -->
+		<item id="15451" chance="190" /><!-- warrior's axe -->
+		<item id="8871" chance="127" /><!-- focus cape -->
+		<item id="7456" chance="127" /><!-- noble axe -->
+		<item id="10219" chance="127" /><!-- sacred tree amulet -->
+		<item id="33980" chance="63" /><!-- golden mask -->
+		<item id="7386" chance="63" /><!-- mercenary sword -->
+	</loot>
+</monster>

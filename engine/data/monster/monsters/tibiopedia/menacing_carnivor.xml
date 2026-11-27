@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Menacing_Carnivor), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Menacing Carnivor" nameDescription="a menacing carnivor" race="blood" experience="2112" speed="340">
+	<health now="3500" max="3500" />
+	<look type="1138" head="86" body="51" legs="83" feet="91" addons="3" corpse="32759" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="5" />
+		<flag lightcolor="184" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-300" max="-450" />
+		<attack name="lifedrain" interval="2000" chance="20" length="4" spread="0" min="-100" max="-180">
+			<attribute key="areaEffect" value="smoke" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="14" length="4" spread="0" min="-100" max="-200">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" radius="4" target="0" min="-150" max="-330">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="68" defense="0">
+		<defense name="healing" interval="2000" chance="10" min="150" max="200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="50" />
+		<element icePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Stamp on the ground!!!" />
+		<voice sentence="Special treatment!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="8" chance="65410" /><!-- platinum coin -->
+		<item id="2394" chance="16730" /><!-- morning star -->
+		<item id="26029" chance="9820" /><!-- ultimate mana potion -->
+		<item id="32003" chance="691" /><!-- violet glass plate -->
+		<item id="7449" chance="4750" /><!-- crystal sword -->
+		<item id="2181" chance="4480" /><!-- terra rod -->
+		<item id="2147" chance="4000" /><!-- small ruby -->
+		<item id="24849" chance="3350" /><!-- onyx chip -->
+		<item id="18421" chance="3180" /><!-- green crystal fragment -->
+		<item id="7760" chance="2050" /><!-- small enchanted ruby -->
+		<item id="7885" chance="2000" /><!-- terra legs -->
+		<item id="2477" chance="1780" /><!-- knight legs -->
+		<item id="2420" chance="1730" /><!-- machete -->
+		<item id="8922" chance="1570" /><!-- wand of voodoo -->
+		<item id="2442" chance="1240" /><!-- heavy machete -->
+		<item id="8920" chance="1240" /><!-- wand of starstorm -->
+		<item id="2191" chance="970" /><!-- wand of dragonbreath -->
+		<item id="27617" chance="920" /><!-- tiger eye -->
+		<item id="24850" chance="810" /><!-- opal -->
+		<item id="2459" chance="760" /><!-- iron helmet -->
+		<item id="2409" chance="700" /><!-- serpent sword -->
+		<item id="2188" chance="490" /><!-- wand of decay -->
+	</loot>
+</monster>

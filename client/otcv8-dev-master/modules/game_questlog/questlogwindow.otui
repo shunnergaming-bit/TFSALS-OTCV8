@@ -1,0 +1,414 @@
+QuestTrackerLabel < Panel
+  height: 36
+  focusable: true
+  phantom: false
+  change-cursor-image: true
+  cursor: pointer
+  padding: 8
+  background-color: #211914ff
+  border-width: 1
+  border-color: #70503455
+  layout:
+    type: verticalBox
+    fit-children: true
+
+  $hover:
+    background-color: #4a3024ff
+
+  $on:
+    background-color: #48291cff
+    border-width: 1
+    border-color: #bd793baa
+
+  $!first:
+    margin-top: 6
+
+  Label
+    id: questName
+    color: #e8c86a
+    font: verdana-11px-antialised
+    text-align: left
+    text-auto-resize: true
+    phantom: true
+
+  Label
+    id: description
+    color: #c7b9a6
+    margin-top: 5
+    text-align: left
+    text-wrap: true
+    text-auto-resize: true
+    phantom: true
+
+QuestLabel < Label
+  font: verdana-11px-monochrome
+  height: 18
+  text-offset: 2 1
+  focusable: true
+  color: #aaaaaa
+  background-color: #484848
+
+  $checked:
+    background-color: #414141
+
+  $focus:
+    background-color: #ffffff22
+
+QuestDirectionArrow < UIWidget
+  id: questDirectionArrow
+  size: 32 32
+  anchors.centerIn: parent
+  image-source: /images/game/console/uparrow
+  // Pomin blady rzad pod podstawa; zachowaj skale 2x i srodek obrotu 32x32.
+  image-fixed-ratio: false
+  image-clip: 0 0 16 10
+  image-size: 32 20
+  phantom: true
+  focusable: false
+
+QuestDistanceLabel < Label
+  id: questDistanceLabel
+  size: 92 18
+  anchors.centerIn: parent
+  text-align: center
+  font: verdana-11px-antialised
+  color: #ffffff
+  background-color: #101010bb
+  border-width: 1
+  border-color: #ffffff55
+  phantom: true
+  focusable: false
+
+QuestDialogLink < UIButton
+  size: 30 18
+  padding: 0
+  color: #33ddff
+  background-color: #33ddff22
+  border-width: 1
+  border-color: #33ddff88
+  change-cursor-image: true
+  cursor: pointer
+
+  $hover:
+    color: #ffffff
+    background-color: #33ddff66
+    border-color: #33ddff
+
+  $pressed:
+    color: #ffff66
+    background-color: #33ddffaa
+
+QuestNpcDialog < Panel
+  id: questNpcDialog
+  size: 430 92
+  anchors.horizontalCenter: parent.horizontalCenter
+  anchors.bottom: parent.bottom
+  margin-bottom: 185
+  background-color: #10151acc
+  border-width: 1
+  border-color: #b8d8e866
+  focusable: true
+  @onEscape: modules.game_questlog.closeQuestNpcDialog()
+
+  Label
+    id: npcName
+    anchors.top: parent.top
+    anchors.left: parent.left
+    margin-top: 8
+    margin-left: 12
+    color: #71d5ff
+    font: verdana-11px-antialised
+    text-auto-resize: true
+    !text: tr('QUEST NPC says:')
+
+  Panel
+    id: speechLine
+    anchors.top: npcName.bottom
+    anchors.left: parent.left
+    margin-top: 9
+    margin-left: 12
+    size: 245 20
+
+    Label
+      id: speechPrefix
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      text-auto-resize: true
+      !text: tr('Hello. Your adventure starts ')
+
+    QuestDialogLink
+      id: adventureOption
+      anchors.left: speechPrefix.right
+      anchors.verticalCenter: speechPrefix.verticalCenter
+      !text: tr('here')
+      !tooltip: tr('Click to accept the quest')
+      @onClick: modules.game_questlog.acceptQuestNpcDialog()
+
+  // Wspolne okno wszystkich NPC (akcja "say" opcodu 67): dowolny tekst lamany na wiersze
+  // i rzad klikalnych slow pod nim. W trybie questa oba sa ukryte (dziala speechLine).
+  Label
+    id: npcText
+    anchors.top: npcName.bottom
+    anchors.left: parent.left
+    margin-top: 7
+    margin-left: 12
+    // stala szerokosc (430 - 2 x 12): lamanie wierszy nie zalezy od tego, czy okno bylo juz ulozone
+    width: 406
+    text-wrap: true
+    text-auto-resize: true
+    text-align: topLeft
+    visible: false
+
+  Panel
+    id: npcLinks
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    anchors.right: skipButton.left
+    margin-left: 12
+    margin-right: 8
+    margin-bottom: 9
+    height: 18
+    visible: false
+    layout:
+      type: horizontalBox
+      spacing: 5
+
+  Button
+    id: skipButton
+    anchors.right: closeButton.left
+    anchors.bottom: parent.bottom
+    margin-right: 5
+    margin-bottom: 7
+    size: 55 22
+    !text: tr('Skip')
+    @onClick: modules.game_questlog.finishQuestNpcDialogText()
+
+  Button
+    id: closeButton
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-right: 7
+    margin-bottom: 7
+    size: 70 22
+    !text: tr('Close')
+    @onClick: modules.game_questlog.closeQuestNpcDialog()
+
+QuestLog < Panel
+  TextList
+    id: questList
+    anchors.fill: parent
+    margin-bottom: 20
+    focusable: false
+    background-color: #484848
+    vertical-scrollbar: questListScrollBar
+
+  VerticalScrollBar
+    id: questListScrollBar
+    anchors.top: questList.top
+    anchors.bottom: questList.bottom
+    anchors.right: questList.right
+    step: 14
+    pixels-scroll: true
+
+MissionLog < Panel
+  Label
+    id: questName
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    text-align: left
+    text: questline name
+
+  TextList
+    id: missionList
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 3
+    height: 133
+    padding: 1
+    focusable: false
+    vertical-scrollbar: missionListScrollBar
+    background-color: #484848
+
+  VerticalScrollBar
+    id: missionListScrollBar
+    anchors.top: missionList.top
+    anchors.right: missionList.right
+    anchors.bottom: missionList.bottom
+    step: 14
+    pixels-scroll: true
+
+  FlatLabel
+    id: missionDescription
+    anchors.top: missionList.bottom
+    anchors.left: parent.left
+    anchors.right: missionListScrollBar.right
+    anchors.bottom: parent.bottom
+    background-color: #363636
+    margin-bottom: 0
+    margin-top: 10
+    text-wrap: true
+
+QuestLogWindow < MainWindow
+  id: questLogWindow
+  !text: tr('Quest Log')
+  size: 330 405
+  @onEscape: modules.game_questlog.back()
+  $mobile:
+    size: 330 350
+
+  QuestLog
+    id: questlog
+    anchors.top: parent.top
+    anchors.bottom: bottomSep.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    visible: false
+  
+  MissionLog
+    id: missionlog
+    anchors.fill: prev
+
+  HorizontalSeparator
+    id: bottomSep
+    anchors.right: parent.right
+    anchors.left: parent.left
+    anchors.bottom: closeButton.top
+    margin-bottom: 8    
+
+  Button
+    id: closeButton
+    !text: tr('Close')
+    font: cipsoftFont
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    color: #ffffff
+    size: 45 21
+    @onClick: modules.game_questlog.back()
+
+  Button
+    id: showButton
+    anchors.verticalCenter: prev.verticalCenter
+    anchors.right: prev.left
+    margin-right: 3
+    color: #ffffff
+    size: 45 21
+    !text: tr('Show')
+    font: cipsoftFont
+    @onClick: modules.game_questlog.showQuestLine()
+
+  Button
+    id: trackButton
+    anchors.verticalCenter: showButton.verticalCenter
+    anchors.right: showButton.left
+    margin-right: 3
+    color: #ffffff
+    size: 45 21
+    !text: tr('Track')
+    font: cipsoftFont
+    enabled: false
+    @onClick: modules.game_questlog.trackSelectedQuest()
+
+  Button
+    id: trackerButton
+    anchors.verticalCenter: prev.verticalCenter
+    anchors.left: parent.left
+    margin-right: 3
+    color: #ffffff
+    size: 80 21
+    text-align: center
+    !text: tr('Quest Tracker')
+    font: cipsoftFont
+    @onClick: modules.game_questlog.toggle()
+
+// Guzik otwierajacy dok questow. Siedzi w prawym dolnym rogu kuli hp
+// (game_healthinfo, styl StatOrb), wiec kotwice celuja w kule - nie w mape.
+// Dziedziczy po Button, czyli bierze grafike guzika z biezacego layoutu.
+QuestOrbButton < Button
+  id: questOrbButton
+  text: Q
+  font: verdana-11px-antialised
+  size: 26 24
+  padding: 0
+  text-offset: 0 0
+  text-align: center
+  // Prawy GORNY rog kuli hp (prosba usera z 22.11.2026; wczesniej prawy dolny).
+  anchors.right: parent.right
+  anchors.top: parent.top
+  // Kula jest focusable: false, a i tak nie chcemy zabierac klawiatury grze
+  focusable: false
+  !tooltip: tr('Show quests')
+  @onClick: modules.game_questlog.toggle()
+
+  // Otwarty dok = guzik wciety, tak jak stan wcisniety
+  $on:
+    image-clip: 0 46 22 23
+    color: #ffe3ac
+
+QuestTracker < Panel
+  id: questTracker
+  background-color: #00000000
+  border-width: 0
+
+  Panel
+    id: contentsPanel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: questLogButton.top
+    margin: 8 10 8 12
+
+    ScrollablePanel
+      id: list
+      anchors.fill: parent
+      margin-right: 10
+      vertical-scrollbar: scrollBar
+      layout:
+        type: verticalBox
+        fit-children: false
+
+    VerticalScrollBar
+      id: scrollBar
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      anchors.right: parent.right
+      width: 6
+      step: 24
+      pixels-scroll: true
+
+  UIButton
+    id: questLogButton
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin: 0 12 10 14
+    height: 24
+    text: Quest Log
+    color: #d4b484
+    background-color: #211914ff
+    border-width: 1
+    border-color: #98704466
+    change-cursor-image: true
+    cursor: pointer
+    @onClick: modules.game_questlog.toggleQuestLog()
+
+    $hover:
+      color: #ffe3ac
+      background-color: #4a3024ff
+
+QuestTrackerDock < Panel
+  id: questTrackerDock
+  anchors.left: parent.left
+  anchors.bottom: parent.bottom
+  // Dok lezy na tej samej dolnej linii co kula hp i wysuwa sie w prawo, zaczynajac
+  // tuz za przyciskiem Q. Marginesy i rozmiar ustawia updateTrackerGeometry;
+  // ponizsze wartosci to tylko stan poczatkowy.
+  margin-left: 138
+  margin-bottom: 6
+  size: 286 310
+  phantom: true
+  focusable: false
+
+  QuestTracker
+    anchors.fill: parent

@@ -1,0 +1,10 @@
+Module
+  name: game_potions
+  description: Potions as flasks - instant use and potion slot cooldowns
+  author: UROBOROUS
+  website: https://uroborous.net
+  sandboxed: true
+  scripts: [ potions ]
+  dependencies: [ game_interface ]
+  @onLoad: init()
+  @onUnload: terminate()

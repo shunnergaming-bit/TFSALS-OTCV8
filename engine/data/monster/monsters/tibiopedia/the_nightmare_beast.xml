@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Nightmare_Beast), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Nightmare Beast" nameDescription="The Nightmare Beast" race="blood" experience="75000" speed="250">
+	<health now="850000" max="850000" />
+	<look type="1144" corpse="32815" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="physical" interval="2000" chance="100" min="-1000" max="-3500" />
+		<attack name="death" interval="2000" chance="25" length="7" spread="0" min="-1000" max="-2100">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="25" length="7" spread="3" min="-1000" max="-2000">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="25" radius="5" target="0" min="-700" max="-1000">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="160" defense="160" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="26198" chance="6450" /><!-- collar of blue plasma -->
+		<item id="26185" chance="3230" /><!-- ring of blue plasma -->
+		<item id="26187" chance="16129" /><!-- ring of green plasma -->
+		<item id="26189" chance="9680" /><!-- ring of red plasma -->
+		<item id="26199" chance="9680" /><!-- collar of green plasma -->
+		<item id="26200" chance="12900" /><!-- collar of red plasma -->
+		<item id="32998" chance="2830" /><!-- enchanted sleep shawl -->
+		<item id="2156" countmax="2" chance="41940" /><!-- red gem -->
+		<item id="7414" chance="2830" /><!-- abyss hammer -->
+		<item id="2453" chance="3130" /><!-- arcane staff -->
+		<item id="32602" chance="3770" /><!-- beast's nightmare-cushion -->
+		<item id="7439" countmax="9" chance="16129" /><!-- berserk potion -->
+		<item id="2158" chance="6450" /><!-- blue gem -->
+		<item id="7443" countmax="19" chance="32259" /><!-- bullseye potion -->
+		<item id="7427" chance="10380" /><!-- chaos mace -->
+		<item id="2160" countmax="3" chance="22580" /><!-- crystal coin -->
+		<item id="32083" chance="3230" /><!-- dark whispers -->
+		<item id="32709" chance="7550" /><!-- dragon figurine -->
+		<item id="26191" chance="91510" /><!-- energy bar -->
+		<item id="32716" chance="1890" /><!-- giant emerald -->
+		<item id="32715" chance="6450" /><!-- giant ruby -->
+		<item id="32717" chance="2830" /><!-- giant sapphire -->
+		<item id="7633" chance="9680" /><!-- giant shimmering pearl -->
+		<item id="9971" chance="16129" /><!-- gold ingot -->
+		<item id="25377" chance="64150" /><!-- gold token -->
+		<item id="2155" chance="19350" /><!-- green gem -->
+		<item id="5892" chance="38710" /><!-- huge chunk of crude iron -->
+		<item id="32824" chance="9680" /><!-- ice shield -->
+		<item id="5904" chance="8490" /><!-- magic sulphur -->
+		<item id="7440" countmax="18" chance="12900" /><!-- mastermind potion -->
+		<item id="26165" chance="93400" /><!-- mysterious remains -->
+		<item id="54262" countmax="18" chance="12900" /><!-- transcendence potion -->
+		<item id="2114" chance="100000" /><!-- piggy bank -->
+		<item id="2114" chance="94340" /><!-- piggy bank -->
+		<item id="2152" countmax="9" chance="100000" /><!-- platinum coin -->
+		<item id="32827" chance="6600" /><!-- purple tendril lantern -->
+		<item id="2123" chance="4720" /><!-- ring of the sky -->
+		<item id="28415" countmax="100" chance="48390" /><!-- royal star -->
+		<item id="28415" countmax="93" chance="48390" /><!-- royal star -->
+		<item id="25172" countmax="4" chance="98110" /><!-- silver token -->
+		<item id="2436" chance="12900" /><!-- skull staff -->
+		<item id="5809" chance="4720" /><!-- soul stone -->
+		<item id="26031" countmax="29" chance="58060" /><!-- supreme health potion -->
+		<item id="32826" chance="7550" /><!-- turquoise tendril lantern -->
+		<item id="55181" chance="4350" /><!-- dark vision bandana -->
+		<item id="26029" countmax="29" chance="64519" /><!-- ultimate mana potion -->
+		<item id="26030" countmax="24" chance="58060" /><!-- ultimate spirit potion -->
+		<item id="2153" chance="6450" /><!-- violet gem -->
+		<item id="2154" countmax="2" chance="45160" /><!-- yellow gem -->
+	</loot>
+</monster>

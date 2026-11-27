@@ -1,0 +1,88 @@
+{
+  "layouts/mobile/images/flash/background.png": [
+    61
+  ],
+  "layouts/mobile/images/flash/panel.png": [
+    212
+  ],
+  "layouts/mobile/images/flash/teal.png": [
+    77
+  ],
+  "layouts/mobile/images/ui/panel_side.png": [
+    61,
+    66
+  ],
+  "layouts/mobile/images/ui/panel_map.png": [
+    212,
+    66
+  ],
+  "layouts/mobile/images/ui/panel_bottom.png": [
+    212,
+    66
+  ],
+  "layouts/mobile/images/ui/window_headless.png": [
+    212,
+    66
+  ],
+  "layouts/mobile/images/ui/panel_bottom2.png": [
+    212
+  ],
+  "layouts/mobile/images/ui/dark_background.png": [
+    212
+  ],
+  "layouts/mobile/images/ui/actionbar_background.png": [
+    212
+  ],
+  "layouts/mobile/images/ui/panel_top.png": [
+    113
+  ],
+  "layouts/mobile/images/ui/panel_flat.png": [
+    212,
+    66
+  ],
+  "layouts/mobile/images/ui/panel_lightflat.png": [
+    230,
+    66
+  ],
+  "layouts/mobile/images/ui/miniwindow.png": [
+    146,
+    212,
+    66
+  ],
+  "layouts/mobile/images/ui/window.png": [
+    113,
+    212,
+    66
+  ],
+  "layouts/mobile/images/ui/miniwindow_buttons.png": [
+    174,
+    196,
+    333,
+    82,
+    127,
+    170,
+    131,
+    179,
+    325,
+    "base atlas: remaining functional icons"
+  ],
+  "layouts/mobile/images/ui/button_top.png": [
+    137,
+    132,
+    153,
+    139,
+    263,
+    109
+  ],
+  "layouts/mobile/images/ui/button_top_blink.png": [
+    137,
+    132,
+    153,
+    139,
+    263,
+    109
+  ],
+  "layouts/mobile/images/game/actionbar/actionbarslot.png": [
+    60
+  ]
+}

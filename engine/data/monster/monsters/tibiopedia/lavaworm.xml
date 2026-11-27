@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lavaworm), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Lavaworm" nameDescription="a lavaworm" race="fire" experience="6500" speed="240">
+	<health now="7500" max="7500" />
+	<look type="1394" corpse="39335" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="3" />
+		<flag lightcolor="205" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-600" />
+		<attack name="death" interval="2750" chance="20" range="5" min="-600" max="-760">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="60" radius="4" target="0" min="-700" max="-780">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="2750" chance="30" range="5" radius="3" target="1" min="-550" max="-700">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60" />
+	<elements>
+		<element firePercent="15" />
+		<element deathPercent="10" />
+		<element icePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ssssizzzzzzzle..." />
+		<voice sentence="Screeeeeeech!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="24" chance="70000" /><!-- platinum coin -->
+		<item id="9971" countmax="2" chance="18430" /><!-- gold ingot -->
+		<item id="18414" countmax="3" chance="15630" /><!-- violet crystal shard -->
+		<item id="39425" countmax="3" chance="20310" /><!-- lavaworm spike roots -->
+		<item id="2153" chance="6750" /><!-- violet gem -->
+		<item id="39426" chance="4230" /><!-- lavaworm spikes -->
+		<item id="2155" chance="4130" /><!-- green gem -->
+		<item id="28354" chance="3120" /><!-- butterfly ring -->
+		<item id="8910" chance="2920" /><!-- underworld rod -->
+		<item id="39427" chance="2620" /><!-- lavaworm jaws -->
+		<item id="18413" chance="2520" /><!-- blue crystal shard -->
+		<item id="2475" chance="1560" /><!-- warrior helmet -->
+		<item id="8922" chance="1560" /><!-- wand of voodoo -->
+		<item id="2497" chance="1560" /><!-- crusader helmet -->
+		<item id="2479" chance="500" /><!-- strange helmet -->
+	</loot>
+</monster>

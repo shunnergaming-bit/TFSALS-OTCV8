@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Animated_Snowman), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Animated Snowman" nameDescription="an animated snowman" race="venom" experience="400" speed="230">
+	<health now="450" max="450" />
+	<look type="1159" corpse="32991" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-20" />
+		<attack name="energy" interval="2000" chance="10" range="7" radius="2" target="1" min="-10" max="-40">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="25" />
+	<elements>
+		<element icePercent="20" />
+		<element firePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="50" chance="100000" /><!-- gold coin -->
+		<item id="32993" chance="91770" /><!-- twig arms -->
+		<item id="7839" chance="7310" /><!-- shiver arrow -->
+		<item id="2396" chance="4750" /><!-- ice rapier -->
+		<item id="7902" chance="4570" /><!-- glacier mask -->
+		<item id="2111" countmax="5" chance="4000" /><!-- snowball -->
+		<item id="2183" chance="3470" /><!-- hailstorm rod -->
+		<item id="7902" chance="250" /><!-- glacier mask -->
+		<item id="7888" chance="3290" /><!-- glacier amulet -->
+		<item id="2186" chance="1830" /><!-- moonlight rod -->
+		<item id="7896" chance="1100" /><!-- glacier kilt -->
+	</loot>
+</monster>

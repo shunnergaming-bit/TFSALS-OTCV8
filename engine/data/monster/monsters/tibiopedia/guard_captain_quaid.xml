@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Guard_Captain_Quaid), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Guard Captain Quaid" nameDescription="Guard Captain Quaid" race="blood" experience="28000" speed="184">
+	<health now="55000" max="55000" />
+	<look type="1217" head="38" body="20" legs="21" feet="2" addons="2" corpse="34310" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-580" />
+		<attack name="earth" interval="2000" chance="18" radius="4" target="1" min="-500" max="-620">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="physical" interval="2000" chance="22" min="-450" max="-700">
+			<attribute key="shootEffect" value="throwingknife" />
+		</attack>
+		<attack name="physical" interval="2000" chance="14" length="5" spread="0" min="-350" max="-550">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" radius="1" target="1" min="-400" max="-550">
+			<attribute key="shootEffect" value="burstarrow" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="12" length="5" spread="0" min="-300" max="-480">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" radius="3" target="0" min="-300" max="-450">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+	</attacks>
+	<defenses armor="86" defense="86" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="20" chance="100000" /><!-- platinum coin -->
+		<item id="28391" countmax="2" chance="73000" /><!-- leaf star -->
+		<item id="2399" countmax="6" chance="65000" /><!-- throwing star -->
+		<item id="3965" chance="62000" /><!-- hunting spear -->
+		<item id="9971" chance="48000" /><!-- gold ingot -->
+		<item id="2158" chance="31000" /><!-- blue gem -->
+		<item id="2154" chance="31000" /><!-- yellow gem -->
+		<item id="18415" chance="8600" /><!-- green crystal shard -->
+		<item id="7632" chance="28000" /><!-- giant shimmering pearl -->
+		<item id="5741" chance="7500" /><!-- skull helmet -->
+		<item id="26198" chance="7200" /><!-- collar of blue plasma -->
+		<item id="34334" chance="11000" /><!-- cobra crest -->
+		<item id="33050" chance="115" /><!-- cobra boots -->
+		<item id="33053" chance="120" /><!-- cobra hood -->
+		<item id="33049" chance="50" /><!-- cobra crossbow -->
+	</loot>
+</monster>

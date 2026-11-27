@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Gryphon), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Gryphon" nameDescription="a gryphon" race="blood" experience="1000" speed="320">
+	<health now="3200" max="3200" />
+	<look type="1220" corpse="34054" />
+	<targetchange interval="2000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="350" />
+		<attack name="holy" interval="2000" chance="13" radius="3" target="0" min="-250" max="-450">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" length="3" spread="0" min="-200" max="-300">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="76" defense="76" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="SHRIEK" yell="1" />
+	</voices>
+</monster>

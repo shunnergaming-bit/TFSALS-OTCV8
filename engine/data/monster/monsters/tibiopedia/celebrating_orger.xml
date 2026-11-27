@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Celebrating_Orger), zrodla: tibiopedia. Wartosci armor/defense w starej skali. -->
+<monster name="Celebrating Orger" nameDescription="a celebrating orger" race="blood" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="1255" head="79" body="5" legs="131" feet="1" addons="1" corpse="34762" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<defenses armor="8" defense="8" />
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity holy="1" />
+		<immunity ice="1" />
+		<immunity physical="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Paaaartimeee!" />
+	</voices>
+</monster>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Duke_of_the_Depths), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Duke of the Depths" nameDescription="The Duke Of The Depths" race="blood" experience="300000" speed="270">
+	<health now="500000" max="500000" />
+	<look type="1047" corpse="30297" />
+	<targetchange interval="5000" chance="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-800" />
+		<attack name="fire" interval="2000" chance="15" range="3" length="6" spread="8" min="0" max="-1000">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="20" range="3" length="9" spread="4" min="0" max="-1000">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" radius="2" target="0" min="-135" max="-1000">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" radius="8" target="0" min="0" max="-1000">
+			<attribute key="areaEffect" value="blackspark" />
+		</attack>
+	</attacks>
+	<defenses armor="160" defense="160" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="SzzzSzzz!" />
+		<voice sentence="Chhhhhh!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="63" chance="100000" /><!-- platinum coin -->
+		<item id="7440" chance="100000" /><!-- mastermind potion -->
+		<item id="2197" chance="100000" /><!-- stone skin amulet -->
+		<item id="30369" chance="100000" /><!-- heavy crystal fragment -->
+		<item id="2187" chance="75000" /><!-- wand of inferno -->
+		<item id="7590" countmax="18" chance="64580" /><!-- great mana potion -->
+		<item id="18413" chance="60420" /><!-- blue crystal shard -->
+		<item id="2432" chance="58330" /><!-- fire axe -->
+		<item id="8473" countmax="18" chance="52080" /><!-- ultimate health potion -->
+		<item id="2392" chance="52080" /><!-- fire sword -->
+		<item id="8472" countmax="18" chance="45830" /><!-- great spirit potion -->
+		<item id="12410" chance="37500" /><!-- luminous orb -->
+		<item id="30276" chance="27080" /><!-- damaged worm head -->
+		<item id="2150" chance="25000" /><!-- small amethyst -->
+		<item id="2145" chance="20830" /><!-- small diamond -->
+		<item id="2155" chance="18750" /><!-- green gem -->
+		<item id="25172" chance="16670" /><!-- silver token -->
+		<item id="30275" chance="16670" /><!-- giant tentacle -->
+		<item id="2154" chance="16670" /><!-- yellow gem -->
+		<item id="2158" chance="16670" /><!-- blue gem -->
+		<item id="2147" chance="14580" /><!-- small ruby -->
+		<item id="7632" chance="14580" /><!-- giant shimmering pearl -->
+		<item id="5904" chance="14580" /><!-- magic sulphur -->
+		<item id="5892" chance="12500" /><!-- huge chunk of crude iron -->
+		<item id="2156" chance="12500" /><!-- red gem -->
+		<item id="9970" chance="10420" /><!-- small topaz -->
+		<item id="2149" chance="10420" /><!-- small emerald -->
+		<item id="18411" chance="10420" /><!-- muck rod -->
+		<item id="25377" chance="10420" /><!-- gold token -->
+		<item id="2160" chance="6250" /><!-- crystal coin -->
+		<item id="30306" chance="4170" /><!-- gnome shield -->
+		<item id="8878" chance="4170" /><!-- crystalline armor -->
+		<item id="30307" chance="4170" /><!-- gnome sword -->
+		<item id="7884" chance="2080" /><!-- terra mantle -->
+		<item id="2153" chance="2080" /><!-- violet gem -->
+		<item id="30305" chance="3390" /><!-- gnome legs -->
+		<item id="55267" chance="3390" /><!-- gnomish cuirass -->
+	</loot>
+</monster>

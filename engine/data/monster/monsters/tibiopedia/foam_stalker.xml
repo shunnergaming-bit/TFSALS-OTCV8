@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Foam_Stalker), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Foam Stalker" nameDescription="a foam stalker" race="blood" experience="3525" speed="320">
+	<health now="4500" max="4500" />
+	<look type="1562" corpse="44375" />
+	<targetchange interval="2000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="2" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-300" />
+		<attack name="drown" interval="5000" chance="50" radius="3" target="0" min="-100" max="-300">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+		<attack name="ice" interval="2500" chance="35" length="6" spread="0" min="-100" max="-300">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+		<attack name="ice" interval="2000" chance="45" range="4" radius="1" target="1" min="-100" max="-300">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="1000" chance="15" radius="4" target="0" min="-100" max="-300">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="64" defense="64">
+		<defense name="healing" interval="2000" chance="20" min="80" max="113">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="80" />
+		<element icePercent="20" />
+		<element energyPercent="-30" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="splash" />
+		<voice sentence="gurgle" />
+		<voice sentence="dribble" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="50" chance="100000" /><!-- platinum coin -->
+		<item id="2381" chance="11025" /><!-- halberd -->
+		<item id="7589" chance="9728" /><!-- strong mana potion -->
+		<item id="5022" chance="9728" /><!-- orichalcum pearl -->
+		<item id="2383" chance="8301" /><!-- spike sword -->
+		<item id="2404" chance="7004" /><!-- combat knife -->
+		<item id="44438" chance="6874" /><!-- flotsam -->
+		<item id="2143" chance="6485" /><!-- white pearl -->
+		<item id="2245" chance="6355" /><!-- twigs -->
+		<item id="2401" chance="6355" /><!-- staff -->
+		<item id="2240" chance="5966" /><!-- remains of a fish -->
+		<item id="7892" chance="5707" /><!-- glacier shoes -->
+		<item id="44437" chance="4929" /><!-- coral branch -->
+		<item id="5944" chance="4929" /><!-- soul orb -->
+		<item id="2144" chance="4669" /><!-- black pearl -->
+		<item id="2145" chance="3891" /><!-- small diamond -->
+		<item id="2149" countmax="2" chance="3243" /><!-- small emerald -->
+		<item id="7632" chance="2205" /><!-- giant shimmering pearl -->
+		<item id="7886" chance="5075" /><!-- terra boots -->
+		<item id="7386" chance="4167" /><!-- mercenary sword -->
+		<item id="2477" chance="3649" /><!-- knight legs -->
+		<item id="2153" chance="3389" /><!-- violet gem -->
+	</loot>
+</monster>

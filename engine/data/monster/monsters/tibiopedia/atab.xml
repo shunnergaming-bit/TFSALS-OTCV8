@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Atab), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Atab" nameDescription="Atab" race="undead" experience="6800" speed="220">
+	<health now="8100" max="8100" />
+	<look type="1701" corpse="5972" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-510" max="-640">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" radius="3" target="0" min="-570" max="-750">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" range="7" radius="3" target="1" min="-570" max="-790">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="44">
+		<defense name="healing" interval="2000" chance="15" min="450" max="550">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<loot>
+		<item id="49429" chance="20000" /><!-- broken Mitmah necklace -->
+		<item id="49430" chance="20000" /><!-- crystal of the Mitmah -->
+		<item id="49431" chance="20000" /><!-- yapunac dagger -->
+		<item id="49720" chance="20000" /><!-- Atab's Mitmah helmet -->
+	</loot>
+</monster>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Marziel), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Marziel" nameDescription="Marziel" race="undead" experience="3000" speed="220">
+	<health now="2200" max="2200" />
+	<look type="287" corpse="8937" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="lifedrain" interval="2000" chance="15" range="7" min="0" max="-600">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35" />
+	<elements>
+		<element physicalPercent="40" />
+		<element energyPercent="20" />
+		<element firePercent="10" />
+		<element holyPercent="-5" />
+		<element icePercent="-5" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="My brides will show you how to suffer beautifully." />
+		<voice sentence="I smell warm blood." />
+		<voice sentence="Why are you disturbing me and my brides?" />
+		<voice sentence="You shouldn't have come." />
+		<voice sentence="You! You had no right to read my diary!" />
+		<voice sentence="I... want... your... blood!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="7588" chance="20000" /><!-- strong health potion -->
+		<item id="2214" chance="20000" /><!-- ring of healing -->
+		<item id="2534" chance="1000" /><!-- vampire shield -->
+		<item id="7419" chance="1000" /><!-- dreaded cleaver -->
+	</loot>
+</monster>

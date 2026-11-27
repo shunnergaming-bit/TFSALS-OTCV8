@@ -1,0 +1,9 @@
+Module
+  name: game_dungeon
+  description: Map dungeon progress panel
+  author: tfs1098
+  sandboxed: true
+  scripts: [ mapframes, dungeon ]
+  dependencies: [ game_interface ]
+  @onLoad: init()
+  @onUnload: terminate()

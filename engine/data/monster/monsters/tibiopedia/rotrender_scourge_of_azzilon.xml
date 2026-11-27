@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Rotrender_Scourge_of_Azzilon), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Rotrender Scourge of Azzilon" nameDescription="Rotrender Scourge of Azzilon" race="blood" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="1830" corpse="9923" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-10" max="-20">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8">
+		<defense name="healing" interval="2000" chance="10" min="10" max="20">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="KARGAH ATHUM BAJI THEMM!" yell="1" />
+		<voice sentence="AZAL HIH CHEMEK DOOL!" yell="1" />
+		<voice sentence="CHAMEK HAZIL THAJ!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="26029" chance="20000" /><!-- ultimate mana potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="32716" chance="20000" /><!-- giant emerald -->
+		<item id="32715" chance="20000" /><!-- giant ruby -->
+		<item id="32717" chance="20000" /><!-- giant sapphire -->
+		<item id="35279" chance="20000" /><!-- giant topaz -->
+		<item id="35278" chance="20000" /><!-- giant amethyst -->
+		<item id="54900" chance="20000" /><!-- demonic core essence -->
+		<item id="55303" chance="20000" /><!-- mighty demonic core essence -->
+		<item id="55057" chance="20000" /><!-- Rotrender claw -->
+		<item id="55056" chance="20000" /><!-- Rotrender scalp -->
+		<item id="55042" chance="20000" /><!-- Rotrender's sceptre -->
+		<item id="2418" chance="20000" /><!-- golden sickle -->
+		<item id="2470" chance="20000" /><!-- golden legs -->
+		<item id="38236" chance="20000" /><!-- golden skull -->
+		<item id="36681" chance="20000" /><!-- diabolic skull -->
+		<item id="2520" chance="20000" /><!-- demon shield -->
+		<item id="7382" chance="20000" /><!-- demonrage sword -->
+		<item id="2472" chance="20000" /><!-- magic plate armor -->
+		<item id="2514" chance="20000" /><!-- mastermind shield -->
+		<item id="8926" chance="20000" /><!-- demonwing axe -->
+		<item id="55054" chance="20000" /><!-- demon in a golden box -->
+		<item id="55053" chance="20000" /><!-- demon in a red box -->
+	</loot>
+</monster>

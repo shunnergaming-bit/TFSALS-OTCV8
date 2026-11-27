@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ice_Dragon), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ice Dragon" nameDescription="an ice dragon" race="undead" experience="2300" speed="212">
+	<health now="2500" max="2500" />
+	<look type="947" body="9" corpse="27841" />
+	<targetchange interval="2000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="350" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-220" />
+		<attack name="ice" interval="2000" chance="15" range="7" radius="3" target="0" min="-50" max="-120">
+			<attribute key="areaEffect" value="icetornado" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="12" length="8" spread="3" min="-150" max="-380">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+	</attacks>
+	<defenses armor="22" defense="35">
+		<defense name="healing" interval="2000" chance="16" min="150" max="200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="50" />
+		<element physicalPercent="-5" />
+		<element firePercent="-30" />
+	</elements>
+	<immunities>
+		<immunity ice="1" />
+		<immunity lifedrain="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="100" chance="96850" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="96850" /><!-- gold coin -->
+		<item id="2148" countmax="16" chance="96850" /><!-- gold coin -->
+		<item id="2672" countmax="2" chance="80020" /><!-- dragon ham -->
+		<item id="7839" countmax="10" chance="78200" /><!-- shiver arrow -->
+		<item id="7590" countmax="2" chance="40200" /><!-- great mana potion -->
+		<item id="2146" chance="52100" /><!-- small sapphire -->
+		<item id="27593" chance="18680" /><!-- dragon blood -->
+		<item id="27594" chance="11400" /><!-- dragon tongue -->
+		<item id="2167" chance="49900" /><!-- energy ring -->
+		<item id="7902" chance="11900" /><!-- glacier mask -->
+		<item id="2033" chance="21700" /><!-- golden mug -->
+		<item id="2183" chance="21700" /><!-- hailstorm rod -->
+		<item id="7441" chance="43400" /><!-- ice cube -->
+		<item id="7888" chance="540" /><!-- glacier amulet -->
+		<item id="2177" chance="540" /><!-- life crystal -->
+		<item id="7290" chance="1090" /><!-- shard -->
+		<item id="2492" chance="330" /><!-- dragon scale mail -->
+	</loot>
+</monster>

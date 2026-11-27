@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ogre_Ruffian), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ogre Ruffian" nameDescription="an ogre ruffian" race="blood" experience="5000" speed="430">
+	<health now="5500" max="5500" />
+	<look type="1212" corpse="34183" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="physical" interval="2000" chance="13" radius="5" target="0" min="-250" max="-450">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" range="4" radius="5" target="1" min="-200" max="-350">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+	</attacks>
+	<defenses armor="102" defense="102" />
+	<elements>
+		<element physicalPercent="50" />
+		<element icePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Juicy flesh I always want!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="24844" chance="17270" /><!-- ogre ear stud -->
+		<item id="24845" chance="15830" /><!-- ogre nose ring -->
+		<item id="20108" chance="2160" /><!-- pair of iron fists -->
+		<item id="2666" countmax="5" chance="8630" /><!-- meat -->
+		<item id="7387" chance="5760" /><!-- diamond sceptre -->
+		<item id="2391" chance="2160" /><!-- war hammer -->
+		<item id="23540" chance="1440" /><!-- metal spats -->
+		<item id="24847" chance="1440" /><!-- skull fetish -->
+		<item id="2197" chance="4320" /><!-- stone skin amulet -->
+	</loot>
+</monster>

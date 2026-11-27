@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sister_Hetai), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Sister Hetai" nameDescription="Sister Hetai" race="blood" experience="20500" speed="230">
+	<health now="25000" max="25000" />
+	<look type="1199" head="114" body="19" legs="94" feet="78" corpse="34075" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-270" max="-500" />
+		<attack name="fire" interval="2000" chance="40" range="7" radius="3" target="1" min="-500" max="-650">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="70" radius="2" target="1" min="-350" max="-500">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="energy" interval="2000" chance="30" radius="4" target="0" min="-500" max="-750">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="60" />
+	<elements>
+		<element energyPercent="15" />
+		<element firePercent="10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2379" chance="5052" /><!-- dagger -->
+		<item id="2160" chance="4323" /><!-- crystal coin -->
+		<item id="10219" chance="781" /><!-- sacred tree amulet -->
+		<item id="9971" chance="677" /><!-- gold ingot -->
+		<item id="7901" chance="469" /><!-- lightning headband -->
+		<item id="8910" chance="469" /><!-- underworld rod -->
+		<item id="2153" chance="469" /><!-- violet gem -->
+		<item id="2189" chance="469" /><!-- wand of cosmic energy -->
+		<item id="24849" chance="417" /><!-- onyx chip -->
+		<item id="28393" chance="417" /><!-- rainbow quartz -->
+		<item id="2145" chance="417" /><!-- small diamond -->
+		<item id="2187" chance="417" /><!-- wand of inferno -->
+		<item id="2476" chance="365" /><!-- knight armor -->
+		<item id="7889" chance="365" /><!-- lightning pendant -->
+		<item id="2149" chance="365" /><!-- small emerald -->
+		<item id="8871" chance="313" /><!-- focus cape -->
+		<item id="7899" chance="313" /><!-- magma coat -->
+		<item id="2214" chance="313" /><!-- ring of healing -->
+		<item id="8920" chance="313" /><!-- wand of starstorm -->
+		<item id="7891" chance="260" /><!-- magma boots -->
+		<item id="23540" chance="260" /><!-- metal spats -->
+		<item id="15453" chance="260" /><!-- warrior's shield -->
+		<item id="2213" chance="208" /><!-- dwarven ring -->
+		<item id="33980" chance="208" /><!-- golden mask -->
+		<item id="7903" chance="208" /><!-- terra hood -->
+		<item id="39659" chance="156" /><!-- eye-embroidered veil -->
+		<item id="26187" chance="156" /><!-- ring of green plasma -->
+		<item id="7886" chance="156" /><!-- terra boots -->
+		<item id="2154" chance="156" /><!-- yellow gem -->
+		<item id="7895" chance="104" /><!-- lightning legs -->
+		<item id="33979" chance="104" /><!-- sea horse figurine -->
+		<item id="39658" chance="52" /><!-- tagralt-inlaid scabbard -->
+	</loot>
+</monster>

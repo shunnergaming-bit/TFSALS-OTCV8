@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Greater_Splinter_of_Madness), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Greater Splinter of Madness" nameDescription="a greater splinter of madness" race="undead" experience="0" speed="350">
+	<health now="4000" max="4000" />
+	<look type="1268" body="82" addons="1" corpse="35266" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-450" />
+		<attack name="death" interval="2000" chance="30" range="4" min="-350" max="-800">
+			<attribute key="shootEffect" value="suddendeath" />
+		</attack>
+		<attack name="energy" interval="2000" chance="30" range="4" min="-300" max="-750">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="79" defense="40" />
+	<immunities>
+		<immunity drown="1" />
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

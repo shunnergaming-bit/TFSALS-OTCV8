@@ -1,0 +1,10 @@
+Module
+  name: game_runeeffects
+  description: Rune effects drawn around characters (layers of images and effects)
+  author: UROBOROUS
+  website: https://uroborous.net
+  sandboxed: true
+  scripts: [ runeeffects ]
+  dependencies: [ game_interface ]
+  @onLoad: init()
+  @onUnload: terminate()

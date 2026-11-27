@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Wounded_Cave_Draptor), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Wounded Cave Draptor" nameDescription="a wounded cave draptor" race="blood" experience="150" speed="220">
+	<health now="10" max="10" />
+	<look type="596" corpse="13316" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-85" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-36" max="-72">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="15" defense="15" />
+</monster>

@@ -1,0 +1,14 @@
+{
+  "name": "Blade 2",
+  "author": "Jens R. Ziehn / Filmhimmel",
+  "source": "https://www.dafont.com/blade-2.font",
+  "download": "https://dl.dafont.com/dl/?f=blade_2",
+  "license_status": "Download page marks Free for personal use. ZIP contains only Blade 2.ttf and no written grant for published game embedding. Do not include in public client without permission from rights holder.",
+  "checked_on": "2026-09-17",
+  "sha256": {
+    "Blade 2.ttf": "8e5daa2780059e35626280f21aa7befc860300545ed6fc4234e206c67ba72fda",
+    "LICENSE-NOTE.txt": "965880c5d90dba86501f1d451c4fe917d29b96331d6f8b79a02f21f153b23dcc",
+    "blade-2.zip": "44317a53876d22a49ee9ee10724245fcb7fb41ddb2eda6a2489b29f9b6641487"
+  },
+  "usage_in_this_project": "Owner explicitly requested inclusion for their personal pre-launch client on 2026-09-17; review license scope before public/commercial release."
+}

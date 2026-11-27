@@ -1,0 +1,7 @@
+Font
+  name: avqest-verdana-9px
+  texture: avqest-verdana-9px
+  height: 13
+  glyph-size: 11 13
+  space-width: 4
+  spacing: 0 -4

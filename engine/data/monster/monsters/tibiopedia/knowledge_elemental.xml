@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Knowledge_Elemental), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Knowledge Elemental" nameDescription="a knowledge elemental" race="undead" experience="10603" speed="460">
+	<health now="10500" max="10500" />
+	<look type="1065" corpse="31261" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="4" />
+		<flag lightcolor="71" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-400" />
+		<attack name="holy" interval="2000" chance="10" radius="3" target="1" min="-200" max="-680">
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="energy" interval="2000" chance="14" range="7" min="-200" max="-680">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="76" defense="33">
+		<defense name="physical" interval="2000" chance="40" radius="3" target="0" min="100" max="300">
+			<attribute key="areaEffect" value="yellowspark" />
+		</defense>
+		<defense name="physical" interval="200" chance="55" radius="3" target="0" min="100" max="300">
+			<attribute key="areaEffect" value="energy" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="50" />
+		<element deathPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity energy="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Did you know... there are over 200 bones in your body to break?" />
+		<voice sentence="Did you know... a lot of so-called trivia facts aren't even remotely true?" />
+		<voice sentence="Did you know... fear can be smelled?" />
+		<voice sentence="Did you know... you could die in 1.299.223 ways within the next ten seconds?" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="9" chance="100000" /><!-- platinum coin -->
+		<item id="31225" countmax="6" chance="10000" /><!-- book page -->
+		<item id="2150" countmax="8" chance="10000" /><!-- small amethyst -->
+		<item id="31226" countmax="3" chance="10000" /><!-- glowing rune -->
+		<item id="31223" countmax="3" chance="10000" /><!-- quill -->
+		<item id="31222" countmax="3" chance="10000" /><!-- silken bookmark -->
+		<item id="7838" countmax="6" chance="10000" /><!-- flash arrow -->
+		<item id="2399" countmax="10" chance="10000" /><!-- throwing star -->
+		<item id="7449" chance="10000" /><!-- crystal sword -->
+		<item id="2167" chance="10000" /><!-- energy ring -->
+		<item id="2515" chance="10000" /><!-- guardian shield -->
+		<item id="7620" countmax="10" chance="10000" /><!-- mana potion -->
+		<item id="26029" countmax="8" chance="10000" /><!-- ultimate mana potion -->
+		<item id="8473" countmax="8" chance="10000" /><!-- ultimate health potion -->
+		<item id="2189" chance="300" /><!-- wand of cosmic energy -->
+	</loot>
+</monster>

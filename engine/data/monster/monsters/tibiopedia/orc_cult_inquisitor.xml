@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Orc_Cult_Inquisitor), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Orc Cult Inquisitor" nameDescription="an orc cult inquisitor" race="blood" experience="1050" speed="250">
+	<health now="1500" max="1500" />
+	<look type="8" corpse="5980" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-500" />
+	</attacks>
+	<defenses armor="40" defense="40">
+		<defense name="speed" interval="2000" chance="30" speedchange="290" duration="6000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="15" />
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="You unorcish scum will die!" />
+	</voices>
+	<loot>
+		<item id="7588" chance="18390" /><!-- strong health potion -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="21" chance="100000" /><!-- gold coin -->
+		<item id="2144" countmax="2" chance="510" /><!-- black pearl -->
+		<item id="7439" chance="2940" /><!-- berserk potion -->
+		<item id="2147" countmax="5" chance="4020" /><!-- small ruby -->
+		<item id="2378" chance="6340" /><!-- battle axe -->
+		<item id="27038" chance="17160" /><!-- bug meat -->
+		<item id="2788" countmax="3" chance="7730" /><!-- red mushroom -->
+		<item id="2381" chance="9890" /><!-- halberd -->
+		<item id="2428" chance="850" /><!-- orcish axe -->
+		<item id="10556" chance="9890" /><!-- cultish robe -->
+		<item id="2671" chance="8960" /><!-- ham -->
+		<item id="11113" chance="5410" /><!-- orc tooth -->
+		<item id="12433" chance="15460" /><!-- orcish gear -->
+		<item id="12435" chance="7730" /><!-- orc leather -->
+	</loot>
+</monster>

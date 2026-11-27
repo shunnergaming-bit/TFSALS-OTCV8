@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Girtablilu_Warrior), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Girtablilu Warrior" nameDescription="a girtablilu warrior" race="blood" experience="5800" speed="360">
+	<health now="8500" max="8500" />
+	<look type="1407" head="114" body="39" legs="113" feet="114" addons="1" corpse="39456" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-200" max="-450" />
+		<attack name="death" interval="2000" chance="40" radius="4" target="0" min="-500" max="-650">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" range="5" min="-200" max="-450">
+			<attribute key="shootEffect" value="poisonarrow" />
+		</attack>
+		<attack name="earth" interval="2000" chance="40" length="3" spread="2" min="-200" max="-400">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+	</attacks>
+	<defenses armor="76" defense="76">
+		<defense name="healing" interval="2000" chance="10" min="150" max="550">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="15" />
+		<element earthPercent="10" />
+		<element holyPercent="-10" />
+		<element energyPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="25" chance="70000" /><!-- platinum coin -->
+		<item id="8473" countmax="4" chance="15360" /><!-- ultimate health potion -->
+		<item id="9971" countmax="2" chance="14130" /><!-- gold ingot -->
+		<item id="18415" countmax="3" chance="6420" /><!-- green crystal shard -->
+		<item id="18420" countmax="3" chance="5830" /><!-- red crystal fragment -->
+		<item id="39627" chance="4650" /><!-- girtablilu warrior carapace -->
+		<item id="18419" countmax="3" chance="4530" /><!-- cyan crystal fragment -->
+		<item id="39478" chance="4240" /><!-- scorpion charm -->
+		<item id="2155" chance="4060" /><!-- green gem -->
+		<item id="2153" chance="3410" /><!-- violet gem -->
+		<item id="18413" countmax="3" chance="2880" /><!-- blue crystal shard -->
+		<item id="2416" chance="2830" /><!-- crowbar -->
+		<item id="7387" chance="2590" /><!-- diamond sceptre -->
+		<item id="18414" chance="2470" /><!-- violet crystal shard -->
+		<item id="2154" chance="2350" /><!-- yellow gem -->
+		<item id="2396" chance="2240" /><!-- ice rapier -->
+		<item id="7899" chance="2180" /><!-- magma coat -->
+		<item id="2438" chance="2120" /><!-- epee -->
+		<item id="7430" chance="2000" /><!-- dragonbone staff -->
+		<item id="2430" chance="2000" /><!-- knight axe -->
+		<item id="3962" chance="1940" /><!-- beastslayer axe -->
+		<item id="18421" chance="1710" /><!-- green crystal fragment -->
+		<item id="2158" chance="1530" /><!-- blue gem -->
+		<item id="2156" chance="1530" /><!-- red gem -->
+		<item id="2656" chance="1060" /><!-- blue robe -->
+		<item id="8871" chance="1060" /><!-- focus cape -->
+		<item id="24741" chance="820" /><!-- fur armor -->
+		<item id="7897" chance="650" /><!-- glacier robe -->
+	</loot>
+</monster>

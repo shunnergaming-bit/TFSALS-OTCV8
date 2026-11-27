@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Memory_of_an_Amazon), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Memory of an Amazon" nameDescription="a memory of an amazon" race="blood" experience="1480" speed="172">
+	<health now="3600" max="3600" />
+	<look type="137" head="113" body="120" legs="95" feet="115" corpse="20323" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-45" />
+		<attack name="physical" interval="2000" chance="15" range="5" min="0" max="-40">
+			<attribute key="shootEffect" value="throwingknife" />
+		</attack>
+	</attacks>
+	<defenses armor="10" defense="10" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Your head will be mine!" />
+		<voice sentence="Yeeee ha!" />
+	</voices>
+	<loot>
+		<item id="2379" chance="80000" /><!-- dagger -->
+		<item id="2229" countmax="2" chance="80000" /><!-- skull -->
+		<item id="2148" countmax="20" chance="40000" /><!-- gold coin -->
+		<item id="2691" chance="30000" /><!-- brown bread -->
+	</loot>
+</monster>

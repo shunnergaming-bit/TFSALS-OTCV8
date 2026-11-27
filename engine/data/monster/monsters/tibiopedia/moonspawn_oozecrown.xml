@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Moonspawn_Oozecrown), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Moonspawn Oozecrown" nameDescription="a moonspawn oozecrown" race="venom" experience="7320" speed="324">
+	<health now="9200" max="9200" />
+	<look type="1971" corpse="9867" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-520" />
+		<attack name="energy" interval="2000" chance="15" range="7" min="-220" max="-440">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" radius="3" target="0" min="-275" max="-550">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="75" defense="75" />
+	<elements>
+		<element earthPercent="18" />
+		<element deathPercent="10" />
+		<element energyPercent="20" />
+		<element physicalPercent="-5" />
+		<element holyPercent="-6" />
+		<element icePercent="-6" />
+		<element firePercent="-8" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="&lt;Shlooom&gt;" />
+		<voice sentence="&lt;Blrrrpp&gt;" />
+		<voice sentence="&lt;Pffshhht&gt;" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="28" chance="77160" /><!-- platinum coin -->
+		<item id="5904" chance="840" /><!-- magic sulphur -->
+		<item id="35427" chance="280" /><!-- moonstone -->
+		<item id="2154" chance="1110" /><!-- yellow gem -->
+		<item id="2792" chance="5010" /><!-- dark mushroom -->
+		<item id="18397" chance="7800" /><!-- mushroom pie -->
+		<item id="59354" chance="7240" /><!-- moonspawn tentacle -->
+		<item id="2188" chance="3620" /><!-- wand of decay -->
+		<item id="18454" chance="280" /><!-- mycological bow -->
+		<item id="7424" chance="20000" /><!-- lunar staff -->
+		<item id="18393" chance="20000" /><!-- mushroom backpack -->
+	</loot>
+</monster>

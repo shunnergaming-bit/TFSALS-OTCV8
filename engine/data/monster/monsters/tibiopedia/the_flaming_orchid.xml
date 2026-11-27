@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Flaming_Orchid), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Flaming Orchid" nameDescription="a flaming orchid" race="blood" experience="8500" speed="420">
+	<health now="4000" max="4000" />
+	<look type="150" head="114" body="94" legs="78" feet="79" addons="1" corpse="24643" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-25" />
+		<attack name="death" interval="1000" chance="10" range="7" min="-400" max="-700" />
+		<attack name="death" interval="4000" chance="18" length="7" spread="3" min="0" max="-500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="fire" interval="5000" chance="19" length="7" spread="3" min="0" max="-200">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="6000" chance="20" range="5" radius="7" target="0" min="-100" max="-250">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="healing" interval="2000" chance="15" min="50" max="280">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="320" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="invisible" interval="1000" chance="100" duration="10000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity fire="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="2000" chance="7">
+		<voice sentence="I will end your torment. Do not run, little mortal." yell="1" />
+		<voice sentence="*SNIFF* *SNIFF* BLOOD! I CAN SMELL YOU, MORTAL!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="50" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="10" chance="9240" /><!-- platinum coin -->
+		<item id="2156" chance="18200" /><!-- red gem -->
+		<item id="9971" countmax="5" chance="29700" /><!-- gold ingot -->
+		<item id="7368" countmax="13" chance="29700" /><!-- assassin star -->
+		<item id="6500" chance="330" /><!-- demonic essence -->
+		<item id="8472" chance="330" /><!-- great spirit potion -->
+		<item id="5944" chance="19530" /><!-- soul orb -->
+		<item id="2150" countmax="2" chance="8310" /><!-- small amethyst -->
+		<item id="2150" countmax="2" chance="8310" /><!-- small amethyst -->
+		<item id="8473" countmax="4" chance="700" /><!-- ultimate health potion -->
+		<item id="24630" chance="19740" /><!-- golden lotus brooch -->
+		<item id="2155" chance="15780" /><!-- green gem -->
+		<item id="7899" chance="1050" /><!-- magma coat -->
+		<item id="2186" chance="1050" /><!-- moonlight rod -->
+		<item id="2185" chance="1050" /><!-- necrotic rod -->
+		<item id="24637" chance="490" /><!-- oriental shoes -->
+		<item id="24631" chance="16870" /><!-- peacock feather fan -->
+	</loot>
+</monster>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Bulltaur_Alchemist), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Bulltaur Alchemist" nameDescription="a Bulltaur Alchemist" race="blood" experience="4180" speed="320">
+	<health now="5690" max="5690" />
+	<look type="1718" corpse="49702" />
+	<targetchange interval="2000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-120" max="-270" />
+		<attack name="energy" interval="2000" chance="20" radius="3" target="1" min="-300" max="-420">
+			<attribute key="areaEffect" value="redsmoke" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" range="4" radius="4" target="1" min="-280" max="-400">
+			<attribute key="shootEffect" value="energyball" />
+			<attribute key="areaEffect" value="purplesmoke" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" radius="3" target="0" min="-350" max="-450">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="67" defense="67" />
+	<elements>
+		<element physicalPercent="30" />
+		<element icePercent="15" />
+		<element holyPercent="-5" />
+		<element deathPercent="-5" />
+		<element earthPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Your misfortune is setteled!" />
+		<voice sentence="Soon I will harvest you for ingredients!" />
+		<voice sentence="I have just the solution for this problem!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="30" chance="51528" /><!-- platinum coin -->
+		<item id="49727" chance="15234" /><!-- bulltaur horn -->
+		<item id="49730" chance="9169" /><!-- encrypted notes -->
+		<item id="49731" chance="6256" /><!-- strange substance -->
+		<item id="7591" chance="5540" /><!-- great health potion -->
+		<item id="9971" chance="3534" /><!-- gold ingot -->
+		<item id="8473" chance="2722" /><!-- ultimate health potion -->
+		<item id="7590" chance="2006" /><!-- great mana potion -->
+		<item id="2153" chance="1862" /><!-- violet gem -->
+		<item id="26029" chance="1385" /><!-- ultimate mana potion -->
+		<item id="2158" chance="1003" /><!-- blue gem -->
+		<item id="2179" chance="1003" /><!-- gold ring -->
+		<item id="23539" chance="1003" /><!-- alloy legs -->
+		<item id="35425" chance="669" /><!-- white gem -->
+		<item id="11355" chance="621" /><!-- spellweaver's robe -->
+	</loot>
+</monster>

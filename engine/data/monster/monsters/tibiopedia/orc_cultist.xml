@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Orc_Cultist), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Orc Cultist" nameDescription="an orc cultist" race="blood" experience="950" speed="190">
+	<health now="1350" max="1350" />
+	<look type="7" corpse="5979" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+	</attacks>
+	<defenses armor="30" defense="30" />
+	<elements>
+		<element energyPercent="30" />
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="All power to the orcs!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="66" chance="100000" /><!-- gold coin -->
+		<item id="7588" chance="19830" /><!-- strong health potion -->
+		<item id="9970" countmax="3" chance="6002" /><!-- small topaz -->
+		<item id="2428" chance="9005" /><!-- orcish axe -->
+		<item id="10556" chance="4960" /><!-- cultish robe -->
+		<item id="2671" countmax="3" chance="7020" /><!-- ham -->
+		<item id="8614" countmax="2" chance="8260" /><!-- orc tusk -->
+		<item id="5910" chance="4960" /><!-- green piece of cloth -->
+		<item id="18417" chance="4960" /><!-- brown crystal splinter -->
+	</loot>
+</monster>

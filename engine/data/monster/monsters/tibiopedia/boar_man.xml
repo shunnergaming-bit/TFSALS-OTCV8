@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Boar_Man), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Boar Man" nameDescription="a boar man" race="blood" experience="7100" speed="320">
+	<health now="9200" max="9200" />
+	<look type="1603" corpse="47209" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-498" />
+		<attack name="physical" interval="2300" chance="30" range="7" min="-375" max="-392">
+			<attribute key="shootEffect" value="throwingknife" />
+		</attack>
+		<attack name="death" interval="2600" chance="40" range="7" min="-386" max="-480">
+			<attribute key="shootEffect" value="suddendeath" />
+		</attack>
+		<attack name="physical" interval="2900" chance="30" range="1" radius="4" target="0" min="-60" max="-140">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="energy" interval="3200" chance="35" length="8" spread="3" min="-311" max="-400">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="72" defense="50" />
+	<elements>
+		<element energyPercent="15" />
+		<element firePercent="15" />
+		<element physicalPercent="10" />
+		<element deathPercent="5" />
+		<element earthPercent="5" />
+		<element icePercent="5" />
+		<element holyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Oink!" />
+		<voice sentence="Hungerrr!" />
+		<voice sentence="Grunt!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="22" chance="78950" /><!-- platinum coin -->
+		<item id="18420" countmax="6" chance="9830" /><!-- red crystal fragment -->
+		<item id="2156" countmax="2" chance="6390" /><!-- red gem -->
+		<item id="45575" countmax="2" chance="4640" /><!-- boar man hoof -->
+		<item id="7591" countmax="4" chance="3810" /><!-- great health potion -->
+		<item id="7437" chance="2700" /><!-- sapphire hammer -->
+		<item id="2445" chance="2160" /><!-- crystal mace -->
+		<item id="7449" chance="1310" /><!-- crystal sword -->
+		<item id="2528" chance="930" /><!-- tower shield -->
+		<item id="2124" chance="710" /><!-- crystal ring -->
+	</loot>
+</monster>

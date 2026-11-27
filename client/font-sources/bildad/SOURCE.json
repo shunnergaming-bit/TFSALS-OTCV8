@@ -1,0 +1,16 @@
+{
+  "name": "Bildad",
+  "author": "FG Studios / FontGet.com",
+  "source": "https://www.fontget.com/font/bildad/",
+  "download": "https://dl.fontget.com/b/i/bildad/bildad.zip",
+  "license_file": "LICENSE.md",
+  "license_status": "Included LICENSE.md permits personal use and redistribution with FontGet.com attribution. No commercial game-use grant. Do not include in public client without suitable rights holder permission.",
+  "checked_on": "2026-09-17",
+  "sha256": {
+    "Bildad.ttf": "a35066a71965582df52571d5cd679cdcf416179c15f6dbfe83f7c76abc905929",
+    "LICENSE.md": "8a112b7db6609898fb5e19bc479ab7f7a0947655c61b587d5f1332d50096033b",
+    "README.md": "7b843393e1519812c7ee4272d1e54c813740a8b90b3f8c51f399bb75ef6d5f3f",
+    "bildad.zip": "7b2760aca52a4616646ec794e9ecc92f0d1b080ffe99b8754e1e87beac78a7bb"
+  },
+  "usage_in_this_project": "Owner explicitly requested inclusion for their personal pre-launch client on 2026-09-17; review license scope before public/commercial release."
+}

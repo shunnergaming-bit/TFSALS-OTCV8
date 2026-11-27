@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Loricate_Orger), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Loricate Orger" nameDescription="a loricate orger" race="blood" experience="570" speed="230">
+	<health now="750" max="750" />
+	<look type="1255" head="79" body="5" legs="131" feet="1" addons="1" corpse="34762" />
+	<targetchange interval="4000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-135" />
+		<attack name="fire" interval="2000" chance="15" length="7" spread="3" min="-110" max="-170">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" radius="3" target="0" min="-90" max="-150">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+	</attacks>
+	<defenses armor="37" defense="37" />
+	<elements>
+		<element energyPercent="20" />
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<loot>
+		<item id="2152" countmax="3" chance="100000" /><!-- platinum coin -->
+		<item id="2460" chance="11220" /><!-- brass helmet -->
+		<item id="2481" chance="7050" /><!-- soldier helmet -->
+		<item id="2530" chance="6410" /><!-- copper shield -->
+		<item id="2416" chance="3370" /><!-- crowbar -->
+		<item id="2484" chance="3370" /><!-- studded armor -->
+		<item id="2465" chance="3690" /><!-- brass armor -->
+		<item id="2463" chance="8490" /><!-- plate armor -->
+		<item id="2473" chance="3040" /><!-- viking helmet -->
+		<item id="2526" chance="3530" /><!-- studded shield -->
+		<item id="2541" chance="3850" /><!-- bone shield -->
+		<item id="6300" chance="4490" /><!-- death ring -->
+	</loot>
+</monster>

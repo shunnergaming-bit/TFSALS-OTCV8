@@ -1,0 +1,10 @@
+Module
+  name: game_castbar
+  description: Pierscien ladowania czaru z czasem rzucania (tfs1098)
+  author: tfs1098
+  sandboxed: true
+  scripts: [ castbar ]
+  @onLoad: init()
+  @onUnload: terminate()
+  dependencies:
+    - game_interface

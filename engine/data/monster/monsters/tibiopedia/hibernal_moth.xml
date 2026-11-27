@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Hibernal_Moth), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Hibernal Moth" nameDescription="a hibernal moth" race="blood" experience="700" speed="400">
+	<health now="850" max="850" />
+	<look type="1149" corpse="32835" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="5" />
+		<flag lightcolor="197" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-5" />
+	</attacks>
+	<defenses armor="37" defense="5" />
+	<elements>
+		<element icePercent="25" />
+		<element firePercent="-30" />
+	</elements>
+</monster>

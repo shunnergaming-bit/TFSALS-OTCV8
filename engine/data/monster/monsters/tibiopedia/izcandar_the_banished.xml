@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Izcandar_the_Banished), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Izcandar the Banished" nameDescription="Izcandar the Banished" race="blood" experience="55000" speed="250">
+	<health now="320000" max="320000" />
+	<look type="1137" head="19" body="95" legs="76" feet="38" addons="2" corpse="6068" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1000" />
+		<attack name="fire" interval="3600" chance="17" length="5" spread="2" min="-500" max="-1500">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="4100" chance="20" length="8" spread="0" min="-500" max="-2000">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="ice" interval="4700" chance="17" length="5" spread="2" min="-500" max="-1500">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="3100" chance="20" length="8" spread="0" min="-500" max="-2000">
+			<attribute key="areaEffect" value="icetornado" />
+		</attack>
+		<attack name="speed" interval="2000" chance="15" radius="1" target="1" speedchange="-700" duration="30000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="26185" chance="6250" /><!-- ring of blue plasma -->
+		<item id="26187" chance="16670" /><!-- ring of green plasma -->
+		<item id="26187" chance="3130" /><!-- ring of green plasma -->
+		<item id="26198" chance="33330" /><!-- collar of blue plasma -->
+		<item id="26198" chance="9380" /><!-- collar of blue plasma -->
+		<item id="26199" chance="12500" /><!-- collar of green plasma -->
+		<item id="26200" chance="9380" /><!-- collar of red plasma -->
+		<item id="2156" chance="33330" /><!-- red gem -->
+		<item id="2453" chance="3130" /><!-- arcane staff -->
+		<item id="7439" chance="18750" /><!-- berserk potion -->
+		<item id="2158" chance="50000" /><!-- blue gem -->
+		<item id="7443" chance="25000" /><!-- bullseye potion -->
+		<item id="7427" chance="9380" /><!-- chaos mace -->
+		<item id="2160" countmax="3" chance="33330" /><!-- crystal coin -->
+		<item id="26191" chance="100000" /><!-- energy bar -->
+		<item id="26191" chance="93750" /><!-- energy bar -->
+		<item id="32717" chance="3130" /><!-- giant sapphire -->
+		<item id="7633" chance="33330" /><!-- giant shimmering pearl -->
+		<item id="9971" chance="33330" /><!-- gold ingot -->
+		<item id="25377" chance="71880" /><!-- gold token -->
+		<item id="2155" countmax="2" chance="21880" /><!-- green gem -->
+		<item id="5892" chance="33330" /><!-- huge chunk of crude iron -->
+		<item id="32600" chance="3130" /><!-- Izcandar's snow globe -->
+		<item id="32601" chance="3130" /><!-- Izcandar's sundial -->
+		<item id="5904" chance="16670" /><!-- magic sulphur -->
+		<item id="7440" chance="9380" /><!-- mastermind potion -->
+		<item id="26165" chance="93750" /><!-- mysterious remains -->
+		<item id="2114" chance="93750" /><!-- piggy bank -->
+		<item id="2152" countmax="9" chance="100000" /><!-- platinum coin -->
+		<item id="32825" chance="16670" /><!-- pomegranate -->
+		<item id="2123" chance="12500" /><!-- ring of the sky -->
+		<item id="28415" countmax="100" chance="50000" /><!-- royal star -->
+		<item id="28415" countmax="99" chance="50000" /><!-- royal star -->
+		<item id="25172" countmax="2" chance="100000" /><!-- silver token -->
+		<item id="2436" chance="6250" /><!-- skull staff -->
+		<item id="5809" chance="16670" /><!-- soul stone -->
+		<item id="32077" chance="3130" /><!-- summerblade -->
+		<item id="26031" countmax="14" chance="66670" /><!-- supreme health potion -->
+		<item id="26029" countmax="20" chance="56250" /><!-- ultimate mana potion -->
+		<item id="26030" countmax="5" chance="66670" /><!-- ultimate spirit potion -->
+		<item id="2153" chance="3130" /><!-- violet gem -->
+		<item id="32078" chance="6250" /><!-- winterblade -->
+		<item id="2154" countmax="2" chance="34380" /><!-- yellow gem -->
+	</loot>
+</monster>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Insane_Siren), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Insane Siren" nameDescription="an insane siren" race="blood" experience="6000" speed="420">
+	<health now="6500" max="6500" />
+	<look type="1136" head="72" body="94" legs="79" feet="4" addons="3" corpse="32789" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="fire" interval="2300" chance="17" length="3" spread="0" min="-100" max="-300">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2600" chance="15" radius="1" target="0" min="-100" max="-300">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2900" chance="17" range="7" min="-250" max="-300">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+		<attack name="lifedrain" interval="3200" chance="15" radius="3" target="1" min="-100" max="-300">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="3500" chance="17" range="6" min="-150" max="-300">
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+		<attack name="fire" interval="3800" chance="17" range="6" radius="2" target="1" min="-100" max="-300">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="energy" interval="4100" chance="17" range="7" min="-100" max="-200">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="76" defense="20" />
+	<elements>
+		<element firePercent="55" />
+		<element holyPercent="25" />
+		<element physicalPercent="-10" />
+		<element icePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Dream or nightmare?" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="12" chance="100000" /><!-- platinum coin -->
+		<item id="8473" chance="14970" /><!-- ultimate health potion -->
+		<item id="12430" chance="13090" /><!-- miraculum -->
+		<item id="32661" chance="11980" /><!-- dream essence egg -->
+		<item id="8921" chance="7700" /><!-- wand of draconia -->
+		<item id="5922" chance="5650" /><!-- holy orchid -->
+		<item id="7890" chance="5130" /><!-- magma amulet -->
+		<item id="2187" chance="4360" /><!-- wand of inferno -->
+		<item id="2432" chance="3590" /><!-- fire axe -->
+		<item id="7899" chance="3340" /><!-- magma coat -->
+		<item id="2191" chance="2650" /><!-- wand of dragonbreath -->
+		<item id="32651" chance="2570" /><!-- sun fruit -->
+		<item id="7894" chance="1200" /><!-- magma legs -->
+		<item id="7900" chance="260" /><!-- magma monocle -->
+	</loot>
+</monster>

@@ -1,0 +1,7 @@
+Font
+  name: bildad-terminus-14px-bold
+  texture: bildad-terminus-14px-bold
+  height: 16
+  glyph-size: 15 16
+  space-width: 5
+  y-offset: 2

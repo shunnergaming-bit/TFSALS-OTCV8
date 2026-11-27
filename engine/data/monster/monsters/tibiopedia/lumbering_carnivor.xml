@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lumbering_Carnivor), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Lumbering Carnivor" nameDescription="a lumbering carnivor" race="blood" experience="1452" speed="400">
+	<health now="2600" max="2600" />
+	<look type="1133" body="59" legs="67" feet="85" corpse="32721" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="4" />
+		<flag lightcolor="107" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-200" max="-500" />
+		<attack name="physical" interval="2000" chance="10" radius="4" target="0" min="-100" max="-150">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="20">
+		<defense name="healing" interval="2000" chance="10" min="150" max="200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="20" />
+		<element firePercent="-40" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Me clomping!" />
+		<voice sentence="Vroosh!!!" />
+		<voice sentence="Stampede!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="3" chance="64770" /><!-- platinum coin -->
+		<item id="32001" countmax="3" chance="20840" /><!-- blue glass plate -->
+		<item id="2386" chance="14620" /><!-- axe -->
+		<item id="2396" chance="7600" /><!-- ice rapier -->
+		<item id="2376" chance="5500" /><!-- sword -->
+		<item id="7632" chance="1830" /><!-- giant shimmering pearl -->
+		<item id="2155" chance="1680" /><!-- green gem -->
+		<item id="2153" chance="1560" /><!-- violet gem -->
+		<item id="7454" chance="1530" /><!-- glorious axe -->
+		<item id="2377" chance="1490" /><!-- two handed sword -->
+		<item id="2656" chance="760" /><!-- blue robe -->
+		<item id="2158" chance="990" /><!-- blue gem -->
+		<item id="24741" chance="950" /><!-- fur armor -->
+		<item id="18415" chance="920" /><!-- green crystal shard -->
+		<item id="8871" chance="80" /><!-- focus cape -->
+	</loot>
+</monster>

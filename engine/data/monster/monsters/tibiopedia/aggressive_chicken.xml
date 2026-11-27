@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Aggressive_Chicken), zrodla: tibiopedia. Wartosci armor/defense w starej skali. -->
+<monster name="Aggressive Chicken" nameDescription="an aggressive chicken" race="blood" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="111" corpse="4265" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<defenses armor="8" defense="8" />
+	<loot>
+		<item id="3976" chance="20000" /><!-- worm -->
+		<item id="5890" chance="20000" /><!-- chicken feather -->
+		<item id="2666" chance="5000" /><!-- meat -->
+		<item id="2328" chance="1000" /><!-- egg -->
+	</loot>
+</monster>

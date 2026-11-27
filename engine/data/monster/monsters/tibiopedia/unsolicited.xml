@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Unsolicited), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Unsolicited" nameDescription="an unsolicited" race="blood" experience="1750" speed="220">
+	<health now="3700" max="3700" />
+	<look type="1466" corpse="40745" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-351" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-80" max="-160">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-100" max="-200">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30" />
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="7372" chance="4980" /><!-- ice cream cone -->
+		<item id="40683" chance="2070" /><!-- birthday layer cake -->
+		<item id="40620" chance="830" /><!-- special fx box -->
+	</loot>
+</monster>

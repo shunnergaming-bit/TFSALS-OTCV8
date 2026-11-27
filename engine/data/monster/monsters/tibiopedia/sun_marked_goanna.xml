@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sun-marked_Goanna), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Sun-marked Goanna" nameDescription="a sun-marked goanna" race="blood" experience="7600" speed="190">
+	<health now="7800" max="7800" />
+	<look type="1195" corpse="34061" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="10" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-350" poison="19" />
+		<attack name="physical" interval="2000" chance="10" length="7" spread="3" min="-250" max="-380">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="earth" interval="2000" chance="12" range="3" radius="1" target="1" min="-450" max="-550">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" radius="5" target="0" min="-210" max="-300">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="84" defense="84">
+		<defense name="speed" interval="2000" chance="5" speedchange="500" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="34084" chance="100000" /><!-- goanna hide with sun symbol -->
+		<item id="2152" countmax="3" chance="100000" /><!-- platinum coin -->
+		<item id="18437" countmax="29" chance="50000" /><!-- envenomed arrow -->
+		<item id="2411" chance="50000" /><!-- poison dagger -->
+		<item id="34144" chance="50000" /><!-- scared frog -->
+	</loot>
+</monster>

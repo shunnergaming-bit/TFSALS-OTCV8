@@ -1,0 +1,74 @@
+OptionPanel
+  Label
+    !text: tr('Interface font')
+
+  ComboBox
+    id: uiFont
+    margin-top: 5
+    margin-left: 2
+    margin-right: 2
+
+  Label
+    !text: tr('Interface text size')
+    margin-top: 8
+
+  ComboBox
+    id: uiFontSize
+    margin-top: 5
+    margin-left: 2
+    margin-right: 2
+
+  Label
+    !text: tr('Changes apply immediately and are saved.')
+    margin-top: 8
+    height: 32
+    text-wrap: true
+
+  Label
+    !text: tr('Preview')
+    margin-top: 6
+
+  FlatPanel
+    height: 114
+    margin-top: 5
+    padding: 10
+
+    Label
+      text: The quick brown fox
+      font: sans-bold-16px
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 24
+
+    Label
+      text: Health 1250 / 1250   Mana 850 / 850
+      font: verdana-11px-antialised
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 20
+      margin-top: 6
+
+    Label
+      text: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+      font: verdana-11px-antialised
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 20
+
+    Label
+      text: abcdefghijklmnopqrstuvwxyz 0123456789
+      font: verdana-11px-antialised
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 20
+
+  Button
+    !text: tr('Restore default font')
+    margin-top: 12
+    @onClick: |
+      modules.client_options.setOption('uiFont', 'fontin-smallcaps')
+      modules.client_options.setOption('uiFontSize', 'large')

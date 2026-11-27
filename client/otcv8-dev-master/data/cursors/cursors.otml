@@ -1,0 +1,333 @@
+Cursors
+  text:
+    image: textcursor
+    hot-spot: 4 9
+  target:
+    image: targetcursor
+    hot-spot: 9 9
+  horizontal:
+    image: horizontalcursor
+    hot-spot: 9 4
+  vertical:
+    image: verticalcursor
+    hot-spot: 4 9
+  pointer:
+    image: pointer
+    hot-spot: 5 0
+  // kopia stockowego pointera - Lua wraca do niej, gdy gracz wybierze kursor systemowy
+  pointer_stock:
+    image: pointer
+    hot-spot: 5 0
+
+  // wlasne kursory: 24 stylow x 4 rozmiary, nazwa = <styl>_<rozmiar>
+  white_small:
+    image: pointer_white_small
+    hot-spot: 1 1
+  white_normal:
+    image: pointer_white_normal
+    hot-spot: 2 1
+  white_medium:
+    image: pointer_white_medium
+    hot-spot: 3 1
+  white_large:
+    image: pointer_white_large
+    hot-spot: 4 2
+
+  steel_small:
+    image: pointer_steel_small
+    hot-spot: 1 1
+  steel_normal:
+    image: pointer_steel_normal
+    hot-spot: 2 1
+  steel_medium:
+    image: pointer_steel_medium
+    hot-spot: 3 1
+  steel_large:
+    image: pointer_steel_large
+    hot-spot: 4 2
+
+  steel_orb_small:
+    image: pointer_steel_orb_small
+    hot-spot: 1 1
+  steel_orb_normal:
+    image: pointer_steel_orb_normal
+    hot-spot: 2 1
+  steel_orb_medium:
+    image: pointer_steel_orb_medium
+    hot-spot: 3 1
+  steel_orb_large:
+    image: pointer_steel_orb_large
+    hot-spot: 4 2
+
+  steel_ring_small:
+    image: pointer_steel_ring_small
+    hot-spot: 1 1
+  steel_ring_normal:
+    image: pointer_steel_ring_normal
+    hot-spot: 2 1
+  steel_ring_medium:
+    image: pointer_steel_ring_medium
+    hot-spot: 3 1
+  steel_ring_large:
+    image: pointer_steel_ring_large
+    hot-spot: 4 2
+
+  steel_ruby_small:
+    image: pointer_steel_ruby_small
+    hot-spot: 1 1
+  steel_ruby_normal:
+    image: pointer_steel_ruby_normal
+    hot-spot: 2 1
+  steel_ruby_medium:
+    image: pointer_steel_ruby_medium
+    hot-spot: 3 1
+  steel_ruby_large:
+    image: pointer_steel_ruby_large
+    hot-spot: 4 2
+
+  parchment_small:
+    image: pointer_parchment_small
+    hot-spot: 1 1
+  parchment_normal:
+    image: pointer_parchment_normal
+    hot-spot: 2 1
+  parchment_medium:
+    image: pointer_parchment_medium
+    hot-spot: 3 1
+  parchment_large:
+    image: pointer_parchment_large
+    hot-spot: 4 2
+
+  parchment_orb_small:
+    image: pointer_parchment_orb_small
+    hot-spot: 1 1
+  parchment_orb_normal:
+    image: pointer_parchment_orb_normal
+    hot-spot: 2 1
+  parchment_orb_medium:
+    image: pointer_parchment_orb_medium
+    hot-spot: 3 1
+  parchment_orb_large:
+    image: pointer_parchment_orb_large
+    hot-spot: 4 2
+
+  parchment_ring_small:
+    image: pointer_parchment_ring_small
+    hot-spot: 1 1
+  parchment_ring_normal:
+    image: pointer_parchment_ring_normal
+    hot-spot: 2 1
+  parchment_ring_medium:
+    image: pointer_parchment_ring_medium
+    hot-spot: 3 1
+  parchment_ring_large:
+    image: pointer_parchment_ring_large
+    hot-spot: 4 2
+
+  parchment_ruby_small:
+    image: pointer_parchment_ruby_small
+    hot-spot: 1 1
+  parchment_ruby_normal:
+    image: pointer_parchment_ruby_normal
+    hot-spot: 2 1
+  parchment_ruby_medium:
+    image: pointer_parchment_ruby_medium
+    hot-spot: 3 1
+  parchment_ruby_large:
+    image: pointer_parchment_ruby_large
+    hot-spot: 4 2
+
+  crimson_small:
+    image: pointer_crimson_small
+    hot-spot: 1 1
+  crimson_normal:
+    image: pointer_crimson_normal
+    hot-spot: 2 1
+  crimson_medium:
+    image: pointer_crimson_medium
+    hot-spot: 3 1
+  crimson_large:
+    image: pointer_crimson_large
+    hot-spot: 4 2
+
+  gold_small:
+    image: pointer_gold_small
+    hot-spot: 1 1
+  gold_normal:
+    image: pointer_gold_normal
+    hot-spot: 2 1
+  gold_medium:
+    image: pointer_gold_medium
+    hot-spot: 3 1
+  gold_large:
+    image: pointer_gold_large
+    hot-spot: 4 2
+
+  gold_ruby_small:
+    image: pointer_gold_ruby_small
+    hot-spot: 1 1
+  gold_ruby_normal:
+    image: pointer_gold_ruby_normal
+    hot-spot: 2 1
+  gold_ruby_medium:
+    image: pointer_gold_ruby_medium
+    hot-spot: 3 1
+  gold_ruby_large:
+    image: pointer_gold_ruby_large
+    hot-spot: 4 2
+
+  obsidian_small:
+    image: pointer_obsidian_small
+    hot-spot: 1 1
+  obsidian_normal:
+    image: pointer_obsidian_normal
+    hot-spot: 2 1
+  obsidian_medium:
+    image: pointer_obsidian_medium
+    hot-spot: 3 1
+  obsidian_large:
+    image: pointer_obsidian_large
+    hot-spot: 4 2
+
+  obsidian_pearl_small:
+    image: pointer_obsidian_pearl_small
+    hot-spot: 1 1
+  obsidian_pearl_normal:
+    image: pointer_obsidian_pearl_normal
+    hot-spot: 2 1
+  obsidian_pearl_medium:
+    image: pointer_obsidian_pearl_medium
+    hot-spot: 3 1
+  obsidian_pearl_large:
+    image: pointer_obsidian_pearl_large
+    hot-spot: 4 2
+
+  emerald_small:
+    image: pointer_emerald_small
+    hot-spot: 1 1
+  emerald_normal:
+    image: pointer_emerald_normal
+    hot-spot: 2 1
+  emerald_medium:
+    image: pointer_emerald_medium
+    hot-spot: 3 1
+  emerald_large:
+    image: pointer_emerald_large
+    hot-spot: 4 2
+
+  emerald_orb_small:
+    image: pointer_emerald_orb_small
+    hot-spot: 1 1
+  emerald_orb_normal:
+    image: pointer_emerald_orb_normal
+    hot-spot: 2 1
+  emerald_orb_medium:
+    image: pointer_emerald_orb_medium
+    hot-spot: 3 1
+  emerald_orb_large:
+    image: pointer_emerald_orb_large
+    hot-spot: 4 2
+
+  sapphire_small:
+    image: pointer_sapphire_small
+    hot-spot: 1 1
+  sapphire_normal:
+    image: pointer_sapphire_normal
+    hot-spot: 2 1
+  sapphire_medium:
+    image: pointer_sapphire_medium
+    hot-spot: 3 1
+  sapphire_large:
+    image: pointer_sapphire_large
+    hot-spot: 4 2
+
+  sapphire_orb_small:
+    image: pointer_sapphire_orb_small
+    hot-spot: 1 1
+  sapphire_orb_normal:
+    image: pointer_sapphire_orb_normal
+    hot-spot: 2 1
+  sapphire_orb_medium:
+    image: pointer_sapphire_orb_medium
+    hot-spot: 3 1
+  sapphire_orb_large:
+    image: pointer_sapphire_orb_large
+    hot-spot: 4 2
+
+  amethyst_small:
+    image: pointer_amethyst_small
+    hot-spot: 1 1
+  amethyst_normal:
+    image: pointer_amethyst_normal
+    hot-spot: 2 1
+  amethyst_medium:
+    image: pointer_amethyst_medium
+    hot-spot: 3 1
+  amethyst_large:
+    image: pointer_amethyst_large
+    hot-spot: 4 2
+
+  bone_small:
+    image: pointer_bone_small
+    hot-spot: 1 1
+  bone_normal:
+    image: pointer_bone_normal
+    hot-spot: 2 1
+  bone_medium:
+    image: pointer_bone_medium
+    hot-spot: 3 1
+  bone_large:
+    image: pointer_bone_large
+    hot-spot: 4 2
+
+  copper_small:
+    image: pointer_copper_small
+    hot-spot: 1 1
+  copper_normal:
+    image: pointer_copper_normal
+    hot-spot: 2 1
+  copper_medium:
+    image: pointer_copper_medium
+    hot-spot: 3 1
+  copper_large:
+    image: pointer_copper_large
+    hot-spot: 4 2
+
+  steel_emerald_small:
+    image: pointer_steel_emerald_small
+    hot-spot: 1 1
+  steel_emerald_normal:
+    image: pointer_steel_emerald_normal
+    hot-spot: 2 1
+  steel_emerald_medium:
+    image: pointer_steel_emerald_medium
+    hot-spot: 3 1
+  steel_emerald_large:
+    image: pointer_steel_emerald_large
+    hot-spot: 4 2
+
+  steel_sapphire_small:
+    image: pointer_steel_sapphire_small
+    hot-spot: 1 1
+  steel_sapphire_normal:
+    image: pointer_steel_sapphire_normal
+    hot-spot: 2 1
+  steel_sapphire_medium:
+    image: pointer_steel_sapphire_medium
+    hot-spot: 3 1
+  steel_sapphire_large:
+    image: pointer_steel_sapphire_large
+    hot-spot: 4 2
+
+  steel_amber_small:
+    image: pointer_steel_amber_small
+    hot-spot: 1 1
+  steel_amber_normal:
+    image: pointer_steel_amber_normal
+    hot-spot: 2 1
+  steel_amber_medium:
+    image: pointer_steel_amber_medium
+    hot-spot: 3 1
+  steel_amber_large:
+    image: pointer_steel_amber_large
+    hot-spot: 4 2

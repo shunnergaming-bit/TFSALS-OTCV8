@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mould_Phantom), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Mould Phantom" nameDescription="a mould phantom" race="undead" experience="17780" speed="480">
+	<health now="28000" max="28000" />
+	<look type="1298" head="106" body="60" legs="131" feet="116" corpse="36789" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-1000" max="-1250">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="earth" interval="3000" chance="20" radius="4" target="0" min="-1100" max="-1350">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="holy" interval="2000" chance="25" range="7" min="-1030" max="-1350">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="2000" chance="25" range="7" radius="4" target="1" min="-1100" max="-1300">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="2000" chance="15" range="7" min="-400" max="-700">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<elements>
+		<element earthPercent="50" />
+		<element physicalPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Everything decomposes." />
+		<voice sentence="I love the smell of rotten flesh." />
+		<voice sentence="The earth will take you back." />
+	</voices>
+	<loot>
+		<item id="2160" chance="57370" /><!-- crystal coin -->
+		<item id="9971" chance="11840" /><!-- gold ingot -->
+		<item id="8920" chance="4440" /><!-- wand of starstorm -->
+		<item id="2155" chance="3800" /><!-- green gem -->
+		<item id="2153" chance="3550" /><!-- violet gem -->
+		<item id="36797" chance="3490" /><!-- mould heart -->
+		<item id="18390" chance="2930" /><!-- wand of defiance -->
+		<item id="2158" chance="2440" /><!-- blue gem -->
+		<item id="8922" chance="2360" /><!-- wand of voodoo -->
+		<item id="36804" chance="2200" /><!-- mould robe -->
+		<item id="26198" chance="1070" /><!-- collar of blue plasma -->
+		<item id="26185" chance="1040" /><!-- ring of blue plasma -->
+		<item id="15644" chance="840" /><!-- ornate crossbow -->
+		<item id="18453" chance="620" /><!-- crystal crossbow -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

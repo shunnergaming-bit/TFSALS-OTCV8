@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mitmah_Vanguard), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Mitmah Vanguard" nameDescription="Mitmah Vanguard" race="blood" experience="300000" speed="700">
+	<health now="55000" max="55000" />
+	<look type="1716" corpse="5972" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1500" min="-600" max="-800" />
+		<attack name="energy" interval="2000" chance="25" range="8" min="-300" max="-400">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" length="12" spread="0" min="-500" max="-1200">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="4000" chance="10" radius="10" target="0" min="-4300" max="-5970">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" radius="3" target="0" min="-460" max="-850">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="150" defense="150">
+		<defense name="healing" interval="10000" chance="10" min="1000" max="2500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="30" />
+		<element energyPercent="-5" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Die, human. Now!" yell="1" />
+		<voice sentence="FEAR THE CURSE!" yell="1" />
+		<voice sentence="You're the intruder." />
+		<voice sentence="Awrrrgh!" />
+		<voice sentence="The iks have always been ours." yell="1" />
+		<voice sentence="Hwaaarrrh!!!" yell="1" />
+		<voice sentence="Wraaahgh?!" yell="1" />
+		<voice sentence="NOW TREMBLE!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="60" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="60" chance="20000" /><!-- platinum coin -->
+		<item id="7591" countmax="13" chance="40000" /><!-- great health potion -->
+		<item id="49429" chance="40000" /><!-- broken Mitmah necklace -->
+		<item id="49430" chance="40000" /><!-- crystal of the Mitmah -->
+		<item id="8472" countmax="9" chance="25530" /><!-- great spirit potion -->
+		<item id="7590" countmax="13" chance="34040" /><!-- great mana potion -->
+		<item id="35425" chance="15000" /><!-- white gem -->
+		<item id="2154" countmax="2" chance="15000" /><!-- yellow gem -->
+		<item id="2158" chance="15000" /><!-- blue gem -->
+		<item id="49718" chance="9000" /><!-- broken Mitmah chestplate -->
+		<item id="32717" chance="9000" /><!-- giant sapphire -->
+		<item id="49719" chance="9000" /><!-- splintered Mitmah gem -->
+		<item id="35280" chance="3190" /><!-- amber with a bug -->
+		<item id="35282" chance="5320" /><!-- amber -->
+		<item id="49639" chance="452" /><!-- stoic iks boots -->
+		<item id="49627" chance="372" /><!-- stoic iks casque -->
+		<item id="49611" chance="545" /><!-- stoic iks chestplate -->
+		<item id="55246" chance="545" /><!-- stoic iks robe -->
+		<item id="49633" chance="362" /><!-- stoic iks culet -->
+		<item id="49634" chance="460" /><!-- stoic iks faulds -->
+		<item id="49628" chance="552" /><!-- stoic iks headpiece -->
+		<item id="49640" chance="665" /><!-- stoic iks sandals -->
+		<item id="49610" chance="382" /><!-- stoic iks cuirass -->
+	</loot>
+</monster>

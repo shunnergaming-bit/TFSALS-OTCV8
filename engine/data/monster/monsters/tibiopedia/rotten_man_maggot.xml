@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Rotten_Man-Maggot), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Rotten Man-Maggot" nameDescription="a rotten man-maggot" race="undead" experience="22625" speed="390">
+	<health now="31100" max="31100" />
+	<look type="1655" corpse="48811" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+		<attack name="death" interval="2000" chance="15" radius="5" target="1" min="-1100" max="-1400">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="ice" interval="2000" chance="15" radius="5" target="1" min="-1300" max="-1800">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="ice" interval="2000" chance="10" length="8" spread="5" min="-1200" max="-1700">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="ice" interval="2000" chance="15" radius="3" target="0" min="-800" max="-1200">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="110" defense="110" />
+	<elements>
+		<element energyPercent="55" />
+		<element icePercent="40" />
+		<element deathPercent="30" />
+		<element firePercent="-10" />
+		<element earthPercent="-15" />
+		<element holyPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="CHHOOM!!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" chance="10340" /><!-- crystal coin -->
+		<item id="2150" countmax="2" chance="7364" /><!-- small amethyst -->
+		<item id="48840" chance="11619" /><!-- rotten roots -->
+		<item id="6300" chance="12591" /><!-- death ring -->
+		<item id="2664" chance="14371" /><!-- wood cape -->
+		<item id="2156" chance="5155" /><!-- red gem -->
+		<item id="2154" chance="9564" /><!-- yellow gem -->
+		<item id="48848" chance="5096" /><!-- blooded worm -->
+	</loot>
+</monster>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Corrupted_Ghost), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Corrupted Ghost" nameDescription="a corrupted ghost" race="undead" experience="29" speed="116">
+	<health now="30" max="30" />
+	<look type="48" corpse="5993" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-8" />
+		<attack name="death" interval="2000" chance="15" radius="3" target="0" min="-1" max="-8">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="6" defense="6" />
+	<elements>
+		<element deathPercent="10" />
+		<element physicalPercent="5" />
+		<element earthPercent="5" />
+		<element icePercent="-5" />
+		<element firePercent="-10" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Swishh!" />
+		<voice sentence="Boo!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2787" countmax="2" chance="12250" /><!-- white mushroom -->
+		<item id="7618" chance="19210" /><!-- health potion -->
+		<item id="7620" chance="21300" /><!-- mana potion -->
+		<item id="23723" countmax="5" chance="550" /><!-- lightest missile rune -->
+		<item id="23722" countmax="2" chance="1210" /><!-- light stone shower rune -->
+		<item id="2654" chance="3310" /><!-- cape -->
+		<item id="2481" chance="1210" /><!-- soldier helmet -->
+		<item id="2660" chance="220" /><!-- ranger's cloak -->
+		<item id="8819" chance="110" /><!-- magician's robe -->
+		<item id="55248" chance="20000" /><!-- plain monk robe -->
+		<item id="2197" chance="20000" /><!-- stone skin amulet -->
+		<item id="2148" countmax="14" chance="100000" /><!-- gold coin -->
+	</loot>
+</monster>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Orc_Cult_Priest), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Orc Cult Priest" nameDescription="an orc cult priest" race="blood" experience="1000" speed="140">
+	<health now="1300" max="1300" />
+	<look type="6" corpse="5978" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+		<attack name="energy" interval="2000" chance="15" range="7" min="-200" max="-310">
+			<attribute key="shootEffect" value="energyball" />
+		</attack>
+		<attack name="fire" interval="2000" chance="5" range="7" radius="1" target="1" min="-200" max="-250">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+		<attack name="outfit" interval="4000" chance="15" duration="30000" monster="orc warlord" />
+		<attack name="outfit" interval="4000" chance="10" duration="30000" monster="orc shaman" />
+		<attack name="outfit" interval="4000" chance="20" duration="30000" monster="orc" />
+	</attacks>
+	<defenses armor="27" defense="27" />
+	<elements>
+		<element energyPercent="50" />
+		<element holyPercent="10" />
+		<element deathPercent="-5" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="We will crush all oposition!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="76" chance="100000" /><!-- gold coin -->
+		<item id="7588" chance="16340" /><!-- strong health potion -->
+		<item id="2147" countmax="6" chance="12870" /><!-- small ruby -->
+		<item id="2144" chance="1980" /><!-- black pearl -->
+		<item id="10556" chance="18870" /><!-- cultish robe -->
+		<item id="12435" countmax="3" chance="8420" /><!-- orc leather -->
+		<item id="11113" countmax="2" chance="5940" /><!-- orc tooth -->
+		<item id="5910" chance="12380" /><!-- green piece of cloth -->
+		<item id="2194" chance="8910" /><!-- mysterious fetish -->
+		<item id="12434" chance="14360" /><!-- shamanic hood -->
+		<item id="12408" chance="5940" /><!-- broken shamanic staff -->
+		<item id="26642" chance="99" /><!-- heavy old tome -->
+	</loot>
+</monster>

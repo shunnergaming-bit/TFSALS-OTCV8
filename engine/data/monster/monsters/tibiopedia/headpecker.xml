@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Headpecker), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Headpecker" nameDescription="a headpecker" race="blood" experience="12930" speed="434">
+	<health now="16300" max="16300" />
+	<look type="1557" head="85" body="1" legs="85" feet="105" addons="3" corpse="44350" />
+	<targetchange interval="4000" chance="70" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1000" />
+		<attack name="earth" interval="2500" chance="37" range="1" min="-700" max="-1100">
+			<attribute key="areaEffect" value="blacksmoke" />
+		</attack>
+		<attack name="physical" interval="4200" chance="35" length="4" spread="3" min="-700" max="-1050">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="3500" chance="35" radius="3" target="0" min="-700" max="-850">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="68" defense="100" />
+	<elements>
+		<element energyPercent="10" />
+		<element earthPercent="10" />
+		<element deathPercent="-10" />
+		<element physicalPercent="-10" />
+		<element icePercent="-10" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity holy="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="PICK!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" chance="35160" /><!-- crystal coin -->
+		<item id="44418" chance="11360" /><!-- headpecker beak -->
+		<item id="44419" countmax="5" chance="7620" /><!-- headpecker feather -->
+		<item id="7432" chance="5560" /><!-- furry club -->
+		<item id="2684" countmax="3" chance="4950" /><!-- carrot -->
+		<item id="2403" chance="4260" /><!-- knife -->
+		<item id="2383" chance="4040" /><!-- spike sword -->
+		<item id="2391" chance="2290" /><!-- war hammer -->
+		<item id="7413" chance="1720" /><!-- titan axe -->
+		<item id="2158" chance="1560" /><!-- blue gem -->
+		<item id="8920" chance="980" /><!-- wand of starstorm -->
+		<item id="9971" chance="910" /><!-- gold ingot -->
+	</loot>
+</monster>

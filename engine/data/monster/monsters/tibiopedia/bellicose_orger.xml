@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Bellicose_Orger), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Bellicose Orger" nameDescription="a bellicose orger" race="blood" experience="500" speed="252">
+	<health now="700" max="700" />
+	<look type="1255" head="2" body="5" legs="75" feet="1" addons="2" corpse="34762" />
+	<targetchange interval="4000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-170" />
+		<attack name="fire" interval="2000" chance="15" length="7" spread="3" min="-140" max="-210">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" radius="3" target="0" min="-90" max="-150">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35" />
+	<elements>
+		<element energyPercent="20" />
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<loot>
+		<item id="2152" chance="79280" /><!-- platinum coin -->
+		<item id="2461" chance="23860" /><!-- leather helmet -->
+		<item id="2167" chance="6340" /><!-- energy ring -->
+		<item id="2649" chance="19540" /><!-- leather legs -->
+		<item id="2378" chance="1360" /><!-- battle axe -->
+		<item id="2489" chance="5450" /><!-- dark armor -->
+		<item id="2521" chance="1720" /><!-- dark shield -->
+		<item id="2654" chance="1720" /><!-- cape -->
+		<item id="7454" chance="1540" /><!-- glorious axe -->
+		<item id="23540" chance="2720" /><!-- metal spats -->
+		<item id="34759" chance="20000" /><!-- decorative blue sheet -->
+		<item id="34761" chance="20000" /><!-- decorative green sheet -->
+		<item id="34760" chance="60" /><!-- decorative red sheet -->
+	</loot>
+</monster>

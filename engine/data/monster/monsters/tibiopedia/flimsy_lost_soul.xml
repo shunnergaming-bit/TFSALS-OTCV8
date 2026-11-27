@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Flimsy_Lost_Soul), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Flimsy Lost Soul" nameDescription="a flimsy lost soul" race="undead" experience="4500" speed="480">
+	<health now="4000" max="4000" />
+	<look type="1268" body="6" feet="116" corpse="35266" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-500" />
+		<attack name="earth" interval="1700" chance="15" radius="3" target="1" min="-150" max="-550">
+			<attribute key="shootEffect" value="envenomedarrow" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="energy" interval="1700" chance="25" length="4" spread="0" min="-150" max="-550">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="death" interval="1700" chance="35" radius="3" target="0" min="-150" max="-550">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="79" defense="40" />
+	<elements>
+		<element physicalPercent="50" />
+		<element energyPercent="20" />
+		<element earthPercent="20" />
+		<element holyPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Help! Help!" />
+		<voice sentence="Woo woo!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="2" chance="100000" /><!-- platinum coin -->
+		<item id="34883" chance="30300" /><!-- lost soul -->
+		<item id="2189" chance="5220" /><!-- wand of cosmic energy -->
+		<item id="8912" chance="3830" /><!-- springsprout rod -->
+		<item id="35359" chance="3540" /><!-- death toll -->
+		<item id="2181" chance="3030" /><!-- terra rod -->
+		<item id="2183" chance="2830" /><!-- hailstorm rod -->
+		<item id="35354" chance="2260" /><!-- ensouled essence -->
+		<item id="15403" chance="1760" /><!-- necklace of the deep -->
+		<item id="35430" chance="1570" /><!-- cursed bone -->
+		<item id="8920" chance="1520" /><!-- wand of starstorm -->
+		<item id="18412" chance="960" /><!-- glacial rod -->
+		<item id="8922" chance="330" /><!-- wand of voodoo -->
+	</loot>
+</monster>

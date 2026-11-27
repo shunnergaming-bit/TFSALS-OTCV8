@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Armorer Dunmar" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="134" head="57" body="113" legs="113" feet="95" addons="1" />
+	<parameters>
+		<parameter key="message_greet" value="Greetings, |PLAYERNAME|. Knightly steel and crowned plate, forged for those who can afford it. Ask me for a {trade}." />
+		<parameter key="message_farewell" value="Wear it with honor, |PLAYERNAME|." />
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="warrior helmet,2475,5000;crusader helmet,2497,6000;crown helmet,2491,2500;noble armor,2486,8000;knight armor,2476,5000;crown armor,2487,12000;knight legs,2477,5000;crown legs,2488,12000;guardian shield,2515,2000;dragon shield,2516,4000;tower shield,2528,8000;crown shield,2519,8000" />
+		<parameter key="shop_sellable" value="warrior helmet,2475,696;crusader helmet,2497,2000;crown helmet,2491,800;noble armor,2486,900;knight armor,2476,875;crown armor,2487,4000;knight legs,2477,375;crown legs,2488,4000;guardian shield,2515,180;dragon shield,2516,360;tower shield,2528,3000;crown shield,2519,2000" />
+	</parameters>
+</npc>

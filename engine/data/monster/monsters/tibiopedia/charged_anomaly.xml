@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Charged_Anomaly), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Charged Anomaly" nameDescription="a charged anomaly" race="venom" experience="0" speed="100">
+	<health now="18000" max="18000" />
+	<look type="876" head="80" body="6" legs="5" feet="80" addons="1" corpse="26220" />
+	<targetchange interval="2000" chance="25" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-900" max="-2100" />
+		<attack name="energy" interval="2000" chance="25" radius="3" target="0" min="-500" max="-900">
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="energy" interval="2000" chance="25" length="7" spread="0" min="-350" max="-700">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="25" length="7" spread="0" min="-500" max="-800">
+			<attribute key="areaEffect" value="yellowenergy" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<immunities>
+		<immunity death="1" />
+		<immunity drown="1" />
+		<immunity earth="1" />
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity holy="1" />
+		<immunity ice="1" />
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity physical="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

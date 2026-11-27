@@ -1,0 +1,25 @@
+TextList < UIScrollArea
+  layout: verticalBox
+  border-width: 1
+  border-color: #506365
+  background-color: #1f2a31
+  image-source: /images/flash/panel
+  image-repeated: true
+  padding: 1
+  auto-focus: none
+
+HorizontalList < UIScrollArea
+  layout: horizontalBox
+  border-width: 1
+  border-color: #506365
+  background-color: #1f2a31
+  image-source: /images/flash/panel
+  image-repeated: true
+
+VerticalList < UIScrollArea
+  layout: verticalBox
+  border-width: 1
+  border-color: #506365
+  background-color: #1f2a31
+  image-source: /images/flash/panel
+  image-repeated: true

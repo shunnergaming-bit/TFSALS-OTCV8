@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Many_Faces), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Many Faces" nameDescription="a many faces" race="undead" experience="18870" speed="430">
+	<health now="30000" max="30000" />
+	<look type="1296" corpse="36461" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1300" />
+		<attack name="ice" interval="4000" chance="33" range="7" min="-1220" max="-1400">
+			<attribute key="shootEffect" value="snowball" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="5000" chance="44" range="7" radius="5" target="1" min="-1000" max="-1450">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="holy" interval="9500" chance="59" radius="4" target="0" min="-1050" max="-1300">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="holy" interval="10000" chance="59" range="7" min="-1150" max="-1300">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+	</attacks>
+	<defenses armor="105" defense="105" />
+	<elements>
+		<element holyPercent="50" />
+		<element icePercent="30" />
+		<element firePercent="-5" />
+		<element deathPercent="-30" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I have a head start." />
+		<voice sentence="Look into my eyes! No, the other ones!" />
+		<voice sentence="The mirrors can't contain the night!" />
+	</voices>
+	<loot>
+		<item id="2160" chance="76710" /><!-- crystal coin -->
+		<item id="8473" countmax="7" chance="14920" /><!-- ultimate health potion -->
+		<item id="36589" chance="7990" /><!-- apron -->
+		<item id="2183" chance="7610" /><!-- hailstorm rod -->
+		<item id="2197" chance="5780" /><!-- stone skin amulet -->
+		<item id="2155" chance="5710" /><!-- green gem -->
+		<item id="8911" chance="5630" /><!-- northwind rod -->
+		<item id="10219" chance="5560" /><!-- sacred tree amulet -->
+		<item id="2153" chance="5100" /><!-- violet gem -->
+		<item id="2158" chance="5020" /><!-- blue gem -->
+		<item id="26189" chance="4870" /><!-- ring of red plasma -->
+		<item id="36588" chance="3500" /><!-- head -->
+		<item id="7892" chance="2510" /><!-- glacier shoes -->
+		<item id="7897" chance="2130" /><!-- glacier robe -->
+		<item id="36680" chance="610" /><!-- gruesome fan -->
+		<item id="18412" chance="610" /><!-- glacial rod -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

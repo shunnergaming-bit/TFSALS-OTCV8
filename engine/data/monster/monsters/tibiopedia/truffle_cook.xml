@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Truffle_Cook), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Truffle Cook" nameDescription="a truffle cook" race="undead" experience="13" speed="320">
+	<health now="54" max="54" />
+	<look type="1751" corpse="31467" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="54" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1" />
+	</attacks>
+	<defenses armor="13" defense="5" />
+	<elements>
+		<element earthPercent="25" />
+		<element deathPercent="5" />
+		<element firePercent="5" />
+		<element holyPercent="-5" />
+		<element icePercent="-5" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="You have to taste my latest creation!" />
+		<voice sentence="Please stand still and try my newest creation." />
+		<voice sentence="Delicious!" />
+	</voices>
+</monster>

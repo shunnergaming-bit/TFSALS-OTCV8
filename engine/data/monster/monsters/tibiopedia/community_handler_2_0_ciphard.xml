@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Community_Handler_2.0_CipHard), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Community Handler 2.0 CipHard" nameDescription="a community handler 2.0 ciphard" race="undead" experience="1000000" speed="220">
+	<health now="410000" max="410000" />
+	<look type="395" corpse="13486" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-2500" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-600" max="-1200">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-750" max="-1500">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65" />
+</monster>

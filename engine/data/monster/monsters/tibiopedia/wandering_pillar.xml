@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Wandering_Pillar), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Wandering Pillar" nameDescription="a wandering pillar" race="undead" experience="23200" speed="380">
+	<health now="37000" max="37000" />
+	<look type="1657" corpse="48819" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="50" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1200" />
+		<attack name="energy" interval="2000" chance="20" length="8" spread="3" min="-1400" max="-1650">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" radius="5" target="0" min="-1100" max="-1500">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+		<attack name="fire" interval="2000" chance="20" radius="5" target="1" min="-1400" max="-1700">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="holy" interval="3000" chance="15" radius="3" target="0" min="-900" max="-1250">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="120" defense="120" />
+	<elements>
+		<element firePercent="60" />
+		<element holyPercent="50" />
+		<element energyPercent="-10" />
+		<element deathPercent="-15" />
+		<element physicalPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="POWERRR!!" />
+		<voice sentence="DARKNESS. DEATH. ENERGIES." />
+		<voice sentence="TREMMMBLE!" />
+	</voices>
+	<loot>
+		<item id="2160" chance="6629" /><!-- crystal coin -->
+		<item id="48849" chance="8184" /><!-- basalt crumbs -->
+		<item id="11232" chance="5873" /><!-- sulphurous stone -->
+		<item id="7891" chance="5080" /><!-- magma boots -->
+		<item id="13757" countmax="4" chance="9802" /><!-- coal -->
+		<item id="2490" chance="7490" /><!-- dark helmet -->
+		<item id="7899" chance="11753" /><!-- magma coat -->
+		<item id="24849" countmax="2" chance="9311" /><!-- onyx chip -->
+		<item id="48844" chance="5957" /><!-- darklight core -->
+		<item id="2392" chance="8319" /><!-- fire sword -->
+		<item id="18424" chance="6260" /><!-- magma clump -->
+		<item id="2156" chance="9915" /><!-- red gem -->
+		<item id="2155" chance="12864" /><!-- green gem -->
+		<item id="48850" chance="9037" /><!-- basalt core -->
+	</loot>
+</monster>

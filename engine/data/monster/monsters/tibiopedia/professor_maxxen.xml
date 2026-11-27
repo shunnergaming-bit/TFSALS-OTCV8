@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Professor_Maxxen), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Professor Maxxen" nameDescription="Professor Maxxen" race="venom" experience="31000" speed="340">
+	<health now="90000" max="90000" />
+	<look type="679" corpse="24279" />
+	<targetchange interval="2000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1900" />
+		<attack name="energy" interval="2000" chance="11" radius="8" target="0" min="-250" max="-500">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="manadrain" interval="2000" chance="20" length="8" spread="0" min="-450" max="-1500">
+			<attribute key="areaEffect" value="teleport" />
+		</attack>
+		<attack name="fire" interval="2000" chance="20" length="8" spread="0" min="-450" max="-500">
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+		<attack name="speed" interval="2000" chance="9" range="7" speedchange="-600" duration="8000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="45">
+		<defense name="speed" interval="2000" chance="13" speedchange="460" duration="4000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="healing" interval="2000" chance="20" min="200" max="250">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<summons maxSummons="6">
+		<summon name="walker" interval="2000" chance="10" max="2" />
+		<summon name="glooth trasher" interval="2000" chance="10" max="2" />
+		<summon name="glooth slasher" interval="2000" chance="10" max="2" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Let's see if you can handle THIS!" />
+		<voice sentence="The world will bow before my brilliancy!" />
+		<voice sentence="You will perish!" />
+	</voices>
+	<loot>
+		<item id="24270" chance="1000" /><!-- glooth glider casing -->
+		<item id="23663" chance="1000" /><!-- feedbag -->
+	</loot>
+</monster>

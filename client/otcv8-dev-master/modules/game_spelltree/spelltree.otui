@@ -1,0 +1,127 @@
+// Okno Spells: trzy pionowe drzewka czarow obok siebie (wzor: Diablo 2).
+// Pozycje wezlow, linii i ramek liczy spelltree.lua - tu sa tylko style.
+// Czar = ikona z data/images/game/spelltree/<id>.png (notes/28-czary-profesji.md)
+// i plakietka z liczba punktow w prawym dolnym rogu.
+
+SpellTreeLink < UIWidget
+  anchors.top: parent.top
+  anchors.left: parent.left
+  background-color: #5c5c5c
+  phantom: true
+
+SpellTreeNode < UIButton
+  anchors.top: parent.top
+  anchors.left: parent.left
+  size: 46 46
+  image-smooth: true
+  border-width: 1
+  border-color: #3c3c3c
+
+  Label
+    id: points
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-right: -6
+    margin-bottom: -6
+    size: 20 14
+    text-align: center
+    font: verdana-11px-antialised
+    color: #8c8c8c
+    background-color: #0c0d0ff0
+    border-width: 1
+    border-color: #3c3c3c
+    phantom: true
+
+SpellTreeLevel < Label
+  anchors.top: parent.top
+  anchors.left: parent.left
+  width: 40
+  text-align: right
+  font: verdana-11px-antialised
+  color: #6f6f6f
+
+SpellTreeFrame < UIWidget
+  anchors.top: parent.top
+  anchors.left: parent.left
+  size: 254 546
+  background-color: #15171acc
+  border-width: 1
+  border-color: #3a3d42
+
+  UIButton
+    id: header
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 42
+
+    Label
+      id: title
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 6
+      font: verdana-11px-antialised
+      color: #e8e8e8
+      text-auto-resize: true
+      phantom: true
+
+    Label
+      id: subtitle
+      anchors.top: title.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 3
+      font: verdana-11px-antialised
+      color: #8f8f8f
+      text-auto-resize: true
+      phantom: true
+
+SpellTreeWindow < MainWindow
+  id: spellTreeWindow
+  !text: tr('Spells')
+  size: 866 640
+  @onEscape: modules.game_spelltree.hide()
+
+  Panel
+    id: treesPanel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-bottom: 8
+
+  // Dolny pasek: punkty w lewym rogu, komunikat, Reset obok Close.
+  Label
+    id: pointsLabel
+    anchors.left: parent.left
+    anchors.verticalCenter: closeButton.verticalCenter
+    font: verdana-11px-antialised
+    color: #e8e8e8
+    text-auto-resize: true
+
+  Label
+    id: messageLabel
+    anchors.left: pointsLabel.right
+    anchors.right: resetButton.left
+    anchors.verticalCenter: closeButton.verticalCenter
+    margin-left: 16
+    margin-right: 10
+    font: verdana-11px-antialised
+    color: #e0b25c
+
+  Button
+    id: resetButton
+    anchors.right: closeButton.left
+    anchors.verticalCenter: closeButton.verticalCenter
+    margin-right: 6
+    size: 70 22
+    !text: tr('Reset')
+    !tooltip: tr('Remove all spell points and the tree choice')
+    @onClick: modules.game_spelltree.requestReset()
+
+  Button
+    id: closeButton
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    size: 70 22
+    !text: tr('Close')
+    @onClick: modules.game_spelltree.hide()

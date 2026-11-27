@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Pit_Destroyer), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Pit Destroyer" nameDescription="a pit destroyer" race="blood" experience="0" speed="220">
+	<health now="2000" max="2000" />
+	<look type="881" head="96" body="113" legs="39" feet="97" addons="2" corpse="6320" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-190" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-120" max="-240">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-150" max="-300">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="25" />
+</monster>

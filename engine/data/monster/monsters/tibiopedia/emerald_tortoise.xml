@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Emerald_Tortoise), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Emerald Tortoise" nameDescription="an emerald tortoise" race="blood" experience="13040" speed="358">
+	<health now="22300" max="22300" />
+	<look type="1550" head="85" body="1" legs="85" feet="105" addons="3" corpse="44322" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1250" />
+		<attack name="energy" interval="5000" chance="37" range="7" min="-750" max="-1000">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="2700" chance="35" range="5" min="-500" max="-600">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+		<attack name="physical" interval="3500" chance="35" radius="3" target="0" min="-550" max="-1000">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="4500" chance="20" radius="3" target="0" min="-550" max="-700">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="3800" chance="30" radius="3" target="0" min="-400" max="-600">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="energy" interval="4100" chance="30" radius="3" target="0" min="-450" max="-750">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="97" defense="110" />
+	<elements>
+		<element physicalPercent="20" />
+		<element energyPercent="10" />
+		<element holyPercent="10" />
+		<element icePercent="10" />
+		<element firePercent="10" />
+		<element earthPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Shllpp..." />
+	</voices>
+	<loot>
+		<item id="44410" chance="28590" /><!-- emerald tortoise shell -->
+		<item id="2160" countmax="3" chance="15520" /><!-- crystal coin -->
+		<item id="8472" countmax="2" chance="13360" /><!-- great spirit potion -->
+		<item id="18413" chance="4030" /><!-- blue crystal shard -->
+		<item id="18421" chance="3950" /><!-- green crystal fragment -->
+		<item id="2153" chance="3950" /><!-- violet gem -->
+		<item id="18420" chance="3350" /><!-- red crystal fragment -->
+		<item id="2154" chance="3320" /><!-- yellow gem -->
+		<item id="2143" chance="3240" /><!-- white pearl -->
+		<item id="18415" chance="2900" /><!-- green crystal shard -->
+		<item id="2155" chance="2870" /><!-- green gem -->
+		<item id="5022" countmax="2" chance="2640" /><!-- orichalcum pearl -->
+		<item id="7633" chance="2420" /><!-- giant shimmering pearl -->
+		<item id="2156" chance="2420" /><!-- red gem -->
+		<item id="2144" countmax="2" chance="2160" /><!-- black pearl -->
+	</loot>
+</monster>

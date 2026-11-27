@@ -1,0 +1,75 @@
+Additional decorative fonts embedded in this client
+
+The original source fonts remain subject to their individual terms below.
+The project/client license does not replace these terms. Blade 2 and Bildad
+are included for the owner's personal pre-launch client by explicit request.
+
+Rendering notes: missing characters retain stock client glyphs. Blade 2 uses
+stock digits 0-9 so health, prices and other numbers stay readable. Bildad uses
+a stock tilde (~), because the source font maps that position to a designer logo.
+No synthetic bold/italic or disproportionate scaling is applied to AvQest.
+
+========================================================================
+AvQest — Graham Meade / GemFonts 98 / Imitation Warehouse (original supplied EULA)
+========================================================================
+1001Fonts Free For Commercial Use License (FFC)
+
+Preamble
+In this license, 'AvQest' refers to the given .zip file, which may contain one or numerous fonts. These fonts can be of any type (.ttf, .otf, ...) and together they form a 'font family' or in short a 'typeface'.
+
+1. Copyright
+AvQest is the intellectual property of its respective author, provided it is original, and is protected by copyright laws in many parts of the world.
+
+2. Usage
+AvQest may be downloaded and used free of charge for both personal and commercial use, as long as the usage is not racist or illegal. Personal use refers to all usage that does not generate financial income in a business manner, for instance:
+
+ - personal scrapbooking for yourself
+ - recreational websites and blogs for friends and family
+ - prints such as flyers, posters, t-shirts for churches, charities, and non-profit organizations
+
+Commercial use refers to usage in a business environment, including:
+
+ - business cards, logos, advertising, websites, mobile apps for companies
+ - t-shirts, books, apparel that will be sold for money
+ - flyers, posters for events that charge admission
+ - freelance graphic design work
+ - anything that will generate direct or indirect income
+
+3. Modification
+AvQest may not be modified, altered, adapted or built upon without written permission by its respective author. This pertains all files within the downloadable font zip-file. 
+
+4. Conversion
+AvQest may be converted to other formats such as WOFF, SVG or EOT webfonts, as long as the font is not modified in any other way, such as changing names or altering individual glyphs.
+
+5. Distribution
+While AvQest may freely be copied and passed along to other individuals for private use as its original downloadable zip-file, it may not be sold or published without written permission by its respective author.
+
+6. Embedding
+AvQest may be embedded into an application such as a web- or mobile app, independant of the number of the application users, as long as the application does not distribute AvQest, such as offering it as a download.
+
+7. Disclaimer
+AvQest is offered 'as is' without any warranty. 1001fonts.com and the respective author of AvQest shall not be liable for any damage derived from using this typeface. By using AvQest you agree to the terms of this license.
+
+========================================================================
+Blade 2 — Jens R. Ziehn / Filmhimmel (source license notice)
+========================================================================
+Blade 2 by Jens R. Ziehn / Filmhimmel
+
+Source: https://www.dafont.com/blade-2.font
+Checked: 2026-09-17
+
+The download page labels this font "Free for personal use".
+The original download ZIP includes only Blade 2.ttf, with no separate license file.
+
+This note records the source's license label; it is not a new license grant.
+The font is included for the owner's personal pre-launch client, at the owner's
+explicit request. Obtain suitable permission before any commercial use.
+
+
+========================================================================
+Bildad — FontGet.com (original supplied license)
+========================================================================
+Bildad font is free for personal use.
+
+This font was created and distributed by FontGet.com. You may freely distribute this font however you must credit FontGet.com if you do.
+

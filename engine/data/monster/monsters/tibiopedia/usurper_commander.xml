@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Usurper_Commander), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Usurper Commander" nameDescription="an usurper commander" race="blood" experience="7200" speed="250">
+	<health now="8500" max="8500" />
+	<look type="1317" head="40" body="95" legs="40" feet="95" addons="3" corpse="36613" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-500" />
+		<attack name="death" interval="4000" chance="14" radius="3" target="0" min="-150" max="-300">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="ice" interval="4000" chance="20" length="4" spread="0" min="-150" max="-400">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="physical" interval="6000" chance="17" range="7" min="-200" max="-450">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="death" interval="6000" chance="15" range="7" min="-250" max="-530">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="86" defense="86" />
+	<elements>
+		<element physicalPercent="1" />
+		<element holyPercent="1" />
+		<element deathPercent="-1" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="6">
+		<summon name="hardened usurper archer" interval="600000" chance="10" max="2" />
+		<summon name="hardened usurper warlock" interval="600000" chance="10" max="2" />
+		<summon name="hardened usurper knight" interval="600000" chance="10" max="2" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="FORMATION!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="36820" chance="16290" /><!-- fur shred -->
+		<item id="2386" chance="14910" /><!-- axe -->
+		<item id="36818" chance="11280" /><!-- lion cloak patch -->
+		<item id="36816" chance="8520" /><!-- lion crest -->
+		<item id="7632" chance="8020" /><!-- giant shimmering pearl -->
+		<item id="2456" chance="7520" /><!-- bow -->
+		<item id="9971" chance="7020" /><!-- gold ingot -->
+		<item id="8901" chance="6520" /><!-- spellbook of warding -->
+		<item id="8912" chance="4890" /><!-- springsprout rod -->
+		<item id="2153" chance="3510" /><!-- violet gem -->
+		<item id="8922" chance="3010" /><!-- wand of voodoo -->
+		<item id="2155" chance="3010" /><!-- green gem -->
+		<item id="26189" chance="2130" /><!-- ring of red plasma -->
+		<item id="26185" chance="2009" /><!-- ring of blue plasma -->
+		<item id="18413" chance="1500" /><!-- blue crystal shard -->
+		<item id="7443" chance="880" /><!-- bullseye potion -->
+	</loot>
+</monster>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Alchemist Vera" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="138" head="114" body="94" legs="78" feet="79" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Greetings, |PLAYERNAME|. Health and mana in a bottle - ask me for a {trade}." />
+		<parameter key="message_farewell" value="Drink wisely, |PLAYERNAME|." />
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="small health potion,8704,20;health potion,7618,45;mana potion,7620,50;strong health potion,7588,100;strong mana potion,7589,80" />
+	</parameters>
+</npc>

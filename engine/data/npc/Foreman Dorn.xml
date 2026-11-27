@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Foreman Dorn" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="160" head="95" body="116" legs="97" feet="115" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Careful down here, |PLAYERNAME|. The mine is not safe anymore. If you want to help, ask me about the {mine} or a {mission}." />
+		<parameter key="message_farewell" value="Watch your step in the dark, |PLAYERNAME|." />
+		<parameter key="module_keywords" value="1" />
+		<parameter key="keywords" value="mine;mission" />
+		<parameter key="keyword_reply1" value="We dug too deep and something moved in. My men will not go back in until it is dealt with." />
+		<parameter key="keyword_reply2" value="I am still counting who made it out. Come back later and I will have a job for you." />
+	</parameters>
+</npc>

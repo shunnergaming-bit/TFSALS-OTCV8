@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Werelion), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Werelion" nameDescription="a werelion" race="blood" experience="2200" speed="220">
+	<health now="2800" max="2800" />
+	<look type="1301" head="58" body="2" legs="94" feet="10" addons="3" corpse="36481" />
+	<targetchange interval="2000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="5" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="physical" interval="2000" chance="20" length="7" spread="3" min="-150" max="-250">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="holy" interval="2000" chance="10" range="3" min="-300" max="-410">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="holy" interval="2000" chance="10" range="3" min="-170" max="-350">
+			<attribute key="shootEffect" value="holy" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="40">
+		<defense name="healing" interval="2000" chance="20" min="100" max="150">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="50" />
+		<element deathPercent="45" />
+		<element firePercent="25" />
+		<element icePercent="-25" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="8472" countmax="2" chance="100000" /><!-- great spirit potion -->
+		<item id="7760" countmax="2" chance="5000" /><!-- small enchanted ruby -->
+		<item id="2666" countmax="2" chance="5000" /><!-- meat -->
+		<item id="7449" chance="5000" /><!-- crystal sword -->
+		<item id="10608" chance="5000" /><!-- lion's mane -->
+		<item id="2134" chance="1500" /><!-- silver brooch -->
+		<item id="2145" countmax="2" chance="1500" /><!-- small diamond -->
+		<item id="2391" chance="1500" /><!-- war hammer -->
+		<item id="2485" chance="1500" /><!-- doublet -->
+		<item id="2521" chance="1500" /><!-- dark shield -->
+		<item id="7413" chance="1500" /><!-- titan axe -->
+		<item id="7452" chance="1500" /><!-- spiked squelcher -->
+		<item id="7454" chance="1500" /><!-- glorious axe -->
+		<item id="8870" chance="1500" /><!-- spirit cloak -->
+		<item id="24849" chance="1500" /><!-- onyx chip -->
+		<item id="27047" chance="1500" /><!-- coral brooch -->
+		<item id="36601" chance="1500" /><!-- ivory carving -->
+		<item id="28393" chance="1500" /><!-- rainbow quartz -->
+		<item id="7456" chance="500" /><!-- noble axe -->
+		<item id="36664" chance="500" /><!-- white silk flower -->
+		<item id="36437" chance="100" /><!-- lion figurine -->
+	</loot>
+</monster>

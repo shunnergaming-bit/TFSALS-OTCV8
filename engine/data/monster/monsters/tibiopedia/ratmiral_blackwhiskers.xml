@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ratmiral_Blackwhiskers), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ratmiral Blackwhiskers" nameDescription="Ratmiral Blackwhiskers" race="blood" experience="50000" speed="230">
+	<health now="220000" max="220000" />
+	<look type="1377" corpse="6002" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-270" max="-500" />
+		<attack name="physical" interval="2000" chance="40" range="7" min="-300" max="-600">
+			<attribute key="shootEffect" value="whirlwindclub" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="40" radius="4" target="0" min="-300" max="-600">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="30" length="4" spread="0" min="-600" max="-1000">
+			<attribute key="areaEffect" value="purplenote" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="60" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="elite pirat" interval="1000" chance="30" max="1" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="JOIN ME, ME CREW!" yell="1" />
+		<voice sentence="Ye' can't bale out! JARRR!" />
+		<voice sentence="RAT 'YE CANNONS!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="3" chance="100000" /><!-- crystal coin -->
+		<item id="2152" countmax="39" chance="55000" /><!-- platinum coin -->
+		<item id="8472" countmax="19" chance="40000" /><!-- great spirit potion -->
+		<item id="8473" countmax="19" chance="40000" /><!-- ultimate health potion -->
+		<item id="7591" countmax="19" chance="30000" /><!-- great health potion -->
+		<item id="7590" countmax="19" chance="30000" /><!-- great mana potion -->
+		<item id="26029" countmax="19" chance="25000" /><!-- ultimate mana potion -->
+		<item id="7440" countmax="9" chance="22000" /><!-- mastermind potion -->
+		<item id="7443" countmax="9" chance="20000" /><!-- bullseye potion -->
+		<item id="38228" countmax="100" chance="17000" /><!-- pirate coin -->
+		<item id="38228" countmax="2" chance="17000" /><!-- pirate coin -->
+		<item id="7439" countmax="9" chance="16000" /><!-- berserk potion -->
+		<item id="38269" chance="8000" /><!-- Ratmiral's hat -->
+		<item id="38227" chance="7140" /><!-- small treasure chest -->
+		<item id="38234" chance="6250" /><!-- tiara -->
+		<item id="38235" chance="3570" /><!-- golden dustbin -->
+		<item id="35282" chance="2680" /><!-- amber -->
+		<item id="38237" chance="2680" /><!-- golden cheese wedge -->
+		<item id="38251" chance="2680" /><!-- soap -->
+		<item id="38351" chance="1790" /><!-- scrubbing brush -->
+		<item id="38270" chance="890" /><!-- cheesy membership card -->
+		<item id="38179" chance="890" /><!-- exotic amulet -->
+		<item id="38171" chance="890" /><!-- throwing axe -->
+		<item id="38173" chance="890" /><!-- bast legs -->
+		<item id="38172" chance="890" /><!-- exotic legs -->
+		<item id="55177" chance="890" /><!-- jungle survivor legs -->
+		<item id="38174" chance="890" /><!-- jungle bow -->
+		<item id="38180" chance="890" /><!-- jungle quiver -->
+		<item id="38170" chance="890" /><!-- jungle flail -->
+		<item id="38177" chance="890" /><!-- jungle rod -->
+		<item id="38178" chance="890" /><!-- jungle wand -->
+		<item id="38175" chance="890" /><!-- makeshift boots -->
+		<item id="38176" chance="890" /><!-- make-do boots -->
+	</loot>
+</monster>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cyclursus), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Cyclursus" nameDescription="a cyclursus" race="undead" experience="11775" speed="400">
+	<health now="13500" max="13500" />
+	<look type="1884" corpse="57539" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-715" />
+		<attack name="death" interval="2000" chance="25" range="7" min="-320" max="-640">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-400" max="-800">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="95" defense="95" />
+	<elements>
+		<element energyPercent="-3" />
+		<element earthPercent="-3" />
+		<element holyPercent="-3" />
+		<element firePercent="-3" />
+		<element icePercent="-3" />
+		<element deathPercent="-12" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Crrrrk!" />
+	</voices>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="2146" chance="20000" /><!-- small sapphire -->
+		<item id="18413" chance="20000" /><!-- blue crystal shard -->
+		<item id="18419" chance="20000" /><!-- cyan crystal fragment -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="57709" chance="20000" /><!-- deadly fangs -->
+		<item id="57710" chance="20000" /><!-- crystallized death -->
+		<item id="57696" chance="20000" /><!-- necromantic core -->
+		<item id="5741" chance="20000" /><!-- skull helmet -->
+	</loot>
+</monster>

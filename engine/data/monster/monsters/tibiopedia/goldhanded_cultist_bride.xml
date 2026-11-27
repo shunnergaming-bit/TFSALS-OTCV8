@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Goldhanded_Cultist_Bride), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Goldhanded Cultist Bride" nameDescription="a goldhanded cultist bride" race="blood" experience="2000" speed="300">
+	<health now="3000" max="3000" />
+	<look type="140" head="114" body="79" legs="100" feet="94" addons="2" corpse="24673" />
+	<targetchange interval="4000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-380" />
+		<attack name="physical" interval="2000" chance="15" range="7" radius="3" target="1" min="-100" max="-240">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30">
+		<defense name="speed" interval="2000" chance="10" speedchange="300" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="17" />
+		<element deathPercent="15" />
+		<element icePercent="15" />
+		<element firePercent="10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="You can't ever be rich enough!" />
+		<voice sentence="Give me your money!" />
+		<voice sentence="Money, money, money!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="3" chance="2800" /><!-- platinum coin -->
+		<item id="27617" chance="11210" /><!-- tiger eye -->
+		<item id="24850" chance="6540" /><!-- opal -->
+		<item id="28345" chance="23360" /><!-- golden brush -->
+		<item id="1997" chance="930" /><!-- golden bag -->
+		<item id="2004" chance="1870" /><!-- golden backpack -->
+		<item id="9971" chance="1870" /><!-- gold ingot -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="2157" chance="20000" /><!-- gold nugget -->
+		<item id="2148" countmax="100" chance="37380" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="37380" /><!-- gold coin -->
+		<item id="2148" countmax="44" chance="37380" /><!-- gold coin -->
+	</loot>
+</monster>

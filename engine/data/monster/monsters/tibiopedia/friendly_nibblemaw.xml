@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Friendly_Nibblemaw), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Friendly Nibblemaw" nameDescription="a friendly nibblemaw" race="blood" experience="0" speed="220">
+	<health now="2900" max="2900" />
+	<look type="1737" head="81" legs="94" corpse="53249" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="energy" interval="2000" chance="15" range="7" min="-116" max="-232">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" radius="3" target="0" min="-145" max="-290">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="27" defense="30" />
+</monster>

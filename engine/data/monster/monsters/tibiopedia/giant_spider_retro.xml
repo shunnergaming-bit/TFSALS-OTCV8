@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Giant_Spider_(Retro)), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Giant Spider (Retro)" nameDescription="a giant spider (retro)" race="venom" experience="900" speed="220">
+	<health now="1300" max="1300" />
+	<look type="910" corpse="2857" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-293" />
+		<attack name="earth" interval="2000" chance="40" range="7" min="-5" max="-7">
+			<attribute key="shootEffect" value="smallearth" />
+		</attack>
+		<attack name="earth" interval="2000" chance="40" range="7" min="-36" max="-70">
+			<attribute key="shootEffect" value="smallearth" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30" />
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Spider" interval="2000" chance="10" max="2" />
+	</summons>
+</monster>

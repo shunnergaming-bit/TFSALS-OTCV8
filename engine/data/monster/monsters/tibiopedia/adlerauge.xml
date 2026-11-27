@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Adlerauge), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Adlerauge" nameDescription="Adlerauge" race="blood" experience="75000" speed="220">
+	<health now="45000" max="45000" />
+	<look type="1901" head="113" body="38" legs="86" feet="57" corpse="57841" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-2000" />
+		<attack name="physical" interval="2000" chance="25" range="7" min="-520" max="-1040">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-650" max="-1300">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="650" max="1300">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Bull's Eye!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="50" chance="100000" /><!-- platinum coin -->
+		<item id="2147" countmax="5" chance="18950" /><!-- small ruby -->
+		<item id="2145" countmax="5" chance="20000" /><!-- small diamond -->
+		<item id="2146" countmax="5" chance="23160" /><!-- small sapphire -->
+		<item id="2143" chance="11580" /><!-- white pearl -->
+		<item id="2144" chance="16840" /><!-- black pearl -->
+		<item id="2155" chance="10530" /><!-- green gem -->
+		<item id="2154" chance="29470" /><!-- yellow gem -->
+		<item id="2156" chance="33680" /><!-- red gem -->
+		<item id="2158" chance="15790" /><!-- blue gem -->
+		<item id="35425" chance="4210" /><!-- white gem -->
+		<item id="2153" chance="6320" /><!-- violet gem -->
+		<item id="9971" chance="9470" /><!-- gold ingot -->
+		<item id="18435" countmax="17" chance="12630" /><!-- prismatic bolt -->
+		<item id="18304" countmax="30" chance="1050" /><!-- crystalline arrow -->
+		<item id="7368" countmax="20" chance="21050" /><!-- assassin star -->
+		<item id="57810" chance="9470" /><!-- personal letter of Adlerauge I -->
+		<item id="57811" chance="20000" /><!-- personal letter of Adlerauge II -->
+		<item id="57812" chance="20000" /><!-- personal letter of Adlerauge III -->
+		<item id="57655" chance="11580" /><!-- stag parchment -->
+		<item id="57734" chance="6320" /><!-- salvaged silver parts -->
+		<item id="6300" chance="10530" /><!-- death ring -->
+		<item id="2489" chance="8420" /><!-- dark armor -->
+		<item id="2479" chance="3160" /><!-- strange helmet -->
+		<item id="7404" chance="8420" /><!-- assassin dagger -->
+		<item id="38505" chance="3160" /><!-- red quiver -->
+		<item id="7884" chance="3160" /><!-- terra mantle -->
+		<item id="15644" chance="3160" /><!-- ornate crossbow -->
+		<item id="8855" chance="3160" /><!-- composite hornbow -->
+		<item id="57654" chance="10530" /><!-- cuirass plate -->
+		<item id="57772" chance="20000" /><!-- stag shield refinement plans -->
+		<item id="57628" chance="21050" /><!-- repair kit for boats -->
+	</loot>
+</monster>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Eldritch_Dragon_Lord), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Eldritch Dragon Lord" nameDescription="Eldritch Dragon Lord" race="blood" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="1879" corpse="49645" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-10" max="-20">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8">
+		<defense name="healing" interval="2000" chance="10" min="10" max="20">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity fire="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="THIS HOARD IS MINE NOW!" yell="1" />
+		<voice sentence="ALL MIIINE!" yell="1" />
+		<voice sentence="RISE UP MY COMPANIONS!!!" yell="1" />
+		<voice sentence="RISE UP MY FELLOWS!!!" yell="1" />
+		<voice sentence="THIEFS!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="2672" chance="20000" /><!-- dragon ham -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="32715" chance="20000" /><!-- giant ruby -->
+		<item id="35278" chance="20000" /><!-- giant amethyst -->
+		<item id="32716" chance="20000" /><!-- giant emerald -->
+		<item id="7589" chance="20000" /><!-- strong mana potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="26029" chance="20000" /><!-- ultimate mana potion -->
+		<item id="26030" chance="20000" /><!-- ultimate spirit potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="26031" chance="20000" /><!-- supreme health potion -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="27594" chance="20000" /><!-- dragon tongue -->
+		<item id="57702" chance="20000" /><!-- golden claw -->
+		<item id="57700" chance="20000" /><!-- cryptic fossil -->
+		<item id="57699" chance="20000" /><!-- fetid heart -->
+		<item id="7430" chance="20000" /><!-- dragonbone staff -->
+		<item id="2516" chance="20000" /><!-- dragon shield -->
+		<item id="2187" chance="20000" /><!-- wand of inferno -->
+		<item id="2392" chance="20000" /><!-- fire sword -->
+		<item id="7402" chance="20000" /><!-- dragon slayer -->
+		<item id="57648" chance="20000" /><!-- fiery crypt rune -->
+	</loot>
+</monster>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lion_Archer), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Lion Archer" nameDescription="a lion archer" race="blood" experience="0" speed="250">
+	<health now="7300" max="7300" />
+	<look type="1316" body="78" legs="57" feet="57" addons="2" corpse="36617" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="6" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="physical" interval="2000" chance="100" range="7" min="0" max="-400">
+			<attribute key="shootEffect" value="burstarrow" />
+		</attack>
+		<attack name="holy" interval="6000" chance="22" range="7" radius="4" target="1" min="-200" max="-500">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="holy" interval="4000" chance="12" range="7" min="-400" max="-500">
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="ice" interval="4000" chance="17" radius="3" target="0" min="-400" max="-500">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="86" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

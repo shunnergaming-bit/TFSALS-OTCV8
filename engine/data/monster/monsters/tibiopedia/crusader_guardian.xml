@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Crusader_Guardian), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Crusader Guardian" nameDescription="a crusader guardian" race="venom" experience="0" speed="220">
+	<health now="3400" max="3400" />
+	<look type="1847" head="114" body="38" feet="39" addons="1" corpse="6079" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-349" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-88" max="-176">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-110" max="-220">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30" />
+	<voices interval="5000" chance="10">
+		<voice sentence="Surrender or die!" />
+		<voice sentence="The pen is *not* mightier than the sword!" />
+		<voice sentence="Protect Sir Leonard!" />
+	</voices>
+</monster>

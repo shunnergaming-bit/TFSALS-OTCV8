@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Bloodback), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Bloodback" nameDescription="Bloodback" race="blood" experience="4000" speed="250">
+	<health now="5200" max="5200" />
+	<look type="1039" corpse="30374" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-290" />
+		<attack name="physical" interval="1000" chance="20" range="7" min="-100" max="-420" />
+		<attack name="speed" interval="2000" chance="15" range="7" speedchange="-600" duration="20000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="death" interval="1000" chance="14" length="5" spread="0" min="-100" max="-200">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="45">
+		<defense name="healing" interval="4000" chance="15" min="150" max="345">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Wereboar" interval="2000" chance="20" max="2" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="You will DIE!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="10" chance="100000" /><!-- platinum coin -->
+		<item id="7591" countmax="10" chance="100000" /><!-- great health potion -->
+		<item id="18420" countmax="2" chance="100000" /><!-- red crystal fragment -->
+		<item id="7760" countmax="3" chance="100000" /><!-- small enchanted ruby -->
+		<item id="7432" chance="100000" /><!-- furry club -->
+		<item id="2156" chance="100000" /><!-- red gem -->
+		<item id="7452" chance="100000" /><!-- spiked squelcher -->
+		<item id="2197" chance="100000" /><!-- stone skin amulet -->
+		<item id="24709" countmax="2" chance="100000" /><!-- wereboar hooves -->
+		<item id="24743" chance="100000" /><!-- wereboar loincloth -->
+		<item id="24710" countmax="2" chance="100000" /><!-- wereboar tusks -->
+		<item id="7419" chance="400" /><!-- dreaded cleaver -->
+		<item id="24741" chance="400" /><!-- fur armor -->
+		<item id="7457" chance="400" /><!-- fur boots -->
+		<item id="24758" chance="250" /><!-- wereboar trophy -->
+		<item id="25172" chance="250" /><!-- silver token -->
+		<item id="24740" chance="100" /><!-- wolf backpack -->
+	</loot>
+</monster>

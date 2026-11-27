@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ahau), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ahau" nameDescription="Ahau" race="blood" experience="17500" speed="700">
+	<health now="8500" max="8500" />
+	<look type="1591" corpse="47060" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1700" min="0" max="-456" />
+		<attack name="earth" interval="2000" chance="20" range="1" min="-350" max="-422">
+			<attribute key="areaEffect" value="greensmoke" />
+		</attack>
+		<attack name="fire" interval="2000" chance="40" length="5" spread="0" min="-400" max="-500" />
+		<attack name="earth" interval="2000" chance="30" radius="2" target="0" min="-415" max="-570">
+			<attribute key="areaEffect" value="stones" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" radius="3" target="0" min="-460" max="-500">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="64" />
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="WAAAHNGH!!!" yell="1" />
+		<voice sentence="Awrrrgh!" />
+		<voice sentence="IKSPUTUTU!!" yell="1" />
+		<voice sentence="Hwaaarrrh!!!" />
+		<voice sentence="Wraaahgh?!" />
+		<voice sentence="AAAAAH!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="45569" chance="100000" /><!-- the living idol of tukh -->
+		<item id="45518" chance="50000" /><!-- rotten feather -->
+		<item id="7591" countmax="5" chance="40000" /><!-- great health potion -->
+		<item id="8472" chance="25530" /><!-- great spirit potion -->
+		<item id="7590" countmax="5" chance="34040" /><!-- great mana potion -->
+		<item id="45519" chance="32980" /><!-- ritual tooth -->
+		<item id="35426" countmax="8" chance="5320" /><!-- diamond -->
+		<item id="35280" chance="3190" /><!-- amber with a bug -->
+		<item id="35282" chance="5320" /><!-- amber -->
+		<item id="26189" chance="3500" /><!-- ring of red plasma -->
+		<item id="26187" chance="3500" /><!-- ring of green plasma -->
+		<item id="26185" chance="3500" /><!-- ring of blue plasma -->
+		<item id="26200" chance="3500" /><!-- collar of red plasma -->
+		<item id="26198" chance="3500" /><!-- collar of blue plasma -->
+		<item id="26199" chance="3500" /><!-- collar of green plasma -->
+		<item id="45523" chance="1000" /><!-- broken Iks headpiece -->
+		<item id="45521" chance="1000" /><!-- broken macuahuitl -->
+		<item id="45522" chance="1000" /><!-- broken Iks faulds -->
+		<item id="45524" chance="1000" /><!-- broken Iks cuirass -->
+	</loot>
+</monster>

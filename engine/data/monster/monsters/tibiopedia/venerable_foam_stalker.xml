@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Venerable_Foam_Stalker), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Venerable Foam Stalker" nameDescription="a venerable foam stalker" race="blood" experience="3740" speed="220">
+	<health now="5650" max="5650" />
+	<look type="1562" corpse="20511" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="2" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-420" />
+		<attack name="physical" interval="2000" chance="25" range="7" min="-200" max="-400">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-250" max="-500">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30" />
+	<loot>
+		<item id="2152" countmax="40" chance="100000" /><!-- platinum coin -->
+		<item id="2144" chance="3770" /><!-- black pearl -->
+		<item id="2145" chance="7550" /><!-- small diamond -->
+		<item id="2149" countmax="2" chance="13210" /><!-- small emerald -->
+		<item id="5022" countmax="2" chance="11320" /><!-- orichalcum pearl -->
+		<item id="2143" chance="3770" /><!-- white pearl -->
+		<item id="7632" chance="7550" /><!-- giant shimmering pearl -->
+		<item id="5944" chance="5660" /><!-- soul orb -->
+		<item id="7589" chance="11320" /><!-- strong mana potion -->
+		<item id="44437" chance="7550" /><!-- coral branch -->
+		<item id="44438" chance="7550" /><!-- flotsam -->
+		<item id="44271" chance="100000" /><!-- foam stalker spume -->
+		<item id="2404" chance="3770" /><!-- combat knife -->
+		<item id="7892" chance="9430" /><!-- glacier shoes -->
+		<item id="2381" chance="13210" /><!-- halberd -->
+		<item id="2401" chance="9430" /><!-- staff -->
+		<item id="7386" chance="1890" /><!-- mercenary sword -->
+		<item id="2383" chance="3770" /><!-- spike sword -->
+		<item id="7886" chance="5660" /><!-- terra boots -->
+		<item id="2477" chance="5660" /><!-- knight legs -->
+		<item id="3973" chance="3770" /><!-- tusk shield -->
+		<item id="2240" chance="3770" /><!-- remains of a fish -->
+		<item id="2245" chance="13210" /><!-- twigs -->
+	</loot>
+</monster>

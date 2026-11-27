@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Headwalker), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Headwalker" nameDescription="a headwalker" race="venom" experience="2250" speed="330">
+	<health now="2460" max="2460" />
+	<look type="1856" head="94" body="42" legs="59" feet="42" corpse="56541" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-320" />
+		<attack name="lifedrain" interval="2000" chance="15" range="7" min="-195" max="-230">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="7" min="-200" max="-260">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="15" length="7" spread="3" min="-195" max="-205">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="drunk" interval="2000" chance="10" range="7" duration="5000">
+			<attribute key="areaEffect" value="stun" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="38" />
+	<elements>
+		<element energyPercent="15" />
+		<element earthPercent="-5" />
+		<element holyPercent="-5" />
+		<element icePercent="-5" />
+		<element deathPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Too ... much ... knowledge ..." />
+		<voice sentence="Knowledge is power!" />
+		<voice sentence="I will drink your thoughts!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="12" chance="68560" /><!-- platinum coin -->
+		<item id="2144" chance="780" /><!-- black pearl -->
+		<item id="2143" chance="3520" /><!-- white pearl -->
+		<item id="7632" chance="5510" /><!-- giant shimmering pearl -->
+		<item id="7588" chance="4300" /><!-- strong health potion -->
+		<item id="56418" chance="7250" /><!-- torn page -->
+		<item id="56416" chance="4470" /><!-- book with an hourglass -->
+		<item id="2168" chance="430" /><!-- life ring -->
+		<item id="2200" chance="2210" /><!-- protection amulet -->
+		<item id="56433" chance="520" /><!-- blank imbuement scroll -->
+		<item id="2148" countmax="100" chance="95310" /><!-- gold coin -->
+	</loot>
+</monster>

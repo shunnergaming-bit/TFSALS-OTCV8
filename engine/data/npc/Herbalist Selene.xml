@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Herbalist Selene" script="collect_mission.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="138" head="0" body="85" legs="101" feet="115" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Good day, |PLAYERNAME|. You have gentle hands, I can tell. Would you hear about a {mission}?" />
+		<parameter key="message_farewell" value="May the moon light your way, |PLAYERNAME|." />
+	</parameters>
+</npc>

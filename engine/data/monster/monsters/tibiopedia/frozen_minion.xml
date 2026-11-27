@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Frozen_Minion), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Frozen Minion" nameDescription="a frozen minion" race="blood" experience="230" speed="200">
+	<health now="2200" max="2200" />
+	<look type="53" corpse="5998" />
+	<targetchange interval="2000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="10" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-196" />
+		<attack name="ice" interval="2000" chance="15" min="-150" max="-200">
+			<attribute key="shootEffect" value="snowball" />
+		</attack>
+	</attacks>
+	<defenses armor="7" defense="9" />
+	<immunities>
+		<immunity ice="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sugar_Cube_Worker), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Sugar Cube Worker" nameDescription="a sugar cube worker" race="undead" experience="20" speed="270">
+	<health now="65" max="65" />
+	<look type="1756" corpse="53369" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="65" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1" />
+	</attacks>
+	<defenses armor="8" defense="5" />
+	<elements>
+		<element earthPercent="30" />
+		<element icePercent="10" />
+		<element energyPercent="-5" />
+		<element firePercent="-5" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Please do not obstruct our work." />
+		<voice sentence="So much work in the Chocolate Mines!" />
+		<voice sentence="Petulant sugar balls ..." />
+	</voices>
+</monster>

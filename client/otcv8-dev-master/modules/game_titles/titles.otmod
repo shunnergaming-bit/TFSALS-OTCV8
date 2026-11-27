@@ -1,0 +1,8 @@
+Module
+  name: game_titles
+  description: Persistent player titles above names
+  sandboxed: true
+  scripts: [ titles ]
+  dependencies: [ game_interface ]
+  @onLoad: init()
+  @onUnload: terminate()

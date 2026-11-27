@@ -1,0 +1,7 @@
+Font
+  name: blade2-terminus-14px-bold
+  texture: blade2-terminus-14px-bold
+  height: 16
+  glyph-size: 13 16
+  space-width: 4
+  y-offset: 2

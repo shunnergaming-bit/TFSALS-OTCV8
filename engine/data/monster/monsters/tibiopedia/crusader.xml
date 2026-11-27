@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Crusader), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Crusader" nameDescription="a crusader" race="venom" experience="3300" speed="240">
+	<health now="3400" max="3400" />
+	<look type="1847" head="114" body="19" feet="78" corpse="56486" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-330" />
+		<attack name="physical" interval="2000" chance="40" range="7" min="-200" max="-250">
+			<attribute key="shootEffect" value="arrow" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="7" radius="3" target="1" min="-210" max="-230">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" radius="3" target="0" min="-190" max="-240">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="52" defense="52">
+		<defense name="healing" interval="2000" chance="15" min="220" max="240">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="10" />
+		<element energyPercent="10" />
+		<element holyPercent="10" />
+		<element firePercent="5" />
+		<element earthPercent="-5" />
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Thepen is *not* mighter than the sword!" />
+		<voice sentence="Surrender or die!" />
+		<voice sentence="I'm just a dummy text. Edit me!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="12" chance="62960" /><!-- platinum coin -->
+		<item id="9970" countmax="3" chance="6960" /><!-- small topaz -->
+		<item id="24849" chance="50" /><!-- onyx chip -->
+		<item id="7632" chance="3050" /><!-- giant shimmering pearl -->
+		<item id="7588" chance="5890" /><!-- strong health potion -->
+		<item id="56418" chance="7320" /><!-- torn page -->
+		<item id="2430" chance="3510" /><!-- knight axe -->
+		<item id="2532" chance="1630" /><!-- ancient shield -->
+		<item id="2475" chance="710" /><!-- warrior helmet -->
+		<item id="2347" chance="3660" /><!-- cookbook -->
+		<item id="2148" countmax="100" chance="84040" /><!-- gold coin -->
+	</loot>
+</monster>

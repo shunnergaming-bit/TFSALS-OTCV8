@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mazzinor), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Mazzinor" nameDescription="Mazzinor" race="blood" experience="100000" speed="230">
+	<health now="300000" max="300000" />
+	<look type="1062" head="85" body="7" legs="3" feet="15" addons="2" corpse="8721" />
+	<targetchange interval="2000" chance="4" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="98" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="holy" interval="2000" chance="10" range="7" min="-135" max="-700">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" range="7" radius="3" target="1" min="-90" max="-500">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="10" range="7" radius="5" target="1" min="-135" max="-280">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" length="8" spread="0" min="-210" max="-600">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="holy" interval="2000" chance="10" length="8" spread="0" min="-210" max="-700">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="MAZZINOR PREPARES TO ELECTROCUTE THE WHOLE ROOM!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="38" chance="90000" /><!-- platinum coin -->
+		<item id="2160" countmax="5" chance="70000" /><!-- crystal coin -->
+		<item id="26029" countmax="8" chance="70000" /><!-- ultimate mana potion -->
+		<item id="26030" countmax="4" chance="70000" /><!-- ultimate spirit potion -->
+		<item id="26031" countmax="4" chance="70000" /><!-- supreme health potion -->
+		<item id="7439" countmax="2" chance="70000" /><!-- berserk potion -->
+		<item id="7440" countmax="2" chance="70000" /><!-- mastermind potion -->
+		<item id="24849" countmax="12" chance="70000" /><!-- onyx chip -->
+		<item id="2149" countmax="12" chance="70000" /><!-- small emerald -->
+		<item id="5954" chance="70000" /><!-- demon horn -->
+		<item id="7893" chance="70000" /><!-- lightning boots -->
+		<item id="2156" chance="70000" /><!-- red gem -->
+		<item id="2153" chance="70000" /><!-- violet gem -->
+		<item id="2197" chance="70000" /><!-- stone skin amulet -->
+		<item id="8920" chance="70000" /><!-- wand of starstorm -->
+		<item id="25377" countmax="4" chance="30000" /><!-- gold token -->
+		<item id="7404" chance="30000" /><!-- assassin dagger -->
+		<item id="8878" chance="30000" /><!-- crystalline armor -->
+		<item id="7419" chance="30000" /><!-- dreaded cleaver -->
+		<item id="26175" chance="30000" /><!-- frozen lightning -->
+		<item id="30588" chance="1000" /><!-- sinister book -->
+		<item id="13760" chance="10" /><!-- wand of dimensions -->
+	</loot>
+</monster>

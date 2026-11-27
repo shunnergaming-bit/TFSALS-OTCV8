@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lizard_Commander), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Lizard Commander" nameDescription="a lizard commander" race="blood" experience="240" speed="176">
+	<health now="160" max="160" />
+	<look type="1930" head="117" body="25" legs="11" feet="79" corpse="58081" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-125" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-34" max="-69">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="4" defense="4" />
+	<elements>
+		<element earthPercent="15" />
+		<element holyPercent="-5" />
+		<element icePercent="-5" />
+		<element firePercent="-10" />
+	</elements>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="7618" countmax="4" chance="25380" /><!-- health potion -->
+		<item id="7620" countmax="3" chance="27410" /><!-- mana potion -->
+		<item id="2149" chance="6600" /><!-- small emerald -->
+		<item id="5876" chance="20000" /><!-- lizard leather -->
+		<item id="5881" chance="1520" /><!-- lizard scale -->
+		<item id="57994" chance="17260" /><!-- lizard tail -->
+		<item id="2201" chance="48220" /><!-- dragon necklace -->
+		<item id="2483" chance="9140" /><!-- scale armor -->
+		<item id="2148" countmax="25" chance="73600" /><!-- gold coin -->
+	</loot>
+</monster>

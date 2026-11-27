@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Hardened_Usurper_Archer), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Hardened Usurper Archer" nameDescription="a hardened usurper archer" race="blood" experience="0" speed="250">
+	<health now="7300" max="7300" />
+	<look type="1316" head="57" body="38" legs="21" feet="21" addons="2" corpse="36617" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="physical" interval="2000" chance="100" range="7" min="0" max="-430">
+			<attribute key="shootEffect" value="burstarrow" />
+		</attack>
+		<attack name="death" interval="6000" chance="8" range="7" min="-160" max="-485">
+			<attribute key="shootEffect" value="smallholy" />
+		</attack>
+		<attack name="death" interval="4000" chance="6" range="7" min="-160" max="-545">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="ice" interval="4000" chance="6" radius="3" target="1" min="-150" max="-425">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="50" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

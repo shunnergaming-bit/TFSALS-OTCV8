@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Afflicted_Strider), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Afflicted Strider" nameDescription="an afflicted strider" race="blood" experience="6550" speed="270">
+	<health now="10000" max="10000" />
+	<look type="1403" corpse="39375" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-600" />
+		<attack name="earth" interval="2000" chance="30" range="3" min="-550" max="-650">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+		<attack name="death" interval="2000" chance="40" radius="5" target="0" min="-650" max="-800">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="68" defense="68">
+		<defense name="speed" interval="2000" chance="25" speedchange="450" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="15" />
+		<element earthPercent="10" />
+		<element physicalPercent="5" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="16" chance="70000" /><!-- platinum coin -->
+		<item id="39446" countmax="3" chance="10940" /><!-- afflicted strider worms -->
+		<item id="2427" chance="9410" /><!-- guardian halberd -->
+		<item id="7449" chance="8940" /><!-- crystal sword -->
+		<item id="2153" chance="6940" /><!-- violet gem -->
+		<item id="18414" chance="5410" /><!-- violet crystal shard -->
+		<item id="2485" chance="5060" /><!-- doublet -->
+		<item id="18415" chance="6820" /><!-- green crystal shard -->
+		<item id="8872" chance="3760" /><!-- belted cape -->
+		<item id="39445" chance="4820" /><!-- afflicted strider head -->
+		<item id="2476" chance="4590" /><!-- knight armor -->
+		<item id="8870" chance="3060" /><!-- spirit cloak -->
+		<item id="7899" chance="2470" /><!-- magma coat -->
+		<item id="2409" chance="2240" /><!-- serpent sword -->
+		<item id="2420" chance="3760" /><!-- machete -->
+		<item id="2413" chance="1060" /><!-- broadsword -->
+		<item id="8871" chance="2240" /><!-- focus cape -->
+		<item id="2396" chance="2240" /><!-- ice rapier -->
+		<item id="7413" chance="1880" /><!-- titan axe -->
+		<item id="7407" chance="1410" /><!-- haunted blade -->
+		<item id="7386" chance="1530" /><!-- mercenary sword -->
+		<item id="2430" chance="1290" /><!-- knight axe -->
+	</loot>
+</monster>

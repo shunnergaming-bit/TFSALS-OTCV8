@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Jaracal), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Jaracal" nameDescription="a jaracal" race="blood" experience="2460" speed="360">
+	<health now="3200" max="3200" />
+	<look type="1961" body="97" legs="76" feet="57" corpse="5994" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-315" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-120" max="-240">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-150" max="-300">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="65" />
+	<elements>
+		<element firePercent="15" />
+		<element deathPercent="10" />
+		<element holyPercent="10" />
+		<element physicalPercent="5" />
+		<element energyPercent="-5" />
+		<element earthPercent="-5" />
+		<element icePercent="-10" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Roarrr!" />
+		<voice sentence="Grrrrr." />
+	</voices>
+	<loot>
+		<item id="2152" countmax="16" chance="89440" /><!-- platinum coin -->
+		<item id="7588" chance="14680" /><!-- strong health potion -->
+		<item id="2671" chance="1650" /><!-- ham -->
+		<item id="3962" chance="2880" /><!-- beastslayer axe -->
+		<item id="7432" chance="4250" /><!-- furry club -->
+	</loot>
+</monster>

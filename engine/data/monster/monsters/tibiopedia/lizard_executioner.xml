@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lizard_Executioner), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Lizard Executioner" nameDescription="a lizard executioner" race="blood" experience="90" speed="164">
+	<health now="74" max="74" />
+	<look type="1929" head="114" body="57" legs="115" feet="96" corpse="58085" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-50" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-16" max="-32">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="3" defense="3" />
+	<elements>
+		<element earthPercent="20" />
+		<element holyPercent="-10" />
+		<element firePercent="-10" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Zztab Zztab!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="7618" chance="18780" /><!-- health potion -->
+		<item id="57994" chance="5580" /><!-- lizard tail -->
+		<item id="5881" chance="250" /><!-- lizard scale -->
+		<item id="5876" chance="1520" /><!-- lizard leather -->
+		<item id="2398" chance="510" /><!-- mace -->
+		<item id="2388" chance="760" /><!-- hatchet -->
+		<item id="3975" chance="760" /><!-- salamander shield -->
+		<item id="3963" chance="1520" /><!-- templar scytheblade -->
+		<item id="2148" countmax="25" chance="60910" /><!-- gold coin -->
+	</loot>
+</monster>

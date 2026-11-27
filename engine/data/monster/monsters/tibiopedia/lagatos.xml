@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lagatos), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Lagatos" nameDescription="Lagatos" race="blood" experience="0" speed="220">
+	<health now="35189" max="35189" />
+	<look type="241" corpse="6344" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="death" interval="2000" chance="15" range="7" min="0" max="-587">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55" />
+	<elements>
+		<element holyPercent="10" />
+		<element icePercent="10" />
+		<element earthPercent="-1" />
+	</elements>
+</monster>

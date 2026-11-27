@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lersatio), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Lersatio" nameDescription="Lersatio" race="undead" experience="2500" speed="220">
+	<health now="2000" max="2000" />
+	<look type="287" corpse="8937" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-321" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="0" max="-258">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40" />
+	<elements>
+		<element holyPercent="-1" />
+		<element firePercent="-1" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="The monsters in the mirrors will come eat your dreams." />
+		<voice sentence="Your pitiful life has come to an end" />
+		<voice sentence="One day I will see my pretty face in a mirror again." />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="5" chance="13920" /><!-- platinum coin -->
+		<item id="2144" chance="1270" /><!-- black pearl -->
+		<item id="12405" chance="87340" /><!-- blood preservation -->
+		<item id="7588" chance="15190" /><!-- strong health potion -->
+		<item id="2214" chance="12660" /><!-- ring of healing -->
+		<item id="2534" chance="1270" /><!-- vampire shield -->
+		<item id="7419" chance="1270" /><!-- dreaded cleaver -->
+		<item id="2148" countmax="100" chance="97470" /><!-- gold coin -->
+	</loot>
+</monster>

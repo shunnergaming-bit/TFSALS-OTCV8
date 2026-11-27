@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Rootthing_Nutshell), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Rootthing Nutshell" nameDescription="a rootthing nutshell" race="venom" experience="9940" speed="380">
+	<health now="13500" max="13500" />
+	<look type="1760" corpse="9867" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-150" max="-670" />
+		<attack name="earth" interval="2000" chance="20" radius="3" target="0" min="-750" max="-1100">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+		<attack name="physical" interval="2000" chance="17" range="6" min="-400" max="-700">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="85" defense="85" />
+	<elements>
+		<element physicalPercent="25" />
+		<element energyPercent="15" />
+		<element holyPercent="5" />
+		<element icePercent="-5" />
+		<element deathPercent="-10" />
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="&lt;CREEAK&gt;" yell="1" />
+		<voice sentence="&lt;KNARRR&gt;" yell="1" />
+		<voice sentence="&lt;KNOORRR&gt;" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="41" chance="88000" /><!-- platinum coin -->
+		<item id="53501" chance="7160" /><!-- demon root -->
+		<item id="53502" chance="3940" /><!-- resin parasite -->
+		<item id="2149" chance="3030" /><!-- small emerald -->
+		<item id="2438" chance="830" /><!-- epee -->
+		<item id="2155" chance="730" /><!-- green gem -->
+		<item id="8880" chance="550" /><!-- swamplair armor -->
+		<item id="6553" chance="90" /><!-- ruthless axe -->
+		<item id="34233" chance="30" /><!-- terra helmet -->
+		<item id="50643" chance="110" /><!-- preserved pink seed -->
+		<item id="50644" chance="110" /><!-- preserved red seed -->
+		<item id="50648" chance="110" /><!-- preserved yellow seed -->
+	</loot>
+</monster>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Renegade_Quara_Constrictor), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Renegade Quara Constrictor" nameDescription="a renegade quara constrictor" race="blood" experience="1250" speed="380">
+	<health now="1500" max="1500" />
+	<look type="46" corpse="6065" />
+	<targetchange interval="2000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="20" />
+		<flag canwalkonfire="1" />
+		<flag lightlevel="2" />
+		<flag lightcolor="35" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-140" />
+		<attack name="speed" interval="2000" chance="10" range="7" speedchange="-600" duration="8000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="20">
+		<defense name="healing" interval="3000" chance="35" min="150" max="300">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="-5" />
+		<element energyPercent="-25" />
+	</elements>
+	<immunities>
+		<immunity drown="1" />
+		<immunity fire="1" />
+		<immunity ice="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="3" chance="79280" /><!-- platinum coin -->
+		<item id="12443" chance="15240" /><!-- quara tentacle -->
+		<item id="2178" chance="6880" /><!-- mind stone -->
+		<item id="2214" chance="5580" /><!-- ring of healing -->
+		<item id="7590" countmax="5" chance="5390" /><!-- great mana potion -->
+		<item id="2670" countmax="4" chance="5300" /><!-- shrimp -->
+		<item id="2150" countmax="2" chance="5200" /><!-- small amethyst -->
+		<item id="2147" countmax="2" chance="4650" /><!-- small ruby -->
+		<item id="7368" countmax="7" chance="4460" /><!-- assassin star -->
+		<item id="15649" countmax="10" chance="3720" /><!-- vortex bolt -->
+		<item id="18414" chance="1210" /><!-- violet crystal shard -->
+		<item id="8911" chance="740" /><!-- northwind rod -->
+		<item id="5895" chance="370" /><!-- fish fin -->
+		<item id="2114" chance="190" /><!-- piggy bank -->
+	</loot>
+</monster>

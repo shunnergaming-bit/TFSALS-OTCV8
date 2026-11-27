@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Tropical_Desolator), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Tropical Desolator" nameDescription="Tropical Desolator" race="undead" experience="23000" speed="220">
+	<health now="15500" max="15500" />
+	<look type="1589" corpse="47052" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1100" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-400" max="-800">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-500" max="-1000">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="500" max="1000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Bound Iks Aucar" interval="2000" chance="10" max="2" />
+	</summons>
+	<loot>
+		<item id="2152" countmax="88" chance="100000" /><!-- platinum coin -->
+		<item id="2676" countmax="6" chance="38240" /><!-- banana -->
+		<item id="2678" countmax="6" chance="37250" /><!-- coconut -->
+		<item id="5097" countmax="4" chance="33330" /><!-- mango -->
+		<item id="12415" countmax="5" chance="38240" /><!-- pineapple -->
+		<item id="2682" countmax="5" chance="29410" /><!-- melon -->
+		<item id="2143" countmax="6" chance="43140" /><!-- white pearl -->
+		<item id="2144" countmax="8" chance="50000" /><!-- black pearl -->
+		<item id="24850" countmax="4" chance="28430" /><!-- opal -->
+		<item id="28393" countmax="6" chance="36270" /><!-- rainbow quartz -->
+		<item id="18415" countmax="4" chance="30390" /><!-- green crystal shard -->
+		<item id="2155" chance="8820" /><!-- green gem -->
+		<item id="2156" countmax="2" chance="26470" /><!-- red gem -->
+		<item id="7632" countmax="2" chance="15690" /><!-- giant shimmering pearl -->
+		<item id="9971" countmax="2" chance="18630" /><!-- gold ingot -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="980" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="26184" chance="1960" /><!-- collar of red plasma -->
+		<item id="26182" chance="3920" /><!-- collar of blue plasma -->
+		<item id="26183" chance="3920" /><!-- collar of green plasma -->
+		<item id="55143" chance="20000" /><!-- collar of orange plasma -->
+		<item id="56434" chance="4900" /><!-- etcher -->
+		<item id="56579" chance="5880" /><!-- proficiency catalyst -->
+		<item id="56647" chance="1960" /><!-- scallop shell -->
+	</loot>
+</monster>

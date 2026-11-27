@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Monster), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Monster" nameDescription="The Monster" race="blood" experience="30000" speed="360">
+	<health now="45000" max="45000" />
+	<look type="1600" corpse="47238" />
+	<targetchange interval="4000" chance="15" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-2800" />
+		<attack name="energy" interval="2000" chance="35" range="3" radius="5" target="1" min="-600" max="-1200">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="59" defense="54">
+		<defense name="healing" interval="2000" chance="25" min="900" max="2400">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="GORARRRRR!!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" chance="100000" /><!-- platinum coin -->
+		<item id="2156" countmax="2" chance="35542" /><!-- red gem -->
+		<item id="8473" chance="27000" /><!-- ultimate health potion -->
+		<item id="26029" chance="24300" /><!-- ultimate mana potion -->
+		<item id="26030" chance="25750" /><!-- ultimate spirit potion -->
+		<item id="7440" chance="23200" /><!-- mastermind potion -->
+		<item id="54262" chance="23200" /><!-- transcendence potion -->
+		<item id="7439" chance="24800" /><!-- berserk potion -->
+		<item id="7443" chance="23500" /><!-- bullseye potion -->
+		<item id="2154" chance="26200" /><!-- yellow gem -->
+		<item id="2158" chance="25100" /><!-- blue gem -->
+		<item id="2155" chance="24600" /><!-- green gem -->
+		<item id="2153" chance="25350" /><!-- violet gem -->
+		<item id="35278" chance="4300" /><!-- giant amethyst -->
+		<item id="35279" chance="4600" /><!-- giant topaz -->
+		<item id="32716" chance="4500" /><!-- giant emerald -->
+		<item id="36434" chance="900" /><!-- raw watermelon tourmaline -->
+		<item id="45585" chance="420" /><!-- alchemist's notepad -->
+		<item id="45579" chance="390" /><!-- antler-horn helmet -->
+		<item id="45586" chance="450" /><!-- mutant bone kilt -->
+		<item id="45582" chance="430" /><!-- mutated skin armor -->
+		<item id="45581" chance="410" /><!-- mutated skin legs -->
+		<item id="45580" chance="440" /><!-- stitched mutant hide legs -->
+		<item id="45583" chance="460" /><!-- alchemist's boots -->
+		<item id="45584" chance="400" /><!-- mutant bone boots -->
+		<item id="55175" chance="400" /><!-- mutant hide trousers -->
+	</loot>
+</monster>

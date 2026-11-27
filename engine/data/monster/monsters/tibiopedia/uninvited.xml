@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Uninvited), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Uninvited" nameDescription="an uninvited" race="undead" experience="2000" speed="220">
+	<health now="4700" max="4700" />
+	<look type="1463" corpse="40733" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-120" max="-240">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-150" max="-300">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35" />
+	<loot>
+		<item id="2152" countmax="9" chance="100000" /><!-- platinum coin -->
+		<item id="7372" chance="5560" /><!-- ice cream cone -->
+		<item id="40683" chance="3700" /><!-- birthday layer cake -->
+	</loot>
+</monster>

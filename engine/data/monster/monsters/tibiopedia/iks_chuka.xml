@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Iks_Chuka), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Iks Chuka" nameDescription="an iks chuka" race="blood" experience="1310" speed="240">
+	<health now="1240" max="1240" />
+	<look type="1588" corpse="47048" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-175" />
+		<attack name="physical" interval="2000" chance="40" range="4" min="-100" max="-130">
+			<attribute key="shootEffect" value="enchantedspear" />
+		</attack>
+		<attack name="physical" interval="2000" chance="30" radius="2" target="0" min="-110" max="-175">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="5" radius="1" target="1" min="-98" max="-114">
+			<attribute key="shootEffect" value="death" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="29" defense="30" />
+	<elements>
+		<element deathPercent="5" />
+		<element firePercent="5" />
+		<element energyPercent="-5" />
+		<element holyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Pucataaan!" />
+		<voice sentence="Mahrrrca!" />
+		<voice sentence="Puccahtaaan!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="82" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="3" chance="100000" /><!-- platinum coin -->
+		<item id="18414" chance="15870" /><!-- violet crystal shard -->
+		<item id="18416" chance="12350" /><!-- green crystal splinter -->
+		<item id="2146" chance="9940" /><!-- small sapphire -->
+		<item id="7378" chance="3960" /><!-- royal spear -->
+		<item id="2124" chance="1760" /><!-- crystal ring -->
+		<item id="45518" chance="1710" /><!-- rotten feather -->
+		<item id="45519" chance="1340" /><!-- ritual tooth -->
+		<item id="45520" chance="960" /><!-- gold-brocaded cloth -->
+		<item id="45526" chance="110" /><!-- broken Iks spear -->
+		<item id="45523" chance="50" /><!-- broken Iks headpiece -->
+	</loot>
+</monster>

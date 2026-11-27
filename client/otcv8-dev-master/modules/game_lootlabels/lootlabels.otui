@@ -1,0 +1,57 @@
+// Slupek etykiet nad kratka. Jest dzieckiem panelu mapy (zeby etykiety dostawaly
+// zdarzenia myszy), ale auto-draw: false wylacza rysowanie przez rodzica - rysuje go
+// i pozycjonuje kratka (tile:setWidget -> Tile::drawWidget), wiec nie liczymy tu
+// zadnych wspolrzednych ekranu. Sam panel jest phantom: klikniecie w przerwe miedzy
+// etykietami przechodzi do mapy.
+LootLabelPanel < UIWidget
+  phantom: true
+  auto-draw: false
+  layout:
+    type: verticalBox
+    spacing: 1
+
+// fixed-size: verticalBox nie rozciaga etykiety na cala szerokosc, tylko centruje ja
+// w slupku - kazda ma tlo dokladnie pod swoim tekstem, jak w PoE. Etykieta NIE jest
+// phantom: to ona dostaje hover i klikniecia.
+// Ramka 1 px ma kolor napisu - ustawia go lootlabels.lua (setBorderColor) razem z kolorem
+// tekstu. Silnik rysuje ramke WEWNATRZ prostokata etykiety, dlatego wysokosc to 16, a nie
+// 14: przy 14 obwodka liter (gora wielkich, ogonki g/p/y) wchodzilaby na ramke.
+// Wysokosc musi sie zgadzac z LABEL_HEIGHT w lootlabels.lua.
+LootLabel < UIWidget
+  fixed-size: true
+  height: 16
+  font: verdana-11px-rounded
+  text-align: center
+  color: #c8c8c8
+  background-color: #000000c8
+  border-width: 1
+  border-color: #c8c8c8
+
+// Slupek "+N gold" / "+N scrap" przy LEWYM DOLNYM rogu postaci. Kamera trzyma gracza
+// na srodku mapy, wiec kotwiczymy prawy gorny rog slupka do srodka panelu - napis
+// zwisa w lewo i w dol od postaci. NIE podpinamy go do kratki: tile:setWidget
+// przyjmuje jeden widget na kratke i bilby sie z etykietami lootu, gdyby gracz
+// stanal na przedmiotach. Osobne etykiety, bo Creature:setText przyjmuje jeden
+// kolor na caly napis, a zloto i zlom maja miec rozne.
+GainPanel < UIWidget
+  phantom: true
+  visible: false
+  anchors.right: parent.horizontalCenter
+  anchors.top: parent.verticalCenter
+  // ujemny margines wypycha prawa krawedz slupka na prawo od srodka
+  margin-right: -10
+  margin-top: 2
+  layout:
+    type: verticalBox
+    spacing: 2
+    fit-children: true
+
+// fixed-size: verticalBox nie rozciaga etykiety na cala szerokosc slupka, tylko
+// centruje ja - tak samo jak przy etykietach lootu.
+GainLabel < UIWidget
+  fixed-size: true
+  height: 14
+  font: verdana-11px-rounded
+  text-align: center
+  phantom: true
+  visible: false

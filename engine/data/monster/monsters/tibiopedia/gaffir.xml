@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Gaffir), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Gaffir" nameDescription="Gaffir" race="blood" experience="25000" speed="190">
+	<health now="48500" max="48500" />
+	<look type="1217" head="16" body="74" legs="94" feet="50" corpse="33964" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-550" />
+		<attack name="physical" interval="2000" chance="8" radius="3" target="0" min="-450" max="-650">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" length="5" spread="0" min="-400" max="-580">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="3000" chance="14" min="-500" max="-750">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+		<attack name="earth" interval="2000" chance="16" radius="4" target="1" min="-500" max="-620">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="earth" interval="3000" chance="12" radius="2" target="0" min="-320" max="-500">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+	</attacks>
+	<defenses armor="83" defense="83" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="17" chance="100000" /><!-- platinum coin -->
+		<item id="2150" countmax="2" chance="33500" /><!-- small amethyst -->
+		<item id="2147" countmax="2" chance="33500" /><!-- small ruby -->
+		<item id="2146" chance="33500" /><!-- small sapphire -->
+		<item id="9970" chance="33500" /><!-- small topaz -->
+		<item id="2145" chance="33500" /><!-- small diamond -->
+		<item id="8472" chance="26400" /><!-- great spirit potion -->
+		<item id="2181" chance="24000" /><!-- terra rod -->
+		<item id="8912" chance="21000" /><!-- springsprout rod -->
+		<item id="18413" chance="21000" /><!-- blue crystal shard -->
+		<item id="2158" chance="21000" /><!-- blue gem -->
+		<item id="34334" chance="12560" /><!-- cobra crest -->
+		<item id="18414" chance="14800" /><!-- violet crystal shard -->
+		<item id="7632" chance="14520" /><!-- giant shimmering pearl -->
+		<item id="9971" chance="14500" /><!-- gold ingot -->
+		<item id="8901" chance="6500" /><!-- spellbook of warding -->
+		<item id="2214" chance="5400" /><!-- ring of healing -->
+		<item id="7903" chance="1600" /><!-- terra hood -->
+		<item id="2173" chance="3400" /><!-- amulet of loss -->
+		<item id="18409" chance="2900" /><!-- wand of everblazing -->
+		<item id="33055" chance="100" /><!-- cobra wand -->
+		<item id="33052" chance="100" /><!-- cobra axe -->
+		<item id="33056" chance="100" /><!-- cobra rod -->
+		<item id="34334" chance="100" /><!-- cobra crest -->
+	</loot>
+</monster>

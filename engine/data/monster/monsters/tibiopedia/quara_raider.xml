@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Quara_Raider), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Quara Raider" nameDescription="a quara raider" race="undead" experience="8150" speed="430">
+	<health now="12500" max="12500" />
+	<look type="1759" corpse="53384" />
+	<targetchange interval="2000" chance="11" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-250" max="-320" />
+		<attack name="ice" interval="2000" chance="20" radius="3" target="0" min="-1250" max="-1400">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="35" range="7" min="-650" max="-900">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="drown" interval="2000" chance="18" radius="3" target="0" min="-1350" max="-1600">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+		<attack name="drown" interval="2000" chance="18" radius="3" target="0" min="-1350" max="-1600">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+	</attacks>
+	<defenses armor="95" defense="95">
+		<defense name="healing" interval="2000" chance="7" min="800" max="1000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="20" />
+		<element physicalPercent="10" />
+		<element holyPercent="10" />
+		<element energyPercent="-10" />
+		<element earthPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity ice="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="&lt;blubber&gt;" />
+		<voice sentence="Gloh! Gloooh!" />
+		<voice sentence="Boohacha!!!" />
+	</voices>
+	<loot>
+		<item id="53499" chance="7330" /><!-- amber souvenir -->
+		<item id="2156" chance="5340" /><!-- red gem -->
+		<item id="53500" chance="4090" /><!-- resinous fish fin -->
+		<item id="2436" chance="1480" /><!-- skull staff -->
+		<item id="2158" chance="1140" /><!-- blue gem -->
+		<item id="7897" chance="910" /><!-- glacier robe -->
+		<item id="8878" chance="510" /><!-- crystalline armor -->
+		<item id="12446" chance="510" /><!-- quara pincers -->
+		<item id="7414" chance="170" /><!-- abyss hammer -->
+		<item id="50645" chance="110" /><!-- preserved light blue seed -->
+		<item id="50647" chance="110" /><!-- preserved purple seed -->
+		<item id="2152" countmax="25" chance="10000" /><!-- platinum coin -->
+	</loot>
+</monster>

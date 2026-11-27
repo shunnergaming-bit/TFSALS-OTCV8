@@ -1,0 +1,15 @@
+{
+  "name": "Fontin",
+  "author": "Jos Buivenga / exljbris",
+  "official_source": "https://www.exljbris.com/fontin.html",
+  "download_mirror": "https://www.fontsupply.com/d/10363/fontin.zip",
+  "checked_on": "2026-09-17",
+  "reason_for_mirror": "Official download responds with JavaScript challenge HTML; mirror used solely to acquire font files, applicable permissions checked at official rights holder page.",
+  "sha256": {
+    "Fontin-Bold.otf": "cd666164c0a9a15c35e79688bd856bbb89d3ac4d55e74d7747a8df27f919642d",
+    "Fontin-Italic.otf": "17060b21c66aa14b066e233135c87f7aec74c1d50fbdcb68c832527af5c6ffcd",
+    "Fontin-Regular.otf": "1ff114511b6da6c202cca0bfdfd71c7db605f9f15b2e8f5915a0d3da228b5ffe",
+    "Fontin-SmallCaps.otf": "7c545ffc6d7f07ccf75632baa4d2ca6896b1232aafc0abc99e922740d7660444",
+    "fontin.zip": "9e855fbd89274ecaed43df9d93c5f2fa028633fac02ee133e85e3408b884f9cd"
+  }
+}

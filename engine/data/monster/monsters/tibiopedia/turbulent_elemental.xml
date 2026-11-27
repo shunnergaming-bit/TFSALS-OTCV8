@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Turbulent_Elemental), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Turbulent Elemental" nameDescription="a turbulent elemental" race="blood" experience="17230" speed="360">
+	<health now="28000" max="28000" />
+	<look type="1314" corpse="36561" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-900" max="-1350">
+			<attribute key="shootEffect" value="snowball" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="physical" interval="3000" chance="15" range="7" min="-700" max="-1000">
+			<attribute key="shootEffect" value="huntingspear" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="ice" interval="4000" chance="24" radius="4" target="0" min="-950" max="-1260">
+			<attribute key="areaEffect" value="icetornado" />
+		</attack>
+		<attack name="ice" interval="2000" chance="17" radius="4" target="0" min="-950" max="-1260">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" radius="2" length="5" target="0" min="-950" max="-1100">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+	</attacks>
+	<defenses armor="105" defense="105" />
+	<elements>
+		<element earthPercent="40" />
+		<element icePercent="30" />
+		<element physicalPercent="10" />
+		<element energyPercent="-10" />
+		<element firePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2160" chance="74880" /><!-- crystal coin -->
+		<item id="9971" chance="22270" /><!-- gold ingot -->
+		<item id="8473" countmax="4" chance="17300" /><!-- ultimate health potion -->
+		<item id="10219" chance="6160" /><!-- sacred tree amulet -->
+		<item id="2158" chance="4980" /><!-- blue gem -->
+		<item id="8912" chance="4270" /><!-- springsprout rod -->
+		<item id="8911" chance="3320" /><!-- northwind rod -->
+		<item id="2153" chance="3080" /><!-- violet gem -->
+		<item id="7888" chance="2840" /><!-- glacier amulet -->
+		<item id="7897" chance="1900" /><!-- glacier robe -->
+		<item id="24741" chance="1420" /><!-- fur armor -->
+		<item id="2664" chance="950" /><!-- wood cape -->
+		<item id="8878" chance="710" /><!-- crystalline armor -->
+		<item id="23536" chance="710" /><!-- rubber cap -->
+		<item id="2197" chance="470" /><!-- stone skin amulet -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

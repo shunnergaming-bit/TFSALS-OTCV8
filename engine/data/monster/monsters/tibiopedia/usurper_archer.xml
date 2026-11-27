@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Usurper_Archer), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Usurper Archer" nameDescription="an usurper archer" race="blood" experience="6800" speed="250">
+	<health now="7300" max="7300" />
+	<look type="1316" head="76" body="57" legs="76" feet="95" addons="2" corpse="36637" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="physical" interval="2000" chance="100" range="7" min="0" max="-430">
+			<attribute key="shootEffect" value="burstarrow" />
+		</attack>
+		<attack name="death" interval="6000" chance="12" range="7" min="-160" max="-485">
+			<attribute key="shootEffect" value="smallholy" />
+		</attack>
+		<attack name="death" interval="4000" chance="10" range="7" min="-160" max="-545">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="ice" interval="4000" chance="10" radius="3" target="1" min="-150" max="-425">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="50" />
+	<elements>
+		<element icePercent="20" />
+		<element physicalPercent="10" />
+		<element holyPercent="10" />
+		<element firePercent="10" />
+		<element deathPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="*holding breath*" />
+		<voice sentence="This will be the last thing you witness!" />
+		<voice sentence="I see you there!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="8473" countmax="3" chance="75135" /><!-- ultimate health potion -->
+		<item id="2666" chance="47703" /><!-- meat -->
+		<item id="36817" chance="14595" /><!-- broken longbow -->
+		<item id="36818" chance="10135" /><!-- lion cloak patch -->
+		<item id="2144" chance="8784" /><!-- black pearl -->
+		<item id="2475" chance="8784" /><!-- warrior helmet -->
+		<item id="23546" chance="8514" /><!-- mino shield -->
+		<item id="2134" chance="7838" /><!-- silver brooch -->
+		<item id="2403" chance="7703" /><!-- knife -->
+		<item id="36816" chance="6892" /><!-- lion crest -->
+		<item id="7632" chance="5676" /><!-- giant shimmering pearl -->
+		<item id="27048" chance="4189" /><!-- gemmed figurine -->
+		<item id="2143" chance="3514" /><!-- white pearl -->
+		<item id="7892" chance="2432" /><!-- glacier shoes -->
+		<item id="2476" chance="1892" /><!-- knight armor -->
+		<item id="27047" chance="1757" /><!-- coral brooch -->
+		<item id="7404" chance="1622" /><!-- assassin dagger -->
+		<item id="15644" chance="946" /><!-- ornate crossbow -->
+		<item id="2127" chance="811" /><!-- emerald bangle -->
+		<item id="2664" chance="405" /><!-- wood cape -->
+		<item id="7438" chance="270" /><!-- elvish bow -->
+	</loot>
+</monster>

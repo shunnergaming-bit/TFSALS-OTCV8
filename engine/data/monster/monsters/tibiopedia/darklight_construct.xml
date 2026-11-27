@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Darklight_Construct), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Darklight Construct" nameDescription="a darklight construct" race="undead" experience="22050" speed="440">
+	<health now="32200" max="32200" />
+	<look type="1622" corpse="48831" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1050" />
+		<attack name="fire" interval="2000" chance="20" length="8" spread="3" min="-1300" max="-1500">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="25" radius="5" target="0" min="-1100" max="-1400">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="holy" interval="2000" chance="20" radius="5" target="1" min="-1500" max="-1600">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" range="7" min="-800" max="-1200">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2800" chance="20" radius="3" target="0" min="-1000" max="-1300">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="117" defense="117" />
+	<elements>
+		<element firePercent="55" />
+		<element holyPercent="40" />
+		<element earthPercent="10" />
+		<element icePercent="-5" />
+		<element energyPercent="-5" />
+		<element physicalPercent="-15" />
+		<element deathPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2160" chance="11290" /><!-- crystal coin -->
+		<item id="48841" chance="12735" /><!-- dark obsidian splinter -->
+		<item id="2156" chance="8781" /><!-- red gem -->
+		<item id="2149" countmax="3" chance="6646" /><!-- small emerald -->
+		<item id="11303" chance="8614" /><!-- Zaoan shoes -->
+		<item id="48844" chance="5659" /><!-- darklight core -->
+		<item id="7890" chance="13240" /><!-- magma amulet -->
+		<item id="2147" countmax="3" chance="12458" /><!-- small ruby -->
+	</loot>
+</monster>

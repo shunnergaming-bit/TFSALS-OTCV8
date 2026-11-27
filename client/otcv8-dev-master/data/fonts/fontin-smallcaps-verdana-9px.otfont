@@ -1,0 +1,7 @@
+Font
+  name: fontin-smallcaps-verdana-9px
+  texture: fontin-smallcaps-verdana-9px
+  height: 13
+  glyph-size: 12 13
+  space-width: 3
+  spacing: 0 -4

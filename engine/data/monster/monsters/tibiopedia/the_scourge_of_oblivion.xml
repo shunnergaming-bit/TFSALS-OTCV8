@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Scourge_of_Oblivion), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Scourge of Oblivion" nameDescription="The Scourge Of Oblivion" race="venom" experience="75000" speed="450">
+	<health now="800000" max="800000" />
+	<look type="875" head="79" body="79" legs="79" feet="79" addons="3" corpse="26217" />
+	<targetchange interval="2000" chance="25" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-4550" />
+		<attack name="manadrain" interval="1000" chance="7" range="7" min="-900" max="-1500">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="drunk" interval="2000" chance="20" radius="5" target="0" duration="9000">
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+		<attack name="energy" interval="2000" chance="30" range="7" min="-2000" max="-2700">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="fire" interval="2000" chance="8" range="7" radius="7" target="1" min="-1550" max="-2550">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" range="7" min="-1075" max="-2405">
+			<attribute key="shootEffect" value="energyball" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="lifedrain" interval="1000" chance="20" radius="8" target="0" min="-600" max="-1500">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="10" length="8" spread="0" min="-750" max="-1200">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+		<attack name="death" interval="2000" chance="20" radius="4" target="1" min="-450" max="-1400">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="manadrain" interval="1000" chance="10" radius="8" target="0" min="-800" max="-2300">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+		<attack name="speed" interval="1000" chance="12" radius="6" target="0" speedchange="-800" duration="60000">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="fire" interval="1000" chance="34" range="7" radius="7" target="1" min="-100" max="-700">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="lifedrain" interval="1000" chance="15" length="8" spread="0" min="-300" max="-950">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="160" defense="160">
+		<defense name="healing" interval="6000" chance="25" min="2000" max="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="1000" chance="8" speedchange="1901" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="invisible" interval="1000" chance="4" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="invisible" interval="1000" chance="17" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="6">
+		<summon name="Charger" interval="1000" chance="15" max="3" />
+		<summon name="Spark of Destruction" interval="1000" chance="15" max="5" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="The Scourge Of Oblivion prepares a devestating attack!" />
+		<voice sentence="The Scourge Of Oblivion activates its reflective shields!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="15" chance="100000" /><!-- platinum coin -->
+		<item id="2160" countmax="7" chance="100000" /><!-- crystal coin -->
+		<item id="18415" countmax="3" chance="100000" /><!-- green crystal shard -->
+		<item id="18414" countmax="3" chance="100000" /><!-- violet crystal shard -->
+		<item id="26172" chance="100000" /><!-- instable proto matter -->
+		<item id="26176" chance="100000" /><!-- plasmatic lightning -->
+		<item id="2127" chance="100000" /><!-- emerald bangle -->
+		<item id="28415" countmax="100" chance="66666" /><!-- royal star -->
+		<item id="2150" countmax="12" chance="66666" /><!-- small amethyst -->
+		<item id="25172" countmax="12" chance="66666" /><!-- silver token -->
+		<item id="7440" countmax="10" chance="66666" /><!-- mastermind potion -->
+		<item id="26029" countmax="6" chance="66666" /><!-- ultimate mana potion -->
+		<item id="32716" chance="66666" /><!-- giant emerald -->
+		<item id="2156" chance="66666" /><!-- red gem -->
+		<item id="2147" countmax="12" chance="33333" /><!-- small ruby -->
+		<item id="7443" countmax="10" chance="33333" /><!-- bullseye potion -->
+		<item id="25377" countmax="8" chance="33333" /><!-- gold token -->
+		<item id="26031" countmax="6" chance="33333" /><!-- supreme health potion -->
+		<item id="18413" countmax="3" chance="33333" /><!-- blue crystal shard -->
+		<item id="32717" chance="33333" /><!-- giant sapphire -->
+		<item id="2155" chance="33333" /><!-- green gem -->
+		<item id="26198" chance="33333" /><!-- collar of blue plasma -->
+		<item id="5892" chance="33333" /><!-- huge chunk of crude iron -->
+		<item id="5904" chance="33333" /><!-- magic sulphur -->
+		<item id="2123" chance="33333" /><!-- ring of the sky -->
+		<item id="26030" countmax="20" chance="15000" /><!-- ultimate spirit potion -->
+		<item id="2145" countmax="12" chance="15000" /><!-- small diamond -->
+		<item id="2149" countmax="12" chance="15000" /><!-- small emerald -->
+		<item id="25382" chance="5000" /><!-- rift shield -->
+		<item id="7632" chance="5000" /><!-- giant shimmering pearl -->
+		<item id="2453" chance="5000" /><!-- arcane staff -->
+		<item id="8889" chance="5000" /><!-- skullcracker armor -->
+		<item id="7427" chance="5000" /><!-- chaos mace -->
+		<item id="5480" chance="5000" /><!-- cat's paw -->
+		<item id="2114" chance="5000" /><!-- piggy bank -->
+		<item id="26165" chance="5000" /><!-- mysterious remains -->
+		<item id="26191" chance="5000" /><!-- energy bar -->
+		<item id="31447" chance="500" /><!-- library ticket -->
+		<item id="26174" chance="100000" /><!-- spark sphere -->
+	</loot>
+</monster>

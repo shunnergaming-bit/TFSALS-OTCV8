@@ -1,0 +1,10 @@
+Module
+  name: game_pets
+  description: Set Pet window - choose the flying pet drawn next to your character
+  author: UROBOROUS
+  website: https://uroborous.net
+  sandboxed: true
+  scripts: [ pets ]
+  dependencies: [ game_interface ]
+  @onLoad: init()
+  @onUnload: terminate()

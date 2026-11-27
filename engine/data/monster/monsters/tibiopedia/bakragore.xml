@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Bakragore), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Bakragore" nameDescription="Bakragore" race="undead" experience="15000000" speed="500">
+	<health now="660000" max="660000" />
+	<look type="1671" corpse="49003" />
+	<targetchange interval="10000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="98" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-3000" />
+		<attack name="ice" interval="3000" chance="35" range="7" radius="7" target="1" min="-900" max="-1100">
+			<attribute key="shootEffect" value="ice" />
+		</attack>
+		<attack name="death" interval="2000" chance="13" length="8" spread="0" min="-100" max="-1000" />
+		<attack name="fire" interval="3000" chance="30" length="8" spread="0" min="-1000" max="-2000" />
+		<attack name="ice" interval="2000" chance="30" range="7" radius="3" target="1" min="-950" max="-2400" />
+		<attack name="death" interval="2000" chance="10" length="8" spread="0" min="-1000" max="-2500" />
+	</attacks>
+	<defenses armor="135" defense="135">
+		<defense name="healing" interval="3000" chance="15" min="2500" max="3500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="4000" chance="80" speedchange="700" duration="6000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Elder Bloodjaw" interval="2000" chance="20" max="2" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Light ... darkens!" />
+		<voice sentence="Light .. the ... darkness!" />
+		<voice sentence="Darkness ... is ... light!" />
+		<voice sentence="WILL ... PUNISH ... YOU!" />
+		<voice sentence="RAAAR!" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="100" chance="8938" /><!-- crystal coin -->
+		<item id="2160" countmax="65" chance="8938" /><!-- crystal coin -->
+		<item id="26029" countmax="100" chance="11433" /><!-- ultimate mana potion -->
+		<item id="26029" countmax="98" chance="11433" /><!-- ultimate mana potion -->
+		<item id="35278" countmax="4" chance="10570" /><!-- giant amethyst -->
+		<item id="35279" countmax="6" chance="10570" /><!-- giant topaz -->
+		<item id="26030" countmax="45" chance="11433" /><!-- ultimate spirit potion -->
+		<item id="32715" chance="10570" /><!-- giant ruby -->
+		<item id="32717" chance="10570" /><!-- giant sapphire -->
+		<item id="7440" countmax="23" chance="10938" /><!-- mastermind potion -->
+		<item id="2156" countmax="3" chance="10570" /><!-- red gem -->
+		<item id="2153" countmax="8" chance="10970" /><!-- violet gem -->
+		<item id="2154" countmax="9" chance="10970" /><!-- yellow gem -->
+		<item id="49039" chance="470" /><!-- spiritual horseshoe -->
+		<item id="48886" chance="360" /><!-- bag you covet -->
+	</loot>
+</monster>

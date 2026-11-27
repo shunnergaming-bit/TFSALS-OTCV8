@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Solitary_Frost_Dragon), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Solitary Frost Dragon" nameDescription="a solitary frost dragon" race="blood" experience="2100" speed="220">
+	<health now="1800" max="1800" />
+	<look type="248" corpse="2844" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="180" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-225" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-100" max="-200">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-125" max="-250">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="35" />
+</monster>

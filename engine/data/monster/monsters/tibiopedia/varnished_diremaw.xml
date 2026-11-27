@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Varnished_Diremaw), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Varnished Diremaw" nameDescription="a varnished diremaw" race="blood" experience="6300" speed="240">
+	<health now="9000" max="9000" />
+	<look type="1397" corpse="39344" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="3" />
+		<flag lightcolor="71" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="ice" interval="2000" chance="30" radius="4" target="1" min="-700" max="-750">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="holy" interval="2000" chance="50" radius="3" target="0" min="-730" max="-750">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="ice" interval="2000" chance="40" range="4" min="-800" max="-850">
+			<attribute key="shootEffect" value="ice" />
+		</attack>
+	</attacks>
+	<defenses armor="50" defense="5" />
+	<elements>
+		<element energyPercent="15" />
+		<element icePercent="5" />
+		<element physicalPercent="-5" />
+		<element earthPercent="-5" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="*clic clicclicclic*" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="18" chance="70000" /><!-- platinum coin -->
+		<item id="2181" chance="30090" /><!-- terra rod -->
+		<item id="2127" chance="18580" /><!-- emerald bangle -->
+		<item id="18417" countmax="3" chance="8850" /><!-- brown crystal splinter -->
+		<item id="2156" chance="10620" /><!-- red gem -->
+		<item id="18416" countmax="3" chance="6190" /><!-- green crystal splinter -->
+		<item id="2145" countmax="6" chance="9730" /><!-- small diamond -->
+		<item id="39438" countmax="4" chance="13270" /><!-- varnished diremaw legs -->
+		<item id="18414" countmax="3" chance="9730" /><!-- violet crystal shard -->
+		<item id="18419" chance="5310" /><!-- cyan crystal fragment -->
+		<item id="39437" chance="2650" /><!-- varnished diremaw brainpan -->
+		<item id="2155" chance="6190" /><!-- green gem -->
+		<item id="2149" countmax="5" chance="9730" /><!-- small emerald -->
+		<item id="18415" countmax="3" chance="11500" /><!-- green crystal shard -->
+		<item id="2183" chance="6190" /><!-- hailstorm rod -->
+		<item id="7387" chance="2650" /><!-- diamond sceptre -->
+		<item id="8920" chance="2650" /><!-- wand of starstorm -->
+		<item id="8912" chance="7080" /><!-- springsprout rod -->
+		<item id="7892" chance="2650" /><!-- glacier shoes -->
+		<item id="8901" chance="1770" /><!-- spellbook of warding -->
+		<item id="24741" chance="1640" /><!-- fur armor -->
+		<item id="2664" chance="2650" /><!-- wood cape -->
+		<item id="7407" chance="1370" /><!-- haunted blade -->
+		<item id="7896" chance="880" /><!-- glacier kilt -->
+		<item id="2519" chance="880" /><!-- crown shield -->
+	</loot>
+</monster>

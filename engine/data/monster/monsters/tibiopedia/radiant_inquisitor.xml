@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Radiant_Inquisitor), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Radiant Inquisitor" nameDescription="a radiant inquisitor" race="blood" experience="32460" speed="430">
+	<health now="34800" max="34800" />
+	<look type="1967" corpse="24673" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1013" />
+		<attack name="holy" interval="2000" chance="25" range="7" min="-400" max="-800">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="2000" chance="10" radius="3" target="0" min="-500" max="-1000">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="110" defense="110" />
+	<elements>
+		<element holyPercent="25" />
+		<element energyPercent="20" />
+		<element earthPercent="5" />
+		<element firePercent="-5" />
+		<element deathPercent="-5" />
+		<element icePercent="-10" />
+		<element physicalPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="This place will be cleansed of you!" />
+		<voice sentence="You are flawed!" />
+	</voices>
+	<loot>
+		<item id="38504" chance="20000" /><!-- blue quiver -->
+		<item id="59350" chance="20000" /><!-- golden belt -->
+		<item id="59353" chance="20000" /><!-- gilded bell -->
+	</loot>
+</monster>

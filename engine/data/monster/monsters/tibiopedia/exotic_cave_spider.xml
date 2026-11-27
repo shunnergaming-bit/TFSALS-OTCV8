@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Exotic_Cave_Spider), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Exotic Cave Spider" nameDescription="a exotic cave spider" race="venom" experience="1400" speed="264">
+	<health now="1900" max="1900" />
+	<look type="1344" corpse="38014" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" poison="250" />
+		<attack name="earth" interval="2000" chance="20" range="7" radius="3" target="1" min="-90" max="-150">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40" />
+	<elements>
+		<element energyPercent="20" />
+		<element icePercent="20" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" chance="100000" /><!-- platinum coin -->
+		<item id="7591" chance="9600" /><!-- great health potion -->
+		<item id="2545" chance="14600" /><!-- poison arrow -->
+		<item id="7886" chance="4400" /><!-- terra boots -->
+		<item id="2170" chance="4550" /><!-- silver amulet -->
+		<item id="5879" chance="2850" /><!-- spider silk -->
+		<item id="7884" chance="850" /><!-- terra mantle -->
+	</loot>
+</monster>

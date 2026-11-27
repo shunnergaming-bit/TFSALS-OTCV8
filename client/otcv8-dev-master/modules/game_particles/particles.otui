@@ -1,0 +1,17 @@
+// Warstwa czastek i pojedyncza czastka.
+//
+// Warstwa lezy na panelu mapy i przykrywa go w calosci. clipping przycina
+// czastki do mapy, zeby nie wychodzily na panele boczne; dziecko calkiem poza
+// prostokatem rodzica i tak nie jest rysowane (UIWidget::drawChildren).
+// phantom: przez warstwe przechodza wszystkie klikniecia i najechania.
+
+ParticleLayer < UIWidget
+  phantom: true
+  focusable: false
+  clipping: true
+
+Particle < UIWidget
+  phantom: true
+  focusable: false
+  image-smooth: true
+  size: 8 8

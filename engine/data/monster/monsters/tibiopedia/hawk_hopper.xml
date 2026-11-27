@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Hawk_Hopper), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Hawk Hopper" nameDescription="a hawk hopper" race="venom" experience="2250" speed="300">
+	<health now="2180" max="2180" />
+	<look type="1858" corpse="6079" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="2" />
+		<flag staticattack="90" />
+		<flag runonhealth="218" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-260" />
+		<attack name="earth" interval="2000" chance="15" range="7" min="-180" max="-200">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" range="7" radius="3" target="1" min="-190" max="-230">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+	</attacks>
+	<defenses armor="36" defense="36" />
+	<elements>
+		<element earthPercent="15" />
+		<element energyPercent="10" />
+		<element deathPercent="-5" />
+		<element physicalPercent="-5" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Chipper!" />
+		<voice sentence="Sniff, sniff." />
+		<voice sentence="Coo?" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="12" chance="70830" /><!-- platinum coin -->
+		<item id="2684" countmax="5" chance="1620" /><!-- carrot -->
+		<item id="2667" countmax="2" chance="2720" /><!-- fish -->
+		<item id="9970" countmax="3" chance="6020" /><!-- small topaz -->
+		<item id="24850" chance="3100" /><!-- opal -->
+		<item id="28393" countmax="3" chance="5170" /><!-- rainbow quartz -->
+		<item id="7850" countmax="10" chance="8670" /><!-- earth arrow -->
+		<item id="28415" countmax="3" chance="2910" /><!-- royal star -->
+		<item id="28354" chance="520" /><!-- butterfly ring -->
+		<item id="56434" chance="520" /><!-- etcher -->
+		<item id="7438" chance="260" /><!-- elvish bow -->
+		<item id="2148" countmax="100" chance="95410" /><!-- gold coin -->
+	</loot>
+</monster>

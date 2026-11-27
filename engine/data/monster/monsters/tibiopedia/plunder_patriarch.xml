@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Plunder_Patriarch), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Plunder Patriarch" nameDescription="plunder patriarch" race="undead" experience="0" speed="80">
+	<health now="20000" max="20000" />
+	<look type="1567" corpse="44569" />
+	<targetchange interval="2000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="98" />
+		<flag runonhealth="5000" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="200" min="0" max="-950" />
+		<attack name="fire" interval="2000" chance="30" min="-600" max="-1000" />
+		<attack name="fire" interval="2000" chance="25" length="5" spread="2" min="-500" max="-700">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="48" defense="65">
+		<defense name="healing" interval="3000" chance="35" min="400" max="500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="320" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="44577" chance="100000" /><!-- primal bag -->
+		<item id="2160" countmax="60" chance="100000" /><!-- crystal coin -->
+		<item id="26029" countmax="14" chance="32653" /><!-- ultimate mana potion -->
+		<item id="8473" countmax="14" chance="30612" /><!-- ultimate health potion -->
+		<item id="7443" countmax="5" chance="24490" /><!-- bullseye potion -->
+		<item id="7439" countmax="5" chance="22449" /><!-- berserk potion -->
+		<item id="7440" countmax="5" chance="18367" /><!-- mastermind potion -->
+		<item id="44069" chance="8322" /><!-- royal almandine -->
+		<item id="36434" chance="7322" /><!-- raw watermelon tourmaline -->
+		<item id="35278" chance="6122" /><!-- giant amethyst -->
+		<item id="32715" chance="4082" /><!-- giant ruby -->
+		<item id="32716" chance="4082" /><!-- giant emerald -->
+		<item id="32717" chance="2041" /><!-- giant sapphire -->
+		<item id="35279" chance="2041" /><!-- giant topaz -->
+		<item id="35280" chance="2450" /><!-- amber with a bug -->
+		<item id="35281" chance="2150" /><!-- amber with a dragonfly -->
+		<item id="44185" chance="100" /><!-- arboreal tome -->
+		<item id="44184" chance="100" /><!-- arboreal crown -->
+		<item id="44178" chance="100" /><!-- spiritthorn armor -->
+		<item id="44179" chance="100" /><!-- spiritthorn helmet -->
+		<item id="44180" chance="100" /><!-- alicorn headguard -->
+		<item id="44181" chance="100" /><!-- alicorn quiver -->
+		<item id="44182" chance="100" /><!-- arcanomancer regalia -->
+		<item id="44183" chance="100" /><!-- arcanomancer folio -->
+		<item id="44214" chance="100" /><!-- charged arcanomancer sigil -->
+		<item id="44217" chance="100" /><!-- charged arboreal ring -->
+		<item id="44211" chance="100" /><!-- charged alicorn ring -->
+		<item id="44208" chance="100" /><!-- charged spiritthorn ring -->
+	</loot>
+</monster>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Putrid_Mummy), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Putrid Mummy" nameDescription="a putrid mummy" race="undead" experience="900" speed="170">
+	<health now="1500" max="1500" />
+	<look type="976" corpse="6004" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="earth" interval="2000" chance="20" range="1" min="-100" max="-150">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="carniphila" />
+		</attack>
+		<attack name="speed" interval="2000" chance="15" range="7" speedchange="-226" duration="10000">
+			<attribute key="shootEffect" value="death" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40">
+		<defense name="healing" interval="2000" chance="10" min="100" max="150">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element icePercent="20" />
+		<element firePercent="-20" />
+		<element holyPercent="-25" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="We will make you one of us!" />
+		<voice sentence="Come to mummy!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="62" chance="60870" /><!-- gold coin -->
+		<item id="13472" chance="3840" /><!-- pharaoh banner -->
+		<item id="2144" chance="1280" /><!-- black pearl -->
+		<item id="28358" chance="13550" /><!-- little bowl of myrrh -->
+		<item id="28357" chance="8950" /><!-- single human eye -->
+		<item id="2155" chance="3070" /><!-- green gem -->
+		<item id="28353" chance="1100" /><!-- green bandage -->
+		<item id="2159" countmax="3" chance="8180" /><!-- scarab coin -->
+		<item id="2411" chance="1530" /><!-- poison dagger -->
+	</loot>
+</monster>

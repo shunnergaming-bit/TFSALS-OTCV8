@@ -1,0 +1,22 @@
+TextEdit < UITextEdit
+  font: verdana-11px-antialised
+  color: #d7ded5
+  size: 86 22
+  text-offset: 0 4
+  opacity: 1
+  padding: 4
+  image-source: /images/flash/widget-textedit
+  image-border: 2
+  selection-color: #ffffff
+  selection-background-color: #486b68
+  change-cursor-image: true
+  $disabled:
+    color: #d7ded588
+    opacity: 0.5
+    change-cursor-image: false
+
+PasswordTextEdit < TextEdit
+  text-hidden: true
+
+MultilineTextEdit < TextEdit
+  multiline: true

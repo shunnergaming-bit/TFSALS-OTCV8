@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Diamond_Blossom), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Diamond Blossom" nameDescription="The Diamond Blossom" race="undead" experience="10000" speed="350">
+	<health now="20500" max="20500" />
+	<look type="1068" head="9" legs="86" feet="79" addons="3" corpse="31458" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+		<attack name="physical" interval="1000" chance="15" range="7" min="0" max="-180">
+			<attribute key="shootEffect" value="snowball" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="energy" interval="1000" chance="12" length="3" spread="0" min="0" max="-175">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+	</attacks>
+	<defenses armor="28" defense="33" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Feel the rage of an asura princess!" />
+		<voice sentence="You are wearing red? You sealed your fate!" />
+		<voice sentence="Frost and fear!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="10" chance="100000" /><!-- platinum coin -->
+		<item id="7368" countmax="14" chance="56670" /><!-- assassin star -->
+		<item id="28415" countmax="2" chance="6670" /><!-- royal star -->
+		<item id="2150" countmax="3" chance="23330" /><!-- small amethyst -->
+		<item id="2155" chance="3330" /><!-- green gem -->
+		<item id="2156" chance="10000" /><!-- red gem -->
+		<item id="2153" chance="3330" /><!-- violet gem -->
+		<item id="7590" chance="3330" /><!-- great mana potion -->
+		<item id="8472" countmax="5" chance="20000" /><!-- great spirit potion -->
+		<item id="8473" countmax="3" chance="13330" /><!-- ultimate health potion -->
+		<item id="24631" chance="100000" /><!-- peacock feather fan -->
+		<item id="24630" chance="100000" /><!-- golden lotus brooch -->
+		<item id="6500" chance="33330" /><!-- demonic essence -->
+		<item id="5944" chance="16670" /><!-- soul orb -->
+		<item id="2124" chance="6670" /><!-- crystal ring -->
+		<item id="6300" chance="3330" /><!-- death ring -->
+		<item id="9971" countmax="3" chance="3330" /><!-- gold ingot -->
+		<item id="2186" chance="20000" /><!-- moonlight rod -->
+		<item id="2185" chance="13330" /><!-- necrotic rod -->
+		<item id="8910" chance="10000" /><!-- underworld rod -->
+		<item id="7404" chance="3330" /><!-- assassin dagger -->
+		<item id="25172" chance="20000" /><!-- silver token -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="98" chance="100000" /><!-- gold coin -->
+	</loot>
+</monster>

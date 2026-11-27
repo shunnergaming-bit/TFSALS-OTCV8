@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Darklight_Emitter), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Darklight Emitter" nameDescription="a darklight emitter" race="undead" experience="20600" speed="420">
+	<health now="27500" max="27500" />
+	<look type="1627" corpse="48574" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1050" />
+		<attack name="fire" interval="2600" chance="20" length="8" spread="3" min="-1400" max="-1750">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="holy" interval="3100" chance="20" length="8" spread="3" min="-1000" max="-1600">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="fire" interval="2600" chance="20" radius="5" target="1" min="-1200" max="-1650">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-800" max="-1400">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="120" defense="120" />
+	<elements>
+		<element firePercent="40" />
+		<element holyPercent="25" />
+		<element earthPercent="5" />
+		<element energyPercent="-10" />
+		<element physicalPercent="-15" />
+		<element deathPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="*Zizzzle!*" />
+		<voice sentence="*Rrrzp!*" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="2" chance="12516" /><!-- crystal coin -->
+		<item id="48844" chance="13367" /><!-- darklight core -->
+		<item id="11301" chance="8574" /><!-- Zaoan armor -->
+		<item id="48849" chance="5794" /><!-- basalt crumbs -->
+		<item id="9970" countmax="3" chance="5784" /><!-- small topaz -->
+		<item id="7426" chance="6240" /><!-- amber staff -->
+		<item id="2156" chance="8459" /><!-- red gem -->
+	</loot>
+</monster>

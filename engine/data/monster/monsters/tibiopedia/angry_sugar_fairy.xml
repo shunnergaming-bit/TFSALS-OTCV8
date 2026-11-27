@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Angry_Sugar_Fairy), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Angry Sugar Fairy" nameDescription="an angry sugar fairy" race="undead" experience="3100" speed="240">
+	<health now="3000" max="3000" />
+	<look type="1747" head="16" body="5" legs="54" feet="93" corpse="31467" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-110" />
+	</attacks>
+	<defenses armor="37" defense="37">
+		<defense name="healing" interval="2000" chance="25" min="100" max="200">
+			<attribute key="areaEffect" value="poff" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="40" />
+		<element energyPercent="40" />
+		<element holyPercent="10" />
+		<element icePercent="10" />
+		<element firePercent="-5" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Don't trample the beautiful sprinkles! That makes me angry!" />
+		<voice sentence="No sweet sugar jewellery for you, intruder!" />
+		<voice sentence="This is not the Candy Carnival! You should leave!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="11" chance="93020" /><!-- platinum coin -->
+		<item id="7761" countmax="4" chance="8830" /><!-- small enchanted emerald -->
+		<item id="28347" chance="7410" /><!-- wild flowers -->
+		<item id="7759" countmax="4" chance="5860" /><!-- small enchanted sapphire -->
+		<item id="18416" chance="5820" /><!-- green crystal splinter -->
+		<item id="18414" chance="4040" /><!-- violet crystal shard -->
+		<item id="7760" countmax="3" chance="3840" /><!-- small enchanted ruby -->
+		<item id="2189" chance="3770" /><!-- wand of cosmic energy -->
+		<item id="2143" countmax="3" chance="2710" /><!-- white pearl -->
+		<item id="27618" chance="2320" /><!-- prismatic quartz -->
+		<item id="2133" chance="1890" /><!-- ruby necklace -->
+		<item id="53242" chance="1650" /><!-- wafer paper flower -->
+		<item id="8900" chance="960" /><!-- spellbook of enlightenment -->
+		<item id="28354" chance="760" /><!-- butterfly ring -->
+		<item id="53240" countmax="10" chance="760" /><!-- milk chocolate coin -->
+		<item id="2214" chance="730" /><!-- ring of healing -->
+		<item id="8873" chance="360" /><!-- hibiscus dress -->
+		<item id="2157" chance="230" /><!-- gold nugget -->
+	</loot>
+</monster>

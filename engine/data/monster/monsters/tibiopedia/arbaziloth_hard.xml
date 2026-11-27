@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Arbaziloth_(Hard)), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Arbaziloth (Hard)" nameDescription="Arbaziloth (Hard)" race="blood" experience="500000" speed="220">
+	<health now="360000" max="360000" />
+	<look type="1798" corpse="55019" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-2500" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-600" max="-1200">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-750" max="-1500">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="750" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="7589" chance="20000" /><!-- strong mana potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="26031" chance="20000" /><!-- supreme health potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="26029" chance="20000" /><!-- ultimate mana potion -->
+		<item id="26030" chance="20000" /><!-- ultimate spirit potion -->
+		<item id="6300" chance="20000" /><!-- death ring -->
+		<item id="2168" chance="20000" /><!-- life ring -->
+		<item id="2164" chance="20000" /><!-- might ring -->
+		<item id="2214" chance="20000" /><!-- ring of healing -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="35278" chance="20000" /><!-- giant amethyst -->
+		<item id="32715" chance="20000" /><!-- giant ruby -->
+		<item id="32717" chance="20000" /><!-- giant sapphire -->
+		<item id="2462" chance="20000" /><!-- devil helmet -->
+		<item id="2432" chance="20000" /><!-- fire axe -->
+		<item id="2392" chance="20000" /><!-- fire sword -->
+		<item id="2418" chance="20000" /><!-- golden sickle -->
+		<item id="2393" chance="20000" /><!-- giant sword -->
+		<item id="2396" chance="20000" /><!-- ice rapier -->
+		<item id="7890" chance="20000" /><!-- magma amulet -->
+		<item id="7894" chance="20000" /><!-- magma legs -->
+		<item id="2170" chance="20000" /><!-- silver amulet -->
+		<item id="2197" chance="20000" /><!-- stone skin amulet -->
+		<item id="2479" chance="20000" /><!-- strange helmet -->
+		<item id="11355" chance="20000" /><!-- spellweaver's robe -->
+		<item id="8910" chance="20000" /><!-- underworld rod -->
+		<item id="2472" chance="20000" /><!-- magic plate armor -->
+		<item id="54525" chance="20000" /><!-- demonfang mask -->
+		<item id="54524" chance="20000" /><!-- dreadfire headpiece -->
+		<item id="54523" chance="20000" /><!-- hellstalker visor -->
+		<item id="54522" chance="20000" /><!-- maliceforged helmet -->
+		<item id="55180" chance="20000" /><!-- demon mengu -->
+		<item id="55055" chance="20000" /><!-- demon in a green box -->
+		<item id="55052" chance="20000" /><!-- demon skull -->
+		<item id="55058" chance="20000" /><!-- Arbaziloth shoulder piece -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+	</loot>
+</monster>

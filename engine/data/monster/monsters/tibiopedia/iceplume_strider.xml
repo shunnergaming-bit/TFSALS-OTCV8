@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Iceplume_Strider), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Iceplume Strider" nameDescription="an iceplume strider" race="undead" experience="8150" speed="340">
+	<health now="8500" max="8500" />
+	<look type="1950" body="70" legs="114" corpse="18466" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-715" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-320" max="-640">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="2000" chance="10" radius="3" target="0" min="-400" max="-800">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="85" defense="85" />
+	<elements>
+		<element energyPercent="10" />
+		<element holyPercent="10" />
+		<element icePercent="10" />
+		<element deathPercent="-5" />
+		<element physicalPercent="-5" />
+		<element earthPercent="-5" />
+		<element firePercent="-5" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Krrrk … krrk …" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="15" chance="88040" /><!-- platinum coin -->
+		<item id="2160" chance="9410" /><!-- crystal coin -->
+		<item id="2146" countmax="3" chance="16540" /><!-- small sapphire -->
+		<item id="2158" chance="3050" /><!-- blue gem -->
+		<item id="2124" chance="510" /><!-- crystal ring -->
+		<item id="8911" chance="3310" /><!-- northwind rod -->
+		<item id="2656" chance="1530" /><!-- blue robe -->
+	</loot>
+</monster>

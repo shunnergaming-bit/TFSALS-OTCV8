@@ -1,0 +1,6 @@
+Font
+  name: ui-large-verdana
+  texture: ui-large-verdana
+  height: 16
+  glyph-size: 15 16
+  space-width: 5

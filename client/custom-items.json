@@ -1,0 +1,969 @@
+{
+ "_opis": "Wlasne przedmioty z grafika PNG zamiast sprite'a z Tibia.spr. Przetwarza je client/custom-items.py (OTB serwera, Tibia.dat klienta, Tibia.otml). Pola: server/client = id, name, kind (szablon flag, patrz KINDS w skrypcie), market = kategoria marketu z Tibia.dat (14 tools, 15 valuables). Grafika: sprite = PNG 32x32 z twarda alfa (sciezka od ~/tfs1098), dopisywany do Tibia.spr - lista PNG = klatki animacji (frame_ms = czas klatki), alpha_threshold = prog dla grafik z miekka alfa; albo image = PNG w kliencie podpinany przez Tibia.otml plus fallback = id serwerowe przedmiotu, ktorego sprite pokaze sie, gdyby PNG sie nie wczytal.",
+ "items": [
+  {
+   "server": 60127,
+   "client": 55118,
+   "name": "leather belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/old_60127.png"
+  },
+  {
+   "server": 60128,
+   "client": 55119,
+   "name": "iron belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/old_60128.png"
+  },
+  {
+   "server": 60129,
+   "client": 55120,
+   "name": "studded belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/old_60129.png"
+  },
+  {
+   "server": 60130,
+   "client": 55121,
+   "name": "sapphire belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/old_60130.png"
+  },
+  {
+   "server": 60131,
+   "client": 55122,
+   "name": "ornate belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/old_60131.png"
+  },
+  {
+   "server": 60132,
+   "client": 55123,
+   "name": "chipped ruby",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/ruby_1.png"
+  },
+  {
+   "server": 60133,
+   "client": 55124,
+   "name": "polished ruby",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/ruby_2.png"
+  },
+  {
+   "server": 60134,
+   "client": 55125,
+   "name": "flawless ruby",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/ruby_3.png"
+  },
+  {
+   "server": 60135,
+   "client": 55126,
+   "name": "chipped sapphire",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/sapphire_1.png"
+  },
+  {
+   "server": 60136,
+   "client": 55127,
+   "name": "polished sapphire",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/sapphire_2.png"
+  },
+  {
+   "server": 60137,
+   "client": 55128,
+   "name": "flawless sapphire",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/sapphire_3.png"
+  },
+  {
+   "server": 60138,
+   "client": 55129,
+   "name": "chipped emerald",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/emerald_1.png"
+  },
+  {
+   "server": 60139,
+   "client": 55130,
+   "name": "polished emerald",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/emerald_2.png"
+  },
+  {
+   "server": 60140,
+   "client": 55131,
+   "name": "flawless emerald",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/emerald_3.png"
+  },
+  {
+   "server": 60141,
+   "client": 55132,
+   "name": "chipped topaz",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/topaz_1.png"
+  },
+  {
+   "server": 60142,
+   "client": 55133,
+   "name": "polished topaz",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/topaz_2.png"
+  },
+  {
+   "server": 60143,
+   "client": 55134,
+   "name": "flawless topaz",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/topaz_3.png"
+  },
+  {
+   "server": 60144,
+   "client": 55135,
+   "name": "chipped amethyst",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/amethyst_1.png"
+  },
+  {
+   "server": 60145,
+   "client": 55136,
+   "name": "polished amethyst",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/amethyst_2.png"
+  },
+  {
+   "server": 60146,
+   "client": 55137,
+   "name": "flawless amethyst",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/amethyst_3.png"
+  },
+  {
+   "server": 60147,
+   "client": 55138,
+   "name": "chipped diamond",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/diamond_1.png"
+  },
+  {
+   "server": 60148,
+   "client": 55139,
+   "name": "polished diamond",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/diamond_2.png"
+  },
+  {
+   "server": 60149,
+   "client": 55140,
+   "name": "flawless diamond",
+   "kind": "stackable-use",
+   "market": 15,
+   "sprite": "client/sprites/sockets/diamond_3.png"
+  },
+  {
+   "server": 60150,
+   "client": 55141,
+   "name": "socket chisel",
+   "kind": "stackable-use",
+   "market": 14,
+   "sprite": "client/sprites/sockets/chisel.png"
+  },
+  {
+   "server": 60151,
+   "client": 55142,
+   "name": "gem remover",
+   "kind": "stackable-use",
+   "market": 14,
+   "sprite": "client/sprites/sockets/remover.png"
+  },
+  {
+   "server": 60152,
+   "client": 55143,
+   "name": "brown leather belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_01.png"
+  },
+  {
+   "server": 60153,
+   "client": 55144,
+   "name": "plain strap belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_02.png"
+  },
+  {
+   "server": 60154,
+   "client": 55145,
+   "name": "chain-linked belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_03.png"
+  },
+  {
+   "server": 60155,
+   "client": 55146,
+   "name": "gilded rosette belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_04.png"
+  },
+  {
+   "server": 60156,
+   "client": 55147,
+   "name": "pouch belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_05.png"
+  },
+  {
+   "server": 60157,
+   "client": 55148,
+   "name": "corded ring belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_06.png"
+  },
+  {
+   "server": 60158,
+   "client": 55149,
+   "name": "emerald-set belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_07.png"
+  },
+  {
+   "server": 60159,
+   "client": 55150,
+   "name": "tusked belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_08.png"
+  },
+  {
+   "server": 60160,
+   "client": 55151,
+   "name": "skull-buckle belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_09.png"
+  },
+  {
+   "server": 60161,
+   "client": 55152,
+   "name": "black ring belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_10.png"
+  },
+  {
+   "server": 60162,
+   "client": 55153,
+   "name": "black buckled belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_11.png"
+  },
+  {
+   "server": 60163,
+   "client": 55154,
+   "name": "golden bull belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_12.png"
+  },
+  {
+   "server": 60164,
+   "client": 55155,
+   "name": "black pouch belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_13.png"
+  },
+  {
+   "server": 60165,
+   "client": 55156,
+   "name": "black strap belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_14.png"
+  },
+  {
+   "server": 60166,
+   "client": 55157,
+   "name": "black emerald belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_15.png"
+  },
+  {
+   "server": 60167,
+   "client": 55158,
+   "name": "black eagle belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_16.png"
+  },
+  {
+   "server": 60168,
+   "client": 55159,
+   "name": "winged skull belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_17.png"
+  },
+  {
+   "server": 60169,
+   "client": 55160,
+   "name": "black gold belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_18.png"
+  },
+  {
+   "server": 60170,
+   "client": 55161,
+   "name": "crimson buckled belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_19.png"
+  },
+  {
+   "server": 60171,
+   "client": 55162,
+   "name": "crimson lion belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_20.png"
+  },
+  {
+   "server": 60172,
+   "client": 55163,
+   "name": "crimson pouch belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_21.png"
+  },
+  {
+   "server": 60173,
+   "client": 55164,
+   "name": "crimson ring belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_22.png"
+  },
+  {
+   "server": 60174,
+   "client": 55165,
+   "name": "crimson emerald belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_23.png"
+  },
+  {
+   "server": 60175,
+   "client": 55166,
+   "name": "crimson eagle belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_24.png"
+  },
+  {
+   "server": 60176,
+   "client": 55167,
+   "name": "crimson skull belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_25.png"
+  },
+  {
+   "server": 60177,
+   "client": 55168,
+   "name": "crimson gold belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_26.png"
+  },
+  {
+   "server": 60178,
+   "client": 55169,
+   "name": "crimson stud belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_27.png"
+  },
+  {
+   "server": 60179,
+   "client": 55170,
+   "name": "brass medallion belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_28.png"
+  },
+  {
+   "server": 60180,
+   "client": 55171,
+   "name": "ranger's belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_29.png"
+  },
+  {
+   "server": 60181,
+   "client": 55172,
+   "name": "knotted ring belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_30.png"
+  },
+  {
+   "server": 60182,
+   "client": 55173,
+   "name": "turquoise belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_31.png"
+  },
+  {
+   "server": 60183,
+   "client": 55174,
+   "name": "feathered belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_32.png"
+  },
+  {
+   "server": 60184,
+   "client": 55175,
+   "name": "bone-clasp belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_33.png"
+  },
+  {
+   "server": 60185,
+   "client": 55176,
+   "name": "brass square belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_34.png"
+  },
+  {
+   "server": 60186,
+   "client": 55177,
+   "name": "dark ring belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_35.png"
+  },
+  {
+   "server": 60187,
+   "client": 55178,
+   "name": "triple buckle belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_36.png"
+  },
+  {
+   "server": 60188,
+   "client": 55179,
+   "name": "steel pouch belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_37.png"
+  },
+  {
+   "server": 60189,
+   "client": 55180,
+   "name": "plated tasset belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_38.png"
+  },
+  {
+   "server": 60190,
+   "client": 55181,
+   "name": "steel emerald belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_39.png"
+  },
+  {
+   "server": 60191,
+   "client": 55182,
+   "name": "steel clasp belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_40.png"
+  },
+  {
+   "server": 60192,
+   "client": 55183,
+   "name": "steel skull belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_41.png"
+  },
+  {
+   "server": 60193,
+   "client": 55184,
+   "name": "steel gold belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_42.png"
+  },
+  {
+   "server": 60194,
+   "client": 55185,
+   "name": "steel stud belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_43.png"
+  },
+  {
+   "server": 60195,
+   "client": 55186,
+   "name": "steel rivet belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_44.png"
+  },
+  {
+   "server": 60196,
+   "client": 55187,
+   "name": "golden lion belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_45.png"
+  },
+  {
+   "server": 60197,
+   "client": 55188,
+   "name": "verdant ring belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_46.png"
+  },
+  {
+   "server": 60198,
+   "client": 55189,
+   "name": "verdant emerald belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_47.png"
+  },
+  {
+   "server": 60199,
+   "client": 55190,
+   "name": "leafwing belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_48.png"
+  },
+  {
+   "server": 60200,
+   "client": 55191,
+   "name": "verdant skull belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_49.png"
+  },
+  {
+   "server": 60201,
+   "client": 55192,
+   "name": "verdant gold belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_50.png"
+  },
+  {
+   "server": 60202,
+   "client": 55193,
+   "name": "verdant stud belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_51.png"
+  },
+  {
+   "server": 60203,
+   "client": 55194,
+   "name": "verdant buckled belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_52.png"
+  },
+  {
+   "server": 60204,
+   "client": 55195,
+   "name": "verdant lion belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_53.png"
+  },
+  {
+   "server": 60205,
+   "client": 55196,
+   "name": "verdant pouch belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_54.png"
+  },
+  {
+   "server": 60206,
+   "client": 55197,
+   "name": "azure emerald belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_55.png"
+  },
+  {
+   "server": 60207,
+   "client": 55198,
+   "name": "azure wing belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_56.png"
+  },
+  {
+   "server": 60208,
+   "client": 55199,
+   "name": "azure skull belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_57.png"
+  },
+  {
+   "server": 60209,
+   "client": 55200,
+   "name": "azure gold belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_58.png"
+  },
+  {
+   "server": 60210,
+   "client": 55201,
+   "name": "azure stud belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_59.png"
+  },
+  {
+   "server": 60211,
+   "client": 55202,
+   "name": "azure harness belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_60.png"
+  },
+  {
+   "server": 60212,
+   "client": 55203,
+   "name": "azure sun belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_61.png"
+  },
+  {
+   "server": 60213,
+   "client": 55204,
+   "name": "azure pouch belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_62.png"
+  },
+  {
+   "server": 60214,
+   "client": 55205,
+   "name": "azure crossed belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_63.png"
+  },
+  {
+   "server": 60215,
+   "client": 55206,
+   "name": "bone belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_64.png"
+  },
+  {
+   "server": 60216,
+   "client": 55207,
+   "name": "ivory skull belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_65.png"
+  },
+  {
+   "server": 60217,
+   "client": 55208,
+   "name": "ivory gold belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_66.png"
+  },
+  {
+   "server": 60218,
+   "client": 55209,
+   "name": "ivory stud belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_67.png"
+  },
+  {
+   "server": 60219,
+   "client": 55210,
+   "name": "ivory buckled belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_68.png"
+  },
+  {
+   "server": 60220,
+   "client": 55211,
+   "name": "golden twist belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_69.png"
+  },
+  {
+   "server": 60221,
+   "client": 55212,
+   "name": "ivory pouch belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_70.png"
+  },
+  {
+   "server": 60222,
+   "client": 55213,
+   "name": "gilded chain belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_71.png"
+  },
+  {
+   "server": 60223,
+   "client": 55214,
+   "name": "gilded emerald belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_72.png"
+  },
+  {
+   "server": 60224,
+   "client": 55215,
+   "name": "iron skull belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_73.png"
+  },
+  {
+   "server": 60225,
+   "client": 55216,
+   "name": "iron gold belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_74.png"
+  },
+  {
+   "server": 60226,
+   "client": 55217,
+   "name": "iron ring belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_75.png"
+  },
+  {
+   "server": 60227,
+   "client": 55218,
+   "name": "iron clasp belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_76.png"
+  },
+  {
+   "server": 60228,
+   "client": 55219,
+   "name": "iron lion belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_77.png"
+  },
+  {
+   "server": 60229,
+   "client": 55220,
+   "name": "iron pouch belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_78.png"
+  },
+  {
+   "server": 60230,
+   "client": 55221,
+   "name": "iron strap belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_79.png"
+  },
+  {
+   "server": 60231,
+   "client": 55222,
+   "name": "iron emerald belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_80.png"
+  },
+  {
+   "server": 60232,
+   "client": 55223,
+   "name": "iron wing belt",
+   "kind": "belt",
+   "market": 25,
+   "sprite": "client/sprites/belts/belt_81.png"
+  },
+  {
+   "server": 60233,
+   "client": 55224,
+   "name": "corrupted flame",
+   "kind": "stackable-use",
+   "market": 14,
+   "frame_ms": 150,
+   "alpha_threshold": 128,
+   "sprite": [
+    "client/sprites/corruption/corrupted_flame_1.png",
+    "client/sprites/corruption/corrupted_flame_2.png",
+    "client/sprites/corruption/corrupted_flame_3.png",
+    "client/sprites/corruption/corrupted_flame_4.png",
+    "client/sprites/corruption/corrupted_flame_5.png",
+    "client/sprites/corruption/corrupted_flame_6.png",
+    "client/sprites/corruption/corrupted_flame_7.png"
+   ]
+  },
+  {
+   "server": 60234,
+   "client": 55225,
+   "name": "war banner",
+   "kind": "banner",
+   "tiles": [
+    2,
+    2
+   ],
+   "sprite": [
+    "client/sprites/banners/war_banner_0.png",
+    "client/sprites/banners/war_banner_1.png",
+    "client/sprites/banners/war_banner_2.png",
+    "client/sprites/banners/war_banner_3.png"
+   ]
+  },
+  {
+   "server": 60235,
+   "client": 55226,
+   "name": "iron banner",
+   "kind": "banner",
+   "tiles": [
+    2,
+    2
+   ],
+   "sprite": [
+    "client/sprites/banners/iron_banner_0.png",
+    "client/sprites/banners/iron_banner_1.png",
+    "client/sprites/banners/iron_banner_2.png",
+    "client/sprites/banners/iron_banner_3.png"
+   ]
+  },
+  {
+   "server": 60236,
+   "client": 55227,
+   "name": "banner of valor",
+   "kind": "banner",
+   "tiles": [
+    2,
+    2
+   ],
+   "sprite": [
+    "client/sprites/banners/valor_banner_0.png",
+    "client/sprites/banners/valor_banner_1.png",
+    "client/sprites/banners/valor_banner_2.png",
+    "client/sprites/banners/valor_banner_3.png"
+   ]
+  },
+  {
+   "server": 60237,
+   "client": 55228,
+   "name": "dread banner",
+   "kind": "banner",
+   "tiles": [
+    2,
+    2
+   ],
+   "sprite": [
+    "client/sprites/banners/dread_banner_0.png",
+    "client/sprites/banners/dread_banner_1.png",
+    "client/sprites/banners/dread_banner_2.png",
+    "client/sprites/banners/dread_banner_3.png"
+   ]
+  },
+  {
+   "server": 60238,
+   "client": 55229,
+   "name": "dark totem",
+   "kind": "banner",
+   "tiles": [
+    2,
+    3
+   ],
+   "spr_ids": [
+    825181,
+    825182,
+    825183,
+    825184,
+    0,
+    825185
+   ]
+  },
+  {
+   "server": 60239,
+   "client": 55230,
+   "name": "wellspring banner",
+   "kind": "banner",
+   "tiles": [
+    2,
+    2
+   ],
+   "sprite": [
+    "client/sprites/banners/wellspring_banner_0.png",
+    "client/sprites/banners/wellspring_banner_1.png",
+    "client/sprites/banners/wellspring_banner_2.png",
+    "client/sprites/banners/wellspring_banner_3.png"
+   ]
+  }
+ ]
+}

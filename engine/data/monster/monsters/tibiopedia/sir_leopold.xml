@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sir_Leopold), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Sir Leopold" nameDescription="Sir Leopold" race="blood" experience="32000" speed="220">
+	<health now="70000" max="70000" />
+	<look type="1847" head="78" body="38" legs="94" feet="95" addons="3" corpse="24673" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1350" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-400" max="-800">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-500" max="-1000">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="healing" interval="2000" chance="10" min="500" max="1000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Four seasons? Ha! Red is for blood, blue is for tears, green is for poison and yellow is for sweat! With those inks I will write your fate." />
+	</voices>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="35425" chance="20000" /><!-- white gem -->
+		<item id="2208" chance="20000" /><!-- axe ring -->
+		<item id="2169" chance="20000" /><!-- time ring -->
+		<item id="6300" chance="20000" /><!-- death ring -->
+		<item id="2172" chance="20000" /><!-- bronze amulet -->
+		<item id="2170" chance="20000" /><!-- silver amulet -->
+		<item id="2200" chance="20000" /><!-- protection amulet -->
+		<item id="2532" chance="20000" /><!-- ancient shield -->
+		<item id="2475" chance="20000" /><!-- warrior helmet -->
+		<item id="2476" chance="20000" /><!-- knight armor -->
+		<item id="2430" chance="20000" /><!-- knight axe -->
+		<item id="2477" chance="20000" /><!-- knight legs -->
+		<item id="56579" chance="20000" /><!-- proficiency catalyst -->
+		<item id="56433" chance="20000" /><!-- blank imbuement scroll -->
+		<item id="56434" chance="20000" /><!-- etcher -->
+		<item id="56412" chance="20000" /><!-- colourful quill -->
+	</loot>
+</monster>

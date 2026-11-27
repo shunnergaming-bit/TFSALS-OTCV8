@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Scout Deren" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="129" head="76" body="101" legs="120" feet="95" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="You climbed all the way up here, |PLAYERNAME|? Then maybe you can help me with a {mission}." />
+		<parameter key="message_farewell" value="Watch the horizon, |PLAYERNAME|." />
+		<parameter key="module_keywords" value="1" />
+		<parameter key="keywords" value="mission" />
+		<parameter key="keyword_reply1" value="I am still mapping the area. Come back later and I will have something for you." />
+	</parameters>
+</npc>

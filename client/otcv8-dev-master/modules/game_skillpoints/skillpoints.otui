@@ -1,0 +1,322 @@
+SkillPointsHeader < Panel
+  height: 130
+  margin-bottom: 0
+
+  Creature
+    id: avatar
+    size: 64 64
+    anchors.top: parent.top
+    anchors.left: parent.left
+
+  Label
+    id: name
+    font: verdana-11px-monochrome
+    color: #909090
+    text-auto-resize: true
+    anchors.left: avatar.right
+    anchors.top: parent.top
+    margin-left: 6
+
+  Label
+    id: vocation
+    font: verdana-11px-monochrome
+    text-auto-resize: true
+    anchors.left: avatar.right
+    anchors.top: prev.bottom
+    margin-left: 6
+    margin-top: 2
+
+  Label
+    id: level
+    font: verdana-11px-monochrome
+    color: #909090
+    text-auto-resize: true
+    anchors.left: avatar.right
+    anchors.top: prev.bottom
+    margin-left: 6
+    margin-top: 2
+
+  // Wejscie do drzewka Creed - przycisk obok awatara, pod poziomem postaci
+  Panel
+    id: creedRow
+    height: 18
+    anchors.left: avatar.right
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-left: 6
+    margin-top: 2
+
+    Button
+      id: creedButton
+      enabled: false
+      !text: tr('Fate')
+      !tooltip: tr('Open the Fate passive tree')
+      font: verdana-11px-antialised
+      size: 60 18
+      padding: 0
+      text-offset: 0 0
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+
+    Button
+      id: infoButton
+      !text: tr('Info')
+      font: verdana-11px-antialised
+      size: 40 18
+      padding: 0
+      text-offset: 0 0
+      anchors.left: creedButton.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 4
+
+  // Odstep po obu stronach separatora oddziela Fate/Info od Spells.
+  HorizontalSeparator
+    id: spellsSeparator
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: creedRow.bottom
+    margin-top: 5
+
+  // Pelna szerokosc; caly naglowek miesci sie w 130 px.
+  Panel
+    id: spellsRow
+    height: 22
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: spellsSeparator.bottom
+    margin-top: 3
+
+    // Wylaczony do pierwszego updateSpellsButton - okno Spells, tak jak Fate, otwiera
+    // sie tylko w strefie chronionej.
+    Button
+      id: spellsTab
+      enabled: false
+      !text: tr('Spells')
+      !tooltip: tr('Open subclass spells and talents')
+      height: 22
+      padding: 0
+      text-offset: 0 0
+      anchors.fill: parent
+      @onClick: modules.game_spelltree.toggle()
+
+  // Saldo banku i zlom: pelna szerokosc naglowka, pod awatarem. Wartosci przysyla
+  // serwer przez modules/game_lootlabels (setBank / setScrap).
+  //
+  // Saldo z moneta siedzi we wspolnym wierszu z ukladem poziomym. Kotwiczenie ikony
+  // do bank.right nie dzialalo: gdy etykieta nie zwezi sie do tekstu, jej prawa
+  // krawedz wypada poza naglowek, a UIWidget::drawChildren wycina dzieci lezace
+  // poza prostokatem rodzica - ikona istniala, ale nigdy sie nie rysowala.
+  Panel
+    id: bankRow
+    height: 16
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 2
+    layout:
+      type: horizontalBox
+
+    UIWidget
+      id: bankIcon
+      phantom: true
+      size: 16 16
+      padding: 0
+      margin-top: 0
+      margin-right: 3
+      image-source: /images/game/slots/gold_coin_ui
+      image-fixed-ratio: true
+
+    Label
+      id: bank
+      font: verdana-11px-monochrome
+      text-align: left
+      text-auto-resize: true
+      text: Bank balance: 0
+
+  Label
+    id: scrap
+    font: verdana-11px-monochrome
+    text-align: left
+    text-auto-resize: true
+    anchors.left: parent.left
+    anchors.top: bankRow.bottom
+    margin-top: 0
+    text: Scrap: 0
+
+
+// phantom: false, bo Panel domyslnie przepuszcza kursor, a bez najechania na
+// wiersz nie pokazalby sie dymek z opisem statystyki. Etykiety w srodku zostaja
+// phantomami (UILabel), wiec hover lapie caly wiersz.
+// Linia sekcji Bonuses (okno Info) - zawija sie w waskiej kolumnie ekwipunku.
+SkillPointsBonus < Label
+  font: verdana-11px-monochrome
+  color: #8ab4ff
+  text-align: left
+  text-wrap: true
+  text-vertical-auto-resize: true
+
+SkillPointsStat < Panel
+  height: 16
+  phantom: false
+  focusable: false
+
+  Label
+    id: name
+    font: verdana-11px-monochrome
+    text-align: left
+    text-auto-resize: true
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+
+  // Etykieta wartosci rozciaga sie az do lewej krawedzi nazwy i wyrownuje tekst
+  // do prawej. Bez tego szerokosc zostaje taka, jak przy pierwszym setText -
+  // UILabel w tym kliencie nie skaluje sie sam (m_textHorizontalAutoResize = false).
+  Label
+    id: value
+    font: verdana-11px-monochrome
+    text-align: right
+    anchors.left: prev.left
+    anchors.right: parent.right
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+
+// Naglowek sekcji: pudelko przyklejone na kresce separatora. Klikniecie zwija
+// i rozwija to, co pod nim - obsluga w skillpoints.lua (COLLAPSIBLE).
+SkillPointsSectionTitle < Button
+  font: verdana-11px-antialised
+  !tooltip: tr('Click to fold this section')
+  size: 80 18
+  padding: 0
+  text-offset: 0 0
+  focusable: false
+  anchors.horizontalCenter: parent.horizontalCenter
+  anchors.verticalCenter: parent.verticalCenter
+
+  // Zwinieta sekcja zostawia naglowek wcisniety - po tym widac, ze cos pod nim siedzi.
+  $on:
+    image-clip: 0 46 22 23
+    text-offset: 1 1
+
+SkillPointsAttribute < Panel
+  height: 20
+  phantom: false
+  focusable: false
+
+  Button
+    id: add
+    text: +
+    size: 18 18
+    padding: 0
+    text-offset: 0 0
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+
+  Label
+    id: name
+    font: verdana-11px-monochrome
+    text-align: left
+    text-auto-resize: true
+    anchors.left: add.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 5
+
+  Label
+    id: value
+    font: verdana-11px-monochrome
+    text-align: right
+    anchors.left: prev.left
+    anchors.right: parent.right
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+
+MiniWindow
+  id: skillPointsWindow
+  !text: tr('Character')
+  height: 600
+  icon: /images/topbuttons/attributes
+  @onClose: modules.game_skillpoints.onMiniWindowClose()
+  &save: true
+  &autoOpen: false
+
+  MiniWindowContents
+    padding-left: 5
+    padding-right: 5
+    layout: verticalBox
+
+    SkillPointsHeader
+      id: header
+      margin-top: 5
+
+    // Kreska z nazwa sekcji - napis siedzi na separatorze, dlatego separator
+    // jest tu dzieckiem wiersza, a nie osobnym widgetem w kolumnie.
+    Panel
+      height: 18
+      margin-bottom: 2
+
+      HorizontalSeparator
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      SkillPointsSectionTitle
+        id: statisticsTitle
+        !text: tr('Statistics')
+
+    // Statistics: obrazenia, zycie i mana - liczy je serwer, punktow sie tu nie wydaje.
+    Panel
+      id: statsPanel
+      layout:
+        type: verticalBox
+        fit-children: true
+
+    // Attributes: staty kupowane za punkty i wiersz z licznikiem/Reset.
+    Panel
+      height: 18
+      margin-top: 4
+      margin-bottom: 2
+
+      HorizontalSeparator
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      SkillPointsSectionTitle
+        id: attributesTitle
+        !text: tr('Attributes')
+
+    Panel
+      id: attributesPanel
+      layout:
+        type: verticalBox
+        fit-children: true
+
+    // Pod statami: licznik wolnych punktow po lewej, reset rozdanych punktow po prawej.
+    // Sam przycisk chowamy, gdy serwer nie pozwala graczowi resetowac samemu.
+    Panel
+      id: resetRow
+      height: 20
+      margin-top: 4
+      // phantom: false, zeby wiersz lapal kursor i mogl pokazac, czemu Reset jest szary
+      phantom: false
+      focusable: false
+
+      Button
+        id: resetButton
+        !text: tr('Reset')
+        !tooltip: tr('Give back every point you have spent')
+        font: verdana-11px-antialised
+        size: 80 18
+        padding: 0
+        text-offset: 0 0
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+
+      FlatLabel
+        id: points
+        font: verdana-11px-antialised
+        text-align: center
+        height: 20
+        anchors.left: parent.left
+        anchors.right: prev.left
+        anchors.verticalCenter: parent.verticalCenter
+        margin-right: 6

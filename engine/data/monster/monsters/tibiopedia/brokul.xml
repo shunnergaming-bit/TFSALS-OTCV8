@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Brokul), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Brokul" nameDescription="Brokul" race="blood" experience="23000" speed="210">
+	<health now="50000" max="50000" />
+	<look type="1076" corpse="31291" />
+	<targetchange interval="1000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="60" />
+		<flag runonhealth="60" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="4" />
+		<flag lightcolor="215" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-500" />
+		<attack name="holy" interval="2000" chance="14" length="8" spread="3" min="-100" max="-700">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="18" radius="4" target="0" min="-300" max="-700">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="14" length="8" spread="3" min="-300" max="-840">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="holy" interval="2000" chance="14" length="8" spread="3" min="-300" max="-700">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="ice" interval="2000" chance="29" range="7" radius="4" target="1" min="-300" max="-840">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="86" defense="60">
+		<defense name="healing" interval="1000" chance="20" min="200" max="500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="healing" interval="3000" chance="20" min="500" max="1000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity earth="1" />
+		<immunity fire="1" />
+		<immunity ice="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="5">
+		<summon name="neutral deepling warrior" interval="1000" chance="70" max="5" />
+	</summons>
+	<loot>
+		<item id="2146" countmax="10" chance="2854" /><!-- small sapphire -->
+		<item id="2148" countmax="60" chance="70000" /><!-- gold coin -->
+		<item id="2152" countmax="10" chance="80000" /><!-- platinum coin -->
+		<item id="9971" countmax="10" chance="3448" /><!-- gold ingot -->
+		<item id="12417" countmax="10" chance="2439" /><!-- broccoli -->
+		<item id="2145" countmax="10" chance="498" /><!-- small diamond -->
+		<item id="2158" chance="2500" /><!-- blue gem -->
+		<item id="2156" chance="2000" /><!-- red gem -->
+		<item id="31481" chance="200" /><!-- deepling ceremonial dagger -->
+		<item id="31482" chance="200" /><!-- deepling fork -->
+		<item id="31358" chance="70000" /><!-- True Book of Death -->
+	</loot>
+</monster>

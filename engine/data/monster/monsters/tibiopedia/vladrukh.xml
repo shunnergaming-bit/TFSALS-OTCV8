@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Vladrukh), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Vladrukh" nameDescription="Vladrukh" race="undead" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="1862" corpse="56561" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-10" max="-20">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8">
+		<defense name="healing" interval="2000" chance="10" min="10" max="20">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="The empire of night is inevitable!" />
+		<voice sentence="Sweet, fresh blood!" />
+		<voice sentence="My blood I bind, by blood I break!" />
+		<voice sentence="I call upon the power of blood!" />
+		<voice sentence="Witness my power, mortals!" />
+		<voice sentence="I smell fear!" />
+		<voice sentence="From vein to void! I summon the crimson tide!" />
+		<voice sentence="The lifeblood of ages answers my call!" />
+	</voices>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="7589" chance="20000" /><!-- strong mana potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="26029" chance="20000" /><!-- ultimate mana potion -->
+		<item id="26030" chance="20000" /><!-- ultimate spirit potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="26031" chance="20000" /><!-- supreme health potion -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="2177" chance="20000" /><!-- life crystal -->
+		<item id="35278" chance="20000" /><!-- giant amethyst -->
+		<item id="32717" chance="20000" /><!-- giant sapphire -->
+		<item id="32716" chance="20000" /><!-- giant emerald -->
+		<item id="32715" chance="20000" /><!-- giant ruby -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="12436" chance="20000" /><!-- skull belt -->
+		<item id="12405" chance="20000" /><!-- blood preservation -->
+		<item id="5911" chance="20000" /><!-- red piece of cloth -->
+		<item id="10602" chance="20000" /><!-- vampire teeth -->
+		<item id="38236" chance="20000" /><!-- golden skull -->
+		<item id="5669" chance="20000" /><!-- mysterious voodoo skull -->
+		<item id="6300" chance="20000" /><!-- death ring -->
+		<item id="2197" chance="20000" /><!-- stone skin amulet -->
+		<item id="56266" chance="20000" /><!-- greater garlic necklace -->
+		<item id="2428" chance="20000" /><!-- orcish axe -->
+		<item id="8910" chance="20000" /><!-- underworld rod -->
+		<item id="7419" chance="20000" /><!-- dreaded cleaver -->
+		<item id="2534" chance="20000" /><!-- vampire shield -->
+		<item id="5741" chance="20000" /><!-- skull helmet -->
+		<item id="56579" chance="20000" /><!-- proficiency catalyst -->
+		<item id="56580" chance="20000" /><!-- greater proficiency catalyst -->
+		<item id="56472" chance="20000" /><!-- blood sceptre -->
+		<item id="56474" chance="20000" /><!-- blood crown -->
+		<item id="56252" chance="20000" /><!-- norcferatu bonehood -->
+		<item id="56251" chance="20000" /><!-- norcferatu skullguard -->
+		<item id="56254" chance="20000" /><!-- norcferatu bloodhide -->
+		<item id="56255" chance="20000" /><!-- norcferatu bonecloak -->
+		<item id="56253" chance="20000" /><!-- norcferatu tuskplate -->
+		<item id="56257" chance="20000" /><!-- norcferatu bloodstrider -->
+		<item id="56258" chance="20000" /><!-- norcferatu fleshguards -->
+		<item id="56256" chance="20000" /><!-- norcferatu thornwraps -->
+		<item id="56260" chance="20000" /><!-- norcferatu fangstompers -->
+		<item id="56259" chance="20000" /><!-- norcferatu goretrampers -->
+	</loot>
+</monster>

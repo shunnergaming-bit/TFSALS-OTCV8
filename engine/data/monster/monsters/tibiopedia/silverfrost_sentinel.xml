@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Silverfrost_Sentinel), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Silverfrost Sentinel" nameDescription="a silverfrost sentinel" race="undead" experience="8450" speed="280">
+	<health now="9500" max="9500" />
+	<look type="1951" head="114" body="113" corpse="18466" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-715" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-320" max="-640">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="2000" chance="10" radius="3" target="0" min="-400" max="-800">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="110" defense="110" />
+	<elements>
+		<element icePercent="15" />
+		<element energyPercent="10" />
+		<element holyPercent="10" />
+		<element firePercent="-5" />
+		<element deathPercent="-10" />
+		<element earthPercent="-10" />
+		<element physicalPercent="-10" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Chrrrk…" />
+		<voice sentence="Krrrshhh!" />
+		<voice sentence="*crack*" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="20" chance="85920" /><!-- platinum coin -->
+		<item id="2160" chance="6800" /><!-- crystal coin -->
+		<item id="2146" countmax="3" chance="21600" /><!-- small sapphire -->
+		<item id="2158" chance="2670" /><!-- blue gem -->
+		<item id="2124" chance="2180" /><!-- crystal ring -->
+		<item id="7387" chance="2910" /><!-- diamond sceptre -->
+		<item id="7902" chance="1460" /><!-- glacier mask -->
+		<item id="2396" chance="2910" /><!-- ice rapier -->
+	</loot>
+</monster>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Alptramun), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Alptramun" nameDescription="Alptramun" race="blood" experience="55000" speed="250">
+	<health now="320000" max="320000" />
+	<look type="1143" corpse="32811" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-200" max="-1000" />
+		<attack name="death" interval="2000" chance="15" range="7" length="6" spread="0" min="-700" max="-2000">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="3" length="6" spread="0" min="-400" max="-700">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" range="3" length="6" spread="0" min="-200" max="-500">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" range="7" min="-230" max="-450">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="26185" chance="7500" /><!-- ring of blue plasma -->
+		<item id="26187" chance="8330" /><!-- ring of green plasma -->
+		<item id="26189" chance="7500" /><!-- ring of red plasma -->
+		<item id="26198" chance="10000" /><!-- collar of blue plasma -->
+		<item id="26198" chance="20000" /><!-- collar of blue plasma -->
+		<item id="26199" chance="15000" /><!-- collar of green plasma -->
+		<item id="2156" countmax="2" chance="27500" /><!-- red gem -->
+		<item id="7414" chance="2500" /><!-- abyss hammer -->
+		<item id="32599" chance="7500" /><!-- Alptramun's toothbrush -->
+		<item id="7439" chance="12500" /><!-- berserk potion -->
+		<item id="2158" countmax="2" chance="20000" /><!-- blue gem -->
+		<item id="7443" chance="12500" /><!-- bullseye potion -->
+		<item id="7427" chance="10000" /><!-- chaos mace -->
+		<item id="32711" chance="7500" /><!-- crunor idol -->
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="32079" chance="10000" /><!-- dream shroud -->
+		<item id="26191" chance="92500" /><!-- energy bar -->
+		<item id="32715" chance="2500" /><!-- giant ruby -->
+		<item id="7633" chance="7500" /><!-- giant shimmering pearl -->
+		<item id="9971" chance="20000" /><!-- gold ingot -->
+		<item id="25377" countmax="2" chance="75000" /><!-- gold token -->
+		<item id="2155" countmax="2" chance="20000" /><!-- green gem -->
+		<item id="5892" chance="37500" /><!-- huge chunk of crude iron -->
+		<item id="5904" chance="7500" /><!-- magic sulphur -->
+		<item id="7440" countmax="11" chance="60000" /><!-- mastermind potion -->
+		<item id="26165" chance="92500" /><!-- mysterious remains -->
+		<item id="32080" chance="5000" /><!-- pair of dreamwalkers -->
+		<item id="2114" chance="92500" /><!-- piggy bank -->
+		<item id="2152" countmax="7" chance="100000" /><!-- platinum coin -->
+		<item id="32825" chance="22500" /><!-- pomegranate -->
+		<item id="32827" chance="2500" /><!-- purple tendril lantern -->
+		<item id="2123" chance="5000" /><!-- ring of the sky -->
+		<item id="28415" countmax="100" chance="60000" /><!-- royal star -->
+		<item id="28415" countmax="94" chance="60000" /><!-- royal star -->
+		<item id="25172" countmax="5" chance="100000" /><!-- silver token -->
+		<item id="2436" chance="32500" /><!-- skull staff -->
+		<item id="5809" chance="5000" /><!-- soul stone -->
+		<item id="26031" countmax="24" chance="60000" /><!-- supreme health potion -->
+		<item id="26029" countmax="20" chance="52500" /><!-- ultimate mana potion -->
+		<item id="26030" countmax="24" chance="80000" /><!-- ultimate spirit potion -->
+		<item id="2153" chance="17500" /><!-- violet gem -->
+		<item id="2154" countmax="2" chance="32500" /><!-- yellow gem -->
+	</loot>
+</monster>

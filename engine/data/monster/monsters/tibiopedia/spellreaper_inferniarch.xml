@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Spellreaper_Inferniarch), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Spellreaper Inferniarch" nameDescription="a spellreaper inferniarch" race="fire" experience="8350" speed="360">
+	<health now="11800" max="11800" />
+	<look type="1792" corpse="54981" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="energy" interval="2000" chance="20" range="4" min="-150" max="-450">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="74" defense="15" />
+	<elements>
+		<element physicalPercent="10" />
+		<element icePercent="10" />
+		<element deathPercent="-15" />
+		<element earthPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity energy="1" />
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="CHA..RAK!" yell="1" />
+		<voice sentence="Garrr!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="34" chance="5000" /><!-- platinum coin -->
+		<item id="2187" chance="1500" /><!-- wand of inferno -->
+		<item id="8902" chance="300" /><!-- spellbook of mind control -->
+		<item id="55045" chance="1500" /><!-- spellreaper staff totem -->
+		<item id="2147" countmax="4" chance="1500" /><!-- small ruby -->
+		<item id="27618" chance="1000" /><!-- prismatic quartz -->
+		<item id="54885" chance="4761" /><!-- demonic matter -->
+		<item id="2795" chance="2000" /><!-- fire mushroom -->
+		<item id="2144" chance="1000" /><!-- black pearl -->
+		<item id="54900" chance="100" /><!-- demonic core essence -->
+		<item id="54899" chance="155" /><!-- mummified demon finger -->
+	</loot>
+</monster>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Maxxenius), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Maxxenius" nameDescription="Maxxenius" race="blood" experience="55000" speed="250">
+	<health now="320000" max="320000" />
+	<look type="1142" corpse="32807" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-500" max="-1000" />
+		<attack name="energy" interval="2000" chance="10" length="7" spread="0" min="-500" max="-1200">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" length="7" spread="3" min="-500" max="-1200">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60" />
+	<immunities>
+		<immunity energy="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="26185" chance="14290" /><!-- ring of blue plasma -->
+		<item id="26185" chance="3570" /><!-- ring of blue plasma -->
+		<item id="26187" chance="10710" /><!-- ring of green plasma -->
+		<item id="26189" chance="14290" /><!-- ring of red plasma -->
+		<item id="26189" chance="7140" /><!-- ring of red plasma -->
+		<item id="26198" chance="14290" /><!-- collar of blue plasma -->
+		<item id="26198" chance="3570" /><!-- collar of blue plasma -->
+		<item id="26199" chance="10710" /><!-- collar of green plasma -->
+		<item id="26200" chance="17860" /><!-- collar of red plasma -->
+		<item id="2156" chance="28570" /><!-- red gem -->
+		<item id="7414" chance="3570" /><!-- abyss hammer -->
+		<item id="7439" countmax="19" chance="28570" /><!-- berserk potion -->
+		<item id="2158" chance="10710" /><!-- blue gem -->
+		<item id="7443" chance="10710" /><!-- bullseye potion -->
+		<item id="7427" chance="7140" /><!-- chaos mace -->
+		<item id="2160" countmax="3" chance="14290" /><!-- crystal coin -->
+		<item id="32081" chance="3570" /><!-- energized limb -->
+		<item id="26191" chance="82140" /><!-- energy bar -->
+		<item id="32715" chance="17860" /><!-- giant ruby -->
+		<item id="7633" chance="21430" /><!-- giant shimmering pearl -->
+		<item id="9971" chance="14290" /><!-- gold ingot -->
+		<item id="25377" chance="60710" /><!-- gold token -->
+		<item id="2155" chance="28570" /><!-- green gem -->
+		<item id="5892" chance="42860" /><!-- huge chunk of crude iron -->
+		<item id="5904" chance="3570" /><!-- magic sulphur -->
+		<item id="7440" countmax="6" chance="42860" /><!-- mastermind potion -->
+		<item id="54262" countmax="6" chance="42860" /><!-- transcendence potion -->
+		<item id="32598" chance="7140" /><!-- Maxxenius head -->
+		<item id="26165" chance="85710" /><!-- mysterious remains -->
+		<item id="32712" chance="14290" /><!-- ornate locket -->
+		<item id="2114" chance="89290" /><!-- piggy bank -->
+		<item id="2152" countmax="6" chance="100000" /><!-- platinum coin -->
+		<item id="32825" chance="21430" /><!-- pomegranate -->
+		<item id="2123" chance="7140" /><!-- ring of the sky -->
+		<item id="28415" countmax="100" chance="57140" /><!-- royal star -->
+		<item id="28415" countmax="94" chance="57140" /><!-- royal star -->
+		<item id="25172" countmax="3" chance="96430" /><!-- silver token -->
+		<item id="2436" chance="21430" /><!-- skull staff -->
+		<item id="5809" chance="14290" /><!-- soul stone -->
+		<item id="26031" countmax="32" chance="85710" /><!-- supreme health potion -->
+		<item id="26029" countmax="14" chance="42860" /><!-- ultimate mana potion -->
+		<item id="26030" countmax="20" chance="64290" /><!-- ultimate spirit potion -->
+		<item id="2153" chance="3570" /><!-- violet gem -->
+		<item id="2154" countmax="2" chance="50000" /><!-- yellow gem -->
+	</loot>
+</monster>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Bulltaur_Brute), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Bulltaur Brute" nameDescription="a Bulltaur Brute" race="blood" experience="4700" speed="340">
+	<health now="6560" max="6560" />
+	<look type="1717" corpse="49698" />
+	<targetchange interval="2000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-170" max="-300" />
+		<attack name="physical" interval="2000" chance="15" range="3" radius="1" target="1" min="-450" max="-600">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="3" radius="1" target="1" min="-400" max="-500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="78" defense="100" />
+	<elements>
+		<element physicalPercent="30" />
+		<element icePercent="10" />
+		<element firePercent="10" />
+		<element energyPercent="-5" />
+		<element holyPercent="-10" />
+		<element earthPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="It's hammer time!" />
+		<voice sentence="I'll do some downsizing!" />
+		<voice sentence="This will be a smash hit!!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="33" chance="53709" /><!-- platinum coin -->
+		<item id="49727" chance="16095" /><!-- bulltaur horn -->
+		<item id="49729" chance="13883" /><!-- bulltaur armor scrap -->
+		<item id="9970" countmax="3" chance="10239" /><!-- small topaz -->
+		<item id="49728" chance="9718" /><!-- bulltaur hoof -->
+		<item id="23546" chance="2950" /><!-- mino shield -->
+		<item id="2213" chance="2516" /><!-- dwarven ring -->
+		<item id="2164" chance="1432" /><!-- might ring -->
+		<item id="2153" chance="1258" /><!-- violet gem -->
+		<item id="2158" chance="954" /><!-- blue gem -->
+		<item id="2157" chance="824" /><!-- gold nugget -->
+		<item id="2434" chance="694" /><!-- dragon hammer -->
+		<item id="35425" chance="607" /><!-- white gem -->
+	</loot>
+</monster>

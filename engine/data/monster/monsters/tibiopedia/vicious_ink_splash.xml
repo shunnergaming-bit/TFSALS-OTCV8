@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Vicious_Ink_Splash), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Vicious Ink Splash" nameDescription="a vicious ink splash" race="venom" experience="0" speed="220">
+	<health now="1300" max="1300" />
+	<look type="1064" corpse="31257" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-160" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-72" max="-144">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="24" />
+</monster>

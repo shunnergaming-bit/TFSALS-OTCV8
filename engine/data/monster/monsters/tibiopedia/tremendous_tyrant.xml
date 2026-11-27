@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Tremendous_Tyrant), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Tremendous Tyrant" nameDescription="a tremendous tyrant" race="blood" experience="6950" speed="230">
+	<health now="11500" max="11500" />
+	<look type="1396" head="60" body="84" legs="40" feet="94" addons="3" corpse="39340" />
+	<targetchange interval="10000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag lightlevel="3" />
+		<flag lightcolor="106" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="ice" interval="2000" chance="40" length="5" spread="0" min="-600" max="-650">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="2000" chance="20" radius="4" target="0" min="-600" max="-700">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="holy" interval="2000" chance="30" range="5" min="-750" max="-950">
+			<attribute key="shootEffect" value="holy" />
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="71" defense="71" />
+	<elements>
+		<element energyPercent="20" />
+		<element icePercent="15" />
+		<element earthPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="24" chance="70000" /><!-- platinum coin -->
+		<item id="9971" countmax="2" chance="11820" /><!-- gold ingot -->
+		<item id="2156" chance="14550" /><!-- red gem -->
+		<item id="18414" countmax="3" chance="6360" /><!-- violet crystal shard -->
+		<item id="18415" chance="5450" /><!-- green crystal shard -->
+		<item id="18413" chance="5450" /><!-- blue crystal shard -->
+		<item id="39440" chance="4550" /><!-- tremendous tyrant shell -->
+		<item id="2154" chance="9090" /><!-- yellow gem -->
+		<item id="8901" chance="8180" /><!-- spellbook of warding -->
+		<item id="8920" chance="910" /><!-- wand of starstorm -->
+		<item id="2396" chance="1820" /><!-- ice rapier -->
+		<item id="2183" chance="2730" /><!-- hailstorm rod -->
+		<item id="2430" chance="4550" /><!-- knight axe -->
+		<item id="7430" chance="3640" /><!-- dragonbone staff -->
+		<item id="39439" chance="8180" /><!-- tremendous tyrant head -->
+		<item id="2189" chance="2730" /><!-- wand of cosmic energy -->
+		<item id="15453" chance="1820" /><!-- warrior's shield -->
+		<item id="2198" chance="2730" /><!-- elven amulet -->
+		<item id="8871" chance="1820" /><!-- focus cape -->
+		<item id="7897" chance="4555" /><!-- glacier robe -->
+	</loot>
+</monster>

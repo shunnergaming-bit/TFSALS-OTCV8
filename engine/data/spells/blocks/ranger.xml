@@ -1,0 +1,184 @@
+<!-- Czary Rangera (notes/28-czary-ranger.md, lib/core/spells_ranger.lua). spellid = 10000 + id w drzewku;
+     rzuca sie od 1 punktu w drzewku (PROFESSION_SPELLS.checkCast). Pasywy (Far Shot, Fletcher's Craft, Primal
+     Growth, Deep Roots, Trailblazer, Virulence) nie maja wpisu. Aury maja mana="0" (rezerwacja many albo Flask
+     Charges), czary z celownikiem mana="0" i cooldown 1 s - koszt i prawdziwy cooldown schodza po kliknieciu. -->
+<instant group="attack" spellid="11001" name="Power Shot" words="power shot" level="1" mana="8" range="7" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="ranger/power_shot.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="support" spellid="11002" name="Hunter's Mark" words="hunter's mark" level="1" mana="12" range="7" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="ranger/hunters_mark.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11003" name="Split Arrow" words="split arrow" level="6" mana="14" range="7" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="ranger/split_arrow.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11004" name="Piercing Shot" words="piercing shot" level="12" mana="18" range="7" needtarget="1" blockwalls="1" cooldown="4000" groupcooldown="1000" script="ranger/piercing_shot.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="support" spellid="11005" name="Eagle Eye" words="eagle eye" level="12" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="ranger/eagle_eye.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11006" name="Ricochet" words="ricochet" level="18" mana="22" range="7" needtarget="1" blockwalls="1" cooldown="5000" groupcooldown="1000" script="ranger/ricochet.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11007" name="Barrage" words="barrage" level="24" mana="30" range="7" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" script="ranger/barrage.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11009" name="Rocket Bomb" words="rocket bomb" level="30" mana="0" cooldown="1000" groupcooldown="1000" script="ranger/rocket_bomb.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11010" name="Rain of Arrows" words="rain of arrows" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="ranger/rain_of_arrows.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="support" spellid="11012" name="Perfect Aim" words="perfect aim" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="ranger/perfect_aim.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11101" name="Thorn Shot" words="thorn shot" level="1" mana="8" range="7" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="ranger/thorn_shot.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="support" spellid="11102" name="Call of the Wild" words="call of the wild" level="1" mana="40" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="ranger/call_of_the_wild.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11103" name="Entangle" words="entangle" level="6" mana="0" cooldown="1000" groupcooldown="1000" script="ranger/entangle.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11104" name="Pounce" words="pounce" level="12" mana="20" range="7" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" script="ranger/pounce.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="healing" spellid="11105" name="Healing Grove" words="healing grove" level="12" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="ranger/healing_grove.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11107" name="Strangling Briars" words="strangling briars" level="24" mana="35" cooldown="10000" groupcooldown="1000" script="ranger/strangling_briars.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="support" spellid="11108" name="Nature's Ward" words="nature's ward" level="24" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="ranger/natures_ward.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="support" spellid="11109" name="Spirit Bear" words="spirit bear" level="30" mana="50" aggressive="0" selftarget="1" cooldown="60000" groupcooldown="1000" script="ranger/spirit_bear.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="support" spellid="11110" name="Wild Fury" words="wild fury" level="36" mana="40" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="ranger/wild_fury.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="support" spellid="11112" name="Heart of the Forest" words="heart of the forest" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="ranger/heart_of_the_forest.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11201" name="Toxic Arrow" words="toxic arrow" level="1" mana="8" range="7" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="ranger/toxic_arrow.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="support" spellid="11202" name="Herbal Draught" words="herbal draught" level="1" mana="15" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="ranger/herbal_draught.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="support" spellid="11203" name="Venom Coat" words="venom coat" level="6" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="ranger/venom_coat.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11204" name="Swift Stride" words="swift stride" level="12" mana="14" range="7" needtarget="1" blockwalls="1" cooldown="5000" groupcooldown="1000" script="ranger/swift_stride.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="healing" spellid="11205" name="Alchemist's Flask" words="alchemist's flask" level="12" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="ranger/alchemists_flask.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11206" name="Caustic Cloud" words="caustic cloud" level="18" mana="0" cooldown="1000" groupcooldown="1000" script="ranger/caustic_cloud.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11207" name="Poison Spray" words="poison spray" level="24" mana="28" cooldown="5000" groupcooldown="1000" script="ranger/poison_spray.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11209" name="Plague Arrow" words="plague arrow" level="30" mana="30" range="7" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="ranger/plague_arrow.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11210" name="Hail of Vials" words="hail of vials" level="36" mana="40" cooldown="10000" groupcooldown="1000" script="ranger/hail_of_vials.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>
+<instant group="attack" spellid="11212" name="Rain of Toxic Arrows" words="rain of toxic arrows" level="42" mana="0" cooldown="1000" groupcooldown="1000" script="ranger/rain_of_toxic_arrows.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+</instant>

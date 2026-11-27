@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Usurper_Knight), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Usurper Knight" nameDescription="an usurper knight" race="blood" experience="6900" speed="260">
+	<health now="8200" max="8200" />
+	<look type="1316" head="76" body="57" legs="76" feet="95" addons="1" corpse="36633" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-500" />
+		<attack name="death" interval="6000" chance="14" radius="3" target="0" min="-150" max="-300">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="ice" interval="6000" chance="20" length="4" spread="0" min="-150" max="-400">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="physical" interval="8000" chance="17" range="7" min="-200" max="-450">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="83" defense="86">
+		<defense name="healing" interval="4000" chance="40" min="200" max="550">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element icePercent="20" />
+		<element physicalPercent="15" />
+		<element holyPercent="15" />
+		<element firePercent="10" />
+		<element deathPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="This town is ours now!" />
+		<voice sentence="Do you really think you can stand?" />
+		<voice sentence="You don't deserve Bounac!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="5" chance="89725" /><!-- platinum coin -->
+		<item id="2649" chance="27060" /><!-- leather legs -->
+		<item id="2666" chance="16582" /><!-- meat -->
+		<item id="36818" chance="11190" /><!-- lion cloak patch -->
+		<item id="2153" chance="6002" /><!-- violet gem -->
+		<item id="9971" chance="5799" /><!-- gold ingot -->
+		<item id="36816" chance="5697" /><!-- lion crest -->
+		<item id="2477" chance="5290" /><!-- knight legs -->
+		<item id="7590" chance="4680" /><!-- great mana potion -->
+		<item id="2158" chance="4171" /><!-- blue gem -->
+		<item id="2155" chance="2238" /><!-- green gem -->
+		<item id="7894" chance="610" /><!-- magma legs -->
+	</loot>
+</monster>

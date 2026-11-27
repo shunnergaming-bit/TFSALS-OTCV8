@@ -1,0 +1,11 @@
+Module
+  name: game_skillpoints
+  description: Okno statystyk i rozdawania punktow za level (tfs1098)
+  author: tfs1098
+  sandboxed: true
+  scripts: [ skillpoints ]
+  @onLoad: init()
+  @onUnload: terminate()
+  dependencies:
+    - game_interface
+    - game_itemtooltip

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lizard_Gate_Guardian), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Lizard Gate Guardian" nameDescription="Lizard Gate Guardian" race="blood" experience="2500" speed="220">
+	<health now="5000" max="5000" />
+	<look type="343" corpse="11281" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-315" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-120" max="-240">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-150" max="-300">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40">
+		<defense name="healing" interval="2000" chance="10" min="150" max="300">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="5876" chance="20000" /><!-- lizard leather -->
+		<item id="5881" chance="20000" /><!-- lizard scale -->
+		<item id="11304" chance="20000" /><!-- Zaoan legs -->
+		<item id="11302" chance="20000" /><!-- Zaoan helmet -->
+		<item id="11307" chance="20000" /><!-- Zaoan sword -->
+		<item id="11301" chance="20000" /><!-- Zaoan armor -->
+		<item id="11303" chance="20000" /><!-- Zaoan shoes -->
+	</loot>
+</monster>

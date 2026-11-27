@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sacred_Snake), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Sacred Snake" nameDescription="a sacred snake" race="blood" experience="0" speed="120">
+	<health now="10" max="10" />
+	<look type="28" corpse="23843" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-8" poison="1" />
+	</attacks>
+	<defenses armor="2" defense="5" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="23838" countmax="20" chance="100000" /><!-- eggs of a sacred snake -->
+	</loot>
+</monster>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Winter_Bloom), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="The Winter Bloom" nameDescription="The Winter Bloom" race="blood" experience="9250" speed="220">
+	<health now="4750" max="4750" />
+	<look type="150" feet="86" addons="3" corpse="20462" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-715" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-320" max="-640">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="2000" chance="10" radius="3" target="0" min="-400" max="-800">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="45">
+		<defense name="healing" interval="2000" chance="10" min="400" max="800">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="20" />
+		<element earthPercent="20" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity ice="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="2145" chance="20000" /><!-- small diamond -->
+		<item id="18414" chance="20000" /><!-- violet crystal shard -->
+		<item id="9971" chance="20000" /><!-- gold ingot -->
+		<item id="5944" chance="20000" /><!-- soul orb -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="35425" chance="20000" /><!-- white gem -->
+		<item id="6500" chance="20000" /><!-- demonic essence -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="28837" chance="20000" /><!-- swan feather -->
+		<item id="24631" chance="20000" /><!-- peacock feather fan -->
+		<item id="2124" chance="20000" /><!-- crystal ring -->
+		<item id="24630" chance="20000" /><!-- golden lotus brooch -->
+		<item id="5912" chance="20000" /><!-- blue piece of cloth -->
+		<item id="8911" chance="20000" /><!-- northwind rod -->
+		<item id="2183" chance="20000" /><!-- hailstorm rod -->
+		<item id="8910" chance="20000" /><!-- underworld rod -->
+		<item id="7896" chance="20000" /><!-- glacier kilt -->
+		<item id="7404" chance="20000" /><!-- assassin dagger -->
+		<item id="7897" chance="20000" /><!-- glacier robe -->
+		<item id="24637" chance="20000" /><!-- oriental shoes -->
+		<item id="8878" chance="20000" /><!-- crystalline armor -->
+	</loot>
+</monster>

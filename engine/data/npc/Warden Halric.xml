@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Warden Halric" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="131" head="57" body="113" legs="95" feet="114" addons="1" />
+	<parameters>
+		<parameter key="message_greet" value="Hail, |PLAYERNAME|. The wolves have overrun the roads around here. Ask me about a {mission} if you want to help." />
+		<parameter key="message_farewell" value="Stay sharp out there, |PLAYERNAME|." />
+		<parameter key="module_keywords" value="1" />
+		<parameter key="keywords" value="mission;wolves" />
+		<parameter key="keyword_reply1" value="I am still gathering reports from the scouts. Come back soon - I will have a task for you." />
+		<parameter key="keyword_reply2" value="They hunt in the fields all around this place. Do not wander alone." />
+	</parameters>
+</npc>

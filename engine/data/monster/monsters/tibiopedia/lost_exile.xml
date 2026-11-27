@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lost_Exile), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Lost Exile" nameDescription="a lost exile" race="blood" experience="1800" speed="250">
+	<health now="1600" max="1600" />
+	<look type="537" corpse="19964" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-120" />
+		<attack name="death" interval="2000" chance="15" length="6" spread="0" min="-150" max="-350">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="manadrain" interval="2000" chance="15" range="3" length="5" spread="5" min="-150" max="-250">
+			<attribute key="areaEffect" value="smoke" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="15" range="3" length="5" spread="5" min="-150" max="-290">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="7" min="-70" max="-250">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="drunk" interval="2000" chance="10" range="7" duration="5000">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="20" defense="20">
+		<defense name="healing" interval="2000" chance="20" min="0" max="160">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="25" />
+		<element deathPercent="20" />
+		<element icePercent="15" />
+		<element energyPercent="10" />
+		<element physicalPercent="5" />
+		<element holyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="**" />
+		<voice sentence="**" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="2" chance="60240" /><!-- platinum coin -->
+		<item id="7588" countmax="2" chance="10950" /><!-- strong health potion -->
+		<item id="7590" countmax="2" chance="8330" /><!-- great mana potion -->
+		<item id="2789" countmax="2" chance="16900" /><!-- brown mushroom -->
+		<item id="13757" chance="13100" /><!-- coal -->
+		<item id="20130" chance="13100" /><!-- holy ash -->
+		<item id="9970" chance="10240" /><!-- small topaz -->
+		<item id="20128" chance="6900" /><!-- lost husher's staff -->
+		<item id="20129" chance="7620" /><!-- skull shatterer -->
+		<item id="20127" chance="11900" /><!-- wimp tooth chain -->
+		<item id="20135" chance="12620" /><!-- red hair dye -->
+		<item id="20136" chance="8100" /><!-- basalt fetish -->
+		<item id="20110" chance="8100" /><!-- bonecarving knife -->
+		<item id="20137" chance="8100" /><!-- basalt figurine -->
+		<item id="20111" chance="8881" /><!-- bone fetish -->
+		<item id="2213" chance="1043" /><!-- dwarven ring -->
+		<item id="2515" chance="1430" /><!-- guardian shield -->
+		<item id="20109" chance="1900" /><!-- buckle -->
+		<item id="11339" chance="710" /><!-- clay lump -->
+		<item id="2430" chance="950" /><!-- knight axe -->
+		<item id="7886" chance="240" /><!-- terra boots -->
+		<item id="30309" chance="250" /><!-- suspicious device -->
+		<item id="2528" chance="240" /><!-- tower shield -->
+		<item id="7885" chance="240" /><!-- terra legs -->
+		<item id="2432" chance="710" /><!-- fire axe -->
+		<item id="2436" chance="480" /><!-- skull staff -->
+		<item id="7452" chance="240" /><!-- spiked squelcher -->
+	</loot>
+</monster>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Rotten_Golem), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Rotten Golem" nameDescription="a rotten golem" race="venom" experience="17324" speed="400">
+	<health now="28000" max="28000" />
+	<look type="1312" corpse="36553" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-950" />
+		<attack name="holy" interval="2000" chance="15" range="7" min="-1200" max="-1450">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" radius="5" target="0" min="-900" max="-1400">
+			<attribute key="areaEffect" value="bigplants" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" radius="7" target="0" min="-1100" max="-1300">
+			<attribute key="areaEffect" value="bigplants" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" radius="7" target="0" min="-1050" max="-1200">
+			<attribute key="areaEffect" value="bigplants" />
+		</attack>
+	</attacks>
+	<defenses armor="108" defense="108" />
+	<elements>
+		<element holyPercent="50" />
+		<element earthPercent="40" />
+		<element physicalPercent="20" />
+		<element energyPercent="-15" />
+		<element deathPercent="-20" />
+		<element firePercent="-25" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2160" chance="60590" /><!-- crystal coin -->
+		<item id="8472" countmax="5" chance="31180" /><!-- great spirit potion -->
+		<item id="10219" chance="3590" /><!-- sacred tree amulet -->
+		<item id="8910" chance="3030" /><!-- underworld rod -->
+		<item id="7632" chance="2690" /><!-- giant shimmering pearl -->
+		<item id="7413" chance="2500" /><!-- titan axe -->
+		<item id="7887" chance="1900" /><!-- terra amulet -->
+		<item id="7386" chance="1900" /><!-- mercenary sword -->
+		<item id="2454" chance="1560" /><!-- war axe -->
+		<item id="2393" chance="1540" /><!-- giant sword -->
+		<item id="24741" chance="990" /><!-- fur armor -->
+		<item id="2664" chance="920" /><!-- wood cape -->
+		<item id="2197" chance="740" /><!-- stone skin amulet -->
+		<item id="7884" chance="510" /><!-- terra mantle -->
+		<item id="23536" chance="430" /><!-- rubber cap -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

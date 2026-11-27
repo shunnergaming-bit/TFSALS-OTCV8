@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Candy_Floss_Elemental), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Candy Floss Elemental" nameDescription="a candy floss elemental" race="undead" experience="3850" speed="210">
+	<health now="3700" max="3700" />
+	<look type="1749" corpse="53336" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-350" />
+		<attack name="energy" interval="2000" chance="20" range="7" min="-150" max="-250">
+			<attribute key="shootEffect" value="explosion" />
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="ice" interval="2000" chance="20" range="6" min="-160" max="-300">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" range="6" radius="2" target="1" min="-160" max="-300">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="45" />
+	<elements>
+		<element physicalPercent="40" />
+		<element deathPercent="20" />
+		<element energyPercent="15" />
+		<element icePercent="15" />
+		<element earthPercent="-10" />
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Come into my fluffy embrace!" />
+		<voice sentence="Want fairy floss? I will feed you up." />
+		<voice sentence="Did you have to come here, little one? I just wanted to lay around and take it easy." />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="95860" /><!-- gold coin -->
+		<item id="2148" countmax="49" chance="95860" /><!-- gold coin -->
+		<item id="2152" countmax="11" chance="86660" /><!-- platinum coin -->
+		<item id="28350" chance="6400" /><!-- fairy wings -->
+		<item id="26191" chance="4100" /><!-- energy bar -->
+		<item id="53107" countmax="3" chance="3410" /><!-- gummy rotworm -->
+		<item id="24850" chance="3260" /><!-- opal -->
+		<item id="28393" countmax="2" chance="3030" /><!-- rainbow quartz -->
+		<item id="18414" chance="2450" /><!-- violet crystal shard -->
+		<item id="53535" chance="1690" /><!-- wad of fairy floss -->
+		<item id="2153" chance="1500" /><!-- violet gem -->
+		<item id="53240" countmax="10" chance="920" /><!-- milk chocolate coin -->
+		<item id="8912" chance="650" /><!-- springsprout rod -->
+		<item id="2209" chance="310" /><!-- club ring -->
+		<item id="2170" chance="120" /><!-- silver amulet -->
+	</loot>
+</monster>

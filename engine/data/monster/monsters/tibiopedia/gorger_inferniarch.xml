@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Gorger_Inferniarch), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Gorger Inferniarch" nameDescription="a gorger inferniarch" race="fire" experience="7180" speed="320">
+	<health now="9450" max="9450" />
+	<look type="1797" corpse="55001" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-199" max="-503" />
+		<attack name="fire" interval="3000" chance="15" range="7" min="-1" max="-400">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" min="-1" max="-500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="20" radius="6" target="0" min="-1" max="-500">
+			<attribute key="areaEffect" value="blacksmoke" />
+		</attack>
+	</attacks>
+	<defenses armor="74" defense="15">
+		<defense name="healing" interval="2000" chance="5" min="100" max="150">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="20" />
+		<element deathPercent="10" />
+		<element energyPercent="-5" />
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Kar Ath... Ul" yell="1" />
+		<voice sentence="Rezzz Kor ... Urrrgh!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="24" chance="5000" /><!-- platinum coin -->
+		<item id="7452" chance="1500" /><!-- spiked squelcher -->
+		<item id="2169" chance="800" /><!-- time ring -->
+		<item id="2157" chance="4761" /><!-- gold nugget -->
+		<item id="2146" countmax="3" chance="1500" /><!-- small sapphire -->
+		<item id="54900" chance="100" /><!-- demonic core essence -->
+		<item id="54885" chance="4761" /><!-- demonic matter -->
+		<item id="2209" chance="1000" /><!-- club ring -->
+		<item id="55050" chance="1000" /><!-- gorger antlers -->
+		<item id="54899" chance="155" /><!-- mummified demon finger -->
+	</loot>
+</monster>

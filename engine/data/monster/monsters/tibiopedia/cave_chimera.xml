@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cave_Chimera), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Cave Chimera" nameDescription="a cave chimera" race="blood" experience="6800" speed="230">
+	<health now="8000" max="8000" />
+	<look type="1406" head="60" body="77" legs="64" feet="70" addons="3" corpse="39424" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="3" />
+		<flag lightcolor="100" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-600" />
+		<attack name="holy" interval="2000" chance="30" range="4" radius="3" target="1" min="-600" max="-700">
+			<attribute key="shootEffect" value="holy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="ice" interval="2000" chance="60" radius="4" target="0" min="-560" max="-650">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="ice" interval="2000" chance="40" range="4" min="-750" max="-850">
+			<attribute key="shootEffect" value="ice" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60">
+		<defense name="healing" interval="2000" chance="15" min="200" max="700">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="20" />
+		<element icePercent="10" />
+		<element deathPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Sssluurp!" />
+		<voice sentence="Gruaaar!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="24" chance="70000" /><!-- platinum coin -->
+		<item id="8472" countmax="2" chance="25220" /><!-- great spirit potion -->
+		<item id="8473" countmax="4" chance="20000" /><!-- ultimate health potion -->
+		<item id="9971" countmax="2" chance="19130" /><!-- gold ingot -->
+		<item id="18414" countmax="3" chance="6090" /><!-- violet crystal shard -->
+		<item id="2153" chance="6960" /><!-- violet gem -->
+		<item id="39444" chance="4350" /><!-- cave chimera leg -->
+		<item id="39443" chance="3480" /><!-- cave chimera head -->
+		<item id="7632" chance="1740" /><!-- giant shimmering pearl -->
+		<item id="2154" chance="2660" /><!-- yellow gem -->
+		<item id="7888" chance="2480" /><!-- glacier amulet -->
+		<item id="26185" chance="1720" /><!-- ring of blue plasma -->
+		<item id="7896" chance="1540" /><!-- glacier kilt -->
+		<item id="2179" chance="1430" /><!-- gold ring -->
+		<item id="24741" chance="970" /><!-- fur armor -->
+		<item id="27048" chance="970" /><!-- gemmed figurine -->
+		<item id="15644" chance="850" /><!-- ornate crossbow -->
+		<item id="18453" chance="180" /><!-- crystal crossbow -->
+		<item id="8855" chance="100" /><!-- composite hornbow -->
+		<item id="7438" chance="80" /><!-- elvish bow -->
+	</loot>
+</monster>

@@ -1,0 +1,6 @@
+Font
+  name: fontin-sans-sans-bold-16px
+  texture: fontin-sans-sans-bold-16px
+  height: 20
+  glyph-size: 20 20
+  space-width: 4

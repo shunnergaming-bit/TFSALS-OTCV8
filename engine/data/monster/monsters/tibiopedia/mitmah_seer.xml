@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mitmah_Seer), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Mitmah Seer" nameDescription="a mitmah seer" race="venom" experience="4900" speed="280">
+	<health now="4620" max="4620" />
+	<look type="1710" corpse="26048" />
+	<targetchange interval="2000" chance="15" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+		<attack name="death" interval="2000" chance="20" radius="4" target="0" min="-250" max="-400">
+			<attribute key="areaEffect" value="blacksmoke" />
+		</attack>
+		<attack name="death" interval="2000" chance="20" range="5" radius="3" target="1" min="-200" max="-400">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" length="7" spread="3" min="-200" max="-400">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="40">
+		<defense name="healing" interval="2000" chance="5" min="130" max="210">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="15" />
+		<element deathPercent="15" />
+		<element icePercent="5" />
+		<element earthPercent="-5" />
+		<element energyPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="This dimension reeks!!" />
+		<voice sentence="Pamphlets at the exit only! Only one per person!" />
+		<voice sentence="This is the end of you!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="15" chance="100000" /><!-- platinum coin -->
+		<item id="7590" chance="11880" /><!-- great mana potion -->
+		<item id="49430" chance="11410" /><!-- crystal of the Mitmah -->
+		<item id="7588" countmax="3" chance="5810" /><!-- strong health potion -->
+		<item id="24850" chance="4990" /><!-- opal -->
+		<item id="2189" chance="3920" /><!-- wand of cosmic energy -->
+		<item id="2156" chance="2280" /><!-- red gem -->
+		<item id="45520" chance="1450" /><!-- gold-brocaded cloth -->
+		<item id="2179" chance="1190" /><!-- gold ring -->
+		<item id="2133" chance="1100" /><!-- ruby necklace -->
+		<item id="2155" chance="570" /><!-- green gem -->
+		<item id="2157" chance="470" /><!-- gold nugget -->
+		<item id="28355" chance="280" /><!-- wooden spellbook -->
+	</loot>
+</monster>

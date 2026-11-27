@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ogre_Rowdy), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ogre Rowdy" nameDescription="an ogre rowdy" race="blood" experience="4200" speed="420">
+	<health now="4500" max="4500" />
+	<look type="1213" corpse="34187" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="fire" interval="2000" chance="13" range="5" radius="4" target="1" min="-250" max="-400">
+			<attribute key="shootEffect" value="whirlwindaxe" />
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" radius="3" target="0" min="-200" max="-450">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="18" range="3" min="-280" max="-420">
+			<attribute key="shootEffect" value="flammingarrow" />
+		</attack>
+	</attacks>
+	<defenses armor="98" defense="98" />
+	<elements>
+		<element firePercent="30" />
+		<element energyPercent="-10" />
+		<element icePercent="-30" />
+	</elements>
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="6" chance="100000" /><!-- platinum coin -->
+		<item id="7840" countmax="19" chance="22040" /><!-- flaming arrow -->
+		<item id="24844" chance="12900" /><!-- ogre ear stud -->
+		<item id="24845" chance="20970" /><!-- ogre nose ring -->
+		<item id="24847" chance="12900" /><!-- skull fetish -->
+		<item id="2187" chance="10000" /><!-- wand of inferno -->
+		<item id="8844" countmax="3" chance="3760" /><!-- jalapeno pepper -->
+		<item id="8921" chance="2150" /><!-- wand of draconia -->
+		<item id="18409" chance="1080" /><!-- wand of everblazing -->
+		<item id="24828" chance="540" /><!-- ogre choppa -->
+	</loot>
+</monster>

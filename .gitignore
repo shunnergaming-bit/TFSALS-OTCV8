@@ -1,0 +1,29 @@
+# Cache i artefakty - nie trafiaja do repozytorium
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.bak-*
+*.orig
+*.old
+.DS_Store
+
+# Pliki z haslami i klucze - zostaja tylko na serwerze (patrz README)
+.env
+.env.*
+engine/config.lua
+engine/key.pem
+page/config.local.php
+*.pfx
+*.p12
+ADMIN-CREDENTIALS*
+
+# Wygenerowane przez publish-client.py - kopia klienta dla launchera (~665 MB)
+page/client/files/
+page/client/manifest.json
+page/client/manifest.json.sig
+page/client/.publish-cache.json
+
+# Cache ZnoteX
+page/engine/cache/
+*.cache.php

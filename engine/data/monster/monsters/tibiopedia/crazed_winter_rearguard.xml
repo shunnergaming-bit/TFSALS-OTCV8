@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Crazed_Winter_Rearguard), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Crazed Winter Rearguard" nameDescription="a crazed winter rearguard" race="blood" experience="4700" speed="400">
+	<health now="5200" max="5200" />
+	<look type="1136" head="47" body="7" feet="85" corpse="32783" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="ice" interval="2500" chance="20" range="5" radius="1" target="1" min="-100" max="-300">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="ice" interval="3000" chance="25" length="4" spread="0" min="-100" max="-300">
+			<attribute key="areaEffect" value="giantice" />
+		</attack>
+		<attack name="ice" interval="3500" chance="25" radius="3" target="0" min="-250" max="-300">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="76" defense="20" />
+	<elements>
+		<element icePercent="40" />
+		<element deathPercent="20" />
+		<element energyPercent="-15" />
+		<element earthPercent="-20" />
+		<element firePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I am getting crazy here! Wa wa wahhh!!!" />
+		<voice sentence="Where am I? Lost, lost, lost!!!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="5" chance="86000" /><!-- platinum coin -->
+		<item id="18420" chance="2000" /><!-- red crystal fragment -->
+		<item id="2156" chance="330" /><!-- red gem -->
+		<item id="2396" chance="17200" /><!-- ice rapier -->
+		<item id="8473" chance="16850" /><!-- ultimate health potion -->
+		<item id="8472" chance="15780" /><!-- great spirit potion -->
+		<item id="32714" countmax="2" chance="9000" /><!-- ice flower -->
+		<item id="2177" chance="7900" /><!-- life crystal -->
+		<item id="32661" chance="8750" /><!-- dream essence egg -->
+		<item id="12421" chance="7600" /><!-- elven astral observer -->
+		<item id="7902" chance="6000" /><!-- glacier mask -->
+		<item id="2186" chance="5400" /><!-- moonlight rod -->
+		<item id="7759" countmax="7" chance="4700" /><!-- small enchanted sapphire -->
+		<item id="8911" chance="2360" /><!-- northwind rod -->
+		<item id="7888" chance="2930" /><!-- glacier amulet -->
+		<item id="2183" chance="2660" /><!-- hailstorm rod -->
+		<item id="7897" chance="1930" /><!-- glacier robe -->
+		<item id="18419" chance="2100" /><!-- cyan crystal fragment -->
+		<item id="2198" chance="1260" /><!-- elven amulet -->
+		<item id="2158" chance="330" /><!-- blue gem -->
+	</loot>
+</monster>

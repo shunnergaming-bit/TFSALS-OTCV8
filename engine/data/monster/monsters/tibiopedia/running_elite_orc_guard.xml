@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Running_Elite_Orc_Guard), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Running Elite Orc Guard" nameDescription="a running elite orc guard" race="blood" experience="0" speed="234">
+	<health now="950" max="950" />
+	<look type="2" corpse="6008" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="950" />
+		<flag canwalkonfire="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="0" />
+	</attacks>
+	<defenses armor="35" defense="35" />
+	<immunities>
+		<immunity drown="1" />
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity bleed="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="UAAAAH FETCHI!" />
+	</voices>
+</monster>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Rootthing_Amber_Shaper), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Rootthing Amber Shaper" nameDescription="a rootthing amber shaper" race="venom" experience="13380" speed="370">
+	<health now="15000" max="15000" />
+	<look type="1762" corpse="27724" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="earth" interval="2000" chance="20" min="-550" max="-750">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+		<attack name="physical" interval="2500" chance="17" radius="2" target="1" min="-600" max="-800">
+			<attribute key="areaEffect" value="stones" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" range="7" min="-600" max="-900">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100">
+		<defense name="healing" interval="2000" chance="15" min="500" max="800">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="25" />
+		<element physicalPercent="5" />
+		<element holyPercent="-5" />
+		<element icePercent="-5" />
+		<element firePercent="-5" />
+	</elements>
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="KNARR!" />
+		<voice sentence="RATTLE!" />
+		<voice sentence="CROAK!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="37" chance="88010" /><!-- platinum coin -->
+		<item id="53501" chance="6840" /><!-- demon root -->
+		<item id="53404" chance="5980" /><!-- amber sickle -->
+		<item id="53502" chance="5980" /><!-- resin parasite -->
+		<item id="2160" chance="2560" /><!-- crystal coin -->
+		<item id="28355" chance="2560" /><!-- wooden spellbook -->
+		<item id="35282" chance="1710" /><!-- amber -->
+		<item id="7426" chance="850" /><!-- amber staff -->
+		<item id="7422" chance="850" /><!-- jade hammer -->
+		<item id="5741" chance="1310" /><!-- skull helmet -->
+		<item id="35280" chance="1110" /><!-- amber with a bug -->
+		<item id="35281" chance="1110" /><!-- amber with a dragonfly -->
+		<item id="50643" chance="110" /><!-- preserved pink seed -->
+		<item id="50644" chance="110" /><!-- preserved red seed -->
+		<item id="50648" chance="110" /><!-- preserved yellow seed -->
+		<item id="53496" chance="110" /><!-- preserved dark seed -->
+	</loot>
+</monster>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Gravedigger), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="The Gravedigger" nameDescription="The Gravedigger" race="blood" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="1880" corpse="21279" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="energy" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="energy" interval="2000" chance="10" radius="3" target="0" min="-10" max="-20">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8">
+		<defense name="healing" interval="2000" chance="10" min="10" max="20">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I am death!" />
+		<voice sentence="You shouldn't have meddeled with our affairs!" />
+		<voice sentence="Ahhhh! ... MORE... POWER!" />
+		<voice sentence="The master will be pleased with your demise!" />
+	</voices>
+	<loot>
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="32715" chance="20000" /><!-- giant ruby -->
+		<item id="7589" chance="20000" /><!-- strong mana potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="26029" chance="20000" /><!-- ultimate mana potion -->
+		<item id="26030" chance="20000" /><!-- ultimate spirit potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="26031" chance="20000" /><!-- supreme health potion -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="12468" chance="20000" /><!-- small flask of eyedrops -->
+		<item id="5898" chance="20000" /><!-- bonelord eye -->
+		<item id="2554" chance="20000" /><!-- shovel -->
+		<item id="2181" chance="20000" /><!-- terra rod -->
+		<item id="2185" chance="20000" /><!-- necrotic rod -->
+		<item id="2518" chance="20000" /><!-- bonelord shield -->
+		<item id="57703" chance="20000" /><!-- shrunken head -->
+		<item id="57700" chance="20000" /><!-- cryptic fossil -->
+		<item id="57699" chance="20000" /><!-- fetid heart -->
+		<item id="57650" chance="20000" /><!-- deathly crypt rune -->
+	</loot>
+</monster>

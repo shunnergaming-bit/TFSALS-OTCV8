@@ -1,0 +1,6 @@
+Font
+  name: fontin-verdana-11px-antialised
+  texture: fontin-verdana-11px-antialised
+  height: 14
+  glyph-size: 13 14
+  space-width: 3

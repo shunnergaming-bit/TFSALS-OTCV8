@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Malvaroth), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Malvaroth" nameDescription="Malvaroth" race="blood" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="1794" corpse="55038" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-10" max="-20">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8">
+		<defense name="healing" interval="2000" chance="10" min="10" max="20">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2146" chance="20000" /><!-- small sapphire -->
+		<item id="18418" chance="20000" /><!-- blue crystal splinter -->
+		<item id="18417" chance="20000" /><!-- brown crystal splinter -->
+		<item id="18416" chance="20000" /><!-- green crystal splinter -->
+		<item id="18413" chance="20000" /><!-- blue crystal shard -->
+		<item id="18415" chance="20000" /><!-- green crystal shard -->
+		<item id="18414" chance="20000" /><!-- violet crystal shard -->
+		<item id="9971" chance="20000" /><!-- gold ingot -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="55047" chance="20000" /><!-- brinebrute claw -->
+		<item id="54885" chance="20000" /><!-- demonic matter -->
+		<item id="54900" chance="20000" /><!-- demonic core essence -->
+		<item id="2214" chance="20000" /><!-- ring of healing -->
+		<item id="2164" chance="20000" /><!-- might ring -->
+		<item id="2197" chance="20000" /><!-- stone skin amulet -->
+		<item id="2393" chance="20000" /><!-- giant sword -->
+		<item id="2497" chance="20000" /><!-- crusader helmet -->
+		<item id="2520" chance="20000" /><!-- demon shield -->
+		<item id="54884" chance="20000" /><!-- skin of Malvaroth -->
+		<item id="55092" chance="20000" /><!-- bloodstained scythe -->
+	</loot>
+</monster>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mahatheb), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Mahatheb" nameDescription="Mahatheb" race="undead" experience="600" speed="220">
+	<health now="650" max="650" />
+	<look type="65" corpse="6004" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-168" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-52" max="-104">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-65" max="-130">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="27">
+		<defense name="healing" interval="2000" chance="10" min="65" max="130">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity death="1" />
+	</immunities>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="3976" chance="20000" /><!-- worm -->
+		<item id="10566" chance="20000" /><!-- gauze bandage -->
+		<item id="12422" chance="20000" /><!-- flask of embalming fluid -->
+		<item id="2162" chance="20000" /><!-- magic light wand -->
+		<item id="2134" chance="20000" /><!-- silver brooch -->
+		<item id="2124" chance="20000" /><!-- crystal ring -->
+	</loot>
+</monster>

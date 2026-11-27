@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Hateful_Soul), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Hateful Soul" nameDescription="a hateful soul" race="undead" experience="5580" speed="250">
+	<health now="25000" max="25000" />
+	<look type="1268" body="91" addons="1" corpse="35266" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-800" />
+		<attack name="earth" interval="1700" chance="15" radius="3" target="1" min="-400" max="-950">
+			<attribute key="shootEffect" value="envenomedarrow" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="energy" interval="1700" chance="25" length="4" spread="0" min="-300" max="-850">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="death" interval="1700" chance="35" radius="3" target="0" min="-700" max="-1550">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="40" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

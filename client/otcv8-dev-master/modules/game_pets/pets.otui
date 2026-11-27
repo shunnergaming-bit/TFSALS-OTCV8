@@ -1,0 +1,195 @@
+PetCell < UIWidget
+  background-color: #1c1c1eee
+  border-width: 1
+  border-color: #4a4a4a
+  focusable: false
+
+  $hover:
+    border-color: #c8c8c8
+
+  $on:
+    border-width: 2
+    border-color: #e7c766
+
+  // Podglad 64x64 = skala 1:1. Marginesy ustawia pets.lua (placeInCell): rysunek peta lezy poza
+  // srodkiem swojego plotna, wiec przesuwamy caly widzet tak, zeby rysunek wypadl w srodku kafla.
+  UICreature
+    id: creature
+    anchors.top: parent.top
+    anchors.left: parent.left
+    size: 64 64
+    phantom: true
+
+  UILabel
+    id: name
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-bottom: 5
+    height: 28
+    font: verdana-11px-rounded
+    color: #dddddd
+    text-align: center
+    text-wrap: true
+    phantom: true
+
+MainWindow
+  id: petsWindow
+  !text: tr('Set Pet')
+  size: 452 430
+  @onEnter: modules.game_pets.confirm()
+  @onEscape: modules.game_pets.hide()
+
+  Label
+    id: hint
+    !text: tr('Choose the pet that flies next to your character.')
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    text-align: center
+
+  VerticalScrollBar
+    id: petScroll
+    anchors.top: hint.bottom
+    anchors.bottom: separator.top
+    anchors.right: parent.right
+    margin-top: 8
+    margin-bottom: 8
+    step: 58
+    pixels-scroll: true
+
+  ScrollablePanel
+    id: petList
+    anchors.top: hint.bottom
+    anchors.left: parent.left
+    anchors.right: petScroll.left
+    anchors.bottom: separator.top
+    margin-top: 8
+    margin-bottom: 8
+    margin-right: 4
+    vertical-scrollbar: petScroll
+    layout:
+      type: grid
+      cell-size: 128 112
+      cell-spacing: 4
+      flow: true
+
+  HorizontalSeparator
+    id: separator
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-bottom: 10
+
+  // Ustawienia autoloota: schowane, dopoki nie kliknie sie Autoloot Settings. pets.lua poszerza
+  // wtedy okno w lewo o ten panel i odsuwa liste petow (toggleAutoloot).
+  Panel
+    id: autolootPanel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.bottom: separator.top
+    margin-bottom: 8
+    width: 200
+    visible: false
+
+    Label
+      id: autolootTitle
+      !text: tr('Autoloot Settings')
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      text-align: center
+
+    CheckBox
+      id: autolootEnabled
+      !text: tr('Pet collects my loot')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 12
+
+    Label
+      id: autolootInfo
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 8
+      height: 44
+      color: #a8a8a8
+      text-wrap: true
+      text-align: topLeft
+
+    Label
+      id: autolootRarityLabel
+      !text: tr('Minimum rarity:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 8
+
+    ComboBox
+      id: autolootRarity
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+
+    Label
+      id: autolootRarityNote
+      !text: tr('Applies to equipment and flasks.')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+      color: #a8a8a8
+
+    Label
+      id: autolootKindsLabel
+      !text: tr('Item kinds to pick up:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 12
+
+    // Dwie kolumny: w jednej osiem pozycji nie miescilo sie w wysokosci panelu i dwie ostatnie
+    // (mapy i Others) byly niewidoczne, choc zaznaczone.
+    Panel
+      id: autolootKinds
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      layout:
+        type: grid
+        cell-size: 97 16
+        cell-spacing: 6
+        num-columns: 2
+
+  // Przy prawej krawedzi (na lewo od Confirm): okno rosnie w lewo, wiec przycisk zakotwiczony
+  // z lewej uciekal spod kursora.
+  Button
+    id: autolootButton
+    !text: tr('Autoloot Settings')
+    width: 130
+    anchors.right: confirmButton.left
+    anchors.bottom: parent.bottom
+    margin-right: 10
+    @onClick: modules.game_pets.toggleAutoloot()
+
+  Button
+    id: confirmButton
+    !text: tr('Confirm')
+    width: 80
+    anchors.right: closeButton.left
+    anchors.bottom: parent.bottom
+    margin-right: 10
+    @onClick: modules.game_pets.confirm()
+
+  Button
+    id: closeButton
+    !text: tr('Close')
+    width: 64
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    @onClick: modules.game_pets.hide()

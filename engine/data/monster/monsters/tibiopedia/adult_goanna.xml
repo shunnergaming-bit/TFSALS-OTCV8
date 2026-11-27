@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Adult_Goanna), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Adult Goanna" nameDescription="an adult goanna" race="blood" experience="6180" speed="420">
+	<health now="8300" max="8300" />
+	<look type="1195" corpse="34061" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="10" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" poison="200" />
+		<attack name="earth" interval="2500" chance="30" range="3" min="-300" max="-600">
+			<attribute key="shootEffect" value="earth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="earth" interval="3000" chance="30" radius="2" target="0" min="-300" max="-380">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="earth" interval="3600" chance="40" length="8" spread="3" min="-300" max="-390">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+	</attacks>
+	<defenses armor="84" defense="84">
+		<defense name="speed" interval="2000" chance="15" speedchange="420" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="25" />
+		<element energyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="3" chance="100000" /><!-- platinum coin -->
+		<item id="18437" countmax="8" chance="60120" /><!-- envenomed arrow -->
+		<item id="7850" countmax="30" chance="13180" /><!-- earth arrow -->
+		<item id="2127" chance="12240" /><!-- emerald bangle -->
+		<item id="34216" chance="11650" /><!-- goanna meat -->
+		<item id="7761" chance="10030" /><!-- small enchanted emerald -->
+		<item id="18416" chance="9100" /><!-- green crystal splinter -->
+		<item id="2181" chance="8250" /><!-- terra rod -->
+		<item id="34214" chance="7910" /><!-- red goanna scale -->
+		<item id="18413" chance="7820" /><!-- blue crystal shard -->
+		<item id="2146" countmax="2" chance="6890" /><!-- small sapphire -->
+		<item id="7903" chance="6630" /><!-- terra hood -->
+		<item id="34217" chance="6210" /><!-- goanna claw -->
+		<item id="7887" chance="6040" /><!-- terra amulet -->
+		<item id="2154" chance="4250" /><!-- yellow gem -->
+		<item id="2134" chance="4000" /><!-- silver brooch -->
+		<item id="2155" chance="3150" /><!-- green gem -->
+		<item id="2409" chance="2810" /><!-- serpent sword -->
+		<item id="34144" chance="2720" /><!-- scared frog -->
+		<item id="24850" countmax="2" chance="2640" /><!-- opal -->
+		<item id="24849" chance="2640" /><!-- onyx chip -->
+		<item id="27048" chance="1530" /><!-- gemmed figurine -->
+		<item id="2150" chance="1360" /><!-- small amethyst -->
+		<item id="24741" chance="1360" /><!-- fur armor -->
+		<item id="2664" chance="1280" /><!-- wood cape -->
+		<item id="2143" chance="1280" /><!-- white pearl -->
+		<item id="34101" chance="1190" /><!-- small tortoise -->
+		<item id="10219" chance="1020" /><!-- sacred tree amulet -->
+		<item id="27047" chance="770" /><!-- coral brooch -->
+		<item id="33996" chance="770" /><!-- lizard heart -->
+	</loot>
+</monster>

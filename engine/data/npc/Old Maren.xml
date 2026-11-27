@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Old Maren" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="136" head="96" body="58" legs="77" feet="115" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Oh, a visitor. Hello, |PLAYERNAME|. If you have time to spare, I might have a small {task} for you." />
+		<parameter key="message_farewell" value="Mind the stairs, |PLAYERNAME|." />
+		<parameter key="module_keywords" value="1" />
+		<parameter key="keywords" value="task;mission" />
+		<parameter key="keyword_reply1" value="Not just yet, dear. Let me think about what I need, and ask me again later." />
+		<parameter key="keyword_reply2" value="Not just yet, dear. Let me think about what I need, and ask me again later." />
+	</parameters>
+</npc>

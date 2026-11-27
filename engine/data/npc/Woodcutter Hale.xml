@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Woodcutter Hale" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="128" head="97" body="120" legs="116" feet="115" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Hello, |PLAYERNAME|. My axe arm is not what it used to be. Could you gather some {wood} for me?" />
+		<parameter key="message_farewell" value="Mind the falling trees, |PLAYERNAME|." />
+		<parameter key="module_keywords" value="1" />
+		<parameter key="keywords" value="wood;mission" />
+		<parameter key="keyword_reply1" value="I need a good pile of wood before the cold comes. I will tell you how much once I have counted my stock - ask me again later." />
+		<parameter key="keyword_reply2" value="I need a good pile of wood before the cold comes. I will tell you how much once I have counted my stock - ask me again later." />
+	</parameters>
+</npc>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Fahim_The_Wise), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Fahim The Wise" nameDescription="Fahim the Wise" race="blood" experience="1500" speed="180">
+	<health now="2000" max="2000" />
+	<look type="104" corpse="6033" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-130" />
+		<attack name="energy" interval="2000" chance="10" range="7" min="-100" max="-300">
+			<attribute key="shootEffect" value="energyball" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="15" range="7" min="-30" max="-90">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="speed" interval="2000" chance="15" range="7" speedchange="-650" duration="1500">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="drunk" interval="2000" chance="10" range="7" duration="6000">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+		<attack name="outfit" interval="2000" chance="1" range="7" duration="4000" monster="rabbit">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" radius="3" target="0" min="-30" max="-90">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="20" defense="20">
+		<defense name="healing" interval="2000" chance="15" min="50" max="80">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="1" />
+		<element firePercent="1" />
+		<element deathPercent="-10" />
+		<element icePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="3">
+		<summon name="blue djinn" interval="2000" chance="10" max="3" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="You should know better than to be an enemy of the Marid" />
+	</voices>
+	<loot>
+		<item id="5912" countmax="4" chance="99990" /><!-- blue piece of cloth -->
+		<item id="12426" chance="99990" /><!-- jewelled belt -->
+		<item id="2148" countmax="100" chance="95240" /><!-- gold coin -->
+		<item id="2148" countmax="18" chance="95240" /><!-- gold coin -->
+		<item id="12442" chance="66670" /><!-- noble turban -->
+		<item id="7378" countmax="3" chance="57140" /><!-- royal spear -->
+		<item id="11227" chance="47620" /><!-- shiny stone -->
+		<item id="7589" countmax="3" chance="42860" /><!-- strong mana potion -->
+		<item id="2677" countmax="22" chance="40480" /><!-- blueberry -->
+		<item id="2663" chance="33330" /><!-- mystic turban -->
+		<item id="2146" countmax="2" chance="14290" /><!-- small sapphire -->
+		<item id="7732" chance="7140" /><!-- seeds -->
+		<item id="7900" chance="4760" /><!-- magma monocle -->
+		<item id="2158" chance="2380" /><!-- blue gem -->
+		<item id="2063" chance="580" /><!-- small oil lamp -->
+		<item id="2070" chance="480" /><!-- wooden flute -->
+		<item id="2442" chance="380" /><!-- heavy machete -->
+	</loot>
+</monster>

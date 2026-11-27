@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Frost_Flower_Asura), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Frost Flower Asura" nameDescription="a frost flower asura" race="blood" experience="4200" speed="220">
+	<health now="3500" max="3500" />
+	<look type="150" feet="86" addons="3" corpse="31463" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="3" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-130" max="-440" />
+		<attack name="holy" interval="1300" chance="14" length="8" spread="0" min="-200" max="-230">
+			<attribute key="areaEffect" value="icetornado" />
+		</attack>
+		<attack name="ice" interval="1000" chance="9" range="7" min="-250" max="-250">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="56" defense="30">
+		<defense name="healing" interval="2000" chance="15" min="90" max="150">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="30" />
+		<element deathPercent="20" />
+		<element physicalPercent="-5" />
+		<element earthPercent="-10" />
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity ice="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="100" chance="70980" /><!-- gold coin -->
+		<item id="2152" countmax="6" chance="80500" /><!-- platinum coin -->
+		<item id="2656" chance="680" /><!-- blue robe -->
+		<item id="7368" countmax="5" chance="6640" /><!-- assassin star -->
+		<item id="2144" chance="5320" /><!-- black pearl -->
+		<item id="2124" chance="250" /><!-- crystal ring -->
+		<item id="6558" chance="19650" /><!-- concentrated demonic blood -->
+		<item id="6500" chance="15850" /><!-- demonic essence -->
+		<item id="2145" chance="8200" /><!-- small diamond -->
+		<item id="2149" chance="3970" /><!-- small emerald -->
+		<item id="2147" chance="4560" /><!-- small ruby -->
+		<item id="2146" countmax="3" chance="7600" /><!-- small sapphire -->
+		<item id="9970" chance="4770" /><!-- small topaz -->
+		<item id="7591" countmax="2" chance="12080" /><!-- great health potion -->
+		<item id="2143" chance="7480" /><!-- white pearl -->
+		<item id="7404" chance="550" /><!-- assassin dagger -->
+		<item id="2158" chance="300" /><!-- blue gem -->
+		<item id="9971" chance="380" /><!-- gold ingot -->
+		<item id="24630" chance="19650" /><!-- golden lotus brooch -->
+		<item id="24637" chance="340" /><!-- oriental shoes -->
+		<item id="24631" chance="17280" /><!-- peacock feather fan -->
+		<item id="8889" chance="250" /><!-- skullcracker armor -->
+		<item id="2134" chance="5790" /><!-- silver brooch -->
+		<item id="2170" chance="1100" /><!-- silver amulet -->
+		<item id="5944" chance="19520" /><!-- soul orb -->
+		<item id="8902" chance="420" /><!-- spellbook of mind control -->
+		<item id="3967" chance="3380" /><!-- tribal mask -->
+		<item id="2154" chance="1820" /><!-- yellow gem -->
+		<item id="2183" chance="19520" /><!-- hailstorm rod -->
+		<item id="8911" chance="19520" /><!-- northwind rod -->
+	</loot>
+</monster>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Werelioness), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Werelioness" nameDescription="a werelioness" race="blood" experience="2300" speed="220">
+	<health now="3000" max="3000" />
+	<look type="1301" body="2" feet="94" corpse="36841" />
+	<targetchange interval="2000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="5" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="holy" interval="2000" chance="10" range="3" min="-300" max="-410">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="holy" interval="2000" chance="10" range="3" min="-170" max="-350">
+			<attribute key="shootEffect" value="holy" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" length="4" spread="0" min="-250" max="-300">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="40">
+		<defense name="healing" interval="2000" chance="20" min="100" max="150">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="50" />
+		<element earthPercent="40" />
+		<element firePercent="35" />
+		<element holyPercent="-5" />
+		<element icePercent="-25" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="2148" countmax="60" chance="100000" /><!-- gold coin -->
+		<item id="7759" countmax="2" chance="5000" /><!-- small enchanted sapphire -->
+		<item id="2144" countmax="2" chance="5000" /><!-- black pearl -->
+		<item id="2671" countmax="2" chance="5000" /><!-- ham -->
+		<item id="2666" countmax="2" chance="5000" /><!-- meat -->
+		<item id="5944" countmax="2" chance="5000" /><!-- soul orb -->
+		<item id="2143" countmax="2" chance="1500" /><!-- white pearl -->
+		<item id="2193" chance="5000" /><!-- ankh -->
+		<item id="7449" chance="5000" /><!-- crystal sword -->
+		<item id="2409" chance="5000" /><!-- serpent sword -->
+		<item id="2384" chance="5000" /><!-- rapier -->
+		<item id="10608" chance="5000" /><!-- lion's mane -->
+		<item id="7901" chance="1500" /><!-- lightning headband -->
+		<item id="2457" chance="1500" /><!-- steel helmet -->
+		<item id="2485" chance="1500" /><!-- doublet -->
+		<item id="36601" chance="1500" /><!-- ivory carving -->
+		<item id="7894" chance="500" /><!-- magma legs -->
+		<item id="2491" chance="500" /><!-- crown helmet -->
+		<item id="36664" chance="200" /><!-- white silk flower -->
+		<item id="36437" chance="100" /><!-- lion figurine -->
+	</loot>
+</monster>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lizard_Henchman), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Lizard Henchman" nameDescription="a lizard henchman" race="blood" experience="70" speed="152">
+	<health now="58" max="58" />
+	<look type="1927" head="117" body="23" legs="115" feet="11" corpse="58069" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-45" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-16" max="-32">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="2" defense="2" />
+	<elements>
+		<element icePercent="20" />
+		<element earthPercent="15" />
+		<element firePercent="-15" />
+	</elements>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="7618" chance="19320" /><!-- health potion -->
+		<item id="2544" countmax="14" chance="19860" /><!-- arrow -->
+		<item id="2554" chance="2029" /><!-- shovel -->
+		<item id="2389" chance="10000" /><!-- spear -->
+		<item id="5876" chance="1220" /><!-- lizard leather -->
+		<item id="5881" chance="540" /><!-- lizard scale -->
+		<item id="58158" chance="10540" /><!-- sail pass -->
+		<item id="57994" chance="3780" /><!-- lizard tail -->
+		<item id="3974" chance="950" /><!-- sentinel shield -->
+		<item id="2148" countmax="15" chance="69320" /><!-- gold coin -->
+	</loot>
+</monster>

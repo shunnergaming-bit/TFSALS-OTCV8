@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster name="Dungeon Storm Guardian" nameDescription="a dungeon storm guardian" race="blood" experience="100" speed="150">
+ <health now="300" max="300" />
+ <look type="293" corpse="8966" />
+ <flags>
+  <flag summonable="0" /><flag attackable="1" /><flag hostile="1" />
+  <flag illusionable="0" /><flag convinceable="0" /><flag pushable="0" />
+  <flag canpushitems="0" /><flag canpushcreatures="0" /><flag targetdistance="1" />
+  <flag staticattack="90" /><flag runonhealth="0" />
+ </flags>
+ <attacks><attack name="melee" interval="2000" min="-5" max="-30" /></attacks>
+ <defenses armor="5" defense="5" />
+ <immunities><immunity invisible="1" /></immunities>
+</monster>

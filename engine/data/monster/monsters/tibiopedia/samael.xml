@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Samael), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Samael" nameDescription="Samael" race="blood" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="12" head="114" body="113" legs="77" feet="77" corpse="6068" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="fire" interval="2000" chance="10" radius="3" target="0" min="-10" max="-20">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8">
+		<defense name="healing" interval="2000" chance="10" min="10" max="20">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<voices interval="5000" chance="10">
+		<voice sentence="I'M THE LORD OF ALL LORDS! LET ME OUT OF HERE!" yell="1" />
+		<voice sentence="WHEN I GET OUT OF HERE...." yell="1" />
+		<voice sentence="I HATE YOU ALL!" yell="1" />
+		<voice sentence="JUST YOU WAIT FOR ME." yell="1" />
+		<voice sentence="RAHHHH!" yell="1" />
+		<voice sentence="AAARRRRRRRR! YOU WILL PAY SO DEARLY FOR THIS!" yell="1" />
+		<voice sentence="THIS PUNY PRISON WILL NEVER HOLD ME!" yell="1" />
+		<voice sentence="YOU HAVE NO IDEA WHAT YOU'VE DONE." yell="1" />
+		<voice sentence="ARE YOU INSANE TRYING TO TRAP ME HERE?!" yell="1" />
+		<voice sentence="YOU CALLED ME, NOW YOU WILL TAKE RESPONSIBILITY." yell="1" />
+	</voices>
+</monster>

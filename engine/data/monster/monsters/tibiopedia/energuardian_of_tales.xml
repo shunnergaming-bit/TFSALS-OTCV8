@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Energuardian_of_Tales), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Energuardian of Tales" nameDescription="an energuardian of tales" race="undead" experience="11361" speed="420">
+	<health now="14000" max="14000" />
+	<look type="1063" head="86" body="85" legs="82" feet="93" addons="3" corpse="31529" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-10" max="-550" />
+		<attack name="energy" interval="1000" chance="13" radius="3" target="0" min="-100" max="-555">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="77" defense="40" />
+	<elements>
+		<element earthPercent="-12" />
+	</elements>
+	<immunities>
+		<immunity energy="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Die, enervating mortal!" />
+		<voice sentence="Let the energy flow!" />
+	</voices>
+	<loot>
+		<item id="31225" countmax="5" chance="10000" /><!-- book page -->
+		<item id="31226" countmax="5" chance="10000" /><!-- glowing rune -->
+		<item id="2150" countmax="5" chance="10000" /><!-- small amethyst -->
+		<item id="7838" countmax="5" chance="10000" /><!-- flash arrow -->
+		<item id="7895" chance="250" /><!-- lightning legs -->
+		<item id="8901" chance="350" /><!-- spellbook of warding -->
+		<item id="8473" countmax="5" chance="10000" /><!-- ultimate health potion -->
+		<item id="26029" countmax="5" chance="10000" /><!-- ultimate mana potion -->
+		<item id="8920" chance="300" /><!-- wand of starstorm -->
+	</loot>
+</monster>

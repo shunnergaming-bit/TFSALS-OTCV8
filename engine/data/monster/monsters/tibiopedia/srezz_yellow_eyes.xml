@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Srezz_Yellow_Eyes), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Srezz Yellow Eyes" nameDescription="Srezz Yellow Eyes" race="venom" experience="4800" speed="234">
+	<health now="6200" max="6200" />
+	<look type="220" corpse="6061" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+		<attack name="earth" interval="2000" chance="20" range="5" radius="3" spread="3" target="1" min="-400" max="-500">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="yellowbubble" />
+		</attack>
+		<attack name="physical" interval="2000" chance="30" length="7" spread="3" min="-200" max="-300">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="30" length="5" spread="3" min="-200" max="-300">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="70" radius="4" target="0" min="-200" max="-350">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35">
+		<defense name="healing" interval="2000" chance="15" min="250" max="500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="340" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="10" />
+		<element earthPercent="40" />
+		<element firePercent="30" />
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="17" chance="100000" /><!-- platinum coin -->
+		<item id="8473" countmax="5" chance="100000" /><!-- ultimate health potion -->
+		<item id="10611" countmax="3" chance="25560" /><!-- snake skin -->
+		<item id="7440" chance="17780" /><!-- mastermind potion -->
+		<item id="9971" chance="16110" /><!-- gold ingot -->
+		<item id="18413" chance="10560" /><!-- blue crystal shard -->
+		<item id="7633" chance="10560" /><!-- giant shimmering pearl -->
+		<item id="2144" chance="10000" /><!-- black pearl -->
+		<item id="2153" chance="8330" /><!-- violet gem -->
+		<item id="2155" chance="7220" /><!-- green gem -->
+		<item id="2158" chance="6670" /><!-- blue gem -->
+		<item id="27048" chance="5560" /><!-- gemmed figurine -->
+		<item id="11230" chance="5000" /><!-- winged tail -->
+		<item id="7896" chance="4440" /><!-- glacier kilt -->
+		<item id="36759" chance="3890" /><!-- Srezz' eye -->
+		<item id="5741" chance="3330" /><!-- skull helmet -->
+		<item id="7897" chance="2780" /><!-- glacier robe -->
+		<item id="2454" chance="2220" /><!-- war axe -->
+		<item id="26187" chance="1670" /><!-- ring of green plasma -->
+		<item id="2393" chance="1110" /><!-- giant sword -->
+		<item id="7382" chance="560" /><!-- demonrage sword -->
+		<item id="2157" chance="560" /><!-- gold nugget -->
+		<item id="36914" chance="360" /><!-- red silk flower -->
+		<item id="36434" chance="360" /><!-- raw watermelon tourmaline -->
+	</loot>
+</monster>

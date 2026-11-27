@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cunning_Werepanther), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Cunning Werepanther" nameDescription="a cunning werepanther" race="blood" experience="3620" speed="250">
+	<health now="4300" max="4300" />
+	<look type="1648" head="18" body="124" legs="74" feet="81" addons="1" corpse="48747" />
+	<targetchange interval="5000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-75" max="-540" />
+		<attack name="energy" interval="3300" chance="20" range="4" radius="2" target="1" min="-175" max="-350">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="energy" interval="2300" chance="15" radius="3" target="0" min="-250" max="-425">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="physical" interval="2700" chance="20" range="4" radius="2" target="1" min="-225" max="-350">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="yellowsmoke" />
+		</attack>
+		<attack name="physical" interval="3700" chance="35" radius="3" target="0" min="-200" max="-375">
+			<attribute key="areaEffect" value="stones" />
+		</attack>
+	</attacks>
+	<defenses armor="72" defense="30">
+		<defense name="healing" interval="2000" chance="25" min="50" max="100">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element icePercent="20" />
+		<element energyPercent="20" />
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element firePercent="-15" />
+		<element earthPercent="-25" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Grrr" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="80" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="11" chance="100000" /><!-- platinum coin -->
+		<item id="48722" chance="12780" /><!-- werepanther claw -->
+		<item id="2418" chance="5120" /><!-- golden sickle -->
+		<item id="2666" countmax="2" chance="5500" /><!-- meat -->
+		<item id="9970" countmax="4" chance="7120" /><!-- small topaz -->
+		<item id="24739" chance="2550" /><!-- moonlight crystals -->
+		<item id="2154" chance="5130" /><!-- yellow gem -->
+		<item id="7901" chance="7200" /><!-- lightning headband -->
+		<item id="3964" chance="850" /><!-- ripper lance -->
+		<item id="27048" chance="1770" /><!-- gemmed figurine -->
+		<item id="7889" chance="4710" /><!-- lightning pendant -->
+		<item id="24741" chance="2620" /><!-- fur armor -->
+		<item id="48908" chance="600" /><!-- werepanther trophy -->
+	</loot>
+</monster>

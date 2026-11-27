@@ -1,0 +1,9 @@
+Module
+  name: game_spelltree
+  description: Spell trees - one of three subclass trees per vocation
+  author: UROBOROUS
+  website: https://uroborous.net
+  sandboxed: true
+  scripts: [ spell_descriptions, spelltree ]
+  @onLoad: init()
+  @onUnload: terminate()

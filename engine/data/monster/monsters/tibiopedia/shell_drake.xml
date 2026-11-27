@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Shell_Drake), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Shell Drake" nameDescription="a shell drake" race="venom" experience="2900" speed="180">
+	<health now="2800" max="2800" />
+	<look type="1857" body="80" legs="86" feet="78" addons="3" corpse="56545" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-200" max="-240">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" radius="3" target="0" min="-260" max="-275">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" range="7" radius="3" target="1" min="-225" max="-285">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="43" defense="43" />
+	<elements>
+		<element firePercent="20" />
+		<element physicalPercent="5" />
+		<element earthPercent="-5" />
+		<element holyPercent="-5" />
+		<element icePercent="-5" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Kraaaah!" />
+		<voice sentence="Screak!" />
+		<voice sentence="Chrrrr!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="14" chance="73560" /><!-- platinum coin -->
+		<item id="27039" chance="2750" /><!-- cave turnip -->
+		<item id="7762" countmax="3" chance="3430" /><!-- small enchanted amethyst -->
+		<item id="18414" chance="2450" /><!-- violet crystal shard -->
+		<item id="27618" chance="1590" /><!-- prismatic quartz -->
+		<item id="7589" chance="4760" /><!-- strong mana potion -->
+		<item id="56410" chance="5790" /><!-- paper plane -->
+		<item id="7452" chance="730" /><!-- spiked squelcher -->
+		<item id="56433" chance="520" /><!-- blank imbuement scroll -->
+		<item id="15453" chance="210" /><!-- warrior's shield -->
+		<item id="2148" countmax="100" chance="44080" /><!-- gold coin -->
+	</loot>
+</monster>

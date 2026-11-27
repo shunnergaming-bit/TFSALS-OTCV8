@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Wardragon), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Wardragon" nameDescription="a wardragon" race="blood" experience="5340" speed="330">
+	<health now="6960" max="6960" />
+	<look type="1708" corpse="49647" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="death" interval="2500" chance="20" radius="4" target="1" min="-250" max="-400">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="fire" interval="3000" chance="25" length="8" spread="4" min="-300" max="-400">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="physical" interval="3000" chance="20" radius="4" target="1" min="-275" max="-400">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="physical" interval="3000" chance="15" range="2" min="-250" max="-300">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="80" defense="80" />
+	<elements>
+		<element firePercent="40" />
+		<element deathPercent="15" />
+		<element energyPercent="-5" />
+		<element holyPercent="-5" />
+		<element icePercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Just Look at me!" />
+		<voice sentence="I'll stare you down" />
+		<voice sentence="Let me have a look" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="45" chance="52560" /><!-- platinum coin -->
+		<item id="49739" chance="14420" /><!-- wardragon claw -->
+		<item id="49734" chance="10620" /><!-- Nimmersatt's seal -->
+		<item id="27594" chance="8450" /><!-- dragon tongue -->
+		<item id="49740" chance="6330" /><!-- wardragon tooth -->
+		<item id="9971" chance="6007" /><!-- gold ingot -->
+		<item id="24849" countmax="2" chance="4650" /><!-- onyx chip -->
+		<item id="2144" chance="4000" /><!-- black pearl -->
+		<item id="35425" chance="1000" /><!-- white gem -->
+		<item id="7430" chance="740" /><!-- dragonbone staff -->
+	</loot>
+</monster>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Werehyaena), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Werehyaena" nameDescription="a werehyaena" race="blood" experience="2200" speed="240">
+	<health now="2700" max="2700" />
+	<look type="1300" head="57" body="77" legs="1" feet="1" corpse="36477" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="30" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="earth" interval="2000" chance="17" radius="3" target="0" min="-175" max="-255">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="5" radius="1" target="1" min="-330" max="-370">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="13" length="3" spread="0" min="-225" max="-275">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="36" defense="0">
+		<defense name="speed" interval="2000" chance="15" speedchange="200" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="50" />
+		<element earthPercent="40" />
+		<element icePercent="-20" />
+		<element holyPercent="-25" />
+	</elements>
+	<immunities>
+		<immunity bleed="1" />
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Snarl!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="3" chance="100000" /><!-- platinum coin -->
+		<item id="7591" countmax="3" chance="49970" /><!-- great health potion -->
+		<item id="2666" chance="19070" /><!-- meat -->
+		<item id="2386" chance="16810" /><!-- axe -->
+		<item id="2403" chance="16620" /><!-- knife -->
+		<item id="36599" chance="12670" /><!-- werehyaena nose -->
+		<item id="2381" chance="11480" /><!-- halberd -->
+		<item id="18420" chance="9540" /><!-- red crystal fragment -->
+		<item id="7762" countmax="5" chance="5760" /><!-- small enchanted amethyst -->
+		<item id="20093" chance="5670" /><!-- life preserver -->
+		<item id="2156" chance="5590" /><!-- red gem -->
+		<item id="2154" chance="5420" /><!-- yellow gem -->
+		<item id="2404" chance="4700" /><!-- combat knife -->
+		<item id="18421" chance="4580" /><!-- green crystal fragment -->
+		<item id="20092" chance="4280" /><!-- ratana -->
+		<item id="36600" chance="750" /><!-- werehyaena talisman -->
+		<item id="36875" chance="190" /><!-- werehyaena trophy -->
+	</loot>
+</monster>

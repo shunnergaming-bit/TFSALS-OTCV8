@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Unwelcome), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Unwelcome" nameDescription="The Unwelcome" race="undead" experience="30000" speed="250">
+	<health now="300000" max="300000" />
+	<look type="1277" corpse="35397" />
+	<targetchange interval="60000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="1" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="600" max="-1050" poison="4" />
+		<attack name="lifedrain" interval="2000" chance="100" min="-900" max="-1400">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="physical" interval="1000" chance="40" radius="2" target="0" min="-1000" max="-1750">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="drunk" interval="1000" chance="70" range="7" duration="5000">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" length="5" spread="3" min="0" max="-900">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="fire" interval="1000" chance="34" range="7" radius="7" target="1" min="-600" max="-1200">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="speed" interval="3000" chance="40" speedchange="-700" duration="20000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="10" defense="15">
+		<defense name="speed" interval="10000" chance="40" speedchange="510" duration="20000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+		<defense name="healing" interval="5000" chance="60" min="1000" max="2500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="90" />
+		<element deathPercent="90" />
+		<element energyPercent="90" />
+		<element earthPercent="90" />
+		<element icePercent="90" />
+		<element holyPercent="90" />
+		<element firePercent="90" />
+		<element lifedrainPercent="90" />
+		<element manadrainPercent="90" />
+		<element drownPercent="90" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="3">
+		<summon name="wormling" interval="2000" chance="40" max="3" />
+	</summons>
+	<loot>
+		<item id="2160" countmax="2" chance="96080" /><!-- crystal coin -->
+		<item id="35425" countmax="2" chance="52940" /><!-- white gem -->
+		<item id="35427" countmax="2" chance="52940" /><!-- moonstone -->
+		<item id="26029" countmax="6" chance="43140" /><!-- ultimate mana potion -->
+		<item id="26031" countmax="6" chance="29410" /><!-- supreme health potion -->
+		<item id="35428" chance="27450" /><!-- silver hand mirror -->
+		<item id="7439" countmax="10" chance="23530" /><!-- berserk potion -->
+		<item id="26030" countmax="6" chance="23530" /><!-- ultimate spirit potion -->
+		<item id="7443" countmax="10" chance="19610" /><!-- bullseye potion -->
+		<item id="7440" countmax="10" chance="19610" /><!-- mastermind potion -->
+		<item id="35359" countmax="2" chance="13730" /><!-- death toll -->
+		<item id="35429" chance="13730" /><!-- ivory comb -->
+		<item id="35245" chance="11760" /><!-- angel figurine -->
+		<item id="35426" chance="11760" /><!-- diamond -->
+		<item id="35430" chance="7840" /><!-- cursed bone -->
+		<item id="35247" chance="7840" /><!-- soulforged lantern -->
+		<item id="35249" chance="5880" /><!-- grimace -->
+		<item id="35282" chance="5880" /><!-- amber -->
+		<item id="35281" chance="3920" /><!-- amber with a dragonfly -->
+		<item id="35287" chance="1960" /><!-- ghost claw -->
+		<item id="35250" chance="1500" /><!-- bloody tears -->
+		<item id="35284" chance="150" /><!-- ghost chestplate -->
+		<item id="35286" chance="150" /><!-- spooky hood -->
+		<item id="35273" chance="150" /><!-- fabulous legs -->
+		<item id="35274" chance="150" /><!-- soulful legs -->
+	</loot>
+</monster>

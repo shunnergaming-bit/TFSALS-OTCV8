@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Iks_Ahpututu), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Iks Ahpututu" nameDescription="an iks ahpututu" race="blood" experience="1700" speed="220">
+	<health now="1630" max="1630" />
+	<look type="1590" corpse="47056" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-235" />
+		<attack name="ice" interval="2000" chance="20" range="7" min="-120" max="-250">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="34" defense="35" />
+	<elements>
+		<element earthPercent="25" />
+		<element firePercent="5" />
+		<element physicalPercent="-5" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="77" chance="100000" /><!-- gold coin -->
+		<item id="7632" chance="7100" /><!-- giant shimmering pearl -->
+		<item id="27617" chance="7100" /><!-- tiger eye -->
+		<item id="7589" countmax="4" chance="6380" /><!-- strong mana potion -->
+		<item id="2146" countmax="5" chance="4370" /><!-- small sapphire -->
+		<item id="24850" countmax="2" chance="1640" /><!-- opal -->
+		<item id="45519" chance="1460" /><!-- ritual tooth -->
+		<item id="8900" chance="1090" /><!-- spellbook of enlightenment -->
+		<item id="9971" chance="730" /><!-- gold ingot -->
+		<item id="45518" chance="730" /><!-- rotten feather -->
+		<item id="45522" chance="360" /><!-- broken Iks faulds -->
+		<item id="45520" chance="360" /><!-- gold-brocaded cloth -->
+	</loot>
+</monster>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Merikh_the_Slaughterer), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Merikh the Slaughterer" nameDescription="Merikh the Slaughterer" race="blood" experience="1500" speed="180">
+	<health now="2000" max="2000" />
+	<look type="103" corpse="6032" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-304" />
+	</attacks>
+	<defenses armor="30" defense="31">
+		<defense name="healing" interval="2000" chance="15" min="50" max="100">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="1" />
+		<element firePercent="1" />
+		<element holyPercent="-1" />
+		<element icePercent="-1" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="green djinn" interval="2000" chance="10" max="1" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Your death will be slow and painful." />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="97250" /><!-- gold coin -->
+		<item id="2148" countmax="20" chance="97250" /><!-- gold coin -->
+		<item id="5910" countmax="4" chance="100000" /><!-- green piece of cloth -->
+		<item id="12442" chance="63900" /><!-- noble turban -->
+		<item id="2442" chance="41650" /><!-- heavy machete -->
+		<item id="7900" chance="8400" /><!-- magma monocle -->
+		<item id="7732" chance="100" /><!-- seeds -->
+		<item id="12426" chance="100000" /><!-- jewelled belt -->
+		<item id="11227" chance="58300" /><!-- shiny stone -->
+		<item id="7589" countmax="3" chance="41650" /><!-- strong mana potion -->
+		<item id="2149" countmax="2" chance="2800" /><!-- small emerald -->
+		<item id="2063" chance="100" /><!-- small oil lamp -->
+		<item id="7378" countmax="3" chance="55550" /><!-- royal spear -->
+		<item id="2663" chance="36100" /><!-- mystic turban -->
+		<item id="2155" chance="2800" /><!-- green gem -->
+		<item id="2673" countmax="8" chance="100" /><!-- pear -->
+	</loot>
+</monster>

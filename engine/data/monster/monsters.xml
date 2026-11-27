@@ -1,0 +1,2068 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monsters>
+	<monster name="a carved stone tile" file="monsters/a_carved_stone_tile.xml" />
+	<monster name="Abyssador" file="monsters/abyssador.xml" />
+	<monster name="Achad" file="monsters/achad.xml" />
+	<monster name="Acid Blob" file="monsters/acid_blob.xml" />
+	<monster name="Acolyte of the Cult" file="monsters/acolyte_of_the_cult.xml" />
+	<monster name="Adept of the Cult" file="monsters/adept_of_the_cult.xml" />
+	<monster name="Adventurer" file="monsters/adventurer.xml" />
+	<monster name="Amarie" file="monsters/amarie.xml" />
+	<monster name="Amazon" file="monsters/amazon.xml" />
+	<monster name="Ancient Scarab" file="monsters/ancient_scarab.xml" />
+	<monster name="Angry Adventurer" file="monsters/angry_adventurer.xml" />
+	<monster name="Annihilon" file="monsters/annihilon.xml" />
+	<monster name="Apocalypse" file="monsters/apocalypse.xml" />
+	<monster name="Apprentice Sheng" file="monsters/apprentice_sheng.xml" />
+	<monster name="Arachir the Ancient One" file="monsters/arachir_the_ancient_one.xml" />
+	<monster name="Armadile" file="monsters/armadile.xml" />
+	<monster name="Armenius" file="monsters/armenius.xml" />
+	<monster name="Ashmunrah" file="monsters/ashmunrah.xml" />
+	<monster name="Askarak Demon" file="monsters/askarak_demon.xml" />
+	<monster name="Askarak Lord" file="monsters/askarak_lord.xml" />
+	<monster name="Askarak Prince" file="monsters/askarak_prince.xml" />
+	<monster name="Assassin" file="monsters/assassin.xml" />
+	<monster name="Avalanche" file="monsters/avalanche.xml" />
+	<monster name="Axeitus Headbanger" file="monsters/axeitus_headbanger.xml" />
+	<monster name="Azerus" file="monsters/azerus.xml" />
+	<monster name="Azure Frog" file="monsters/azure_frog.xml" />
+	<monster name="Bad Dream" file="monsters/bad_dream.xml" />
+	<monster name="Badger" file="monsters/badger.xml" />
+	<monster name="Bandit" file="monsters/bandit.xml" />
+	<monster name="Bane Bringer" file="monsters/bane_bringer.xml" />
+	<monster name="Banshee" file="monsters/banshee.xml" />
+	<monster name="Barbaria" file="monsters/barbaria.xml" />
+	<monster name="Barbarian Bloodwalker" file="monsters/barbarian_bloodwalker.xml" />
+	<monster name="Barbarian Brutetamer" file="monsters/barbarian_brutetamer.xml" />
+	<monster name="Barbarian Headsplitter" file="monsters/barbarian_headsplitter.xml" />
+	<monster name="Barbarian Skullhunter" file="monsters/barbarian_skullhunter.xml" />
+	<monster name="Baron Brute" file="monsters/baron_brute.xml" />
+	<monster name="Bat" file="monsters/bat.xml" />
+	<monster name="Battlemaster Zunzu" file="monsters/battlemaster_zunzu.xml" />
+	<monster name="Bazir" file="monsters/bazir.xml" />
+	<monster name="Bear" file="monsters/bear.xml" />
+	<monster name="Behemoth" file="monsters/behemoth.xml" />
+	<monster name="Berserker Chicken" file="monsters/berserker_chicken.xml" />
+	<monster name="Betrayed Wraith" file="monsters/betrayed_wraith.xml" />
+	<monster name="Big Boss Trolliver" file="monsters/big_boss_trolliver.xml" />
+	<monster name="Black Knight" file="monsters/black_knight.xml" />
+	<monster name="Black Sheep" file="monsters/black_sheep.xml" />
+	<monster name="Blazing Fire Elemental" file="monsters/blazing_fire_elemental.xml" />
+	<monster name="Blightwalker" file="monsters/blightwalker.xml" />
+	<monster name="Blistering Fire Elemental" file="monsters/blistering_fire_elemental.xml" />
+	<monster name="Blood Beast" file="monsters/blood_beast.xml" />
+	<monster name="Blood Crab" file="monsters/blood_crab.xml" />
+	<monster name="Blood Hand" file="monsters/blood_hand.xml" />
+	<monster name="Blood Priest" file="monsters/blood_priest.xml" />
+	<monster name="Bloodpaw" file="monsters/bloodpaw.xml" />
+	<monster name="Blue Butterfly" file="monsters/blue_butterfly.xml" />
+	<monster name="Blue Djinn" file="monsters/blue_djinn.xml" />
+	<monster name="Boar" file="monsters/boar.xml" />
+	<monster name="Bog Frog" file="monsters/bog_frog.xml" />
+	<monster name="Bog Raider" file="monsters/bog_raider.xml" />
+	<monster name="Bone Beast" file="monsters/bonebeast.xml" />
+	<monster name="Bonebeast" file="monsters/bonebeast.xml" />
+	<monster name="Bonelord" file="monsters/bonelord.xml" />
+	<monster name="Bones" file="monsters/bones.xml" />
+	<monster name="Boogey" file="monsters/boogey.xml" />
+	<monster name="Bovinus" file="monsters/bovinus.xml" />
+	<monster name="Braindeath" file="monsters/braindeath.xml" />
+	<monster name="Brimstone Bug" file="monsters/brimstone_bug.xml" />
+	<monster name="Brown Horse" file="monsters/brown_horse.xml" />
+	<monster name="Brutus Bloodbeard" file="monsters/brutus_bloodbeard.xml" />
+	<monster name="Bug" file="monsters/bug.xml" />
+	<monster name="Calamary" file="monsters/calamary.xml" />
+	<monster name="Captain Jones" file="monsters/captain_jones.xml" />
+	<monster name="Carniphila" file="monsters/carniphila.xml" />
+	<monster name="Carrion Worm" file="monsters/carrion_worm.xml" />
+	<monster name="Cat" file="monsters/cat.xml" />
+	<monster name="Cave Rat" file="monsters/cave_rat.xml" />
+	<monster name="Centipede" file="monsters/centipede.xml" />
+	<monster name="Chakoya Toolshaper" file="monsters/chakoya_toolshaper.xml" />
+	<monster name="Chakoya Tribewarden" file="monsters/chakoya_tribewarden.xml" />
+	<monster name="Chakoya Windcaller" file="monsters/chakoya_windcaller.xml" />
+	<monster name="Charged Energy Elemental" file="monsters/charged_energy_elemental.xml" />
+	<monster name="Chicken" file="monsters/chicken.xml" />
+	<monster name="Chizzoron the Distorter" file="monsters/chizzoron_the_distorter.xml" />
+	<monster name="Choking Fear" file="monsters/choking_fear.xml" />
+	<monster name="Clay Guardian" file="monsters/clay_guardian.xml" />
+	<monster name="Cliff Strider" file="monsters/cliff_strider.xml" />
+	<monster name="Cobra" file="monsters/cobra.xml" />
+	<monster name="Cockroach" file="monsters/cockroach.xml" />
+	<monster name="Coldheart" file="monsters/coldheart.xml" />
+	<monster name="Colerian The Barbarian" file="monsters/colerian_the_barbarian.xml" />
+	<monster name="Coral Frog" file="monsters/coral_frog.xml" />
+	<monster name="Corym Charlatan" file="monsters/corym_charlatan.xml" />
+	<monster name="Corym Skirmisher" file="monsters/corym_skirmisher.xml" />
+	<monster name="Corym Vanguard" file="monsters/corym_vanguard.xml" />
+	<monster name="Countess Sorrow" file="monsters/countess_sorrow.xml" />
+	<monster name="Crab" file="monsters/crab.xml" />
+	<monster name="Crawler" file="monsters/crawler.xml" />
+	<monster name="Crazed Beggar" file="monsters/crazed_beggar.xml" />
+	<monster name="Crimson Frog" file="monsters/crimson_frog.xml" />
+	<monster name="Crocodile" file="monsters/crocodile.xml" />
+	<monster name="Crustacea Gigantica" file="monsters/crustacea_gigantica.xml" />
+	<monster name="Crypt Defiler" file="monsters/crypt_defiler.xml" />
+	<monster name="Crypt Shambler" file="monsters/crypt_shambler.xml" />
+	<monster name="Crystal Spider" file="monsters/crystal_spider.xml" />
+	<monster name="Crystal Wolf" file="monsters/crystal_wolf.xml" />
+	<monster name="Crystalcrusher" file="monsters/crystalcrusher.xml" />
+	<monster name="Cursed Gladiator" file="monsters/cursed_gladiator.xml" />
+	<monster name="Cyclops Drone" file="monsters/cyclops_drone.xml" />
+	<monster name="Cyclops Smith" file="monsters/cyclops_smith.xml" />
+	<monster name="Cyclops" file="monsters/cyclops.xml" />
+	<monster name="Damaged Crystal Golem" file="monsters/damaged_crystal_golem.xml" />
+	<monster name="Damaged Worker Golem" file="monsters/damaged_worker_golem.xml" />
+	<monster name="Darakan the Executioner" file="monsters/darakan_the_executioner.xml" />
+	<monster name="Dark Apprentice" file="monsters/dark_apprentice.xml" />
+	<monster name="Dark Magician" file="monsters/dark_magician.xml" />
+	<monster name="Dark Monk" file="monsters/dark_monk.xml" />
+	<monster name="Dark Torturer" file="monsters/dark_torturer.xml" />
+	<monster name="Dawnfire Asura" file="monsters/dawnfire_asura.xml" />
+	<monster name="Deadeye Devious" file="monsters/deadeye_devious.xml" />
+	<monster name="Death Blob" file="monsters/death_blob.xml" />
+	<monster name="Death Priest" file="monsters/death_priest.xml" />
+	<monster name="Deathbine" file="monsters/deathbine.xml" />
+	<monster name="Deathbringer" file="monsters/deathbringer.xml" />
+	<monster name="Deathslicer" file="monsters/deathslicer.xml" />
+	<monster name="Deathspawn" file="monsters/deathspawn.xml" />
+	<monster name="Deathstrike" file="monsters/deathstrike.xml" />
+	<monster name="Deepling Brawler" file="monsters/deepling_brawler.xml" />
+	<monster name="Deepling Elite" file="monsters/deepling_elite.xml" />
+	<monster name="Deepling Guard" file="monsters/deepling_guard.xml" />
+	<monster name="Deepling Master Librarian" file="monsters/deepling_master_librarian.xml" />
+	<monster name="Deepling Scout" file="monsters/deepling_scout.xml" />
+	<monster name="Deepling Spellsinger" file="monsters/deepling_spellsinger.xml" />
+	<monster name="Deepling Tyrant" file="monsters/deepling_tyrant.xml" />
+	<monster name="Deepling Warrior" file="monsters/deepling_warrior.xml" />
+	<monster name="Deepling worker" file="monsters/deepling_worker.xml" />
+	<monster name="Deepsea Blood Crab" file="monsters/deepsea_blood_crab.xml" />
+	<monster name="Deer" file="monsters/deer.xml" />
+	<monster name="Defiler" file="monsters/defiler.xml" />
+	<monster name="Demodras" file="monsters/demodras.xml" />
+	<monster name="Demon (Goblin)" file="monsters/demon_(goblin).xml" />
+	<monster name="Demon Outcast" file="monsters/demon_outcast.xml" />
+	<monster name="Demon Parrot" file="monsters/demon_parrot.xml" />
+	<monster name="Demon Skeleton" file="monsters/demon_skeleton.xml" />
+	<monster name="Demon" file="monsters/demon.xml" />
+	<monster name="Desperate White Deer" file="monsters/desperate_white_deer.xml" />
+	<monster name="Destroyer" file="monsters/destroyer.xml" />
+	<monster name="Dharalion" file="monsters/dharalion.xml" />
+	<monster name="Diabolic Imp" file="monsters/diabolic_imp.xml" />
+	<monster name="Diamond Servant" file="monsters/diamond_servant.xml" />
+	<monster name="Diblis the Fair" file="monsters/diblis_the_fair.xml" />
+	<monster name="Dipthrah" file="monsters/dipthrah.xml" />
+	<monster name="Dire Penguin" file="monsters/dire_penguin.xml" />
+	<monster name="Dirtbeard" file="monsters/dirtbeard.xml" />
+	<monster name="Diseased Bill" file="monsters/diseased_bill.xml" />
+	<monster name="Diseased Dan" file="monsters/diseased_dan.xml" />
+	<monster name="Diseased Fred" file="monsters/diseased_fred.xml" />
+	<monster name="Dog" file="monsters/dog.xml" />
+	<monster name="Donkey" file="monsters/donkey.xml" />
+	<monster name="Doom Deer" file="monsters/doom_deer.xml" />
+	<monster name="Doomhowl" file="monsters/doomhowl.xml" />
+	<monster name="Dracola" file="monsters/dracola.xml" />
+	<monster name="Dragon Hatchling" file="monsters/dragon_hatchling.xml" />
+	<monster name="Dragon Lord Hatchling" file="monsters/dragon_lord_hatchling.xml" />
+	<monster name="Dragon Lord" file="monsters/dragon_lord.xml" />
+	<monster name="Dragon" file="monsters/dragon.xml" />
+	<monster name="Dragonling" file="monsters/dragonling.xml" />
+	<monster name="Draken Abomination" file="monsters/draken_abomination.xml" />
+	<monster name="Draken Elite" file="monsters/draken_elite.xml" />
+	<monster name="Draken Spellweaver" file="monsters/draken_spellweaver.xml" />
+	<monster name="Draken Warmaster" file="monsters/draken_warmaster.xml" />
+	<monster name="Draptor" file="monsters/draptor.xml" />
+	<monster name="Drasilla" file="monsters/drasilla.xml" />
+	<monster name="Dreadbeast" file="monsters/dreadbeast.xml" />
+	<monster name="Dreadwing" file="monsters/dreadwing.xml" />
+	<monster name="Drillworm" file="monsters/drillworm.xml" />
+	<monster name="Dromedary" file="monsters/dromedary.xml" />
+	<monster name="Dryad" file="monsters/dryad.xml" />
+	<monster name="Dwarf Dispenser" file="monsters/dwarf_dispenser.xml" />
+	<monster name="Dwarf Geomancer" file="monsters/dwarf_geomancer.xml" />
+	<monster name="Dwarf Guard" file="monsters/dwarf_guard.xml" />
+	<monster name="Dwarf Henchman" file="monsters/dwarf_henchman.xml" />
+	<monster name="Dwarf Miner" file="monsters/dwarf_miner.xml" />
+	<monster name="Dwarf Soldier" file="monsters/dwarf_soldier.xml" />
+	<monster name="Dwarf" file="monsters/dwarf.xml" />
+	<monster name="Dworc Fleshhunter" file="monsters/dworc_fleshhunter.xml" />
+	<monster name="Dworc Venomsniper" file="monsters/dworc_venomsniper.xml" />
+	<monster name="Dworc Voodoomaster" file="monsters/dworc_voodoomaster.xml" />
+	<monster name="Earth Elemental" file="monsters/earth_elemental.xml" />
+	<monster name="Earth Overlord" file="monsters/earth_overlord.xml" />
+	<monster name="Efreet" file="monsters/efreet.xml" />
+	<monster name="Elder Bonelord" file="monsters/elder_bonelord.xml" />
+	<monster name="Elder Forest Fury" file="monsters/elder_forest_fury.xml" />
+	<monster name="Elder Mummy" file="monsters/elder_mummy.xml" />
+	<monster name="Elder Wyrm" file="monsters/elder_wyrm.xml" />
+	<monster name="Elephant" file="monsters/elephant.xml" />
+	<monster name="Elf Arcanist" file="monsters/elf_arcanist.xml" />
+	<monster name="Elf Overseer" file="monsters/elf_overseer.xml" />
+	<monster name="Elf Scout" file="monsters/elf_scout.xml" />
+	<monster name="Elf" file="monsters/elf.xml" />
+	<monster name="Elvira Hammerthrust" file="monsters/elvira_hammerthrust.xml" />
+	<monster name="Emerald Damselfly" file="monsters/emerald_damselfly.xml" />
+	<monster name="Energized Raging Mage" file="monsters/energized_raging_mage.xml" />
+	<monster name="Energy Elemental" file="monsters/energy_elemental.xml" />
+	<monster name="Energy Overlord" file="monsters/energy_overlord.xml" />
+	<monster name="Enlightened of the Cult" file="monsters/enlightened_of_the_cult.xml" />
+	<monster name="Enraged Crystal Golem" file="monsters/enraged_crystal_golem.xml" />
+	<monster name="Enraged White Deer" file="monsters/enraged_white_deer.xml" />
+	<monster name="Enslaved Dwarf" file="monsters/enslaved_dwarf.xml" />
+	<monster name="Esmeralda" file="monsters/esmeralda.xml" />
+	<monster name="Essence of Darkness" file="monsters/essence_of_darkness.xml" />
+	<monster name="Eternal Guardian" file="monsters/eternal_guardian.xml" />
+	<monster name="Evil Mastermind" file="monsters/evil_mastermind.xml" />
+	<monster name="Evil Sheep Lord" file="monsters/evil_sheep_lord.xml" />
+	<monster name="Evil Sheep" file="monsters/evil_sheep.xml" />
+	<monster name="Execowtioner" file="monsters/execowtioner.xml" />
+	<monster name="Eye of the Seven" file="monsters/eye_of_the_seven.xml" />
+	<monster name="Fallen Mooh'tah Master Ghar" file="monsters/fallen_mooh'tah_master_ghar.xml" />
+	<monster name="Fatality" file="monsters/fatality.xml" />
+	<monster name="Fernfang" file="monsters/fernfang.xml" />
+	<monster name="Ferumbras Mortal Shell" file="monsters/ferumbras_mortal_shell.xml" />
+	<monster name="Ferumbras" file="monsters/ferumbras.xml" />
+	<monster name="Feverish Citizen" file="monsters/feverish_citizen.xml" />
+	<monster name="Feversleep" file="monsters/feversleep.xml" />
+	<monster name="Filth Toad" file="monsters/filth_toad.xml" />
+	<monster name="Fire Devil" file="monsters/fire_devil.xml" />
+	<monster name="Fire Elemental" file="monsters/fire_elemental.xml" />
+	<monster name="Fire Overlord" file="monsters/fire_overlord.xml" />
+	<monster name="Firestarter" file="monsters/firestarter.xml" />
+	<monster name="Fish" file="monsters/fish.xml" />
+	<monster name="Flamethrower" file="monsters/flamethrower.xml" />
+	<monster name="Flamingo" file="monsters/flamingo.xml" />
+	<monster name="Fleshslicer" file="monsters/fleshslicer.xml" />
+	<monster name="Floor Blob" file="monsters/floor_blob.xml" />
+	<monster name="Fluffy" file="monsters/fluffy.xml" />
+	<monster name="Foreman Kneebiter" file="monsters/foreman_kneebiter.xml" />
+	<monster name="Forest Fury" file="monsters/forest_fury.xml" />
+	<monster name="Frazzlemaw" file="monsters/frazzlemaw.xml" />
+	<monster name="Freegoiz" file="monsters/freegoiz.xml" />
+	<monster name="Frost Dragon Hatchling" file="monsters/frost_dragon_hatchling.xml" />
+	<monster name="Frost Dragon" file="monsters/frost_dragon.xml" />
+	<monster name="Frost Giant" file="monsters/frost_giant.xml" />
+	<monster name="Frost Giantess" file="monsters/frost_giantess.xml" />
+	<monster name="Frost Troll" file="monsters/frost_troll.xml" />
+	<monster name="Frostfur" file="monsters/frostfur.xml" />
+	<monster name="Furious Orc Berserker" file="monsters/furious_orc_berserker.xml" />
+	<monster name="Furious Troll" file="monsters/furious_troll.xml" />
+	<monster name="Fury of the Emperor" file="monsters/fury_of_the_emperor.xml" />
+	<monster name="Fury" file="monsters/fury.xml" />
+	<monster name="Gang Member" file="monsters/gang_member.xml" />
+	<monster name="Gargoyle" file="monsters/gargoyle.xml" />
+	<monster name="Gaz'haragoth" file="monsters/gaz'haragoth.xml" />
+	<monster name="Gazer" file="monsters/gazer.xml" />
+	<monster name="General Murius" file="monsters/general_murius.xml" />
+	<monster name="Ghastly Dragon" file="monsters/ghastly_dragon.xml" />
+	<monster name="Ghazbaran" file="monsters/ghazbaran.xml" />
+	<monster name="Ghost Wolf" file="monsters/ghost_wolf.xml" />
+	<monster name="Ghost" file="monsters/ghost.xml" />
+	<monster name="Ghoul" file="monsters/ghoul.xml" />
+	<monster name="Ghoulish Hyaena" file="monsters/ghoulish_hyaena.xml" />
+	<monster name="Giant Spider Wyda" file="monsters/giant_spider_wyda.xml" />
+	<monster name="Giant Spider" file="monsters/giant_spider.xml" />
+	<monster name="Gladiator" file="monsters/gladiator.xml" />
+	<monster name="Glitterscale" file="monsters/glitterscale.xml" />
+	<monster name="Gloom Wolf" file="monsters/gloom_wolf.xml" />
+	<monster name="Glooth Anemone" file="monsters/glooth_anemone.xml" />
+	<monster name="Glooth Bandit" file="monsters/glooth_bandit.xml" />
+	<monster name="Glooth Blob" file="monsters/glooth_blob.xml" />
+	<monster name="Glooth Brigand" file="monsters/glooth_brigand.xml" />
+	<monster name="Glooth Golem" file="monsters/glooth_golem.xml" />
+	<monster name="Gnarlhound" file="monsters/gnarlhound.xml" />
+	<monster name="Gnomevil" file="monsters/gnomevil.xml" />
+	<monster name="Gnorre Chyllson" file="monsters/gnorre_chyllson.xml" />
+	<monster name="Goblin Assassin" file="monsters/goblin_assassin.xml" />
+	<monster name="Goblin Leader" file="monsters/goblin_leader.xml" />
+	<monster name="Goblin Scavenger" file="monsters/goblin_scavenger.xml" />
+	<monster name="Goblin" file="monsters/goblin.xml" />
+	<monster name="Golden Servant" file="monsters/golden_servant.xml" />
+	<monster name="Golgordan" file="monsters/golgordan.xml" />
+	<monster name="Gozzler" file="monsters/gozzler.xml" />
+	<monster name="Grand Mother Foulscale" file="monsters/grand_mother_foulscale.xml" />
+	<monster name="Grandfather Tridian" file="monsters/grandfather_tridian.xml" />
+	<monster name="Grave Guard" file="monsters/grave_guard.xml" />
+	<monster name="Grave Robber" file="monsters/grave_robber.xml" />
+	<monster name="Gravedigger" file="monsters/gravedigger.xml" />
+	<monster name="Gravelord Oshuran" file="monsters/gravelord_oshuran.xml" />
+	<monster name="Gray Horse" file="monsters/gray_horse.xml" />
+	<monster name="Green Djinn" file="monsters/green_djinn.xml" />
+	<monster name="Green Frog" file="monsters/green_frog.xml" />
+	<monster name="Grim Reaper" file="monsters/grim_reaper.xml" />
+	<monster name="Grimgor Guteater" file="monsters/grimgor_guteater.xml" />
+	<monster name="Groam" file="monsters/groam.xml" />
+	<monster name="Grodrik" file="monsters/grodrik.xml" />
+	<monster name="Grorlam" file="monsters/grorlam.xml" />
+	<monster name="Grynch Clan Goblin" file="monsters/grynch_clan_goblin.xml" />
+	<monster name="Guzzlemaw" file="monsters/guzzlemaw.xml" />
+	<monster name="Hacker" file="monsters/hacker.xml" />
+	<monster name="Hairman The Huge" file="monsters/hairman_the_huge.xml" />
+	<monster name="Hand of Cursed Fate" file="monsters/hand_of_cursed_fate.xml" />
+	<monster name="Haunted Treeling" file="monsters/haunted_treeling.xml" />
+	<monster name="Haunter" file="monsters/haunter.xml" />
+	<monster name="Hell Hole" file="monsters/hell_hole.xml" />
+	<monster name="Hellfire Fighter" file="monsters/hellfire_fighter.xml" />
+	<monster name="Hellgorak" file="monsters/hellgorak.xml" />
+	<monster name="Hellhound" file="monsters/hellhound.xml" />
+	<monster name="Hellspawn" file="monsters/hellspawn.xml" />
+	<monster name="Heoni" file="monsters/heoni.xml" />
+	<monster name="Herald of Gloom" file="monsters/herald_of_gloom.xml" />
+	<monster name="Hero" file="monsters/hero.xml" />
+	<monster name="Hide" file="monsters/hide.xml" />
+	<monster name="Hideous Fungus" file="monsters/hideous_fungus.xml" />
+	<monster name="High Templar Cobrass" file="monsters/high_templar_cobrass.xml" />
+	<monster name="Hive Overseer" file="monsters/hive_overseer.xml" />
+	<monster name="Hive Pore" file="monsters/hive_pore.xml" />
+	<monster name="Honour Guard" file="monsters/honour_guard.xml" />
+	<monster name="Horadron" file="monsters/horadron.xml" />
+	<monster name="Horestis" file="monsters/horestis.xml" />
+	<monster name="Horse" file="monsters/taupe_horse.xml" />
+	<monster name="Hot Dog" file="monsters/hot_dog.xml" />
+	<monster name="Humongous Fungus" file="monsters/humongous_fungus.xml" />
+	<monster name="Humorless Fungus" file="monsters/humorless_fungus.xml" />
+	<monster name="Hunter" file="monsters/hunter.xml" />
+	<monster name="Husky" file="monsters/husky.xml" />
+	<monster name="Hyaena" file="monsters/hyaena.xml" />
+	<monster name="Hydra" file="monsters/hydra.xml" />
+	<monster name="Ice Golem" file="monsters/ice_golem.xml" />
+	<monster name="Ice Overlord" file="monsters/ice_overlord.xml" />
+	<monster name="Ice Witch" file="monsters/ice_witch.xml" />
+	<monster name="Incineron" file="monsters/incineron.xml" />
+	<monster name="Incredibly Old Witch" file="monsters/incredibly_old_witch.xml" />
+	<monster name="Infected Weeper" file="monsters/infected_weeper.xml" />
+	<monster name="Infernal Frog" file="monsters/infernal_frog.xml" />
+	<monster name="Infernalist" file="monsters/infernalist.xml" />
+	<monster name="Infernatil" file="monsters/infernatil.xml" />
+	<monster name="Inky" file="monsters/inky.xml" />
+	<monster name="Insect Swarm" file="monsters/insect_swarm.xml" />
+	<monster name="Insectoid Scout" file="monsters/insectoid_scout.xml" />
+	<monster name="Insectoid Worker" file="monsters/insectoid_worker.xml" />
+	<monster name="Iron Servant" file="monsters/iron_servant.xml" />
+	<monster name="Ironblight" file="monsters/ironblight.xml" />
+	<monster name="Island Troll" file="monsters/island_troll.xml" />
+	<monster name="Jagged Earth Elemental" file="monsters/jagged_earth_elemental.xml" />
+	<monster name="Jaul" file="monsters/jaul.xml" />
+	<monster name="Jellyfish" file="monsters/jellyfish.xml" />
+	<monster name="Jesse the Wicked" file="monsters/jesse_the_wicked.xml" />
+	<monster name="Juggernaut" file="monsters/juggernaut.xml" />
+	<monster name="Killer Caiman" file="monsters/killer_caiman.xml" />
+	<monster name="Killer Rabbit" file="monsters/killer_rabbit.xml" />
+	<monster name="Kitty" file="monsters/kitty.xml" />
+	<monster name="Kollos" file="monsters/kollos.xml" />
+	<monster name="Kongra" file="monsters/kongra.xml" />
+	<monster name="Koshei The Deathless" file="monsters/koshei_the_deathless.xml" />
+	<monster name="Kraknaknork's Demon" file="monsters/kraknaknork's_demon.xml" />
+	<monster name="Kraknaknork" file="monsters/kraknaknork.xml" />
+	<monster name="Kreebosh the Exile" file="monsters/kreebosh_the_exile.xml" />
+	<monster name="Ladybug" file="monsters/ladybug.xml" />
+	<monster name="Lancer Beetle" file="monsters/lancer_beetle.xml" />
+	<monster name="Larva" file="monsters/larva.xml" />
+	<monster name="Latrivan" file="monsters/latrivan.xml" />
+	<monster name="Lava Golem" file="monsters/lava_golem.xml" />
+	<monster name="Lavahole" file="monsters/lavahole.xml" />
+	<monster name="Leaf Golem" file="monsters/leaf_golem.xml" />
+	<monster name="Lesser Swarmer" file="monsters/lesser_swarmer.xml" />
+	<monster name="Lethal Lissy" file="monsters/lethal_lissy.xml" />
+	<monster name="Leviathan" file="monsters/leviathan.xml" />
+	<monster name="Lich" file="monsters/lich.xml" />
+	<monster name="Lion" file="monsters/lion.xml" />
+	<monster name="Little Corym Charlatan" file="monsters/little_corym_charlatan.xml" />
+	<monster name="Lizard Abomination" file="monsters/lizard_abomination.xml" />
+	<monster name="Lizard Chosen" file="monsters/lizard_chosen.xml" />
+	<monster name="Lizard Dragon Priest" file="monsters/lizard_dragon_priest.xml" />
+	<monster name="Lizard High Guard" file="monsters/lizard_high_guard.xml" />
+	<monster name="Lizard Legionnaire" file="monsters/lizard_legionnaire.xml" />
+	<monster name="Lizard Magistratus" file="monsters/lizard_magistratus.xml" />
+	<monster name="Lizard Noble" file="monsters/lizard_noble.xml" />
+	<monster name="Lizard Sentinel" file="monsters/lizard_sentinel.xml" />
+	<monster name="Lizard Snakecharmer" file="monsters/lizard_snakecharmer.xml" />
+	<monster name="Lizard Templar" file="monsters/lizard_templar.xml" />
+	<monster name="Lizard Zaogun" file="monsters/lizard_zaogun.xml" />
+	<monster name="Lord of the Elements" file="monsters/lord_of_the_elements.xml" />
+	<monster name="Lost Basher" file="monsters/lost_basher.xml" />
+	<monster name="Lost Berserker" file="monsters/lost_berserker.xml" />
+	<monster name="Lost Husher" file="monsters/lost_husher.xml" />
+	<monster name="Lost Soul" file="monsters/lost_soul.xml" />
+	<monster name="Lost Thrower" file="monsters/lost_thrower.xml" />
+	<monster name="Mad Mage" file="monsters/mad_mage.xml" />
+	<monster name="Mad Scientist" file="monsters/mad_scientist.xml" />
+	<monster name="Mad Sheep" file="monsters/mad_sheep.xml" />
+	<monster name="Mad Technomancer" file="monsters/mad_technomancer.xml" />
+	<monster name="Madareth" file="monsters/madareth.xml" />
+	<monster name="Magic Pillar" file="monsters/magic_pillar.xml" />
+	<monster name="Magicthrower" file="monsters/magicthrower.xml" />
+	<monster name="Magma Crawler" file="monsters/magma_crawler.xml" />
+	<monster name="Mahrdis" file="monsters/mahrdis.xml" />
+	<monster name="Mammoth" file="monsters/mammoth.xml" />
+	<monster name="Man In The Cave" file="monsters/man_in_the_cave.xml" />
+	<monster name="Manta Ray" file="monsters/manta_ray.xml" />
+	<monster name="Marid" file="monsters/marid.xml" />
+	<monster name="Marsh Stalker" file="monsters/marsh_stalker.xml" />
+	<monster name="Massacre" file="monsters/massacre.xml" />
+	<monster name="Massive Earth Elemental" file="monsters/massive_earth_elemental.xml" />
+	<monster name="Massive Energy Elemental" file="monsters/massive_energy_elemental.xml" />
+	<monster name="Massive Fire Elemental" file="monsters/massive_fire_elemental.xml" />
+	<monster name="Massive Water Elemental" file="monsters/massive_water_elemental.xml" />
+	<monster name="Mawhawk" file="monsters/mawhawk.xml" />
+	<monster name="Mazoran" file="monsters/mazoran.xml" />
+	<monster name="Mechanical Fighter" file="monsters/mechanical_fighter.xml" />
+	<monster name="Medusa" file="monsters/medusa.xml" />
+	<monster name="Menace" file="monsters/menace.xml" />
+	<monster name="Mephiles" file="monsters/mephiles.xml" />
+	<monster name="Mercury Blob" file="monsters/mercury_blob.xml" />
+	<monster name="Merlkin" file="monsters/merlkin.xml" />
+	<monster name="Metal Gargoyle" file="monsters/metal_gargoyle.xml" />
+	<monster name="Midnight Asura" file="monsters/midnight_asura.xml" />
+	<monster name="Midnight Panther" file="monsters/midnight_panther.xml" />
+	<monster name="Midnight Spawn" file="monsters/midnight_spawn.xml" />
+	<monster name="Mimic" file="monsters/mimic.xml" />
+	<monster name="Minion of Gaz'haragoth" file="monsters/minion_of_gaz'haragoth.xml" />
+	<monster name="Minishabaal" file="monsters/minishabaal.xml" />
+	<monster name="Minotaur Amazon" file="monsters/minotaur_amazon.xml" />
+	<monster name="Minotaur Archer" file="monsters/minotaur_archer.xml" />
+	<monster name="Minotaur Guard" file="monsters/minotaur_guard.xml" />
+	<monster name="Minotaur Hunter" file="monsters/minotaur_hunter.xml" />
+	<monster name="Minotaur Mage" file="monsters/minotaur_mage.xml" />
+	<monster name="Minotaur" file="monsters/minotaur.xml" />
+	<monster name="Modified Gnarlhound" file="monsters/modified_gnarlhound.xml" />
+	<monster name="Monk" file="monsters/monk.xml" />
+	<monster name="Monstor" file="monsters/monstor.xml" />
+	<monster name="Mooh'tah Warrior" file="monsters/mooh'tah_warrior.xml" />
+	<monster name="Moohtant" file="monsters/moohtant.xml" />
+	<monster name="Morgaroth" file="monsters/morgaroth.xml" />
+	<monster name="Morguthis" file="monsters/morguthis.xml" />
+	<monster name="Morik The Gladiator" file="monsters/morik_the_gladiator.xml" />
+	<monster name="Mornenion" file="monsters/mornenion.xml" />
+	<monster name="Mr. Punish" file="monsters/mr._punish.xml" />
+	<monster name="Muddy Earth Elemental" file="monsters/muddy_earth_elemental.xml" />
+	<monster name="Mummy" file="monsters/mummy.xml" />
+	<monster name="Munster" file="monsters/munster.xml" />
+	<monster name="Mushroom Sniffer" file="monsters/mushroom_sniffer.xml" />
+	<monster name="Mutated Bat" file="monsters/mutated_bat.xml" />
+	<monster name="Mutated Human" file="monsters/mutated_human.xml" />
+	<monster name="Mutated Rat" file="monsters/mutated_rat.xml" />
+	<monster name="Mutated Tiger" file="monsters/mutated_tiger.xml" />
+	<monster name="Necromancer Servant" file="monsters/necromancer_servant.xml" />
+	<monster name="Necromancer" file="monsters/necromancer.xml" />
+	<monster name="Necropharus" file="monsters/necropharus.xml" />
+	<monster name="Nightfiend" file="monsters/nightfiend.xml" />
+	<monster name="Nightmare of Gaz'haragoth" file="monsters/nightmare_of_gaz'haragoth.xml" />
+	<monster name="Nightmare Scion" file="monsters/nightmare_scion.xml" />
+	<monster name="Nightmare" file="monsters/nightmare.xml" />
+	<monster name="Nightstalker" file="monsters/nightstalker.xml" />
+	<monster name="Noble Lion" file="monsters/noble_lion.xml" />
+	<monster name="Nomad (Blue)" file="monsters/nomad_blue.xml" />
+	<monster name="Nomad (Female)" file="monsters/nomad_female.xml" />
+	<monster name="Nomad" file="monsters/nomad.xml" />
+	<monster name="Norgle Glacierbeard" file="monsters/norgle_glacierbeard.xml" />
+	<monster name="Northern Pike" file="monsters/northern_pike.xml" />
+	<monster name="Novice of the Cult" file="monsters/novice_of_the_cult.xml" />
+	<monster name="Obujos" file="monsters/obujos.xml" />
+	<monster name="Ogre Brute" file="monsters/ogre_brute.xml" />
+	<monster name="Ogre Savage" file="monsters/ogre_savage.xml" />
+	<monster name="Ogre Shaman" file="monsters/ogre_shaman.xml" />
+	<monster name="Omruc" file="monsters/omruc.xml" />
+	<monster name="Orc Berserker" file="monsters/orc_berserker.xml" />
+	<monster name="Orc Leader" file="monsters/orc_leader.xml" />
+	<monster name="Orc Marauder" file="monsters/orc_marauder.xml" />
+	<monster name="Orc Rider" file="monsters/orc_rider.xml" />
+	<monster name="Orc Shaman" file="monsters/orc_shaman.xml" />
+	<monster name="Orc Spearman" file="monsters/orc_spearman.xml" />
+	<monster name="Orc Warlord" file="monsters/orc_warlord.xml" />
+	<monster name="Orc Warrior" file="monsters/orc_warrior.xml" />
+	<monster name="Orc" file="monsters/orc.xml" />
+	<monster name="Orchid Frog" file="monsters/orchid_frog.xml" />
+	<monster name="Orcus the Cruel" file="monsters/orcus_the_cruel.xml" />
+	<monster name="Orewalker" file="monsters/orewalker.xml" />
+	<monster name="Orshabaal" file="monsters/orshabaal.xml" />
+	<monster name="Overcharged Energy Element" file="monsters/overcharged_energy_element.xml" />
+	<monster name="Panda" file="monsters/panda.xml" />
+	<monster name="Parasite" file="monsters/parasite.xml" />
+	<monster name="Parrot" file="monsters/parrot.xml" />
+	<monster name="Party Skeleton" file="monsters/party_skeleton.xml" />
+	<monster name="Penguin" file="monsters/penguin.xml" />
+	<monster name="Phantasm Summon" file="monsters/phantasm_summon.xml" />
+	<monster name="Phantasm" file="monsters/phantasm.xml" />
+	<monster name="Pig" file="monsters/pig.xml" />
+	<monster name="Pigeon" file="monsters/pigeon.xml" />
+	<monster name="Pillar" file="monsters/pillar.xml" />
+	<monster name="Pirate Buccaneer" file="monsters/pirate_buccaneer.xml" />
+	<monster name="Pirate Corsair" file="monsters/pirate_corsair.xml" />
+	<monster name="Pirate Cutthroat" file="monsters/pirate_cutthroat.xml" />
+	<monster name="Pirate Ghost" file="monsters/pirate_ghost.xml" />
+	<monster name="Pirate Marauder" file="monsters/pirate_marauder.xml" />
+	<monster name="Pirate Skeleton" file="monsters/pirate_skeleton.xml" />
+	<monster name="Plagirath" file="monsters/plagirath.xml" />
+	<monster name="Plaguesmith" file="monsters/plaguesmith.xml" />
+	<monster name="Plaguethrower" file="monsters/plaguethrower.xml" />
+	<monster name="Poacher" file="monsters/poacher.xml" />
+	<monster name="Poison Spider" file="monsters/poison_spider.xml" />
+	<monster name="Polar Bear" file="monsters/polar_bear.xml" />
+	<monster name="Poodle" file="monsters/poodle.xml" />
+	<monster name="Priestess" file="monsters/priestess.xml" />
+	<monster name="Primitive" file="monsters/primitive.xml" />
+	<monster name="Prince Drazzak" file="monsters/prince_drazzak.xml" />
+	<monster name="Purple Butterfly" file="monsters/purple_butterfly.xml" />
+	<monster name="Pythius The Rotten" file="monsters/pythius_the_rotten.xml" />
+	<monster name="Quara Constrictor Scout" file="monsters/quara_constrictor_scout.xml" />
+	<monster name="Quara Constrictor" file="monsters/quara_constrictor.xml" />
+	<monster name="Quara Hydromancer Scout" file="monsters/quara_hydromancer_scout.xml" />
+	<monster name="Quara Hydromancer" file="monsters/quara_hydromancer.xml" />
+	<monster name="Quara Mantassin Scout" file="monsters/quara_mantassin_scout.xml" />
+	<monster name="Quara Mantassin" file="monsters/quara_mantassin.xml" />
+	<monster name="Quara Pincher Scout" file="monsters/quara_pincher_scout.xml" />
+	<monster name="Quara Pincher" file="monsters/quara_pincher.xml" />
+	<monster name="Quara Predator Scout" file="monsters/quara_predator_scout.xml" />
+	<monster name="Quara Predator" file="monsters/quara_predator.xml" />
+	<monster name="Rabbit" file="monsters/rabbit.xml" />
+	<monster name="Raging Mage" file="monsters/raging_mage.xml" />
+	<monster name="Rahemos" file="monsters/rahemos.xml" />
+	<monster name="Rat" file="monsters/rat.xml" />
+	<monster name="Red Butterfly" file="monsters/red_butterfly.xml" />
+	<monster name="Renegade Knight" file="monsters/renegade_knight.xml" />
+	<monster name="Renegade Orc" file="monsters/renegade_orc.xml" />
+	<monster name="Retching Horror" file="monsters/retching_horror.xml" />
+	<monster name="Rift Brood" file="monsters/rift_brood.xml" />
+	<monster name="Rift Lord" file="monsters/rift_lord.xml" />
+	<monster name="Rift Phantom" file="monsters/rift_phantom.xml" />
+	<monster name="Rift Scythe" file="monsters/rift_scythe.xml" />
+	<monster name="Rift Worm" file="monsters/rift_worm.xml" />
+	<monster name="Roaring Lion" file="monsters/roaring_lion.xml" />
+	<monster name="Roaring Water Elemental" file="monsters/roaring_water_elemental.xml" />
+	<monster name="Robby the Reckless" file="monsters/robby_the_reckless.xml" />
+	<monster name="Rocko" file="monsters/rocko.xml" />
+	<monster name="Rocky" file="monsters/rocky.xml" />
+	<monster name="Ron the Ripper" file="monsters/ron_the_ripper.xml" />
+	<monster name="Rorc" file="monsters/rorc.xml" />
+	<monster name="Rot Elemental" file="monsters/rot_elemental.xml" />
+	<monster name="Rottie The Rotworm" file="monsters/rottie_the_rotworm.xml" />
+	<monster name="Rotworm Queen" file="monsters/rotworm_queen.xml" />
+	<monster name="Rukor Zad" file="monsters/rukor_zad.xml" />
+	<monster name="Rotworm" file="monsters/rotworm.xml" />
+	<monster name="Rustheap Golem" file="monsters/rustheap_golem.xml" />
+	<monster name="Sacred Spider" file="monsters/sacred_spider.xml" />
+	<monster name="Salamander" file="monsters/salamander.xml" />
+	<monster name="Sandcrawler" file="monsters/sandcrawler.xml" />
+	<monster name="Sandstone Scorpion" file="monsters/sandstone_scorpion.xml" />
+	<monster name="Scarab" file="monsters/scarab.xml" />
+	<monster name="Scorn of the Emperor" file="monsters/scorn_of_the_emperor.xml" />
+	<monster name="Scorpion" file="monsters/scorpion.xml" />
+	<monster name="Sea Serpent" file="monsters/sea_serpent.xml" />
+	<monster name="Seagull" file="monsters/seagull.xml" />
+	<monster name="Serpent Spawn" file="monsters/serpent_spawn.xml" />
+	<monster name="Shaburak Demon" file="monsters/shaburak_demon.xml" />
+	<monster name="Shaburak Lord" file="monsters/shaburak_lord.xml" />
+	<monster name="Shaburak Prince" file="monsters/shaburak_prince.xml" />
+	<monster name="Shadow Hound" file="monsters/shadow_hound.xml" />
+	<monster name="Shadow Pupil" file="monsters/shadow_pupil.xml" />
+	<monster name="Shardhead" file="monsters/shardhead.xml" />
+	<monster name="Shark" file="monsters/shark.xml" />
+	<monster name="Sharptooth" file="monsters/sharptooth.xml" />
+	<monster name="Sheep" file="monsters/sheep.xml" />
+	<monster name="Shiversleep" file="monsters/shiversleep.xml" />
+	<monster name="Shock Head" file="monsters/shock_head.xml" />
+	<monster name="Shredderthrower" file="monsters/shredderthrower.xml" />
+	<monster name="Sibang" file="monsters/sibang.xml" />
+	<monster name="Sight of Surrender" file="monsters/sight_of_surrender.xml" />
+	<monster name="Silencer" file="monsters/silencer.xml" />
+	<monster name="Silver Rabbit" file="monsters/silver_rabbit.xml" />
+	<monster name="Sir Valorcrest" file="monsters/sir_valorcrest.xml" />
+	<monster name="Skeleton Warrior" file="monsters/skeleton_warrior.xml" />
+	<monster name="Skeleton" file="monsters/skeleton.xml" />
+	<monster name="Skunk" file="monsters/skunk.xml" />
+	<monster name="Slick Water Elemental" file="monsters/slick_water_elemental.xml" />
+	<monster name="Slim" file="monsters/slim.xml" />
+	<monster name="Slime" file="monsters/slime.xml" />
+	<monster name="Slippery Northern Pike" file="monsters/slippery_northern_pike.xml" />
+	<monster name="Slug" file="monsters/slug.xml" />
+	<monster name="Smuggler" file="monsters/smuggler.xml" />
+	<monster name="Smuggler Baron Silvertoe" file="monsters/smuggler_baron_silvertoe.xml" />
+	<monster name="Snake God Essence" file="monsters/snake_god_essence.xml" />
+	<monster name="Snake Thing" file="monsters/snake_thing.xml" />
+	<monster name="Snake" file="monsters/snake.xml" />
+	<monster name="Son of Verminor" file="monsters/son_of_verminor.xml" />
+	<monster name="Souleater" file="monsters/souleater.xml" />
+	<monster name="Sparkion" file="monsters/sparkion.xml" />
+	<monster name="Spectral Scum" file="monsters/spectral_scum.xml" />
+	<monster name="Spectre" file="monsters/spectre.xml" />
+	<monster name="Spider Queen" file="monsters/spider_queen.xml" />
+	<monster name="Spider" file="monsters/spider.xml" />
+	<monster name="Spidris Elite" file="monsters/spidris_elite.xml" />
+	<monster name="Spidris" file="monsters/spidris.xml" />
+	<monster name="Spirit of Earth" file="monsters/spirit_of_earth.xml" />
+	<monster name="Spirit of Fire" file="monsters/spirit_of_fire.xml" />
+	<monster name="Spirit of Water" file="monsters/spirit_of_water.xml" />
+	<monster name="Spit Nettle" file="monsters/spit_nettle.xml" />
+	<monster name="Spite of the Emperor" file="monsters/spite_of_the_emperor.xml" />
+	<monster name="Spitter" file="monsters/spitter.xml" />
+	<monster name="Splasher" file="monsters/splasher.xml" />
+	<monster name="Squidgy Slime" file="monsters/squidgy_slime.xml" />
+	<monster name="Squirrel" file="monsters/squirrel.xml" />
+	<monster name="Stalker" file="monsters/stalker.xml" />
+	<monster name="Stampor" file="monsters/stampor.xml" />
+	<monster name="Starving Wolf" file="monsters/starving_wolf.xml" />
+	<monster name="Stone Devourer" file="monsters/stone_devourer.xml" />
+	<monster name="Stone Golem" file="monsters/stone_golem.xml" />
+	<monster name="Stonecracker" file="monsters/stonecracker.xml" />
+	<monster name="Strange Slime" file="monsters/strange_slime.xml" />
+	<monster name="Svoren the Mad" file="monsters/svoren_the_mad.xml" />
+	<monster name="Swamp Troll" file="monsters/swamp_troll.xml" />
+	<monster name="Swampling" file="monsters/swampling.xml" />
+	<monster name="Swarmer Hatchling" file="monsters/swarmer_hatchling.xml" />
+	<monster name="Swarmer" file="monsters/swarmer.xml" />
+	<monster name="Tanjis" file="monsters/tanjis.xml" />
+	<monster name="Tarantula" file="monsters/tarantula.xml" />
+	<monster name="Tarnished Spirit" file="monsters/tarnished_spirit.xml" />
+	<monster name="Teleskor" file="monsters/teleskor.xml" />
+	<monster name="Terofar" file="monsters/terofar.xml" />
+	<monster name="Terramite" file="monsters/terramite.xml" />
+	<monster name="Terrified Elephant" file="monsters/terrified_elephant.xml" />
+	<monster name="Terror Bird" file="monsters/terror_bird.xml" />
+	<monster name="Terrorsleep" file="monsters/terrorsleep.xml" />
+	<monster name="Thalas" file="monsters/thalas.xml" />
+	<monster name="The Abomination" file="monsters/the_abomination.xml" />
+	<monster name="The Axeorcist" file="monsters/the_axeorcist.xml" />
+	<monster name="The Big Bad One" file="monsters/the_big_bad_one.xml" />
+	<monster name="The Blightfather" file="monsters/the_blightfather.xml" />
+	<monster name="The Bloodtusk" file="monsters/the_bloodtusk.xml" />
+	<monster name="The Bloodweb" file="monsters/the_bloodweb.xml" />
+	<monster name="The Collector" file="monsters/the_collector.xml" />
+	<monster name="The Count" file="monsters/the_count.xml" />
+	<monster name="The Dark Dancer" file="monsters/the_dark_dancer.xml" />
+	<monster name="The Dreadorian" file="monsters/the_dreadorian.xml" />
+	<monster name="The Evil Eye" file="monsters/the_evil_eye.xml" />
+	<monster name="The Fettered Shatterer" file="monsters/the_fettered_shatterer.xml" />
+	<monster name="The Frog Prince" file="monsters/the_frog_prince.xml" />
+	<monster name="The Hag" file="monsters/the_hag.xml" />
+	<monster name="The Hairy One" file="monsters/the_hairy_one.xml" />
+	<monster name="The Halloween Hare" file="monsters/the_halloween_hare.xml" />
+	<monster name="The Handmaiden" file="monsters/the_handmaiden.xml" />
+	<monster name="The Horned Fox" file="monsters/the_horned_fox.xml" />
+	<monster name="The Imperor" file="monsters/the_imperor.xml" />
+	<monster name="The Many" file="monsters/the_many.xml" />
+	<monster name="The Masked Marauder" file="monsters/the_masked_marauder.xml" />
+	<monster name="The Noxious Spawn" file="monsters/the_noxious_spawn.xml" />
+	<monster name="The Obliverator" file="monsters/the_obliverator.xml" />
+	<monster name="The Old Whopper" file="monsters/the_old_whopper.xml" />
+	<monster name="The Old Widow" file="monsters/the_old_widow.xml" />
+	<monster name="The Pale Count" file="monsters/the_pale_count.xml" />
+	<monster name="The Pit Lord" file="monsters/the_pit_lord.xml" />
+	<monster name="The Plasmother" file="monsters/the_plasmother.xml" />
+	<monster name="The Ruthless Herald" file="monsters/the_ruthless_herald.xml" />
+	<monster name="The Snapper" file="monsters/the_snapper.xml" />
+	<monster name="The Weakened Count" file="monsters/the_weakened_count.xml" />
+	<monster name="Thief" file="monsters/thief.xml" />
+	<monster name="Thornback Tortoise" file="monsters/thornback_tortoise.xml" />
+	<monster name="Thornfire Wolf" file="monsters/thornfire_wolf.xml" />
+	<monster name="Thul" file="monsters/thul.xml" />
+	<monster name="Tiger" file="monsters/tiger.xml" />
+	<monster name="Tiquandas Revenge" file="monsters/tiquandas_revenge.xml" />
+	<monster name="Tirecz" file="monsters/tirecz.xml" />
+	<monster name="Toad" file="monsters/toad.xml" />
+	<monster name="Tomb Servant" file="monsters/tomb_servant.xml" />
+	<monster name="Tormented Ghost" file="monsters/tormented_ghost.xml" />
+	<monster name="Tortoise" file="monsters/tortoise.xml" />
+	<monster name="Training Dummy" file="monsters/training_dummy.xml" />
+	<monster name="Tremorak" file="monsters/tremorak.xml" />
+	<monster name="Troll Champion" file="monsters/troll_champion.xml" />
+	<monster name="Troll Guard" file="monsters/troll_guard.xml" />
+	<monster name="Troll Legionnaire" file="monsters/troll_legionnaire.xml" />
+	<monster name="Troll" file="monsters/troll.xml" />
+	<monster name="Undead Cavebear" file="monsters/undead_cavebear.xml" />
+	<monster name="Undead Dragon" file="monsters/undead_dragon.xml" />
+	<monster name="Undead Gladiator" file="monsters/undead_gladiator.xml" />
+	<monster name="Undead Jester" file="monsters/undead_jester.xml" />
+	<monster name="Undead Mine Worker" file="monsters/undead_mine_worker.xml" />
+	<monster name="Undead Minion" file="monsters/undead_minion.xml" />
+	<monster name="Undead Prospector" file="monsters/undead_prospector.xml" />
+	<monster name="Ungreez" file="monsters/ungreez.xml" />
+	<monster name="Ushuriel" file="monsters/ushuriel.xml" />
+	<monster name="Valkyrie" file="monsters/valkyrie.xml" />
+	<monster name="Vampire Bride" file="monsters/vampire_bride.xml" />
+	<monster name="Vampire Pig" file="monsters/vampire_pig.xml" />
+	<monster name="Vampire Viscount" file="monsters/vampire_viscount.xml" />
+	<monster name="Vampire" file="monsters/vampire.xml" />
+	<monster name="Vashresamun" file="monsters/vashresamun.xml" />
+	<monster name="Verminor" file="monsters/verminor.xml" />
+	<monster name="Versperoth" file="monsters/versperoth.xml" />
+	<monster name="Vicious Manbat" file="monsters/vicious_manbat.xml" />
+	<monster name="Vicious Squire" file="monsters/vicious_squire.xml" />
+	<monster name="Vile Grandmaster" file="monsters/vile_grandmaster.xml" />
+	<monster name="Vulcongra" file="monsters/vulcongra.xml" />
+	<monster name="Wailing Widow" file="monsters/wailing_widow.xml" />
+	<monster name="Walker" file="monsters/walker.xml" />
+	<monster name="War Golem" file="monsters/war_golem.xml" />
+	<monster name="War Wolf" file="monsters/war_wolf.xml" />
+	<monster name="Warlock" file="monsters/warlock.xml" />
+	<monster name="Warlord Ruzad" file="monsters/warlord_ruzad.xml" />
+	<monster name="Wasp" file="monsters/wasp.xml" />
+	<monster name="Waspoid" file="monsters/waspoid.xml" />
+	<monster name="Water Buffalo" file="monsters/water_buffalo.xml" />
+	<monster name="Water Elemental" file="monsters/water_elemental.xml" />
+	<monster name="Webster" file="monsters/webster.xml" />
+	<monster name="Weeper" file="monsters/weeper.xml" />
+	<monster name="Werewolf" file="monsters/werewolf.xml" />
+	<monster name="White Deer" file="monsters/white_deer.xml" />
+	<monster name="White Shade" file="monsters/white_shade.xml" />
+	<monster name="Wiggler" file="monsters/wiggler.xml" />
+	<monster name="Wild Dog" file="monsters/wild_dog.xml" />
+	<monster name="Wild Fire Magic" file="monsters/wild_fire_magic.xml" />
+	<monster name="Wild Fury Magic" file="monsters/wild_fury_magic.xml" />
+	<monster name="Wild Horse" file="monsters/wild_horse.xml" />
+	<monster name="Wild Nature Magic" file="monsters/wild_nature_magic.xml" />
+	<monster name="Wild Warrior" file="monsters/wild_warrior.xml" />
+	<monster name="Wild Water Magic" file="monsters/wild_water_magic.xml" />
+	<monster name="Wilting Leaf Golem" file="monsters/wilting_leaf_golem.xml" />
+	<monster name="Winter Wolf" file="monsters/winter_wolf.xml" />
+	<monster name="Wisp" file="monsters/wisp.xml" />
+	<monster name="Witch" file="monsters/witch.xml" />
+	<monster name="Wolf" file="monsters/wolf.xml" />
+	<monster name="Worker Golem" file="monsters/worker_golem.xml" />
+	<monster name="World Bug" file="monsters/world_bug.xml" />
+	<monster name="Worm Priestess" file="monsters/worm_priestess.xml" />
+	<monster name="Wrath of the Emperor" file="monsters/wrath_of_the_emperor.xml" />
+	<monster name="Wyrm" file="monsters/wyrm.xml" />
+	<monster name="Wyvern" file="monsters/wyvern.xml" />
+	<monster name="Xenia" file="monsters/xenia.xml" />
+	<monster name="Yaga The Crone" file="monsters/yaga_the_crone.xml" />
+	<monster name="Yakchal" file="monsters/yakchal.xml" />
+	<monster name="Yalahari" file="monsters/yalahari.xml" />
+	<monster name="Yellow Butterfly" file="monsters/yellow_butterfly.xml" />
+	<monster name="Yeti" file="monsters/yeti.xml" />
+	<monster name="Yielothax" file="monsters/yielothax.xml" />
+	<monster name="Young Sea Serpent" file="monsters/young_sea_serpent.xml" />
+	<monster name="Young Troll" file="monsters/young_troll.xml" />
+	<monster name="Zarabustor" file="monsters/zarabustor.xml" />
+	<monster name="Zavarash" file="monsters/zavarash.xml" />
+	<monster name="Zevelon Duskbringer" file="monsters/zevelon_duskbringer.xml" />
+	<monster name="Zomba" file="monsters/zomba.xml" />
+	<monster name="Zombie" file="monsters/zombie.xml" />
+	<monster name="Zoralurk" file="monsters/zoralurk.xml" />
+	<monster name="Zugurosh" file="monsters/zugurosh.xml" />
+	<monster name="Zulazza the Corruptor" file="monsters/zulazza_the_corruptor.xml" />
+	<monster name="Zushuka" file="monsters/zushuka.xml" />
+	<monster name="Dungeon Tide Guardian" file="monsters/dungeon_tide_guardian.xml" />
+	<monster name="Dungeon Tide Lord" file="monsters/dungeon_tide_lord.xml" />
+	<monster name="Dungeon Ember Guardian" file="monsters/dungeon_ember_guardian.xml" />
+	<monster name="Dungeon Ember Lord" file="monsters/dungeon_ember_lord.xml" />
+	<monster name="Dungeon Frozen Guardian" file="monsters/dungeon_frozen_guardian.xml" />
+	<monster name="Dungeon Frozen Lord" file="monsters/dungeon_frozen_lord.xml" />
+	<monster name="Dungeon Toxic Guardian" file="monsters/dungeon_toxic_guardian.xml" />
+	<monster name="Dungeon Toxic Lord" file="monsters/dungeon_toxic_lord.xml" />
+	<monster name="Dungeon Necrotic Guardian" file="monsters/dungeon_necrotic_guardian.xml" />
+	<monster name="Dungeon Necrotic Lord" file="monsters/dungeon_necrotic_lord.xml" />
+	<monster name="Dungeon Storm Guardian" file="monsters/dungeon_storm_guardian.xml" />
+	<monster name="Dungeon Storm Lord" file="monsters/dungeon_storm_lord.xml" />
+	<monster name="Dungeon Ancient Guardian" file="monsters/dungeon_ancient_guardian.xml" />
+	<monster name="Dungeon Ancient Lord" file="monsters/dungeon_ancient_lord.xml" />
+	<monster name="Dungeon Abyssal Guardian" file="monsters/dungeon_abyssal_guardian.xml" />
+	<monster name="Dungeon Abyssal Lord" file="monsters/dungeon_abyssal_lord.xml" />
+	<!-- Potwory z Tibiopedii (18.11.2026): 1306 wpisow, pliki monsters/tibiopedia/, opis notes/21-potwory-z-tibiopedii.md -->
+	<monster name="1st Mate Ratticus" file="monsters/tibiopedia/1st_mate_ratticus.xml" />
+	<monster name="A Greedy Eye" file="monsters/tibiopedia/a_greedy_eye.xml" />
+	<monster name="Abominable Servant" file="monsters/tibiopedia/abominable_servant.xml" />
+	<monster name="Abominable Spawn" file="monsters/tibiopedia/abominable_spawn.xml" />
+	<monster name="Abomination Cultist" file="monsters/tibiopedia/abomination_cultist.xml" />
+	<monster name="Abyssal Calamary" file="monsters/tibiopedia/abyssal_calamary.xml" />
+	<monster name="Acolyte of Darkness" file="monsters/tibiopedia/acolyte_of_darkness.xml" />
+	<monster name="Adlerauge" file="monsters/tibiopedia/adlerauge.xml" />
+	<monster name="Adult Goanna" file="monsters/tibiopedia/adult_goanna.xml" />
+	<monster name="Afflicted Strider" file="monsters/tibiopedia/afflicted_strider.xml" />
+	<monster name="Aftershock" file="monsters/tibiopedia/aftershock.xml" />
+	<monster name="Aggressive Chicken" file="monsters/tibiopedia/aggressive_chicken.xml" />
+	<monster name="Aggressive Lava" file="monsters/tibiopedia/aggressive_lava.xml" />
+	<monster name="Aggressive Matter" file="monsters/tibiopedia/aggressive_matter.xml" />
+	<monster name="Agrestic Chicken" file="monsters/tibiopedia/agrestic_chicken.xml" />
+	<monster name="Ahau" file="monsters/tibiopedia/ahau.xml" />
+	<monster name="Albino Dragon" file="monsters/tibiopedia/albino_dragon.xml" />
+	<monster name="Allusion" file="monsters/tibiopedia/allusion.xml" />
+	<monster name="Alptramun" file="monsters/tibiopedia/alptramun.xml" />
+	<monster name="Amenef the Burning" file="monsters/tibiopedia/amenef_the_burning.xml" />
+	<monster name="An Eye" file="monsters/tibiopedia/an_eye.xml" />
+	<monster name="An Observer Eye" file="monsters/tibiopedia/an_observer_eye.xml" />
+	<monster name="Anaztassja Moroia" file="monsters/tibiopedia/anaztassja_moroia.xml" />
+	<monster name="Ancient Lion Archer" file="monsters/tibiopedia/ancient_lion_archer.xml" />
+	<monster name="Ancient Lion Knight" file="monsters/tibiopedia/ancient_lion_knight.xml" />
+	<monster name="Ancient Lion Warlock" file="monsters/tibiopedia/ancient_lion_warlock.xml" />
+	<monster name="Ancient Spawn of Morgathla" file="monsters/tibiopedia/ancient_spawn_of_morgathla.xml" />
+	<monster name="Ancient Ugly Monster" file="monsters/tibiopedia/ancient_ugly_monster.xml" />
+	<monster name="Angry Crab" file="monsters/tibiopedia/angry_crab.xml" />
+	<monster name="Angry Demon" file="monsters/tibiopedia/angry_demon.xml" />
+	<monster name="Angry Elemental" file="monsters/tibiopedia/angry_elemental.xml" />
+	<monster name="Angry King Chuck" file="monsters/tibiopedia/angry_king_chuck.xml" />
+	<monster name="Angry Orc Ancestor Spirit" file="monsters/tibiopedia/angry_orc_ancestor_spirit.xml" />
+	<monster name="Angry Plant" file="monsters/tibiopedia/angry_plant.xml" />
+	<monster name="Angry Plant Thing" file="monsters/tibiopedia/angry_plant_thing.xml" />
+	<monster name="Angry Sugar Fairy" file="monsters/tibiopedia/angry_sugar_fairy.xml" />
+	<monster name="Animated Clomp" file="monsters/tibiopedia/animated_clomp.xml" />
+	<monster name="Animated Cyclops" file="monsters/tibiopedia/animated_cyclops.xml" />
+	<monster name="Animated Feather" file="monsters/tibiopedia/animated_feather.xml" />
+	<monster name="Animated Guzzlemaw" file="monsters/tibiopedia/animated_guzzlemaw.xml" />
+	<monster name="Animated Moohtant" file="monsters/tibiopedia/animated_moohtant.xml" />
+	<monster name="Animated Mummy" file="monsters/tibiopedia/animated_mummy.xml" />
+	<monster name="Animated Ogre Brute" file="monsters/tibiopedia/animated_ogre_brute.xml" />
+	<monster name="Animated Ogre Savage" file="monsters/tibiopedia/animated_ogre_savage.xml" />
+	<monster name="Animated Ogre Shaman" file="monsters/tibiopedia/animated_ogre_shaman.xml" />
+	<monster name="Animated Rotworm" file="monsters/tibiopedia/animated_rotworm.xml" />
+	<monster name="Animated Skunk" file="monsters/tibiopedia/animated_skunk.xml" />
+	<monster name="Animated Snowman" file="monsters/tibiopedia/animated_snowman.xml" />
+	<monster name="Anmothra" file="monsters/tibiopedia/anmothra.xml" />
+	<monster name="Annoying Dog" file="monsters/tibiopedia/annoying_dog.xml" />
+	<monster name="Anomaly" file="monsters/tibiopedia/anomaly.xml" />
+	<monster name="Anyoing Dog" file="monsters/tibiopedia/anyoing_dog.xml" />
+	<monster name="Arachnophobica" file="monsters/tibiopedia/arachnophobica.xml" />
+	<monster name="Arbaziloth" file="monsters/tibiopedia/arbaziloth.xml" />
+	<monster name="Arbaziloth (Hard)" file="monsters/tibiopedia/arbaziloth_hard.xml" />
+	<monster name="Arctic Faun" file="monsters/tibiopedia/arctic_faun.xml" />
+	<monster name="Arthei" file="monsters/tibiopedia/arthei.xml" />
+	<monster name="Arthom the Hunter" file="monsters/tibiopedia/arthom_the_hunter.xml" />
+	<monster name="Ascending Ferumbras" file="monsters/tibiopedia/ascending_ferumbras.xml" />
+	<monster name="Ash Jellyfish" file="monsters/tibiopedia/ash_jellyfish.xml" />
+	<monster name="Aspect of Power" file="monsters/tibiopedia/aspect_of_power.xml" />
+	<monster name="Atab" file="monsters/tibiopedia/atab.xml" />
+	<monster name="Avid Reader" file="monsters/tibiopedia/avid_reader.xml" />
+	<monster name="Ayana The Crimson Curse" file="monsters/tibiopedia/ayana_the_crimson_curse.xml" />
+	<monster name="Azaram's Soul" file="monsters/tibiopedia/azaram_s_soul.xml" />
+	<monster name="Baby Pet of Chayenne" file="monsters/tibiopedia/baby_pet_of_chayenne.xml" />
+	<monster name="Bad Thought" file="monsters/tibiopedia/bad_thought.xml" />
+	<monster name="Bakragore" file="monsters/tibiopedia/bakragore.xml" />
+	<monster name="Baleful Bunny" file="monsters/tibiopedia/baleful_bunny.xml" />
+	<monster name="Bane Lord" file="monsters/tibiopedia/bane_lord.xml" />
+	<monster name="Bane of Light" file="monsters/tibiopedia/bane_of_light.xml" />
+	<monster name="Barkless Devotee" file="monsters/tibiopedia/barkless_devotee.xml" />
+	<monster name="Barkless Fanatic" file="monsters/tibiopedia/barkless_fanatic.xml" />
+	<monster name="Bashmu" file="monsters/tibiopedia/bashmu.xml" />
+	<monster name="Bear (Retro)" file="monsters/tibiopedia/bear_retro.xml" />
+	<monster name="Bellicose Orger" file="monsters/tibiopedia/bellicose_orger.xml" />
+	<monster name="Bibby Bloodbath" file="monsters/tibiopedia/bibby_bloodbath.xml" />
+	<monster name="Biting Book" file="monsters/tibiopedia/biting_book.xml" />
+	<monster name="Biting Cold" file="monsters/tibiopedia/biting_cold.xml" />
+	<monster name="Black Mutagen" file="monsters/tibiopedia/black_mutagen.xml" />
+	<monster name="Black Sphinx Acolyte" file="monsters/tibiopedia/black_sphinx_acolyte.xml" />
+	<monster name="Black Vixen" file="monsters/tibiopedia/black_vixen.xml" />
+	<monster name="Bladespark" file="monsters/tibiopedia/bladespark.xml" />
+	<monster name="Blasting Flame" file="monsters/tibiopedia/blasting_flame.xml" />
+	<monster name="Blemished Spawn" file="monsters/tibiopedia/blemished_spawn.xml" />
+	<monster name="Blight Bug" file="monsters/tibiopedia/blight_bug.xml" />
+	<monster name="Blight Mariner" file="monsters/tibiopedia/blight_mariner.xml" />
+	<monster name="Blightling" file="monsters/tibiopedia/blightling.xml" />
+	<monster name="Blind Monstrosity" file="monsters/tibiopedia/blind_monstrosity.xml" />
+	<monster name="Blissful Times" file="monsters/tibiopedia/blissful_times.xml" />
+	<monster name="Bloated Man-Maggot" file="monsters/tibiopedia/bloated_man_maggot.xml" />
+	<monster name="Blood Guardian" file="monsters/tibiopedia/blood_guardian.xml" />
+	<monster name="Blood Pool" file="monsters/tibiopedia/blood_pool.xml" />
+	<monster name="Blood Tear" file="monsters/tibiopedia/blood_tear.xml" />
+	<monster name="Bloodback" file="monsters/tibiopedia/bloodback.xml" />
+	<monster name="Bloodjaw" file="monsters/tibiopedia/bloodjaw.xml" />
+	<monster name="Blue Soul Stealer" file="monsters/tibiopedia/blue_soul_stealer.xml" />
+	<monster name="Blue Woodworm" file="monsters/tibiopedia/blue_woodworm.xml" />
+	<monster name="Bluebeak" file="monsters/tibiopedia/bluebeak.xml" />
+	<monster name="Boar Man" file="monsters/tibiopedia/boar_man.xml" />
+	<monster name="Bombat" file="monsters/tibiopedia/bombat.xml" />
+	<monster name="Bone Bear" file="monsters/tibiopedia/bone_bear.xml" />
+	<monster name="Bone Capsule" file="monsters/tibiopedia/bone_capsule.xml" />
+	<monster name="Bone Jaw" file="monsters/tibiopedia/bone_jaw.xml" />
+	<monster name="Bonelord (Retro)" file="monsters/tibiopedia/bonelord_retro.xml" />
+	<monster name="Bonny Bunny" file="monsters/tibiopedia/bonny_bunny.xml" />
+	<monster name="Bony Sea Devil" file="monsters/tibiopedia/bony_sea_devil.xml" />
+	<monster name="Boogy" file="monsters/tibiopedia/boogy.xml" />
+	<monster name="Bookworm" file="monsters/tibiopedia/bookworm.xml" />
+	<monster name="Boreth" file="monsters/tibiopedia/boreth.xml" />
+	<monster name="Bot" file="monsters/tibiopedia/bot.xml" />
+	<monster name="Bound Ape" file="monsters/tibiopedia/bound_ape.xml" />
+	<monster name="Bound Astral Power" file="monsters/tibiopedia/bound_astral_power.xml" />
+	<monster name="Bound Cave Spider" file="monsters/tibiopedia/bound_cave_spider.xml" />
+	<monster name="Bound Iks Aucar" file="monsters/tibiopedia/bound_iks_aucar.xml" />
+	<monster name="Brachiodemon" file="monsters/tibiopedia/brachiodemon.xml" />
+	<monster name="Bragrumol" file="monsters/tibiopedia/bragrumol.xml" />
+	<monster name="Brain Parasite" file="monsters/tibiopedia/brain_parasite.xml" />
+	<monster name="Brain Squid" file="monsters/tibiopedia/brain_squid.xml" />
+	<monster name="Bramble Wyrmling" file="monsters/tibiopedia/bramble_wyrmling.xml" />
+	<monster name="Branchy Crawler" file="monsters/tibiopedia/branchy_crawler.xml" />
+	<monster name="Breach Brood" file="monsters/tibiopedia/breach_brood.xml" />
+	<monster name="Bretzecutioner" file="monsters/tibiopedia/bretzecutioner.xml" />
+	<monster name="Bride of Night" file="monsters/tibiopedia/bride_of_night.xml" />
+	<monster name="Brinebrute Inferniarch" file="monsters/tibiopedia/brinebrute_inferniarch.xml" />
+	<monster name="Brittle Skeleton" file="monsters/tibiopedia/brittle_skeleton.xml" />
+	<monster name="Broken Shaper" file="monsters/tibiopedia/broken_shaper.xml" />
+	<monster name="Brokul" file="monsters/tibiopedia/brokul.xml" />
+	<monster name="Broodrider Inferniarch" file="monsters/tibiopedia/broodrider_inferniarch.xml" />
+	<monster name="Brother Chill" file="monsters/tibiopedia/brother_chill.xml" />
+	<monster name="Brother Freeze" file="monsters/tibiopedia/brother_freeze.xml" />
+	<monster name="Brother Worm" file="monsters/tibiopedia/brother_worm.xml" />
+	<monster name="Bruise Payne" file="monsters/tibiopedia/bruise_payne.xml" />
+	<monster name="Bruton" file="monsters/tibiopedia/bruton.xml" />
+	<monster name="Bug (Retro)" file="monsters/tibiopedia/bug_retro.xml" />
+	<monster name="Bulltaur Alchemist" file="monsters/tibiopedia/bulltaur_alchemist.xml" />
+	<monster name="Bulltaur Brute" file="monsters/tibiopedia/bulltaur_brute.xml" />
+	<monster name="Bulltaur Forgepriest" file="monsters/tibiopedia/bulltaur_forgepriest.xml" />
+	<monster name="Bullwark" file="monsters/tibiopedia/bullwark.xml" />
+	<monster name="Burning Book" file="monsters/tibiopedia/burning_book.xml" />
+	<monster name="Burning Gladiator" file="monsters/tibiopedia/burning_gladiator.xml" />
+	<monster name="Burrowing Beetle" file="monsters/tibiopedia/burrowing_beetle.xml" />
+	<monster name="Burster" file="monsters/tibiopedia/burster.xml" />
+	<monster name="Burster Spectre" file="monsters/tibiopedia/burster_spectre.xml" />
+	<monster name="Butterfly" file="monsters/tibiopedia/butterfly.xml" />
+	<monster name="Butterfly (Blue)" file="monsters/tibiopedia/butterfly_blue.xml" />
+	<monster name="Butterfly (Red)" file="monsters/tibiopedia/butterfly_red.xml" />
+	<monster name="Candy Floss Elemental" file="monsters/tibiopedia/candy_floss_elemental.xml" />
+	<monster name="Candy Horror" file="monsters/tibiopedia/candy_horror.xml" />
+	<monster name="Canopic Jar" file="monsters/tibiopedia/canopic_jar.xml" />
+	<monster name="Capricious Phantom" file="monsters/tibiopedia/capricious_phantom.xml" />
+	<monster name="Captured Dwarf" file="monsters/tibiopedia/captured_dwarf.xml" />
+	<monster name="Carnisylvan Sapling" file="monsters/tibiopedia/carnisylvan_sapling.xml" />
+	<monster name="Carnivorous Butterfly" file="monsters/tibiopedia/carnivorous_butterfly.xml" />
+	<monster name="Carnivostrich" file="monsters/tibiopedia/carnivostrich.xml" />
+	<monster name="Cart Packed with Gold" file="monsters/tibiopedia/cart_packed_with_gold.xml" />
+	<monster name="Cave Chimera" file="monsters/tibiopedia/cave_chimera.xml" />
+	<monster name="Cave Devourer" file="monsters/tibiopedia/cave_devourer.xml" />
+	<monster name="Cave Hydra" file="monsters/tibiopedia/cave_hydra.xml" />
+	<monster name="Cave Parrot" file="monsters/tibiopedia/cave_parrot.xml" />
+	<monster name="Cave Spider" file="monsters/tibiopedia/cave_spider.xml" />
+	<monster name="Celebrating Orger" file="monsters/tibiopedia/celebrating_orger.xml" />
+	<monster name="Cellar Rat" file="monsters/tibiopedia/cellar_rat.xml" />
+	<monster name="Chagorz" file="monsters/tibiopedia/chagorz.xml" />
+	<monster name="Channeling Earl Osam" file="monsters/tibiopedia/channeling_earl_osam.xml" />
+	<monster name="Charged Anomaly" file="monsters/tibiopedia/charged_anomaly.xml" />
+	<monster name="Charged Imp" file="monsters/tibiopedia/charged_imp.xml" />
+	<monster name="Charger" file="monsters/tibiopedia/charger.xml" />
+	<monster name="Charging Outburst" file="monsters/tibiopedia/charging_outburst.xml" />
+	<monster name="Chasm Spawn" file="monsters/tibiopedia/chasm_spawn.xml" />
+	<monster name="Chayenne" file="monsters/tibiopedia/chayenne.xml" />
+	<monster name="Cheeky Sugar Cube" file="monsters/tibiopedia/cheeky_sugar_cube.xml" />
+	<monster name="Cheese Thief" file="monsters/tibiopedia/cheese_thief.xml" />
+	<monster name="Chikhaton" file="monsters/tibiopedia/chikhaton.xml" />
+	<monster name="Chocolate Blob" file="monsters/tibiopedia/chocolate_blob.xml" />
+	<monster name="Chopper" file="monsters/tibiopedia/chopper.xml" />
+	<monster name="Cinder Leech" file="monsters/tibiopedia/cinder_leech.xml" />
+	<monster name="Cinder Wyrmling" file="monsters/tibiopedia/cinder_wyrmling.xml" />
+	<monster name="Clavius" file="monsters/tibiopedia/clavius.xml" />
+	<monster name="Cloak of Terror" file="monsters/tibiopedia/cloak_of_terror.xml" />
+	<monster name="Clomp" file="monsters/tibiopedia/clomp.xml" />
+	<monster name="Cobra Assassin" file="monsters/tibiopedia/cobra_assassin.xml" />
+	<monster name="Cobra Scout" file="monsters/tibiopedia/cobra_scout.xml" />
+	<monster name="Cobra Vizier" file="monsters/tibiopedia/cobra_vizier.xml" />
+	<monster name="Common Beetle" file="monsters/tibiopedia/common_beetle.xml" />
+	<monster name="Community Handler 2.0 CipHard" file="monsters/tibiopedia/community_handler_2_0_ciphard.xml" />
+	<monster name="Community Manager" file="monsters/tibiopedia/community_manager.xml" />
+	<monster name="Concentrated Death" file="monsters/tibiopedia/concentrated_death.xml" />
+	<monster name="Condensed Sin" file="monsters/tibiopedia/condensed_sin.xml" />
+	<monster name="Converter" file="monsters/tibiopedia/converter.xml" />
+	<monster name="Corrupt Naga" file="monsters/tibiopedia/corrupt_naga.xml" />
+	<monster name="Corrupted Ghost" file="monsters/tibiopedia/corrupted_ghost.xml" />
+	<monster name="Corrupted Skeleton" file="monsters/tibiopedia/corrupted_skeleton.xml" />
+	<monster name="Corrupted Soul" file="monsters/tibiopedia/corrupted_soul.xml" />
+	<monster name="Count Vlarkorth" file="monsters/tibiopedia/count_vlarkorth.xml" />
+	<monster name="Courage Leech" file="monsters/tibiopedia/courage_leech.xml" />
+	<monster name="Court Warlock" file="monsters/tibiopedia/court_warlock.xml" />
+	<monster name="Cow" file="monsters/tibiopedia/cow.xml" />
+	<monster name="Craban" file="monsters/tibiopedia/craban.xml" />
+	<monster name="Crackler" file="monsters/tibiopedia/crackler.xml" />
+	<monster name="Crape Man" file="monsters/tibiopedia/crape_man.xml" />
+	<monster name="Crazed Dwarf" file="monsters/tibiopedia/crazed_dwarf.xml" />
+	<monster name="Crazed Summer Rearguard" file="monsters/tibiopedia/crazed_summer_rearguard.xml" />
+	<monster name="Crazed Summer Vanguard" file="monsters/tibiopedia/crazed_summer_vanguard.xml" />
+	<monster name="Crazed Winter Rearguard" file="monsters/tibiopedia/crazed_winter_rearguard.xml" />
+	<monster name="Crazed Winter Vanguard" file="monsters/tibiopedia/crazed_winter_vanguard.xml" />
+	<monster name="Cream Blob" file="monsters/tibiopedia/cream_blob.xml" />
+	<monster name="Creepy Crawler" file="monsters/tibiopedia/creepy_crawler.xml" />
+	<monster name="Crultor" file="monsters/tibiopedia/crultor.xml" />
+	<monster name="Crusader" file="monsters/tibiopedia/crusader.xml" />
+	<monster name="Crusader Guardian" file="monsters/tibiopedia/crusader_guardian.xml" />
+	<monster name="Crypt Construct" file="monsters/tibiopedia/crypt_construct.xml" />
+	<monster name="Crypt Fiend" file="monsters/tibiopedia/crypt_fiend.xml" />
+	<monster name="Crypt Mage" file="monsters/tibiopedia/crypt_mage.xml" />
+	<monster name="Crypt Warden" file="monsters/tibiopedia/crypt_warden.xml" />
+	<monster name="Crypt Warrior" file="monsters/tibiopedia/crypt_warrior.xml" />
+	<monster name="Cublarc the Plunderer" file="monsters/tibiopedia/cublarc_the_plunderer.xml" />
+	<monster name="Cult Believer" file="monsters/tibiopedia/cult_believer.xml" />
+	<monster name="Cult Enforcer" file="monsters/tibiopedia/cult_enforcer.xml" />
+	<monster name="Cult Initiate" file="monsters/tibiopedia/cult_initiate.xml" />
+	<monster name="Cult Scholar" file="monsters/tibiopedia/cult_scholar.xml" />
+	<monster name="Cunning Werepanther" file="monsters/tibiopedia/cunning_werepanther.xml" />
+	<monster name="Cursed Ape" file="monsters/tibiopedia/cursed_ape.xml" />
+	<monster name="Cursed Book" file="monsters/tibiopedia/cursed_book.xml" />
+	<monster name="Cursed Prospector" file="monsters/tibiopedia/cursed_prospector.xml" />
+	<monster name="Custodian" file="monsters/tibiopedia/custodian.xml" />
+	<monster name="Cyclursus" file="monsters/tibiopedia/cyclursus.xml" />
+	<monster name="Damned Soul" file="monsters/tibiopedia/damned_soul.xml" />
+	<monster name="Dark Carnisylvan" file="monsters/tibiopedia/dark_carnisylvan.xml" />
+	<monster name="Dark Druid" file="monsters/tibiopedia/dark_druid.xml" />
+	<monster name="Dark Faun" file="monsters/tibiopedia/dark_faun.xml" />
+	<monster name="Dark Knight" file="monsters/tibiopedia/dark_knight.xml" />
+	<monster name="Dark Knowledge" file="monsters/tibiopedia/dark_knowledge.xml" />
+	<monster name="Dark Merudri" file="monsters/tibiopedia/dark_merudri.xml" />
+	<monster name="Dark Paladin" file="monsters/tibiopedia/dark_paladin.xml" />
+	<monster name="Dark Sorcerer" file="monsters/tibiopedia/dark_sorcerer.xml" />
+	<monster name="Dark Soul" file="monsters/tibiopedia/dark_soul.xml" />
+	<monster name="Darkfang" file="monsters/tibiopedia/darkfang.xml" />
+	<monster name="Darklight Construct" file="monsters/tibiopedia/darklight_construct.xml" />
+	<monster name="Darklight Emitter" file="monsters/tibiopedia/darklight_emitter.xml" />
+	<monster name="Darklight Matter" file="monsters/tibiopedia/darklight_matter.xml" />
+	<monster name="Darklight Source" file="monsters/tibiopedia/darklight_source.xml" />
+	<monster name="Darklight Striker" file="monsters/tibiopedia/darklight_striker.xml" />
+	<monster name="Dawn Bat" file="monsters/tibiopedia/dawn_bat.xml" />
+	<monster name="Dawn Scorpion" file="monsters/tibiopedia/dawn_scorpion.xml" />
+	<monster name="Dawnfly" file="monsters/tibiopedia/dawnfly.xml" />
+	<monster name="Dazed Leaf Golem" file="monsters/tibiopedia/dazed_leaf_golem.xml" />
+	<monster name="Deadly Heat" file="monsters/tibiopedia/deadly_heat.xml" />
+	<monster name="Death Dragon" file="monsters/tibiopedia/death_dragon.xml" />
+	<monster name="Death Priest Shargon" file="monsters/tibiopedia/death_priest_shargon.xml" />
+	<monster name="Death Reaper" file="monsters/tibiopedia/death_reaper.xml" />
+	<monster name="Deathling Scout" file="monsters/tibiopedia/deathling_scout.xml" />
+	<monster name="Deathling Spellsinger" file="monsters/tibiopedia/deathling_spellsinger.xml" />
+	<monster name="Deep Terror" file="monsters/tibiopedia/deep_terror.xml" />
+	<monster name="Deepworm" file="monsters/tibiopedia/deepworm.xml" />
+	<monster name="Demon Blood" file="monsters/tibiopedia/demon_blood.xml" />
+	<monster name="Demon Slave" file="monsters/tibiopedia/demon_slave.xml" />
+	<monster name="Denson Larika" file="monsters/tibiopedia/denson_larika.xml" />
+	<monster name="Depolarized Crackler" file="monsters/tibiopedia/depolarized_crackler.xml" />
+	<monster name="Depowered Minotaur" file="monsters/tibiopedia/depowered_minotaur.xml" />
+	<monster name="Desperate Soul" file="monsters/tibiopedia/desperate_soul.xml" />
+	<monster name="Despor" file="monsters/tibiopedia/despor.xml" />
+	<monster name="Destabilized Ferumbras" file="monsters/tibiopedia/destabilized_ferumbras.xml" />
+	<monster name="Destrier" file="monsters/tibiopedia/destrier.xml" />
+	<monster name="Devoted Radiant Acolyte" file="monsters/tibiopedia/devoted_radiant_acolyte.xml" />
+	<monster name="Devoted Radiant Inquisitor" file="monsters/tibiopedia/devoted_radiant_inquisitor.xml" />
+	<monster name="Devoted Radiant Paragon" file="monsters/tibiopedia/devoted_radiant_paragon.xml" />
+	<monster name="Devoted Radiant Warden" file="monsters/tibiopedia/devoted_radiant_warden.xml" />
+	<monster name="Devoted Radiant Zealot" file="monsters/tibiopedia/devoted_radiant_zealot.xml" />
+	<monster name="Devourer" file="monsters/tibiopedia/devourer.xml" />
+	<monster name="Devovorga" file="monsters/tibiopedia/devovorga.xml" />
+	<monster name="Diamond Servant Replica" file="monsters/tibiopedia/diamond_servant_replica.xml" />
+	<monster name="Digestive Ooze" file="monsters/tibiopedia/digestive_ooze.xml" />
+	<monster name="Diremaw" file="monsters/tibiopedia/diremaw.xml" />
+	<monster name="Disgusting Ooze" file="monsters/tibiopedia/disgusting_ooze.xml" />
+	<monster name="Distorted Phantom" file="monsters/tibiopedia/distorted_phantom.xml" />
+	<monster name="Doctor Marrow" file="monsters/tibiopedia/doctor_marrow.xml" />
+	<monster name="Doctor Perhaps" file="monsters/tibiopedia/doctor_perhaps.xml" />
+	<monster name="Doctor Rudebert Evul" file="monsters/tibiopedia/doctor_rudebert_evul.xml" />
+	<monster name="Domestikion" file="monsters/tibiopedia/domestikion.xml" />
+	<monster name="Dorokoll the Mystic" file="monsters/tibiopedia/dorokoll_the_mystic.xml" />
+	<monster name="Dragolisk" file="monsters/tibiopedia/dragolisk.xml" />
+	<monster name="Dragon Bride (Frost)" file="monsters/tibiopedia/dragon_bride_frost.xml" />
+	<monster name="Dragon Bride (Green)" file="monsters/tibiopedia/dragon_bride_green.xml" />
+	<monster name="Dragon Bride (Red)" file="monsters/tibiopedia/dragon_bride_red.xml" />
+	<monster name="Dragon Essence" file="monsters/tibiopedia/dragon_essence.xml" />
+	<monster name="Dragon Pack" file="monsters/tibiopedia/dragon_pack.xml" />
+	<monster name="Dragon Warden" file="monsters/tibiopedia/dragon_warden.xml" />
+	<monster name="Dragonking Zyrtarch" file="monsters/tibiopedia/dragonking_zyrtarch.xml" />
+	<monster name="Dread Intruder" file="monsters/tibiopedia/dread_intruder.xml" />
+	<monster name="Dread Minion" file="monsters/tibiopedia/dread_minion.xml" />
+	<monster name="Dreadful Disruptor" file="monsters/tibiopedia/dreadful_disruptor.xml" />
+	<monster name="Dreadful Harvester" file="monsters/tibiopedia/dreadful_harvester.xml" />
+	<monster name="Dreadmaw" file="monsters/tibiopedia/dreadmaw.xml" />
+	<monster name="Drowned Deck Hand" file="monsters/tibiopedia/drowned_deck_hand.xml" />
+	<monster name="Druid Rival" file="monsters/tibiopedia/druid_rival.xml" />
+	<monster name="Druid's Apparition" file="monsters/tibiopedia/druid_s_apparition.xml" />
+	<monster name="Drume" file="monsters/tibiopedia/drume.xml" />
+	<monster name="Duke Krule" file="monsters/tibiopedia/duke_krule.xml" />
+	<monster name="Duskbringer" file="monsters/tibiopedia/duskbringer.xml" />
+	<monster name="Dworc Shadowstalker" file="monsters/tibiopedia/dworc_shadowstalker.xml" />
+	<monster name="Earl Osam" file="monsters/tibiopedia/earl_osam.xml" />
+	<monster name="Earworm" file="monsters/tibiopedia/earworm.xml" />
+	<monster name="Eating Dog" file="monsters/tibiopedia/eating_dog.xml" />
+	<monster name="Echo of Chagorz" file="monsters/tibiopedia/echo_of_chagorz.xml" />
+	<monster name="Echo of Ichgahal" file="monsters/tibiopedia/echo_of_ichgahal.xml" />
+	<monster name="Echo of Murcion" file="monsters/tibiopedia/echo_of_murcion.xml" />
+	<monster name="Echo of Vemiath" file="monsters/tibiopedia/echo_of_vemiath.xml" />
+	<monster name="Eclipse Knight" file="monsters/tibiopedia/eclipse_knight.xml" />
+	<monster name="Ekatrix" file="monsters/tibiopedia/ekatrix.xml" />
+	<monster name="Elder Bloodjaw" file="monsters/tibiopedia/elder_bloodjaw.xml" />
+	<monster name="Eldritch Dragon Lord" file="monsters/tibiopedia/eldritch_dragon_lord.xml" />
+	<monster name="Elite Fanatic" file="monsters/tibiopedia/elite_fanatic.xml" />
+	<monster name="Elite Pirat" file="monsters/tibiopedia/elite_pirat.xml" />
+	<monster name="Eliz the Unyielding" file="monsters/tibiopedia/eliz_the_unyielding.xml" />
+	<monster name="Elyrax's Spirit" file="monsters/tibiopedia/elyrax_s_spirit.xml" />
+	<monster name="Ember Beast" file="monsters/tibiopedia/ember_beast.xml" />
+	<monster name="Emberwing" file="monsters/tibiopedia/emberwing.xml" />
+	<monster name="Emerald Tortoise" file="monsters/tibiopedia/emerald_tortoise.xml" />
+	<monster name="Empowered Glooth Horror" file="monsters/tibiopedia/empowered_glooth_horror.xml" />
+	<monster name="Empty" file="monsters/tibiopedia/empty.xml" />
+	<monster name="Energetic Book" file="monsters/tibiopedia/energetic_book.xml" />
+	<monster name="Energised Raubritter" file="monsters/tibiopedia/energised_raubritter.xml" />
+	<monster name="Energuardian of Tales" file="monsters/tibiopedia/energuardian_of_tales.xml" />
+	<monster name="Energy Pulse" file="monsters/tibiopedia/energy_pulse.xml" />
+	<monster name="Enfeebled Silencer" file="monsters/tibiopedia/enfeebled_silencer.xml" />
+	<monster name="Enpa Yolo" file="monsters/tibiopedia/enpa_yolo.xml" />
+	<monster name="Enraged Morshabaal" file="monsters/tibiopedia/enraged_morshabaal.xml" />
+	<monster name="Enraged Pupated Rootthing" file="monsters/tibiopedia/enraged_pupated_rootthing.xml" />
+	<monster name="Enraged Sand Brood" file="monsters/tibiopedia/enraged_sand_brood.xml" />
+	<monster name="Enraged Soul" file="monsters/tibiopedia/enraged_soul.xml" />
+	<monster name="Enraged Squirrel" file="monsters/tibiopedia/enraged_squirrel.xml" />
+	<monster name="Enthralled Demon" file="monsters/tibiopedia/enthralled_demon.xml" />
+	<monster name="Enthralled Dragon" file="monsters/tibiopedia/enthralled_dragon.xml" />
+	<monster name="Enusat the Onyx Wing" file="monsters/tibiopedia/enusat_the_onyx_wing.xml" />
+	<monster name="Eradicator" file="monsters/tibiopedia/eradicator.xml" />
+	<monster name="Eshtaba the Conjurer" file="monsters/tibiopedia/eshtaba_the_conjurer.xml" />
+	<monster name="Essence of Malice" file="monsters/tibiopedia/essence_of_malice.xml" />
+	<monster name="Ethershreck" file="monsters/tibiopedia/ethershreck.xml" />
+	<monster name="Evil Prospector" file="monsters/tibiopedia/evil_prospector.xml" />
+	<monster name="Excess Heat" file="monsters/tibiopedia/excess_heat.xml" />
+	<monster name="Exotic Bat" file="monsters/tibiopedia/exotic_bat.xml" />
+	<monster name="Exotic Cave Spider" file="monsters/tibiopedia/exotic_cave_spider.xml" />
+	<monster name="Eyeless Devourer" file="monsters/tibiopedia/eyeless_devourer.xml" />
+	<monster name="Faceless Bane" file="monsters/tibiopedia/faceless_bane.xml" />
+	<monster name="Fahim The Wise" file="monsters/tibiopedia/fahim_the_wise.xml" />
+	<monster name="Fairy Tale Rabbit" file="monsters/tibiopedia/fairy_tale_rabbit.xml" />
+	<monster name="Falcon Knight" file="monsters/tibiopedia/falcon_knight.xml" />
+	<monster name="Falcon Paladin" file="monsters/tibiopedia/falcon_paladin.xml" />
+	<monster name="Fallen Challenger" file="monsters/tibiopedia/fallen_challenger.xml" />
+	<monster name="Fatal Bug" file="monsters/tibiopedia/fatal_bug.xml" />
+	<monster name="Faun" file="monsters/tibiopedia/faun.xml" />
+	<monster name="Fazzrah" file="monsters/tibiopedia/fazzrah.xml" />
+	<monster name="Fear" file="monsters/tibiopedia/fear.xml" />
+	<monster name="Fed Slave Troll" file="monsters/tibiopedia/fed_slave_troll.xml" />
+	<monster name="Feeble Glooth Horror" file="monsters/tibiopedia/feeble_glooth_horror.xml" />
+	<monster name="Feral Sphinx" file="monsters/tibiopedia/feral_sphinx.xml" />
+	<monster name="Feral Werecrocodile" file="monsters/tibiopedia/feral_werecrocodile.xml" />
+	<monster name="Feroxa" file="monsters/tibiopedia/feroxa.xml" />
+	<monster name="Ferumbras Essence" file="monsters/tibiopedia/ferumbras_essence.xml" />
+	<monster name="Ferumbras Soul Splinter" file="monsters/tibiopedia/ferumbras_soul_splinter.xml" />
+	<monster name="Fetter" file="monsters/tibiopedia/fetter.xml" />
+	<monster name="Fiery Blood" file="monsters/tibiopedia/fiery_blood.xml" />
+	<monster name="Filthy the Pet Slime" file="monsters/tibiopedia/filthy_the_pet_slime.xml" />
+	<monster name="Fiona Firstdream" file="monsters/tibiopedia/fiona_firstdream.xml" />
+	<monster name="Fireling" file="monsters/tibiopedia/fireling.xml" />
+	<monster name="Flame of Omrafir" file="monsters/tibiopedia/flame_of_omrafir.xml" />
+	<monster name="Flameborn" file="monsters/tibiopedia/flameborn.xml" />
+	<monster name="Flamecaller Zazrak" file="monsters/tibiopedia/flamecaller_zazrak.xml" />
+	<monster name="Fleabringer" file="monsters/tibiopedia/fleabringer.xml" />
+	<monster name="Fledgling Sprout" file="monsters/tibiopedia/fledgling_sprout.xml" />
+	<monster name="Fleeting Thought" file="monsters/tibiopedia/fleeting_thought.xml" />
+	<monster name="Fleshcrawler" file="monsters/tibiopedia/fleshcrawler.xml" />
+	<monster name="Flickering Spirit Elemental" file="monsters/tibiopedia/flickering_spirit_elemental.xml" />
+	<monster name="Flimsy Lost Soul" file="monsters/tibiopedia/flimsy_lost_soul.xml" />
+	<monster name="Floating Savant" file="monsters/tibiopedia/floating_savant.xml" />
+	<monster name="Flying Book" file="monsters/tibiopedia/flying_book.xml" />
+	<monster name="Foam Stalker" file="monsters/tibiopedia/foam_stalker.xml" />
+	<monster name="Font of Refreshment" file="monsters/tibiopedia/font_of_refreshment.xml" />
+	<monster name="Food Wagon" file="monsters/tibiopedia/food_wagon.xml" />
+	<monster name="Foreshock" file="monsters/tibiopedia/foreshock.xml" />
+	<monster name="Fox" file="monsters/tibiopedia/fox.xml" />
+	<monster name="Foxmouse" file="monsters/tibiopedia/foxmouse.xml" />
+	<monster name="Freakish Lost Soul" file="monsters/tibiopedia/freakish_lost_soul.xml" />
+	<monster name="Freed Soul" file="monsters/tibiopedia/freed_soul.xml" />
+	<monster name="Frenzied Plant Thing" file="monsters/tibiopedia/frenzied_plant_thing.xml" />
+	<monster name="Frenzy" file="monsters/tibiopedia/frenzy.xml" />
+	<monster name="Freshwater Turtle" file="monsters/tibiopedia/freshwater_turtle.xml" />
+	<monster name="Friendly Candy Horror" file="monsters/tibiopedia/friendly_candy_horror.xml" />
+	<monster name="Friendly Nibblemaw" file="monsters/tibiopedia/friendly_nibblemaw.xml" />
+	<monster name="Frost Flower Asura" file="monsters/tibiopedia/frost_flower_asura.xml" />
+	<monster name="Frost Flower Asura (True)" file="monsters/tibiopedia/frost_flower_asura_true.xml" />
+	<monster name="Frost Servant" file="monsters/tibiopedia/frost_servant.xml" />
+	<monster name="Frost Spider" file="monsters/tibiopedia/frost_spider.xml" />
+	<monster name="Frostnight Asura" file="monsters/tibiopedia/frostnight_asura.xml" />
+	<monster name="Frozen Minion" file="monsters/tibiopedia/frozen_minion.xml" />
+	<monster name="Frozen Raubritter" file="monsters/tibiopedia/frozen_raubritter.xml" />
+	<monster name="Frozen Soul" file="monsters/tibiopedia/frozen_soul.xml" />
+	<monster name="Fruit Drop" file="monsters/tibiopedia/fruit_drop.xml" />
+	<monster name="Fugue" file="monsters/tibiopedia/fugue.xml" />
+	<monster name="Fungosaurus" file="monsters/tibiopedia/fungosaurus.xml" />
+	<monster name="Furious Fire Elemental" file="monsters/tibiopedia/furious_fire_elemental.xml" />
+	<monster name="Furious Jaracal" file="monsters/tibiopedia/furious_jaracal.xml" />
+	<monster name="Furious Morshabaal" file="monsters/tibiopedia/furious_morshabaal.xml" />
+	<monster name="Furious Scorpion" file="monsters/tibiopedia/furious_scorpion.xml" />
+	<monster name="Furyosa" file="monsters/tibiopedia/furyosa.xml" />
+	<monster name="Gaffir" file="monsters/tibiopedia/gaffir.xml" />
+	<monster name="Gazer Spectre" file="monsters/tibiopedia/gazer_spectre.xml" />
+	<monster name="Gelidrazah the Frozen" file="monsters/tibiopedia/gelidrazah_the_frozen.xml" />
+	<monster name="Ghost Rat" file="monsters/tibiopedia/ghost_rat.xml" />
+	<monster name="Ghost Ship" file="monsters/tibiopedia/ghost_ship.xml" />
+	<monster name="Ghost of a Planegazer" file="monsters/tibiopedia/ghost_of_a_planegazer.xml" />
+	<monster name="Ghostly Apparition" file="monsters/tibiopedia/ghostly_apparition.xml" />
+	<monster name="Ghulosh" file="monsters/tibiopedia/ghulosh.xml" />
+	<monster name="Ghulosh' Deathgaze" file="monsters/tibiopedia/ghulosh_deathgaze.xml" />
+	<monster name="Giant Beaver" file="monsters/tibiopedia/giant_beaver.xml" />
+	<monster name="Giant Spider (Retro)" file="monsters/tibiopedia/giant_spider_retro.xml" />
+	<monster name="Gingerbread Man" file="monsters/tibiopedia/gingerbread_man.xml" />
+	<monster name="Girtablilu Warrior" file="monsters/tibiopedia/girtablilu_warrior.xml" />
+	<monster name="Gloom Maw" file="monsters/tibiopedia/gloom_maw.xml" />
+	<monster name="Glooth Bomb" file="monsters/tibiopedia/glooth_bomb.xml" />
+	<monster name="Glooth Fairy" file="monsters/tibiopedia/glooth_fairy.xml" />
+	<monster name="Glooth Horror" file="monsters/tibiopedia/glooth_horror.xml" />
+	<monster name="Glooth Masher" file="monsters/tibiopedia/glooth_masher.xml" />
+	<monster name="Glooth Powered Minotaur" file="monsters/tibiopedia/glooth_powered_minotaur.xml" />
+	<monster name="Glooth Slasher" file="monsters/tibiopedia/glooth_slasher.xml" />
+	<monster name="Glooth Trasher" file="monsters/tibiopedia/glooth_trasher.xml" />
+	<monster name="Glowing Lava" file="monsters/tibiopedia/glowing_lava.xml" />
+	<monster name="Gnome Pack Crawler" file="monsters/tibiopedia/gnome_pack_crawler.xml" />
+	<monster name="Goggle Cake" file="monsters/tibiopedia/goggle_cake.xml" />
+	<monster name="Golden Servant Replica" file="monsters/tibiopedia/golden_servant_replica.xml" />
+	<monster name="Goldhanded Cultist" file="monsters/tibiopedia/goldhanded_cultist.xml" />
+	<monster name="Goldhanded Cultist Bride" file="monsters/tibiopedia/goldhanded_cultist_bride.xml" />
+	<monster name="Gore Horn" file="monsters/tibiopedia/gore_horn.xml" />
+	<monster name="Gorerilla" file="monsters/tibiopedia/gorerilla.xml" />
+	<monster name="Gorga" file="monsters/tibiopedia/gorga.xml" />
+	<monster name="Gorger Inferniarch" file="monsters/tibiopedia/gorger_inferniarch.xml" />
+	<monster name="Gorgo" file="monsters/tibiopedia/gorgo.xml" />
+	<monster name="Gorzindel" file="monsters/tibiopedia/gorzindel.xml" />
+	<monster name="Goshnar's Cruelty" file="monsters/tibiopedia/goshnar_s_cruelty.xml" />
+	<monster name="Goshnar's Greed" file="monsters/tibiopedia/goshnar_s_greed.xml" />
+	<monster name="Goshnar's Greed (feeding)" file="monsters/tibiopedia/goshnar_s_greed_feeding.xml" />
+	<monster name="Goshnar's Hatred" file="monsters/tibiopedia/goshnar_s_hatred.xml" />
+	<monster name="Goshnar's Malice" file="monsters/tibiopedia/goshnar_s_malice.xml" />
+	<monster name="Goshnar's Megalomania" file="monsters/tibiopedia/goshnar_s_megalomania.xml" />
+	<monster name="Goshnar's Spite" file="monsters/tibiopedia/goshnar_s_spite.xml" />
+	<monster name="Gralvalon" file="monsters/tibiopedia/gralvalon.xml" />
+	<monster name="Grand Canon Dominus" file="monsters/tibiopedia/grand_canon_dominus.xml" />
+	<monster name="Grand Chaplain Gaunder" file="monsters/tibiopedia/grand_chaplain_gaunder.xml" />
+	<monster name="Grand Commander Soeren" file="monsters/tibiopedia/grand_commander_soeren.xml" />
+	<monster name="Grand Master Oberon" file="monsters/tibiopedia/grand_master_oberon.xml" />
+	<monster name="Greater Canopic Jar" file="monsters/tibiopedia/greater_canopic_jar.xml" />
+	<monster name="Greater Death Minion" file="monsters/tibiopedia/greater_death_minion.xml" />
+	<monster name="Greater Energy Elemental" file="monsters/tibiopedia/greater_energy_elemental.xml" />
+	<monster name="Greater Fire Elemental" file="monsters/tibiopedia/greater_fire_elemental.xml" />
+	<monster name="Greater Splinter of Madness" file="monsters/tibiopedia/greater_splinter_of_madness.xml" />
+	<monster name="Greed" file="monsters/tibiopedia/greed.xml" />
+	<monster name="Greed Hunter" file="monsters/tibiopedia/greed_hunter.xml" />
+	<monster name="Greed Worm" file="monsters/tibiopedia/greed_worm.xml" />
+	<monster name="Greedbeast" file="monsters/tibiopedia/greedbeast.xml" />
+	<monster name="Greedy Cat" file="monsters/tibiopedia/greedy_cat.xml" />
+	<monster name="Green Mutagen" file="monsters/tibiopedia/green_mutagen.xml" />
+	<monster name="Green Soul Stealer" file="monsters/tibiopedia/green_soul_stealer.xml" />
+	<monster name="Green Woodworm" file="monsters/tibiopedia/green_woodworm.xml" />
+	<monster name="Grendel Greenlunch" file="monsters/tibiopedia/grendel_greenlunch.xml" />
+	<monster name="Grimeleech" file="monsters/tibiopedia/grimeleech.xml" />
+	<monster name="Grimrat" file="monsters/tibiopedia/grimrat.xml" />
+	<monster name="Grims Little Hamster" file="monsters/tibiopedia/grims_little_hamster.xml" />
+	<monster name="Grove Guardian" file="monsters/tibiopedia/grove_guardian.xml" />
+	<monster name="Grovebeast" file="monsters/tibiopedia/grovebeast.xml" />
+	<monster name="Gryphon" file="monsters/tibiopedia/gryphon.xml" />
+	<monster name="Guard Captain Quaid" file="monsters/tibiopedia/guard_captain_quaid.xml" />
+	<monster name="Guardian Golem" file="monsters/tibiopedia/guardian_golem.xml" />
+	<monster name="Guardian of Tales" file="monsters/tibiopedia/guardian_of_tales.xml" />
+	<monster name="Guardsman" file="monsters/tibiopedia/guardsman.xml" />
+	<monster name="Guilt" file="monsters/tibiopedia/guilt.xml" />
+	<monster name="Gust of Wind" file="monsters/tibiopedia/gust_of_wind.xml" />
+	<monster name="Harbinger of Darkness" file="monsters/tibiopedia/harbinger_of_darkness.xml" />
+	<monster name="Hard Times" file="monsters/tibiopedia/hard_times.xml" />
+	<monster name="Hardened Usurper Archer" file="monsters/tibiopedia/hardened_usurper_archer.xml" />
+	<monster name="Hardened Usurper Knight" file="monsters/tibiopedia/hardened_usurper_knight.xml" />
+	<monster name="Hardened Usurper Warlock" file="monsters/tibiopedia/hardened_usurper_warlock.xml" />
+	<monster name="Harpy" file="monsters/tibiopedia/harpy.xml" />
+	<monster name="Harvey" file="monsters/tibiopedia/harvey.xml" />
+	<monster name="Hateful Soul" file="monsters/tibiopedia/hateful_soul.xml" />
+	<monster name="Haunted Dragon" file="monsters/tibiopedia/haunted_dragon.xml" />
+	<monster name="Haunted Hunter" file="monsters/tibiopedia/haunted_hunter.xml" />
+	<monster name="Hawk Hopper" file="monsters/tibiopedia/hawk_hopper.xml" />
+	<monster name="Hazard Golem" file="monsters/tibiopedia/hazard_golem.xml" />
+	<monster name="Hazardous Phantom" file="monsters/tibiopedia/hazardous_phantom.xml" />
+	<monster name="Headpecker" file="monsters/tibiopedia/headpecker.xml" />
+	<monster name="Headwalker" file="monsters/tibiopedia/headwalker.xml" />
+	<monster name="Hellflayer" file="monsters/tibiopedia/hellflayer.xml" />
+	<monster name="Hellhunter Inferniarch" file="monsters/tibiopedia/hellhunter_inferniarch.xml" />
+	<monster name="Hemming" file="monsters/tibiopedia/hemming.xml" />
+	<monster name="Herald of Fire" file="monsters/tibiopedia/herald_of_fire.xml" />
+	<monster name="Herd Weevil" file="monsters/tibiopedia/herd_weevil.xml" />
+	<monster name="Hibernal Moth" file="monsters/tibiopedia/hibernal_moth.xml" />
+	<monster name="High Voltage Elemental" file="monsters/tibiopedia/high_voltage_elemental.xml" />
+	<monster name="Hirintror" file="monsters/tibiopedia/hirintror.xml" />
+	<monster name="Honey Elemental" file="monsters/tibiopedia/honey_elemental.xml" />
+	<monster name="Hoodinion" file="monsters/tibiopedia/hoodinion.xml" />
+	<monster name="Horrible Dream" file="monsters/tibiopedia/horrible_dream.xml" />
+	<monster name="Horror" file="monsters/tibiopedia/horror.xml" />
+	<monster name="Horse (Brown)" file="monsters/tibiopedia/horse_brown.xml" />
+	<monster name="Horse (Dark Brown)" file="monsters/tibiopedia/horse_dark_brown.xml" />
+	<monster name="Horse (Grey)" file="monsters/tibiopedia/horse_grey.xml" />
+	<monster name="Hulking Carnisylvan" file="monsters/tibiopedia/hulking_carnisylvan.xml" />
+	<monster name="Hulking Prehemoth" file="monsters/tibiopedia/hulking_prehemoth.xml" />
+	<monster name="Hunger Worm" file="monsters/tibiopedia/hunger_worm.xml" />
+	<monster name="Hungry Brood" file="monsters/tibiopedia/hungry_brood.xml" />
+	<monster name="Hungry Menace" file="monsters/tibiopedia/hungry_menace.xml" />
+	<monster name="Hungry Shark" file="monsters/tibiopedia/hungry_shark.xml" />
+	<monster name="Hungry Slave Troll" file="monsters/tibiopedia/hungry_slave_troll.xml" />
+	<monster name="Ice Crawler" file="monsters/tibiopedia/ice_crawler.xml" />
+	<monster name="Ice Dragon" file="monsters/tibiopedia/ice_dragon.xml" />
+	<monster name="Ice Horror" file="monsters/tibiopedia/ice_horror.xml" />
+	<monster name="Icecold Book" file="monsters/tibiopedia/icecold_book.xml" />
+	<monster name="Iceplume Strider" file="monsters/tibiopedia/iceplume_strider.xml" />
+	<monster name="Ichgahal" file="monsters/tibiopedia/ichgahal.xml" />
+	<monster name="Icicle" file="monsters/tibiopedia/icicle.xml" />
+	<monster name="Iks Ahpututu" file="monsters/tibiopedia/iks_ahpututu.xml" />
+	<monster name="Iks Aucar" file="monsters/tibiopedia/iks_aucar.xml" />
+	<monster name="Iks Chuka" file="monsters/tibiopedia/iks_chuka.xml" />
+	<monster name="Iks Churrascan" file="monsters/tibiopedia/iks_churrascan.xml" />
+	<monster name="Iks Pututu" file="monsters/tibiopedia/iks_pututu.xml" />
+	<monster name="Iks Yapunac" file="monsters/tibiopedia/iks_yapunac.xml" />
+	<monster name="Imp Intruder" file="monsters/tibiopedia/imp_intruder.xml" />
+	<monster name="Imp Minion" file="monsters/tibiopedia/imp_minion.xml" />
+	<monster name="Imp Warden" file="monsters/tibiopedia/imp_warden.xml" />
+	<monster name="Imperial" file="monsters/tibiopedia/imperial.xml" />
+	<monster name="Infernal Demon" file="monsters/tibiopedia/infernal_demon.xml" />
+	<monster name="Infernal Phantom" file="monsters/tibiopedia/infernal_phantom.xml" />
+	<monster name="Infernoid Blob" file="monsters/tibiopedia/infernoid_blob.xml" />
+	<monster name="Infernoid Hound" file="monsters/tibiopedia/infernoid_hound.xml" />
+	<monster name="Infernoid Minion" file="monsters/tibiopedia/infernoid_minion.xml" />
+	<monster name="Infernoid Soul" file="monsters/tibiopedia/infernoid_soul.xml" />
+	<monster name="Infernoid Spiritual" file="monsters/tibiopedia/infernoid_spiritual.xml" />
+	<monster name="Ink Blob" file="monsters/tibiopedia/ink_blob.xml" />
+	<monster name="Ink Splash" file="monsters/tibiopedia/ink_splash.xml" />
+	<monster name="Inkwing" file="monsters/tibiopedia/inkwing.xml" />
+	<monster name="Innocent Soul" file="monsters/tibiopedia/innocent_soul.xml" />
+	<monster name="Insane Siren" file="monsters/tibiopedia/insane_siren.xml" />
+	<monster name="Instable Breach Brood" file="monsters/tibiopedia/instable_breach_brood.xml" />
+	<monster name="Instable Fire" file="monsters/tibiopedia/instable_fire.xml" />
+	<monster name="Instable Lavaling" file="monsters/tibiopedia/instable_lavaling.xml" />
+	<monster name="Instable Sparkion" file="monsters/tibiopedia/instable_sparkion.xml" />
+	<monster name="Invader Bug" file="monsters/tibiopedia/invader_bug.xml" />
+	<monster name="Invading Demon" file="monsters/tibiopedia/invading_demon.xml" />
+	<monster name="Irahsae" file="monsters/tibiopedia/irahsae.xml" />
+	<monster name="Irgix the Flimsy" file="monsters/tibiopedia/irgix_the_flimsy.xml" />
+	<monster name="Iron Servant Replica" file="monsters/tibiopedia/iron_servant_replica.xml" />
+	<monster name="Izcandar Champion of Summer" file="monsters/tibiopedia/izcandar_champion_of_summer.xml" />
+	<monster name="Izcandar Champion of Winter" file="monsters/tibiopedia/izcandar_champion_of_winter.xml" />
+	<monster name="Izcandar the Banished" file="monsters/tibiopedia/izcandar_the_banished.xml" />
+	<monster name="Jailer" file="monsters/tibiopedia/jailer.xml" />
+	<monster name="Jaracal" file="monsters/tibiopedia/jaracal.xml" />
+	<monster name="Jungle Moa" file="monsters/tibiopedia/jungle_moa.xml" />
+	<monster name="Juvenile Bashmu" file="monsters/tibiopedia/juvenile_bashmu.xml" />
+	<monster name="Juvenile Cyclops" file="monsters/tibiopedia/juvenile_cyclops.xml" />
+	<monster name="Kalyassa" file="monsters/tibiopedia/kalyassa.xml" />
+	<monster name="Katex Blood Tongue" file="monsters/tibiopedia/katex_blood_tongue.xml" />
+	<monster name="Kerberos" file="monsters/tibiopedia/kerberos.xml" />
+	<monster name="Kesar" file="monsters/tibiopedia/kesar.xml" />
+	<monster name="King Chuck" file="monsters/tibiopedia/king_chuck.xml" />
+	<monster name="King Zelos" file="monsters/tibiopedia/king_zelos.xml" />
+	<monster name="Knight Rival" file="monsters/tibiopedia/knight_rival.xml" />
+	<monster name="Knight's Apparition" file="monsters/tibiopedia/knight_s_apparition.xml" />
+	<monster name="Knowledge Elemental" file="monsters/tibiopedia/knowledge_elemental.xml" />
+	<monster name="Knowledge Raider" file="monsters/tibiopedia/knowledge_raider.xml" />
+	<monster name="Kroazur" file="monsters/tibiopedia/kroazur.xml" />
+	<monster name="Kusuma" file="monsters/tibiopedia/kusuma.xml" />
+	<monster name="Lab Assistant" file="monsters/tibiopedia/lab_assistant.xml" />
+	<monster name="Lacewing Moth" file="monsters/tibiopedia/lacewing_moth.xml" />
+	<monster name="Lady Tenebris" file="monsters/tibiopedia/lady_tenebris.xml" />
+	<monster name="Lagatos" file="monsters/tibiopedia/lagatos.xml" />
+	<monster name="Lamassu" file="monsters/tibiopedia/lamassu.xml" />
+	<monster name="Last Planegazer" file="monsters/tibiopedia/last_planegazer.xml" />
+	<monster name="Lava Creature" file="monsters/tibiopedia/lava_creature.xml" />
+	<monster name="Lava Lurker" file="monsters/tibiopedia/lava_lurker.xml" />
+	<monster name="Lava Lurker Attendant" file="monsters/tibiopedia/lava_lurker_attendant.xml" />
+	<monster name="Lava Puddle" file="monsters/tibiopedia/lava_puddle.xml" />
+	<monster name="Lavafungus" file="monsters/tibiopedia/lavafungus.xml" />
+	<monster name="Lavaling" file="monsters/tibiopedia/lavaling.xml" />
+	<monster name="Lavaworm" file="monsters/tibiopedia/lavaworm.xml" />
+	<monster name="Leiden" file="monsters/tibiopedia/leiden.xml" />
+	<monster name="Lersatio" file="monsters/tibiopedia/lersatio.xml" />
+	<monster name="Lesser Death Minion" file="monsters/tibiopedia/lesser_death_minion.xml" />
+	<monster name="Lesser Fire Devil" file="monsters/tibiopedia/lesser_fire_devil.xml" />
+	<monster name="Lesser Splinter of Madness" file="monsters/tibiopedia/lesser_splinter_of_madness.xml" />
+	<monster name="Librarian" file="monsters/tibiopedia/librarian.xml" />
+	<monster name="Liodile" file="monsters/tibiopedia/liodile.xml" />
+	<monster name="Lion Archer" file="monsters/tibiopedia/lion_archer.xml" />
+	<monster name="Lion Commander" file="monsters/tibiopedia/lion_commander.xml" />
+	<monster name="Lion Hydra" file="monsters/tibiopedia/lion_hydra.xml" />
+	<monster name="Lion Knight" file="monsters/tibiopedia/lion_knight.xml" />
+	<monster name="Lion Warlock" file="monsters/tibiopedia/lion_warlock.xml" />
+	<monster name="Lionet" file="monsters/tibiopedia/lionet.xml" />
+	<monster name="Liquor Spirit" file="monsters/tibiopedia/liquor_spirit.xml" />
+	<monster name="Lisa" file="monsters/tibiopedia/lisa.xml" />
+	<monster name="Lizard Commander" file="monsters/tibiopedia/lizard_commander.xml" />
+	<monster name="Lizard Executioner" file="monsters/tibiopedia/lizard_executioner.xml" />
+	<monster name="Lizard Gate Guardian" file="monsters/tibiopedia/lizard_gate_guardian.xml" />
+	<monster name="Lizard Henchman" file="monsters/tibiopedia/lizard_henchman.xml" />
+	<monster name="Lizard Magician" file="monsters/tibiopedia/lizard_magician.xml" />
+	<monster name="Lizard Swordmaster" file="monsters/tibiopedia/lizard_swordmaster.xml" />
+	<monster name="Lloyd" file="monsters/tibiopedia/lloyd.xml" />
+	<monster name="Lokathmor" file="monsters/tibiopedia/lokathmor.xml" />
+	<monster name="Lonely Deer" file="monsters/tibiopedia/lonely_deer.xml" />
+	<monster name="Lonely Frazzlemaw" file="monsters/tibiopedia/lonely_frazzlemaw.xml" />
+	<monster name="Lonely Polar Bear" file="monsters/tibiopedia/lonely_polar_bear.xml" />
+	<monster name="Lonely Rotworm" file="monsters/tibiopedia/lonely_rotworm.xml" />
+	<monster name="Lonely Scorpion" file="monsters/tibiopedia/lonely_scorpion.xml" />
+	<monster name="Lonely Snake" file="monsters/tibiopedia/lonely_snake.xml" />
+	<monster name="Lonely Souleater" file="monsters/tibiopedia/lonely_souleater.xml" />
+	<monster name="Lonely Yielothax" file="monsters/tibiopedia/lonely_yielothax.xml" />
+	<monster name="Lord Azaram" file="monsters/tibiopedia/lord_azaram.xml" />
+	<monster name="Lord Retro" file="monsters/tibiopedia/lord_retro.xml" />
+	<monster name="Loricate Orger" file="monsters/tibiopedia/loricate_orger.xml" />
+	<monster name="Lost Exile" file="monsters/tibiopedia/lost_exile.xml" />
+	<monster name="Lost Ghost of a Planegazer" file="monsters/tibiopedia/lost_ghost_of_a_planegazer.xml" />
+	<monster name="Lost Gnome" file="monsters/tibiopedia/lost_gnome.xml" />
+	<monster name="Lucifuga Aranea" file="monsters/tibiopedia/lucifuga_aranea.xml" />
+	<monster name="Lucky Dragon" file="monsters/tibiopedia/lucky_dragon.xml" />
+	<monster name="Lumbering Carnivor" file="monsters/tibiopedia/lumbering_carnivor.xml" />
+	<monster name="Lyxoph" file="monsters/tibiopedia/lyxoph.xml" />
+	<monster name="Magical Sphere" file="monsters/tibiopedia/magical_sphere.xml" />
+	<monster name="Magma Bubble" file="monsters/tibiopedia/magma_bubble.xml" />
+	<monster name="Magma Fiend" file="monsters/tibiopedia/magma_fiend.xml" />
+	<monster name="Magmaoid" file="monsters/tibiopedia/magmaoid.xml" />
+	<monster name="Magnor Mournbringer" file="monsters/tibiopedia/magnor_mournbringer.xml" />
+	<monster name="Mahatheb" file="monsters/tibiopedia/mahatheb.xml" />
+	<monster name="Maior Domus" file="monsters/tibiopedia/maior_domus.xml" />
+	<monster name="Maior Domus (Enraged)" file="monsters/tibiopedia/maior_domus_enraged.xml" />
+	<monster name="Major Bug" file="monsters/tibiopedia/major_bug.xml" />
+	<monster name="Major Timedisplaced Anomaly" file="monsters/tibiopedia/major_timedisplaced_anomaly.xml" />
+	<monster name="Major Timedisplaced Anomaly (Fiehonja)" file="monsters/tibiopedia/major_timedisplaced_anomaly_fiehonja.xml" />
+	<monster name="Major Timedisplaced Anomaly (Issavi)" file="monsters/tibiopedia/major_timedisplaced_anomaly_issavi.xml" />
+	<monster name="Makara" file="monsters/tibiopedia/makara.xml" />
+	<monster name="Malicious Minion" file="monsters/tibiopedia/malicious_minion.xml" />
+	<monster name="Malicious Soul" file="monsters/tibiopedia/malicious_soul.xml" />
+	<monster name="Maliz" file="monsters/tibiopedia/maliz.xml" />
+	<monster name="Malkhar Deathbringer" file="monsters/tibiopedia/malkhar_deathbringer.xml" />
+	<monster name="Malofur Mangrinder" file="monsters/tibiopedia/malofur_mangrinder.xml" />
+	<monster name="Malvaroth" file="monsters/tibiopedia/malvaroth.xml" />
+	<monster name="Mamma Longlegs" file="monsters/tibiopedia/mamma_longlegs.xml" />
+	<monster name="Manticore" file="monsters/tibiopedia/manticore.xml" />
+	<monster name="Mantosaurus" file="monsters/tibiopedia/mantosaurus.xml" />
+	<monster name="Many Faces" file="monsters/tibiopedia/many_faces.xml" />
+	<monster name="Marziel" file="monsters/tibiopedia/marziel.xml" />
+	<monster name="Massive Magmaoid" file="monsters/tibiopedia/massive_magmaoid.xml" />
+	<monster name="Maw" file="monsters/tibiopedia/maw.xml" />
+	<monster name="Maxxenius" file="monsters/tibiopedia/maxxenius.xml" />
+	<monster name="Mazzinor" file="monsters/tibiopedia/mazzinor.xml" />
+	<monster name="Meadow Strider" file="monsters/tibiopedia/meadow_strider.xml" />
+	<monster name="Mean Lost Soul" file="monsters/tibiopedia/mean_lost_soul.xml" />
+	<monster name="Mean Maw" file="monsters/tibiopedia/mean_maw.xml" />
+	<monster name="Mean Minion" file="monsters/tibiopedia/mean_minion.xml" />
+	<monster name="Mean Termite" file="monsters/tibiopedia/mean_termite.xml" />
+	<monster name="Meandering Mushroom" file="monsters/tibiopedia/meandering_mushroom.xml" />
+	<monster name="Mearidion" file="monsters/tibiopedia/mearidion.xml" />
+	<monster name="Mega Dragon" file="monsters/tibiopedia/mega_dragon.xml" />
+	<monster name="Melting Frozen Horror" file="monsters/tibiopedia/melting_frozen_horror.xml" />
+	<monster name="Memory of a Banshee" file="monsters/tibiopedia/memory_of_a_banshee.xml" />
+	<monster name="Memory of a Book" file="monsters/tibiopedia/memory_of_a_book.xml" />
+	<monster name="Memory of a Carnisylvan" file="monsters/tibiopedia/memory_of_a_carnisylvan.xml" />
+	<monster name="Memory of a Dwarf" file="monsters/tibiopedia/memory_of_a_dwarf.xml" />
+	<monster name="Memory of a Faun" file="monsters/tibiopedia/memory_of_a_faun.xml" />
+	<monster name="Memory of a Frazzlemaw" file="monsters/tibiopedia/memory_of_a_frazzlemaw.xml" />
+	<monster name="Memory of a Fungus" file="monsters/tibiopedia/memory_of_a_fungus.xml" />
+	<monster name="Memory of a Golem" file="monsters/tibiopedia/memory_of_a_golem.xml" />
+	<monster name="Memory of a Hero" file="monsters/tibiopedia/memory_of_a_hero.xml" />
+	<monster name="Memory of a Hydra" file="monsters/tibiopedia/memory_of_a_hydra.xml" />
+	<monster name="Memory of a Lizard" file="monsters/tibiopedia/memory_of_a_lizard.xml" />
+	<monster name="Memory of a Mammoth" file="monsters/tibiopedia/memory_of_a_mammoth.xml" />
+	<monster name="Memory of a Manticore" file="monsters/tibiopedia/memory_of_a_manticore.xml" />
+	<monster name="Memory of a Pirate" file="monsters/tibiopedia/memory_of_a_pirate.xml" />
+	<monster name="Memory of a Scarab" file="monsters/tibiopedia/memory_of_a_scarab.xml" />
+	<monster name="Memory of a Shaper" file="monsters/tibiopedia/memory_of_a_shaper.xml" />
+	<monster name="Memory of a Vampire" file="monsters/tibiopedia/memory_of_a_vampire.xml" />
+	<monster name="Memory of a Werelion" file="monsters/tibiopedia/memory_of_a_werelion.xml" />
+	<monster name="Memory of a Wolf" file="monsters/tibiopedia/memory_of_a_wolf.xml" />
+	<monster name="Memory of a Yalahari" file="monsters/tibiopedia/memory_of_a_yalahari.xml" />
+	<monster name="Memory of an Amazon" file="monsters/tibiopedia/memory_of_an_amazon.xml" />
+	<monster name="Memory of an Elf" file="monsters/tibiopedia/memory_of_an_elf.xml" />
+	<monster name="Memory of an Insectoid" file="monsters/tibiopedia/memory_of_an_insectoid.xml" />
+	<monster name="Memory of an Ogre" file="monsters/tibiopedia/memory_of_an_ogre.xml" />
+	<monster name="Menacing Carnivor" file="monsters/tibiopedia/menacing_carnivor.xml" />
+	<monster name="Mental-Nexus" file="monsters/tibiopedia/mental_nexus.xml" />
+	<monster name="Mercurial Menace" file="monsters/tibiopedia/mercurial_menace.xml" />
+	<monster name="Merikh the Slaughterer" file="monsters/tibiopedia/merikh_the_slaughterer.xml" />
+	<monster name="Mezlon the Defiler" file="monsters/tibiopedia/mezlon_the_defiler.xml" />
+	<monster name="Michael the Stalwart" file="monsters/tibiopedia/michael_the_stalwart.xml" />
+	<monster name="Midnight Asura (True)" file="monsters/tibiopedia/midnight_asura_true.xml" />
+	<monster name="Midnight Warrior" file="monsters/tibiopedia/midnight_warrior.xml" />
+	<monster name="Mighty Splinter of Madness" file="monsters/tibiopedia/mighty_splinter_of_madness.xml" />
+	<monster name="Mimar Haffar" file="monsters/tibiopedia/mimar_haffar.xml" />
+	<monster name="Mimar Haffar (Enraged)" file="monsters/tibiopedia/mimar_haffar_enraged.xml" />
+	<monster name="Mind-wrecking Dream" file="monsters/tibiopedia/mind_wrecking_dream.xml" />
+	<monster name="Mindmasher" file="monsters/tibiopedia/mindmasher.xml" />
+	<monster name="Minion of Versperoth" file="monsters/tibiopedia/minion_of_versperoth.xml" />
+	<monster name="Minor Bug" file="monsters/tibiopedia/minor_bug.xml" />
+	<monster name="Minor Timedisplaced Anomaly" file="monsters/tibiopedia/minor_timedisplaced_anomaly.xml" />
+	<monster name="Minor Timedisplaced Anomaly (Ankrahmun)" file="monsters/tibiopedia/minor_timedisplaced_anomaly_ankrahmun.xml" />
+	<monster name="Minor Timedisplaced Anomaly (Greenshore)" file="monsters/tibiopedia/minor_timedisplaced_anomaly_greenshore.xml" />
+	<monster name="Minotaur Bruiser" file="monsters/tibiopedia/minotaur_bruiser.xml" />
+	<monster name="Minotaur Cult Follower" file="monsters/tibiopedia/minotaur_cult_follower.xml" />
+	<monster name="Minotaur Cult Prophet" file="monsters/tibiopedia/minotaur_cult_prophet.xml" />
+	<monster name="Minotaur Cult Zealot" file="monsters/tibiopedia/minotaur_cult_zealot.xml" />
+	<monster name="Minotaur Idol" file="monsters/tibiopedia/minotaur_idol.xml" />
+	<monster name="Minotaur Invader" file="monsters/tibiopedia/minotaur_invader.xml" />
+	<monster name="Minotaur Occultist" file="monsters/tibiopedia/minotaur_occultist.xml" />
+	<monster name="Minotaur Poacher" file="monsters/tibiopedia/minotaur_poacher.xml" />
+	<monster name="Mint Drop" file="monsters/tibiopedia/mint_drop.xml" />
+	<monster name="Mirror Image" file="monsters/tibiopedia/mirror_image.xml" />
+	<monster name="Misguided Bully" file="monsters/tibiopedia/misguided_bully.xml" />
+	<monster name="Misguided Shadow" file="monsters/tibiopedia/misguided_shadow.xml" />
+	<monster name="Misguided Thief" file="monsters/tibiopedia/misguided_thief.xml" />
+	<monster name="Mister Catkiller" file="monsters/tibiopedia/mister_catkiller.xml" />
+	<monster name="Mitmah Scout" file="monsters/tibiopedia/mitmah_scout.xml" />
+	<monster name="Mitmah Seer" file="monsters/tibiopedia/mitmah_seer.xml" />
+	<monster name="Mitmah Vanguard" file="monsters/tibiopedia/mitmah_vanguard.xml" />
+	<monster name="Mole" file="monsters/tibiopedia/mole.xml" />
+	<monster name="Monk Rival" file="monsters/tibiopedia/monk_rival.xml" />
+	<monster name="Monk of the Order" file="monsters/tibiopedia/monk_of_the_order.xml" />
+	<monster name="Monk's Apparition" file="monsters/tibiopedia/monk_s_apparition.xml" />
+	<monster name="Mooh'Tah Master" file="monsters/tibiopedia/mooh_tah_master.xml" />
+	<monster name="Moohtant Wallbreaker" file="monsters/tibiopedia/moohtant_wallbreaker.xml" />
+	<monster name="Moonhunter" file="monsters/tibiopedia/moonhunter.xml" />
+	<monster name="Moonsilver Augur" file="monsters/tibiopedia/moonsilver_augur.xml" />
+	<monster name="Moonsilver Custodian" file="monsters/tibiopedia/moonsilver_custodian.xml" />
+	<monster name="Moonsilver Guardian" file="monsters/tibiopedia/moonsilver_guardian.xml" />
+	<monster name="Moonspawn Blightspitter" file="monsters/tibiopedia/moonspawn_blightspitter.xml" />
+	<monster name="Moonspawn Juggernaut" file="monsters/tibiopedia/moonspawn_juggernaut.xml" />
+	<monster name="Moonspawn Oozecrown" file="monsters/tibiopedia/moonspawn_oozecrown.xml" />
+	<monster name="Moonstone Overseer" file="monsters/tibiopedia/moonstone_overseer.xml" />
+	<monster name="Morshabaal" file="monsters/tibiopedia/morshabaal.xml" />
+	<monster name="Mossmasher" file="monsters/tibiopedia/mossmasher.xml" />
+	<monster name="Mould Phantom" file="monsters/tibiopedia/mould_phantom.xml" />
+	<monster name="Mountain Troll" file="monsters/tibiopedia/mountain_troll.xml" />
+	<monster name="Mounted Thorn Knight" file="monsters/tibiopedia/mounted_thorn_knight.xml" />
+	<monster name="Mozradek" file="monsters/tibiopedia/mozradek.xml" />
+	<monster name="Muglex Clan Assassin" file="monsters/tibiopedia/muglex_clan_assassin.xml" />
+	<monster name="Muglex Clan Chief" file="monsters/tibiopedia/muglex_clan_chief.xml" />
+	<monster name="Muglex Clan Footman" file="monsters/tibiopedia/muglex_clan_footman.xml" />
+	<monster name="Muglex Clan Scavenger" file="monsters/tibiopedia/muglex_clan_scavenger.xml" />
+	<monster name="Murcion" file="monsters/tibiopedia/murcion.xml" />
+	<monster name="Murmillion" file="monsters/tibiopedia/murmillion.xml" />
+	<monster name="Muse of Penciljack" file="monsters/tibiopedia/muse_of_penciljack.xml" />
+	<monster name="Museum Stone Golem" file="monsters/tibiopedia/museum_stone_golem.xml" />
+	<monster name="Museum Stone Rhino" file="monsters/tibiopedia/museum_stone_rhino.xml" />
+	<monster name="Mushroom" file="monsters/tibiopedia/mushroom.xml" />
+	<monster name="Mutated Zalamon" file="monsters/tibiopedia/mutated_zalamon.xml" />
+	<monster name="Mycobiontic Beetle" file="monsters/tibiopedia/mycobiontic_beetle.xml" />
+	<monster name="Mystic Jaguar" file="monsters/tibiopedia/mystic_jaguar.xml" />
+	<monster name="Mythical Rat" file="monsters/tibiopedia/mythical_rat.xml" />
+	<monster name="Myzareth's Spirit" file="monsters/tibiopedia/myzareth_s_spirit.xml" />
+	<monster name="Naga Archer" file="monsters/tibiopedia/naga_archer.xml" />
+	<monster name="Naga Warrior" file="monsters/tibiopedia/naga_warrior.xml" />
+	<monster name="Nargol the Impaler" file="monsters/tibiopedia/nargol_the_impaler.xml" />
+	<monster name="Neferi the Spy" file="monsters/tibiopedia/neferi_the_spy.xml" />
+	<monster name="Neutral Deepling Warrior" file="monsters/tibiopedia/neutral_deepling_warrior.xml" />
+	<monster name="Nibblemaw" file="monsters/tibiopedia/nibblemaw.xml" />
+	<monster name="Nigel Neverguess" file="monsters/tibiopedia/nigel_neverguess.xml" />
+	<monster name="Night Harpy" file="monsters/tibiopedia/night_harpy.xml" />
+	<monster name="Nighthunter" file="monsters/tibiopedia/nighthunter.xml" />
+	<monster name="Nightmare Tendril" file="monsters/tibiopedia/nightmare_tendril.xml" />
+	<monster name="Nightmarish Dream" file="monsters/tibiopedia/nightmarish_dream.xml" />
+	<monster name="Nightslayer" file="monsters/tibiopedia/nightslayer.xml" />
+	<monster name="Noble Pet of Chayenne" file="monsters/tibiopedia/noble_pet_of_chayenne.xml" />
+	<monster name="Norcferatu Abomination" file="monsters/tibiopedia/norcferatu_abomination.xml" />
+	<monster name="Norcferatu Heartless" file="monsters/tibiopedia/norcferatu_heartless.xml" />
+	<monster name="Norcferatu Minion" file="monsters/tibiopedia/norcferatu_minion.xml" />
+	<monster name="Norcferatu Monstrosity" file="monsters/tibiopedia/norcferatu_monstrosity.xml" />
+	<monster name="Norcferatu Nightweaver" file="monsters/tibiopedia/norcferatu_nightweaver.xml" />
+	<monster name="Noxious Ripptor" file="monsters/tibiopedia/noxious_ripptor.xml" />
+	<monster name="Nymph" file="monsters/tibiopedia/nymph.xml" />
+	<monster name="Ocyakao" file="monsters/tibiopedia/ocyakao.xml" />
+	<monster name="Ogre Rowdy" file="monsters/tibiopedia/ogre_rowdy.xml" />
+	<monster name="Ogre Ruffian" file="monsters/tibiopedia/ogre_ruffian.xml" />
+	<monster name="Ogre Sage" file="monsters/tibiopedia/ogre_sage.xml" />
+	<monster name="Ominous Stranger" file="monsters/tibiopedia/ominous_stranger.xml" />
+	<monster name="Omniphant" file="monsters/tibiopedia/omniphant.xml" />
+	<monster name="Omnivora" file="monsters/tibiopedia/omnivora.xml" />
+	<monster name="Omrafir" file="monsters/tibiopedia/omrafir.xml" />
+	<monster name="Oodok Witchmaster" file="monsters/tibiopedia/oodok_witchmaster.xml" />
+	<monster name="Oozing Carcass" file="monsters/tibiopedia/oozing_carcass.xml" />
+	<monster name="Oozing Corpus" file="monsters/tibiopedia/oozing_corpus.xml" />
+	<monster name="Orc Cook" file="monsters/tibiopedia/orc_cook.xml" />
+	<monster name="Orc Cult Fanatic" file="monsters/tibiopedia/orc_cult_fanatic.xml" />
+	<monster name="Orc Cult Inquisitor" file="monsters/tibiopedia/orc_cult_inquisitor.xml" />
+	<monster name="Orc Cult Minion" file="monsters/tibiopedia/orc_cult_minion.xml" />
+	<monster name="Orc Cult Priest" file="monsters/tibiopedia/orc_cult_priest.xml" />
+	<monster name="Orc Cultist" file="monsters/tibiopedia/orc_cultist.xml" />
+	<monster name="Orc Musician" file="monsters/tibiopedia/orc_musician.xml" />
+	<monster name="Orclops Bloodbreaker" file="monsters/tibiopedia/orclops_bloodbreaker.xml" />
+	<monster name="Orclops Doomhauler" file="monsters/tibiopedia/orclops_doomhauler.xml" />
+	<monster name="Orclops Ravager" file="monsters/tibiopedia/orclops_ravager.xml" />
+	<monster name="Organic Matter" file="monsters/tibiopedia/organic_matter.xml" />
+	<monster name="Orger" file="monsters/tibiopedia/orger.xml" />
+	<monster name="Orger Treasure" file="monsters/tibiopedia/orger_treasure.xml" />
+	<monster name="Outburst" file="monsters/tibiopedia/outburst.xml" />
+	<monster name="Overcharged Demon" file="monsters/tibiopedia/overcharged_demon.xml" />
+	<monster name="Overcharger" file="monsters/tibiopedia/overcharger.xml" />
+	<monster name="Overload" file="monsters/tibiopedia/overload.xml" />
+	<monster name="Overseer Osverger" file="monsters/tibiopedia/overseer_osverger.xml" />
+	<monster name="Owin" file="monsters/tibiopedia/owin.xml" />
+	<monster name="Paiz the Pauperizer" file="monsters/tibiopedia/paiz_the_pauperizer.xml" />
+	<monster name="Paladin Rival" file="monsters/tibiopedia/paladin_rival.xml" />
+	<monster name="Paladin's Apparition" file="monsters/tibiopedia/paladin_s_apparition.xml" />
+	<monster name="Parder" file="monsters/tibiopedia/parder.xml" />
+	<monster name="Penciljack" file="monsters/tibiopedia/penciljack.xml" />
+	<monster name="Percht" file="monsters/tibiopedia/percht.xml" />
+	<monster name="Percht Minion" file="monsters/tibiopedia/percht_minion.xml" />
+	<monster name="Percy Peacetinker" file="monsters/tibiopedia/percy_peacetinker.xml" />
+	<monster name="Pest Bug" file="monsters/tibiopedia/pest_bug.xml" />
+	<monster name="Phant" file="monsters/tibiopedia/phant.xml" />
+	<monster name="Phantasm (clone)" file="monsters/tibiopedia/phantasm_clone.xml" />
+	<monster name="Phobia" file="monsters/tibiopedia/phobia.xml" />
+	<monster name="Phosphorus" file="monsters/tibiopedia/phosphorus.xml" />
+	<monster name="Phosphorus (Enraged)" file="monsters/tibiopedia/phosphorus_enraged.xml" />
+	<monster name="Phrodomo" file="monsters/tibiopedia/phrodomo.xml" />
+	<monster name="Pig (Retro)" file="monsters/tibiopedia/pig_retro.xml" />
+	<monster name="Pirat Artillerist" file="monsters/tibiopedia/pirat_artillerist.xml" />
+	<monster name="Pirat Bombardier" file="monsters/tibiopedia/pirat_bombardier.xml" />
+	<monster name="Pirat Cutthroat" file="monsters/tibiopedia/pirat_cutthroat.xml" />
+	<monster name="Pirat Guard" file="monsters/tibiopedia/pirat_guard.xml" />
+	<monster name="Pirat Mate" file="monsters/tibiopedia/pirat_mate.xml" />
+	<monster name="Pirat Patrol" file="monsters/tibiopedia/pirat_patrol.xml" />
+	<monster name="Pirat Scoundrel" file="monsters/tibiopedia/pirat_scoundrel.xml" />
+	<monster name="Pirate Cook" file="monsters/tibiopedia/pirate_cook.xml" />
+	<monster name="Pirate Gunner" file="monsters/tibiopedia/pirate_gunner.xml" />
+	<monster name="Pirate Navigator" file="monsters/tibiopedia/pirate_navigator.xml" />
+	<monster name="Pirate Quartermaster" file="monsters/tibiopedia/pirate_quartermaster.xml" />
+	<monster name="Pirate Ship" file="monsters/tibiopedia/pirate_ship.xml" />
+	<monster name="Pit Battler" file="monsters/tibiopedia/pit_battler.xml" />
+	<monster name="Pit Berserker" file="monsters/tibiopedia/pit_berserker.xml" />
+	<monster name="Pit Blacking" file="monsters/tibiopedia/pit_blacking.xml" />
+	<monster name="Pit Brawler" file="monsters/tibiopedia/pit_brawler.xml" />
+	<monster name="Pit Condemned" file="monsters/tibiopedia/pit_condemned.xml" />
+	<monster name="Pit Demon" file="monsters/tibiopedia/pit_demon.xml" />
+	<monster name="Pit Destroyer" file="monsters/tibiopedia/pit_destroyer.xml" />
+	<monster name="Pit Fiend" file="monsters/tibiopedia/pit_fiend.xml" />
+	<monster name="Pit Groveller" file="monsters/tibiopedia/pit_groveller.xml" />
+	<monster name="Pit Grunt" file="monsters/tibiopedia/pit_grunt.xml" />
+	<monster name="Pit Lord" file="monsters/tibiopedia/pit_lord.xml" />
+	<monster name="Pit Maimer" file="monsters/tibiopedia/pit_maimer.xml" />
+	<monster name="Pit Overlord" file="monsters/tibiopedia/pit_overlord.xml" />
+	<monster name="Pit Reaver" file="monsters/tibiopedia/pit_reaver.xml" />
+	<monster name="Pit Scourge" file="monsters/tibiopedia/pit_scourge.xml" />
+	<monster name="Pixie" file="monsters/tibiopedia/pixie.xml" />
+	<monster name="Plagueroot" file="monsters/tibiopedia/plagueroot.xml" />
+	<monster name="Planedweller" file="monsters/tibiopedia/planedweller.xml" />
+	<monster name="Plant Abomination" file="monsters/tibiopedia/plant_abomination.xml" />
+	<monster name="Plant Attendant" file="monsters/tibiopedia/plant_attendant.xml" />
+	<monster name="Plunder Patriarch" file="monsters/tibiopedia/plunder_patriarch.xml" />
+	<monster name="Poisoned Raubritter" file="monsters/tibiopedia/poisoned_raubritter.xml" />
+	<monster name="Poisonous Carnisylvan" file="monsters/tibiopedia/poisonous_carnisylvan.xml" />
+	<monster name="Pooka" file="monsters/tibiopedia/pooka.xml" />
+	<monster name="Poor Soul" file="monsters/tibiopedia/poor_soul.xml" />
+	<monster name="Possessed Behemoth" file="monsters/tibiopedia/possessed_behemoth.xml" />
+	<monster name="Possessed Tree" file="monsters/tibiopedia/possessed_tree.xml" />
+	<monster name="Powerful Soul" file="monsters/tibiopedia/powerful_soul.xml" />
+	<monster name="Preceptor Lazare" file="monsters/tibiopedia/preceptor_lazare.xml" />
+	<monster name="Priestess of the Wild Sun" file="monsters/tibiopedia/priestess_of_the_wild_sun.xml" />
+	<monster name="Primal Pack Beast (Gorerilla)" file="monsters/tibiopedia/primal_pack_beast_gorerilla.xml" />
+	<monster name="Primal Pack Beast (Headpecker)" file="monsters/tibiopedia/primal_pack_beast_headpecker.xml" />
+	<monster name="Primal Pack Beast (Horn)" file="monsters/tibiopedia/primal_pack_beast_horn.xml" />
+	<monster name="Primal Pack Beast (Mantosaurus)" file="monsters/tibiopedia/primal_pack_beast_mantosaurus.xml" />
+	<monster name="Primal Pack Beast (Menace)" file="monsters/tibiopedia/primal_pack_beast_menace.xml" />
+	<monster name="Primal Pack Beast (Prehemoth)" file="monsters/tibiopedia/primal_pack_beast_prehemoth.xml" />
+	<monster name="Primal Pack Beast (Ripptor)" file="monsters/tibiopedia/primal_pack_beast_ripptor.xml" />
+	<monster name="Primal Pack Beast (Sabretooth)" file="monsters/tibiopedia/primal_pack_beast_sabretooth.xml" />
+	<monster name="Primal Pack Beast (Stalk)" file="monsters/tibiopedia/primal_pack_beast_stalk.xml" />
+	<monster name="Primal Pack Beast (Sulphider)" file="monsters/tibiopedia/primal_pack_beast_sulphider.xml" />
+	<monster name="Primal Pack Beast (Tortoise)" file="monsters/tibiopedia/primal_pack_beast_tortoise.xml" />
+	<monster name="Primal Pack Beast (Undertaker)" file="monsters/tibiopedia/primal_pack_beast_undertaker.xml" />
+	<monster name="Princess Lumelia" file="monsters/tibiopedia/princess_lumelia.xml" />
+	<monster name="Professor Maxxen" file="monsters/tibiopedia/professor_maxxen.xml" />
+	<monster name="Psychic Spirit Elemental" file="monsters/tibiopedia/psychic_spirit_elemental.xml" />
+	<monster name="Pupated Rootthing" file="monsters/tibiopedia/pupated_rootthing.xml" />
+	<monster name="Putrid Mummy" file="monsters/tibiopedia/putrid_mummy.xml" />
+	<monster name="Quara Kindler" file="monsters/tibiopedia/quara_kindler.xml" />
+	<monster name="Quara Looter" file="monsters/tibiopedia/quara_looter.xml" />
+	<monster name="Quara Plunderer" file="monsters/tibiopedia/quara_plunderer.xml" />
+	<monster name="Quara Raider" file="monsters/tibiopedia/quara_raider.xml" />
+	<monster name="Quarra Saboteur" file="monsters/tibiopedia/quarra_saboteur.xml" />
+	<monster name="Queen Nostalgia" file="monsters/tibiopedia/queen_nostalgia.xml" />
+	<monster name="Rabid Wolf" file="monsters/tibiopedia/rabid_wolf.xml" />
+	<monster name="Radiant Acolyte" file="monsters/tibiopedia/radiant_acolyte.xml" />
+	<monster name="Radiant Inquisitor" file="monsters/tibiopedia/radiant_inquisitor.xml" />
+	<monster name="Radiant Paragon" file="monsters/tibiopedia/radiant_paragon.xml" />
+	<monster name="Radiant Templar" file="monsters/tibiopedia/radiant_templar.xml" />
+	<monster name="Radiant Warden" file="monsters/tibiopedia/radiant_warden.xml" />
+	<monster name="Radiant Zealot" file="monsters/tibiopedia/radiant_zealot.xml" />
+	<monster name="Rage Squid" file="monsters/tibiopedia/rage_squid.xml" />
+	<monster name="Rage of Mazoran" file="monsters/tibiopedia/rage_of_mazoran.xml" />
+	<monster name="Ragged Rabid Wolf" file="monsters/tibiopedia/ragged_rabid_wolf.xml" />
+	<monster name="Ragiaz" file="monsters/tibiopedia/ragiaz.xml" />
+	<monster name="Raging Fire" file="monsters/tibiopedia/raging_fire.xml" />
+	<monster name="Raging Monster" file="monsters/tibiopedia/raging_monster.xml" />
+	<monster name="Raging Raubritter" file="monsters/tibiopedia/raging_raubritter.xml" />
+	<monster name="Rakesh Moonfang" file="monsters/tibiopedia/rakesh_moonfang.xml" />
+	<monster name="Rampaging Beer Elemental" file="monsters/tibiopedia/rampaging_beer_elemental.xml" />
+	<monster name="Rampant Barrier" file="monsters/tibiopedia/rampant_barrier.xml" />
+	<monster name="Rateye Ric" file="monsters/tibiopedia/rateye_ric.xml" />
+	<monster name="Ratmiral Blackwhiskers" file="monsters/tibiopedia/ratmiral_blackwhiskers.xml" />
+	<monster name="Raubritter Chastener" file="monsters/tibiopedia/raubritter_chastener.xml" />
+	<monster name="Raubritter Marksman" file="monsters/tibiopedia/raubritter_marksman.xml" />
+	<monster name="Raubritter Skirmisher" file="monsters/tibiopedia/raubritter_skirmisher.xml" />
+	<monster name="Ravenous Beyondling" file="monsters/tibiopedia/ravenous_beyondling.xml" />
+	<monster name="Ravenous Hunger" file="monsters/tibiopedia/ravenous_hunger.xml" />
+	<monster name="Ravenous Lava Lurker" file="monsters/tibiopedia/ravenous_lava_lurker.xml" />
+	<monster name="Raxias" file="monsters/tibiopedia/raxias.xml" />
+	<monster name="Razzagorn" file="monsters/tibiopedia/razzagorn.xml" />
+	<monster name="Reality Reaver" file="monsters/tibiopedia/reality_reaver.xml" />
+	<monster name="Red Mutagen" file="monsters/tibiopedia/red_mutagen.xml" />
+	<monster name="Red Soul Stealer" file="monsters/tibiopedia/red_soul_stealer.xml" />
+	<monster name="Red Woodworm" file="monsters/tibiopedia/red_woodworm.xml" />
+	<monster name="Redeemed Soul" file="monsters/tibiopedia/redeemed_soul.xml" />
+	<monster name="Reflection of Mawhawk" file="monsters/tibiopedia/reflection_of_mawhawk.xml" />
+	<monster name="Reflection of Obujos" file="monsters/tibiopedia/reflection_of_obujos.xml" />
+	<monster name="Reflection of a Mage" file="monsters/tibiopedia/reflection_of_a_mage.xml" />
+	<monster name="Regenerating Mass" file="monsters/tibiopedia/regenerating_mass.xml" />
+	<monster name="Rejana" file="monsters/tibiopedia/rejana.xml" />
+	<monster name="Renegade Quara Constrictor" file="monsters/tibiopedia/renegade_quara_constrictor.xml" />
+	<monster name="Renegade Quara Hydromancer" file="monsters/tibiopedia/renegade_quara_hydromancer.xml" />
+	<monster name="Renegade Quara Mantassin" file="monsters/tibiopedia/renegade_quara_mantassin.xml" />
+	<monster name="Renegade Quara Pincher" file="monsters/tibiopedia/renegade_quara_pincher.xml" />
+	<monster name="Renegade Quara Predator" file="monsters/tibiopedia/renegade_quara_predator.xml" />
+	<monster name="Retainer of Baeloc" file="monsters/tibiopedia/retainer_of_baeloc.xml" />
+	<monster name="Retros Treasure" file="monsters/tibiopedia/retros_treasure.xml" />
+	<monster name="Rewar the Bloody" file="monsters/tibiopedia/rewar_the_bloody.xml" />
+	<monster name="Rhindeer" file="monsters/tibiopedia/rhindeer.xml" />
+	<monster name="Ribstride" file="monsters/tibiopedia/ribstride.xml" />
+	<monster name="Rift Breacher" file="monsters/tibiopedia/rift_breacher.xml" />
+	<monster name="Rift Invader" file="monsters/tibiopedia/rift_invader.xml" />
+	<monster name="Rift Minion" file="monsters/tibiopedia/rift_minion.xml" />
+	<monster name="Rift Spawn" file="monsters/tibiopedia/rift_spawn.xml" />
+	<monster name="Ripper Spectre" file="monsters/tibiopedia/ripper_spectre.xml" />
+	<monster name="Risen Soldier" file="monsters/tibiopedia/risen_soldier.xml" />
+	<monster name="Roaming Breeze" file="monsters/tibiopedia/roaming_breeze.xml" />
+	<monster name="Roaming Dread" file="monsters/tibiopedia/roaming_dread.xml" />
+	<monster name="Roast Pork" file="monsters/tibiopedia/roast_pork.xml" />
+	<monster name="Rogue Naga" file="monsters/tibiopedia/rogue_naga.xml" />
+	<monster name="Rootthing Amber Shaper" file="monsters/tibiopedia/rootthing_amber_shaper.xml" />
+	<monster name="Rootthing Buckler" file="monsters/tibiopedia/rootthing_buckler.xml" />
+	<monster name="Rootthing Bug Tracker" file="monsters/tibiopedia/rootthing_bug_tracker.xml" />
+	<monster name="Rootthing Conservator" file="monsters/tibiopedia/rootthing_conservator.xml" />
+	<monster name="Rootthing Nutshell" file="monsters/tibiopedia/rootthing_nutshell.xml" />
+	<monster name="Rotrender" file="monsters/tibiopedia/rotrender.xml" />
+	<monster name="Rotrender Hexed Horror" file="monsters/tibiopedia/rotrender_hexed_horror.xml" />
+	<monster name="Rotrender Hexed Scourge" file="monsters/tibiopedia/rotrender_hexed_scourge.xml" />
+	<monster name="Rotrender Scourge of Azzilon" file="monsters/tibiopedia/rotrender_scourge_of_azzilon.xml" />
+	<monster name="Rotspit" file="monsters/tibiopedia/rotspit.xml" />
+	<monster name="Rotten Golem" file="monsters/tibiopedia/rotten_golem.xml" />
+	<monster name="Rotten Man-Maggot" file="monsters/tibiopedia/rotten_man_maggot.xml" />
+	<monster name="Rotten Plant Thing" file="monsters/tibiopedia/rotten_plant_thing.xml" />
+	<monster name="Running Elite Orc Guard" file="monsters/tibiopedia/running_elite_orc_guard.xml" />
+	<monster name="Rupture" file="monsters/tibiopedia/rupture.xml" />
+	<monster name="Sabretooth" file="monsters/tibiopedia/sabretooth.xml" />
+	<monster name="Sacred Snake" file="monsters/tibiopedia/sacred_snake.xml" />
+	<monster name="Salamander Trainer" file="monsters/tibiopedia/salamander_trainer.xml" />
+	<monster name="Samael" file="monsters/tibiopedia/samael.xml" />
+	<monster name="Sand Brood" file="monsters/tibiopedia/sand_brood.xml" />
+	<monster name="Sandscourge" file="monsters/tibiopedia/sandscourge.xml" />
+	<monster name="Scar Tribe Shaman" file="monsters/tibiopedia/scar_tribe_shaman.xml" />
+	<monster name="Scar Tribe Warrior" file="monsters/tibiopedia/scar_tribe_warrior.xml" />
+	<monster name="Scarith's Spirit" file="monsters/tibiopedia/scarith_s_spirit.xml" />
+	<monster name="Scarlett Etzel" file="monsters/tibiopedia/scarlett_etzel.xml" />
+	<monster name="Schiach" file="monsters/tibiopedia/schiach.xml" />
+	<monster name="Scissorion" file="monsters/tibiopedia/scissorion.xml" />
+	<monster name="Sea Captain" file="monsters/tibiopedia/sea_captain.xml" />
+	<monster name="Seacrest Serpent" file="monsters/tibiopedia/seacrest_serpent.xml" />
+	<monster name="Security Golem" file="monsters/tibiopedia/security_golem.xml" />
+	<monster name="Servant Golem" file="monsters/tibiopedia/servant_golem.xml" />
+	<monster name="Servant Imp" file="monsters/tibiopedia/servant_imp.xml" />
+	<monster name="Servant of Tentugly" file="monsters/tibiopedia/servant_of_tentugly.xml" />
+	<monster name="Shadow Fiend" file="monsters/tibiopedia/shadow_fiend.xml" />
+	<monster name="Shadow Tentacle" file="monsters/tibiopedia/shadow_tentacle.xml" />
+	<monster name="Shadow of Boreth" file="monsters/tibiopedia/shadow_of_boreth.xml" />
+	<monster name="Shadow of Lersatio" file="monsters/tibiopedia/shadow_of_lersatio.xml" />
+	<monster name="Shadow of Marziel" file="monsters/tibiopedia/shadow_of_marziel.xml" />
+	<monster name="Shadowpelt" file="monsters/tibiopedia/shadowpelt.xml" />
+	<monster name="Shadowstalker" file="monsters/tibiopedia/shadowstalker.xml" />
+	<monster name="Shaper Matriarch" file="monsters/tibiopedia/shaper_matriarch.xml" />
+	<monster name="Shard of Corruption" file="monsters/tibiopedia/shard_of_corruption.xml" />
+	<monster name="Shard of Magnor" file="monsters/tibiopedia/shard_of_magnor.xml" />
+	<monster name="Sharpclaw" file="monsters/tibiopedia/sharpclaw.xml" />
+	<monster name="Shell Drake" file="monsters/tibiopedia/shell_drake.xml" />
+	<monster name="Shimmying Butterfly" file="monsters/tibiopedia/shimmying_butterfly.xml" />
+	<monster name="Shlorg" file="monsters/tibiopedia/shlorg.xml" />
+	<monster name="Shrieking Cry-Stal" file="monsters/tibiopedia/shrieking_cry_stal.xml" />
+	<monster name="Shulgrax" file="monsters/tibiopedia/shulgrax.xml" />
+	<monster name="Silverfrost Sentinel" file="monsters/tibiopedia/silverfrost_sentinel.xml" />
+	<monster name="Sin Devourer" file="monsters/tibiopedia/sin_devourer.xml" />
+	<monster name="Sineater Inferniarch" file="monsters/tibiopedia/sineater_inferniarch.xml" />
+	<monster name="Sir Baeloc" file="monsters/tibiopedia/sir_baeloc.xml" />
+	<monster name="Sir Leonard" file="monsters/tibiopedia/sir_leonard.xml" />
+	<monster name="Sir Leopold" file="monsters/tibiopedia/sir_leopold.xml" />
+	<monster name="Sir Nictros" file="monsters/tibiopedia/sir_nictros.xml" />
+	<monster name="Sister Hetai" file="monsters/tibiopedia/sister_hetai.xml" />
+	<monster name="Skeleton Elite Warrior" file="monsters/tibiopedia/skeleton_elite_warrior.xml" />
+	<monster name="Skullfrost" file="monsters/tibiopedia/skullfrost.xml" />
+	<monster name="Skyrr" file="monsters/tibiopedia/skyrr.xml" />
+	<monster name="Slime Puddle" file="monsters/tibiopedia/slime_puddle.xml" />
+	<monster name="Sloth Wraith" file="monsters/tibiopedia/sloth_wraith.xml" />
+	<monster name="Slowing Slime" file="monsters/tibiopedia/slowing_slime.xml" />
+	<monster name="Snail Slime" file="monsters/tibiopedia/snail_slime.xml" />
+	<monster name="Snowbash" file="monsters/tibiopedia/snowbash.xml" />
+	<monster name="Solid Frozen Horror" file="monsters/tibiopedia/solid_frozen_horror.xml" />
+	<monster name="Solitary Frost Dragon" file="monsters/tibiopedia/solitary_frost_dragon.xml" />
+	<monster name="Somewhat Beatable" file="monsters/tibiopedia/somewhat_beatable.xml" />
+	<monster name="Sopping Carcass" file="monsters/tibiopedia/sopping_carcass.xml" />
+	<monster name="Sopping Corpus" file="monsters/tibiopedia/sopping_corpus.xml" />
+	<monster name="Sorcerer Rival" file="monsters/tibiopedia/sorcerer_rival.xml" />
+	<monster name="Sorcerer's Apparition" file="monsters/tibiopedia/sorcerer_s_apparition.xml" />
+	<monster name="Soul Cage" file="monsters/tibiopedia/soul_cage.xml" />
+	<monster name="Soul Reaper" file="monsters/tibiopedia/soul_reaper.xml" />
+	<monster name="Soul Scourge" file="monsters/tibiopedia/soul_scourge.xml" />
+	<monster name="Soul Spark" file="monsters/tibiopedia/soul_spark.xml" />
+	<monster name="Soul Sphere" file="monsters/tibiopedia/soul_sphere.xml" />
+	<monster name="Soul of Dragonking Zyrtarch" file="monsters/tibiopedia/soul_of_dragonking_zyrtarch.xml" />
+	<monster name="Soul-broken Harbinger" file="monsters/tibiopedia/soul_broken_harbinger.xml" />
+	<monster name="Soulless Minion" file="monsters/tibiopedia/soulless_minion.xml" />
+	<monster name="Soulsnatcher" file="monsters/tibiopedia/soulsnatcher.xml" />
+	<monster name="Spark of Destruction" file="monsters/tibiopedia/spark_of_destruction.xml" />
+	<monster name="Spawn of Despair" file="monsters/tibiopedia/spawn_of_despair.xml" />
+	<monster name="Spawn of Devovorga" file="monsters/tibiopedia/spawn_of_devovorga.xml" />
+	<monster name="Spawn of Havoc" file="monsters/tibiopedia/spawn_of_havoc.xml" />
+	<monster name="Spawn of the Welter" file="monsters/tibiopedia/spawn_of_the_welter.xml" />
+	<monster name="Spellreaper Inferniarch" file="monsters/tibiopedia/spellreaper_inferniarch.xml" />
+	<monster name="Sphere of Wrath" file="monsters/tibiopedia/sphere_of_wrath.xml" />
+	<monster name="Sphinx" file="monsters/tibiopedia/sphinx.xml" />
+	<monster name="Spider (Retro)" file="monsters/tibiopedia/spider_retro.xml" />
+	<monster name="Spiky Carnivor" file="monsters/tibiopedia/spiky_carnivor.xml" />
+	<monster name="Spirit Overlord" file="monsters/tibiopedia/spirit_overlord.xml" />
+	<monster name="Spirit of Fertility" file="monsters/tibiopedia/spirit_of_fertility.xml" />
+	<monster name="Spirit of Light" file="monsters/tibiopedia/spirit_of_light.xml" />
+	<monster name="Spiteful Spitter" file="monsters/tibiopedia/spiteful_spitter.xml" />
+	<monster name="Spoiler" file="monsters/tibiopedia/spoiler.xml" />
+	<monster name="Spy Rat" file="monsters/tibiopedia/spy_rat.xml" />
+	<monster name="Squid Warden" file="monsters/tibiopedia/squid_warden.xml" />
+	<monster name="Squire of Nictros" file="monsters/tibiopedia/squire_of_nictros.xml" />
+	<monster name="Srezz Yellow Eyes" file="monsters/tibiopedia/srezz_yellow_eyes.xml" />
+	<monster name="Stabilizing Dread Intruder" file="monsters/tibiopedia/stabilizing_dread_intruder.xml" />
+	<monster name="Stabilizing Reality Reaver" file="monsters/tibiopedia/stabilizing_reality_reaver.xml" />
+	<monster name="Stag" file="monsters/tibiopedia/stag.xml" />
+	<monster name="Stalking Stalk" file="monsters/tibiopedia/stalking_stalk.xml" />
+	<monster name="Stolen Knowledge of Armor" file="monsters/tibiopedia/stolen_knowledge_of_armor.xml" />
+	<monster name="Stolen Knowledge of Healing" file="monsters/tibiopedia/stolen_knowledge_of_healing.xml" />
+	<monster name="Stolen Knowledge of Lifesteal" file="monsters/tibiopedia/stolen_knowledge_of_lifesteal.xml" />
+	<monster name="Stolen Knowledge of Spells" file="monsters/tibiopedia/stolen_knowledge_of_spells.xml" />
+	<monster name="Stolen Knowledge of Summoning" file="monsters/tibiopedia/stolen_knowledge_of_summoning.xml" />
+	<monster name="Stolen Soul" file="monsters/tibiopedia/stolen_soul.xml" />
+	<monster name="Stone Rhino" file="monsters/tibiopedia/stone_rhino.xml" />
+	<monster name="Stonerefiner" file="monsters/tibiopedia/stonerefiner.xml" />
+	<monster name="Storm" file="monsters/tibiopedia/storm.xml" />
+	<monster name="Storm (White)" file="monsters/tibiopedia/storm_white.xml" />
+	<monster name="Strange Rat" file="monsters/tibiopedia/strange_rat.xml" />
+	<monster name="Streaked Devourer" file="monsters/tibiopedia/streaked_devourer.xml" />
+	<monster name="Strong Glooth Horror" file="monsters/tibiopedia/strong_glooth_horror.xml" />
+	<monster name="Strong Soul" file="monsters/tibiopedia/strong_soul.xml" />
+	<monster name="Sugar Cube" file="monsters/tibiopedia/sugar_cube.xml" />
+	<monster name="Sugar Cube Worker" file="monsters/tibiopedia/sugar_cube_worker.xml" />
+	<monster name="Sugar Daddy" file="monsters/tibiopedia/sugar_daddy.xml" />
+	<monster name="Sugar Mommy" file="monsters/tibiopedia/sugar_mommy.xml" />
+	<monster name="Sulphider" file="monsters/tibiopedia/sulphider.xml" />
+	<monster name="Sulphur Menace" file="monsters/tibiopedia/sulphur_menace.xml" />
+	<monster name="Sulphur Scuttler" file="monsters/tibiopedia/sulphur_scuttler.xml" />
+	<monster name="Sulphur Spouter" file="monsters/tibiopedia/sulphur_spouter.xml" />
+	<monster name="Sun-marked Goanna" file="monsters/tibiopedia/sun_marked_goanna.xml" />
+	<monster name="Supercharged Mazzinor" file="monsters/tibiopedia/supercharged_mazzinor.xml" />
+	<monster name="Superior Death Minion" file="monsters/tibiopedia/superior_death_minion.xml" />
+	<monster name="Swan Maiden" file="monsters/tibiopedia/swan_maiden.xml" />
+	<monster name="Tainted Soul" file="monsters/tibiopedia/tainted_soul.xml" />
+	<monster name="Tainted Soul Splinter" file="monsters/tibiopedia/tainted_soul_splinter.xml" />
+	<monster name="Tame Terror Bird" file="monsters/tibiopedia/tame_terror_bird.xml" />
+	<monster name="Tamed Frazzlemaw" file="monsters/tibiopedia/tamed_frazzlemaw.xml" />
+	<monster name="Tamru The Black" file="monsters/tibiopedia/tamru_the_black.xml" />
+	<monster name="Tarbaz" file="monsters/tibiopedia/tarbaz.xml" />
+	<monster name="Tazhadur" file="monsters/tibiopedia/tazhadur.xml" />
+	<monster name="Teneshpar" file="monsters/tibiopedia/teneshpar.xml" />
+	<monster name="Tentacle of the Deep Terror" file="monsters/tibiopedia/tentacle_of_the_deep_terror.xml" />
+	<monster name="Thanatursus" file="monsters/tibiopedia/thanatursus.xml" />
+	<monster name="Thawing Dragon Lord" file="monsters/tibiopedia/thawing_dragon_lord.xml" />
+	<monster name="The Armored Voidborn" file="monsters/tibiopedia/the_armored_voidborn.xml" />
+	<monster name="The Baron from Below" file="monsters/tibiopedia/the_baron_from_below.xml" />
+	<monster name="The Blazing Rose" file="monsters/tibiopedia/the_blazing_rose.xml" />
+	<monster name="The Blazing Time Guardian" file="monsters/tibiopedia/the_blazing_time_guardian.xml" />
+	<monster name="The Book of Death" file="monsters/tibiopedia/the_book_of_death.xml" />
+	<monster name="The Brainstealer" file="monsters/tibiopedia/the_brainstealer.xml" />
+	<monster name="The Cold of Winter" file="monsters/tibiopedia/the_cold_of_winter.xml" />
+	<monster name="The Corruptor" file="monsters/tibiopedia/the_corruptor.xml" />
+	<monster name="The Corruptor of Souls" file="monsters/tibiopedia/the_corruptor_of_souls.xml" />
+	<monster name="The Count of the Core" file="monsters/tibiopedia/the_count_of_the_core.xml" />
+	<monster name="The Destruction" file="monsters/tibiopedia/the_destruction.xml" />
+	<monster name="The Devourer of Secrets" file="monsters/tibiopedia/the_devourer_of_secrets.xml" />
+	<monster name="The Diamond Blossom" file="monsters/tibiopedia/the_diamond_blossom.xml" />
+	<monster name="The Draccoon" file="monsters/tibiopedia/the_draccoon.xml" />
+	<monster name="The Dread Maiden" file="monsters/tibiopedia/the_dread_maiden.xml" />
+	<monster name="The Duke of the Depths" file="monsters/tibiopedia/the_duke_of_the_depths.xml" />
+	<monster name="The End Of Days" file="monsters/tibiopedia/the_end_of_days.xml" />
+	<monster name="The Enraged Thorn Knight" file="monsters/tibiopedia/the_enraged_thorn_knight.xml" />
+	<monster name="The False God" file="monsters/tibiopedia/the_false_god.xml" />
+	<monster name="The Fear Feaster" file="monsters/tibiopedia/the_fear_feaster.xml" />
+	<monster name="The Fire Empowered Duke" file="monsters/tibiopedia/the_fire_empowered_duke.xml" />
+	<monster name="The First Dragon" file="monsters/tibiopedia/the_first_dragon.xml" />
+	<monster name="The Flaming Orchid" file="monsters/tibiopedia/the_flaming_orchid.xml" />
+	<monster name="The Forgemaster" file="monsters/tibiopedia/the_forgemaster.xml" />
+	<monster name="The Freezing Time Guardian" file="monsters/tibiopedia/the_freezing_time_guardian.xml" />
+	<monster name="The Fryclops" file="monsters/tibiopedia/the_fryclops.xml" />
+	<monster name="The Gravedigger" file="monsters/tibiopedia/the_gravedigger.xml" />
+	<monster name="The Great Schnitzel" file="monsters/tibiopedia/the_great_schnitzel.xml" />
+	<monster name="The Heat of Summer" file="monsters/tibiopedia/the_heat_of_summer.xml" />
+	<monster name="The Hunger" file="monsters/tibiopedia/the_hunger.xml" />
+	<monster name="The Hungerer" file="monsters/tibiopedia/the_hungerer.xml" />
+	<monster name="The Hungry Baron from Below" file="monsters/tibiopedia/the_hungry_baron_from_below.xml" />
+	<monster name="The Keeper" file="monsters/tibiopedia/the_keeper.xml" />
+	<monster name="The Last Lore Keeper" file="monsters/tibiopedia/the_last_lore_keeper.xml" />
+	<monster name="The Lily of Night" file="monsters/tibiopedia/the_lily_of_night.xml" />
+	<monster name="The Lord of the Lice" file="monsters/tibiopedia/the_lord_of_the_lice.xml" />
+	<monster name="The Manhunter" file="monsters/tibiopedia/the_manhunter.xml" />
+	<monster name="The Mean Masher" file="monsters/tibiopedia/the_mean_masher.xml" />
+	<monster name="The Mega Magmaoid" file="monsters/tibiopedia/the_mega_magmaoid.xml" />
+	<monster name="The Monster" file="monsters/tibiopedia/the_monster.xml" />
+	<monster name="The Moonlight Aster" file="monsters/tibiopedia/the_moonlight_aster.xml" />
+	<monster name="The Moonsnow Magnolia" file="monsters/tibiopedia/the_moonsnow_magnolia.xml" />
+	<monster name="The Mutated Pumpkin" file="monsters/tibiopedia/the_mutated_pumpkin.xml" />
+	<monster name="The Nightmare Beast" file="monsters/tibiopedia/the_nightmare_beast.xml" />
+	<monster name="The Pale Worm" file="monsters/tibiopedia/the_pale_worm.xml" />
+	<monster name="The Primal Menace" file="monsters/tibiopedia/the_primal_menace.xml" />
+	<monster name="The Rage" file="monsters/tibiopedia/the_rage.xml" />
+	<monster name="The Ravager" file="monsters/tibiopedia/the_ravager.xml" />
+	<monster name="The Red Knight" file="monsters/tibiopedia/the_red_knight.xml" />
+	<monster name="The Remorseless Corruptor" file="monsters/tibiopedia/the_remorseless_corruptor.xml" />
+	<monster name="The Rest of Ratha" file="monsters/tibiopedia/the_rest_of_ratha.xml" />
+	<monster name="The Rootkraken" file="monsters/tibiopedia/the_rootkraken.xml" />
+	<monster name="The Sandking" file="monsters/tibiopedia/the_sandking.xml" />
+	<monster name="The Scion of Havoc" file="monsters/tibiopedia/the_scion_of_havoc.xml" />
+	<monster name="The Scourge of Oblivion" file="monsters/tibiopedia/the_scourge_of_oblivion.xml" />
+	<monster name="The Scourge of Oblivion (Blue)" file="monsters/tibiopedia/the_scourge_of_oblivion_blue.xml" />
+	<monster name="The Scourge of Oblivion (Red)" file="monsters/tibiopedia/the_scourge_of_oblivion_red.xml" />
+	<monster name="The Shatterer" file="monsters/tibiopedia/the_shatterer.xml" />
+	<monster name="The Shielded Thorn Knight" file="monsters/tibiopedia/the_shielded_thorn_knight.xml" />
+	<monster name="The Sinister Hermit" file="monsters/tibiopedia/the_sinister_hermit.xml" />
+	<monster name="The Souldespoiler" file="monsters/tibiopedia/the_souldespoiler.xml" />
+	<monster name="The Source of Corruption" file="monsters/tibiopedia/the_source_of_corruption.xml" />
+	<monster name="The Spellstealer" file="monsters/tibiopedia/the_spellstealer.xml" />
+	<monster name="The Spellstealer (Green)" file="monsters/tibiopedia/the_spellstealer_green.xml" />
+	<monster name="The Spellstealer (Red)" file="monsters/tibiopedia/the_spellstealer_red.xml" />
+	<monster name="The Time Guardian" file="monsters/tibiopedia/the_time_guardian.xml" />
+	<monster name="The Unarmored Voidborn" file="monsters/tibiopedia/the_unarmored_voidborn.xml" />
+	<monster name="The Unwelcome" file="monsters/tibiopedia/the_unwelcome.xml" />
+	<monster name="The Voice of Ruin" file="monsters/tibiopedia/the_voice_of_ruin.xml" />
+	<monster name="The Welter" file="monsters/tibiopedia/the_welter.xml" />
+	<monster name="The Winter Bloom" file="monsters/tibiopedia/the_winter_bloom.xml" />
+	<monster name="Thieving Squirrel" file="monsters/tibiopedia/thieving_squirrel.xml" />
+	<monster name="Thorn Lily" file="monsters/tibiopedia/thorn_lily.xml" />
+	<monster name="Thorn Minion" file="monsters/tibiopedia/thorn_minion.xml" />
+	<monster name="Thorn Steed" file="monsters/tibiopedia/thorn_steed.xml" />
+	<monster name="Thundergiant" file="monsters/tibiopedia/thundergiant.xml" />
+	<monster name="Tibia Bug" file="monsters/tibiopedia/tibia_bug.xml" />
+	<monster name="Tibianus" file="monsters/tibiopedia/tibianus.xml" />
+	<monster name="Time Distortion" file="monsters/tibiopedia/time_distortion.xml" />
+	<monster name="Time Keeper" file="monsters/tibiopedia/time_keeper.xml" />
+	<monster name="Time Travelling Tourist" file="monsters/tibiopedia/time_travelling_tourist.xml" />
+	<monster name="Timedisplaced Anomaly" file="monsters/tibiopedia/timedisplaced_anomaly.xml" />
+	<monster name="Timedisplaced Anomaly (Banuta)" file="monsters/tibiopedia/timedisplaced_anomaly_banuta.xml" />
+	<monster name="Timedisplaced Anomaly (Warzone)" file="monsters/tibiopedia/timedisplaced_anomaly_warzone.xml" />
+	<monster name="Timira the Many-Headed" file="monsters/tibiopedia/timira_the_many_headed.xml" />
+	<monster name="Tin Lizzard of Lyxoph" file="monsters/tibiopedia/tin_lizzard_of_lyxoph.xml" />
+	<monster name="Titano Dragon" file="monsters/tibiopedia/titano_dragon.xml" />
+	<monster name="Tormentor" file="monsters/tibiopedia/tormentor.xml" />
+	<monster name="Toxic Swarm" file="monsters/tibiopedia/toxic_swarm.xml" />
+	<monster name="Toxic Tibia Troll" file="monsters/tibiopedia/toxic_tibia_troll.xml" />
+	<monster name="Trapped Soul" file="monsters/tibiopedia/trapped_soul.xml" />
+	<monster name="Travelling Merchant" file="monsters/tibiopedia/travelling_merchant.xml" />
+	<monster name="Tremendous Tyrant" file="monsters/tibiopedia/tremendous_tyrant.xml" />
+	<monster name="Tremor Worm" file="monsters/tibiopedia/tremor_worm.xml" />
+	<monster name="Troll Marauder" file="monsters/tibiopedia/troll_marauder.xml" />
+	<monster name="Troll-Trained Salamander" file="monsters/tibiopedia/troll_trained_salamander.xml" />
+	<monster name="Trollwut" file="monsters/tibiopedia/trollwut.xml" />
+	<monster name="Tromphonyte" file="monsters/tibiopedia/tromphonyte.xml" />
+	<monster name="Tropical Desolator" file="monsters/tibiopedia/tropical_desolator.xml" />
+	<monster name="True Dawnfire Asura" file="monsters/tibiopedia/true_dawnfire_asura.xml" />
+	<monster name="True Feverbloom Asura" file="monsters/tibiopedia/true_feverbloom_asura.xml" />
+	<monster name="True Frost Flower Asura" file="monsters/tibiopedia/true_frost_flower_asura.xml" />
+	<monster name="True Midnight Asura" file="monsters/tibiopedia/true_midnight_asura.xml" />
+	<monster name="Truffle" file="monsters/tibiopedia/truffle.xml" />
+	<monster name="Truffle Cook" file="monsters/tibiopedia/truffle_cook.xml" />
+	<monster name="Truffle Worker" file="monsters/tibiopedia/truffle_worker.xml" />
+	<monster name="Tunnel Devourer" file="monsters/tibiopedia/tunnel_devourer.xml" />
+	<monster name="Tunnel Tyrant" file="monsters/tibiopedia/tunnel_tyrant.xml" />
+	<monster name="Turbulent Elemental" file="monsters/tibiopedia/turbulent_elemental.xml" />
+	<monster name="Twisted Pooka" file="monsters/tibiopedia/twisted_pooka.xml" />
+	<monster name="Twisted Shaper" file="monsters/tibiopedia/twisted_shaper.xml" />
+	<monster name="Twisterror" file="monsters/tibiopedia/twisterror.xml" />
+	<monster name="Two-Headed Turtle" file="monsters/tibiopedia/two_headed_turtle.xml" />
+	<monster name="Tyrn" file="monsters/tibiopedia/tyrn.xml" />
+	<monster name="Tzumrah the Dazzler" file="monsters/tibiopedia/tzumrah_the_dazzler.xml" />
+	<monster name="Ugly Monster" file="monsters/tibiopedia/ugly_monster.xml" />
+	<monster name="Unaz the Mean" file="monsters/tibiopedia/unaz_the_mean.xml" />
+	<monster name="Unbeatable Dragon" file="monsters/tibiopedia/unbeatable_dragon.xml" />
+	<monster name="Unbound Blightwalker" file="monsters/tibiopedia/unbound_blightwalker.xml" />
+	<monster name="Unbound Defiler" file="monsters/tibiopedia/unbound_defiler.xml" />
+	<monster name="Unbound Demon" file="monsters/tibiopedia/unbound_demon.xml" />
+	<monster name="Unbound Demon Outcast" file="monsters/tibiopedia/unbound_demon_outcast.xml" />
+	<monster name="Undead Elite Gladiator" file="monsters/tibiopedia/undead_elite_gladiator.xml" />
+	<monster name="Undead Pet of Chayenne" file="monsters/tibiopedia/undead_pet_of_chayenne.xml" />
+	<monster name="Undertaker" file="monsters/tibiopedia/undertaker.xml" />
+	<monster name="Unexpected" file="monsters/tibiopedia/unexpected.xml" />
+	<monster name="Uninvited" file="monsters/tibiopedia/uninvited.xml" />
+	<monster name="Unleashed Hex" file="monsters/tibiopedia/unleashed_hex.xml" />
+	<monster name="Unpleasant Dream" file="monsters/tibiopedia/unpleasant_dream.xml" />
+	<monster name="Unsolicited" file="monsters/tibiopedia/unsolicited.xml" />
+	<monster name="Unstable Spark" file="monsters/tibiopedia/unstable_spark.xml" />
+	<monster name="Unwanted" file="monsters/tibiopedia/unwanted.xml" />
+	<monster name="Urmahlullu the Immaculate" file="monsters/tibiopedia/urmahlullu_the_immaculate.xml" />
+	<monster name="Urmahlullu the Tamed" file="monsters/tibiopedia/urmahlullu_the_tamed.xml" />
+	<monster name="Urmahlullu the Weakened" file="monsters/tibiopedia/urmahlullu_the_weakened.xml" />
+	<monster name="Used Food Wagon" file="monsters/tibiopedia/used_food_wagon.xml" />
+	<monster name="Usurper Archer" file="monsters/tibiopedia/usurper_archer.xml" />
+	<monster name="Usurper Commander" file="monsters/tibiopedia/usurper_commander.xml" />
+	<monster name="Usurper Knight" file="monsters/tibiopedia/usurper_knight.xml" />
+	<monster name="Usurper Warlock" file="monsters/tibiopedia/usurper_warlock.xml" />
+	<monster name="Utua Stone Sting" file="monsters/tibiopedia/utua_stone_sting.xml" />
+	<monster name="Vampire Bat" file="monsters/tibiopedia/vampire_bat.xml" />
+	<monster name="Vampiric Blood" file="monsters/tibiopedia/vampiric_blood.xml" />
+	<monster name="Varg" file="monsters/tibiopedia/varg.xml" />
+	<monster name="Varnished Diremaw" file="monsters/tibiopedia/varnished_diremaw.xml" />
+	<monster name="Vemiath" file="monsters/tibiopedia/vemiath.xml" />
+	<monster name="Venerable Foam Stalker" file="monsters/tibiopedia/venerable_foam_stalker.xml" />
+	<monster name="Venerable Girtablilu" file="monsters/tibiopedia/venerable_girtablilu.xml" />
+	<monster name="Vengar" file="monsters/tibiopedia/vengar.xml" />
+	<monster name="Vermin Swarm" file="monsters/tibiopedia/vermin_swarm.xml" />
+	<monster name="Vexclaw" file="monsters/tibiopedia/vexclaw.xml" />
+	<monster name="Vibrant Phantom" file="monsters/tibiopedia/vibrant_phantom.xml" />
+	<monster name="Vicious Ink Splash" file="monsters/tibiopedia/vicious_ink_splash.xml" />
+	<monster name="Vicious Lich" file="monsters/tibiopedia/vicious_lich.xml" />
+	<monster name="Vile Destroyer" file="monsters/tibiopedia/vile_destroyer.xml" />
+	<monster name="Vilear" file="monsters/tibiopedia/vilear.xml" />
+	<monster name="Vladrukh" file="monsters/tibiopedia/vladrukh.xml" />
+	<monster name="Voidshard" file="monsters/tibiopedia/voidshard.xml" />
+	<monster name="Vok the Freakish" file="monsters/tibiopedia/vok_the_freakish.xml" />
+	<monster name="Wafer Paper Butterfly" file="monsters/tibiopedia/wafer_paper_butterfly.xml" />
+	<monster name="Walking Dread" file="monsters/tibiopedia/walking_dread.xml" />
+	<monster name="Walking Pillar" file="monsters/tibiopedia/walking_pillar.xml" />
+	<monster name="Wandering Pillar" file="monsters/tibiopedia/wandering_pillar.xml" />
+	<monster name="Wandering Prospector" file="monsters/tibiopedia/wandering_prospector.xml" />
+	<monster name="War Servant" file="monsters/tibiopedia/war_servant.xml" />
+	<monster name="Wardragon" file="monsters/tibiopedia/wardragon.xml" />
+	<monster name="Warm Fire" file="monsters/tibiopedia/warm_fire.xml" />
+	<monster name="Wasp (Retro)" file="monsters/tibiopedia/wasp_retro.xml" />
+	<monster name="Weak Eclipse Knight" file="monsters/tibiopedia/weak_eclipse_knight.xml" />
+	<monster name="Weak Harbinger of Darkness" file="monsters/tibiopedia/weak_harbinger_of_darkness.xml" />
+	<monster name="Weak Soul" file="monsters/tibiopedia/weak_soul.xml" />
+	<monster name="Weak Spawn of Despair" file="monsters/tibiopedia/weak_spawn_of_despair.xml" />
+	<monster name="Weakened Demon" file="monsters/tibiopedia/weakened_demon.xml" />
+	<monster name="Weakened Frazzlemaw" file="monsters/tibiopedia/weakened_frazzlemaw.xml" />
+	<monster name="Weakened Glooth Horror" file="monsters/tibiopedia/weakened_glooth_horror.xml" />
+	<monster name="Weakened Shlorg" file="monsters/tibiopedia/weakened_shlorg.xml" />
+	<monster name="Weeping Soul" file="monsters/tibiopedia/weeping_soul.xml" />
+	<monster name="Werebadger" file="monsters/tibiopedia/werebadger.xml" />
+	<monster name="Werebear" file="monsters/tibiopedia/werebear.xml" />
+	<monster name="Wereboar" file="monsters/tibiopedia/wereboar.xml" />
+	<monster name="Werecrocodile" file="monsters/tibiopedia/werecrocodile.xml" />
+	<monster name="Werefox" file="monsters/tibiopedia/werefox.xml" />
+	<monster name="Werehyaena" file="monsters/tibiopedia/werehyaena.xml" />
+	<monster name="Werehyaena Shaman" file="monsters/tibiopedia/werehyaena_shaman.xml" />
+	<monster name="Werelion" file="monsters/tibiopedia/werelion.xml" />
+	<monster name="Werelioness" file="monsters/tibiopedia/werelioness.xml" />
+	<monster name="Werepanther" file="monsters/tibiopedia/werepanther.xml" />
+	<monster name="Weretiger" file="monsters/tibiopedia/weretiger.xml" />
+	<monster name="Whirling Blades" file="monsters/tibiopedia/whirling_blades.xml" />
+	<monster name="White Lion" file="monsters/tibiopedia/white_lion.xml" />
+	<monster name="White Pale" file="monsters/tibiopedia/white_pale.xml" />
+	<monster name="White Tiger" file="monsters/tibiopedia/white_tiger.xml" />
+	<monster name="White Weretiger" file="monsters/tibiopedia/white_weretiger.xml" />
+	<monster name="Wild Knowledge" file="monsters/tibiopedia/wild_knowledge.xml" />
+	<monster name="Wildly Glowing Plant" file="monsters/tibiopedia/wildly_glowing_plant.xml" />
+	<monster name="Wildness of Urmahlullu" file="monsters/tibiopedia/wildness_of_urmahlullu.xml" />
+	<monster name="Willi Wasp" file="monsters/tibiopedia/willi_wasp.xml" />
+	<monster name="Winged Jaracal" file="monsters/tibiopedia/winged_jaracal.xml" />
+	<monster name="Wisdom of Urmahlullu" file="monsters/tibiopedia/wisdom_of_urmahlullu.xml" />
+	<monster name="Wolf (Retro)" file="monsters/tibiopedia/wolf_retro.xml" />
+	<monster name="Woodling" file="monsters/tibiopedia/woodling.xml" />
+	<monster name="Worker Imp" file="monsters/tibiopedia/worker_imp.xml" />
+	<monster name="World Devourer" file="monsters/tibiopedia/world_devourer.xml" />
+	<monster name="Wormling" file="monsters/tibiopedia/wormling.xml" />
+	<monster name="Wounded Cave Draptor" file="monsters/tibiopedia/wounded_cave_draptor.xml" />
+	<monster name="Wrathful Archivist" file="monsters/tibiopedia/wrathful_archivist.xml" />
+	<monster name="Writhing Mass" file="monsters/tibiopedia/writhing_mass.xml" />
+	<monster name="Xogixath" file="monsters/tibiopedia/xogixath.xml" />
+	<monster name="Yalahari Despoiler" file="monsters/tibiopedia/yalahari_despoiler.xml" />
+	<monster name="Yellow Toilet Paper Man" file="monsters/tibiopedia/yellow_toilet_paper_man.xml" />
+	<monster name="Yellow Woodworm" file="monsters/tibiopedia/yellow_woodworm.xml" />
+	<monster name="Yirkas Blue Scales" file="monsters/tibiopedia/yirkas_blue_scales.xml" />
+	<monster name="Yorik Youngbook" file="monsters/tibiopedia/yorik_youngbook.xml" />
+	<monster name="Young Goanna" file="monsters/tibiopedia/young_goanna.xml" />
+	<monster name="Ysbasra" file="monsters/tibiopedia/ysbasra.xml" />
+	<monster name="Zamulosh" file="monsters/tibiopedia/zamulosh.xml" />
+	<monster name="Zanakeph" file="monsters/tibiopedia/zanakeph.xml" />
+	<monster name="Zarcorix of Yalahar" file="monsters/tibiopedia/zarcorix_of_yalahar.xml" />
+	<monster name="Zharvorin's Spirit" file="monsters/tibiopedia/zharvorin_s_spirit.xml" />
+	<monster name="Zorvorax" file="monsters/tibiopedia/zorvorax.xml" />
+</monsters>

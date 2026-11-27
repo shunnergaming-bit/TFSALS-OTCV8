@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Falcon_Knight), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Falcon Knight" nameDescription="a falcon knight" race="blood" experience="6300" speed="220">
+	<health now="9000" max="9000" />
+	<look type="1071" head="57" body="96" legs="38" feet="105" addons="1" corpse="31277" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="earth" interval="2000" chance="18" radius="2" target="0" min="-400" max="-500">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="holy" interval="2000" chance="14" length="5" spread="0" min="-290" max="-360">
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+	</attacks>
+	<defenses armor="86" defense="86" />
+	<elements>
+		<element deathPercent="50" />
+		<element physicalPercent="30" />
+		<element holyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Mmmhaarrrgh!" />
+	</voices>
+	<loot>
+		<item id="2671" countmax="8" chance="70080" /><!-- ham -->
+		<item id="5944" chance="35000" /><!-- soul orb -->
+		<item id="7590" countmax="3" chance="33000" /><!-- great mana potion -->
+		<item id="7591" countmax="3" chance="33000" /><!-- great health potion -->
+		<item id="2150" countmax="3" chance="24950" /><!-- small amethyst -->
+		<item id="7368" countmax="10" chance="24670" /><!-- assassin star -->
+		<item id="2145" countmax="3" chance="15700" /><!-- small diamond -->
+		<item id="2147" countmax="3" chance="15333" /><!-- small ruby -->
+		<item id="2149" countmax="3" chance="15110" /><!-- small emerald -->
+		<item id="7365" countmax="15" chance="14480" /><!-- onyx arrow -->
+		<item id="9970" countmax="3" chance="4580" /><!-- small topaz -->
+		<item id="7413" chance="3000" /><!-- titan axe -->
+		<item id="7633" chance="3000" /><!-- giant shimmering pearl -->
+		<item id="7452" chance="2200" /><!-- spiked squelcher -->
+		<item id="2476" chance="1980" /><!-- knight armor -->
+		<item id="31479" chance="1250" /><!-- falcon crest -->
+		<item id="2454" chance="1230" /><!-- war axe -->
+		<item id="2153" chance="1060" /><!-- violet gem -->
+		<item id="31478" chance="990" /><!-- damaged armor plates -->
+		<item id="2155" chance="880" /><!-- green gem -->
+		<item id="2466" chance="840" /><!-- golden armor -->
+		<item id="2514" chance="620" /><!-- mastermind shield -->
+		<item id="2452" chance="460" /><!-- heavy mace -->
+		<item id="2578" chance="370" /><!-- closed trap -->
+		<item id="2136" chance="100" /><!-- demonbone amulet -->
+	</loot>
+</monster>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Squid_Warden), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Squid Warden" nameDescription="a squid warden" race="undead" experience="15300" speed="430">
+	<health now="16500" max="16500" />
+	<look type="1059" head="9" body="21" legs="3" feet="57" corpse="31442" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-300" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-100" max="-200">
+			<attribute key="shootEffect" value="ice" />
+		</attack>
+		<attack name="ice" interval="2000" chance="10" range="7" min="-200" max="-680">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="2000" chance="10" length="3" spread="2" min="-200" max="-375">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="2000" chance="12" range="7" radius="3" target="0" min="-230" max="-480">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="icetornado" />
+		</attack>
+	</attacks>
+	<defenses armor="78" defense="40" />
+	<elements>
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity ice="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="The blood in your veins shall freeze!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="57" chance="11000" /><!-- platinum coin -->
+		<item id="31226" countmax="4" chance="800" /><!-- glowing rune -->
+		<item id="2146" countmax="4" chance="900" /><!-- small sapphire -->
+		<item id="10578" countmax="4" chance="11000" /><!-- frosty heart -->
+		<item id="7441" chance="20000" /><!-- ice cube -->
+		<item id="31224" chance="20000" /><!-- inkwell -->
+		<item id="8473" countmax="4" chance="10003" /><!-- ultimate health potion -->
+		<item id="26029" countmax="4" chance="10003" /><!-- ultimate mana potion -->
+		<item id="2396" chance="500" /><!-- ice rapier -->
+		<item id="7902" chance="400" /><!-- glacier mask -->
+		<item id="10580" countmax="4" chance="10001" /><!-- piece of dead brain -->
+		<item id="7449" chance="300" /><!-- crystal sword -->
+		<item id="7897" chance="150" /><!-- glacier robe -->
+		<item id="7896" chance="150" /><!-- glacier kilt -->
+		<item id="23565" countmax="4" chance="10002" /><!-- slime heart -->
+	</loot>
+</monster>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Werebear), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Werebear" nameDescription="a werebear" race="blood" experience="2100" speed="220">
+	<health now="2400" max="2400" />
+	<look type="720" corpse="24666" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="275" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="50" max="-485" />
+		<attack name="lifedrain" interval="2000" chance="15" radius="4" target="0" min="-65" max="-335">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="30">
+		<defense name="healing" interval="2000" chance="25" min="50" max="100">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="50" />
+		<element deathPercent="45" />
+		<element energyPercent="15" />
+		<element icePercent="10" />
+		<element physicalPercent="5" />
+		<element holyPercent="-5" />
+		<element firePercent="-5" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="GROOOWL" yell="1" />
+		<voice sentence="GRRR" yell="1" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="97000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="97000" /><!-- gold coin -->
+		<item id="2148" countmax="42" chance="97000" /><!-- gold coin -->
+		<item id="2152" countmax="5" chance="18200" /><!-- platinum coin -->
+		<item id="7591" countmax="2" chance="1200" /><!-- great health potion -->
+		<item id="8473" chance="2210" /><!-- ultimate health potion -->
+		<item id="7590" chance="1200" /><!-- great mana potion -->
+		<item id="5896" chance="800" /><!-- bear paw -->
+		<item id="2671" countmax="2" chance="1900" /><!-- ham -->
+		<item id="5902" chance="450" /><!-- honeycomb -->
+		<item id="24713" chance="580" /><!-- werebear fur -->
+		<item id="7439" chance="800" /><!-- berserk potion -->
+		<item id="24712" chance="560" /><!-- werebear skull -->
+		<item id="2197" chance="430" /><!-- stone skin amulet -->
+		<item id="7419" chance="120" /><!-- dreaded cleaver -->
+		<item id="24741" chance="300" /><!-- fur armor -->
+		<item id="7432" chance="400" /><!-- furry club -->
+		<item id="24716" chance="100" /><!-- werewolf amulet -->
+		<item id="7383" chance="200" /><!-- relic sword -->
+		<item id="7452" chance="300" /><!-- spiked squelcher -->
+		<item id="2169" chance="400" /><!-- time ring -->
+		<item id="24759" chance="200" /><!-- werebear trophy -->
+		<item id="24739" chance="200" /><!-- moonlight crystals -->
+	</loot>
+</monster>

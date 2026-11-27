@@ -1,0 +1,14 @@
+{
+  "name": "AvQest",
+  "author": "Graham Meade / GemFonts 98 / Imitation Warehouse",
+  "source": "https://www.1001fonts.com/avqest-font.html",
+  "download": "https://www.1001fonts.com/download/avqest.zip",
+  "license_file": "1001fonts-avqest-eula.txt",
+  "license_status": "Current downloaded package contains the 1001Fonts FFC license, permitting commercial usage, conversion without other modifications, and embedding in applications. Standalone public redistribution requires author permission. Older mirrors preserve a noncommercial testware notice; confirm with rights holder if stricter clearance is required.",
+  "checked_on": "2026-09-17",
+  "sha256": {
+    "1001fonts-avqest-eula.txt": "83c467a399e84ec2e21852a4514401d4378be172705dee00f400303cf623e8af",
+    "AvQest.ttf": "5929a5fd6c16df17069ed7cf57b6ff61bbe3c959d9ef59b30120a3845d98fee6",
+    "avqest.zip": "078fd46758a85ca5d408a01b9b95059e6bf3bd749e938e1b22277df196525c78"
+  }
+}

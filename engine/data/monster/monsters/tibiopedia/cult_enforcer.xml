@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cult_Enforcer), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Cult Enforcer" nameDescription="a cult enforcer" race="blood" experience="1000" speed="260">
+	<health now="1000" max="1000" />
+	<look type="134" head="95" body="19" legs="57" feet="76" addons="1" corpse="24673" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="10" max="-360" />
+	</attacks>
+	<defenses armor="30" defense="50">
+		<defense name="healing" interval="4000" chance="25" min="150" max="200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="No one will stop us!" />
+	</voices>
+	<loot>
+		<item id="2543" countmax="10" chance="90450" /><!-- bolt -->
+		<item id="2148" countmax="30" chance="75410" /><!-- gold coin -->
+		<item id="2681" chance="15400" /><!-- grapes -->
+		<item id="7591" countmax="2" chance="12340" /><!-- great health potion -->
+		<item id="2666" chance="5000" /><!-- meat -->
+		<item id="2455" chance="830" /><!-- crossbow -->
+		<item id="2652" chance="760" /><!-- green tunic -->
+		<item id="2164" chance="700" /><!-- might ring -->
+		<item id="2120" chance="1000" /><!-- rope -->
+		<item id="2661" chance="1000" /><!-- scarf -->
+		<item id="1949" chance="830" /><!-- scroll -->
+		<item id="2145" chance="830" /><!-- small diamond -->
+		<item id="2391" chance="130" /><!-- war hammer -->
+		<item id="2381" chance="830" /><!-- halberd -->
+		<item id="2515" chance="330" /><!-- guardian shield -->
+		<item id="2477" chance="230" /><!-- knight legs -->
+		<item id="2475" chance="200" /><!-- warrior helmet -->
+	</loot>
+</monster>

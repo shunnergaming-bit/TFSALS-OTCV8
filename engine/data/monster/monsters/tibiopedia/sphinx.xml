@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sphinx), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Sphinx" nameDescription="a sphinx" race="blood" experience="6980" speed="290">
+	<health now="8500" max="8500" />
+	<look type="1188" body="39" feet="3" addons="1" corpse="34042" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="10" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="fire" interval="2000" chance="30" length="6" spread="0" min="-200" max="-500">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="holy" interval="2000" chance="35" range="5" radius="3" target="1" min="-100" max="-350">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="25" radius="3" target="0" min="-200" max="-400">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="82" />
+	<elements>
+		<element holyPercent="15" />
+		<element firePercent="10" />
+		<element deathPercent="-12" />
+		<element icePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="3" chance="100000" /><!-- platinum coin -->
+		<item id="34093" chance="9300" /><!-- sphinx feather -->
+		<item id="7890" chance="7000" /><!-- magma amulet -->
+		<item id="34094" chance="5500" /><!-- sphinx tiara -->
+		<item id="7891" chance="3600" /><!-- magma boots -->
+		<item id="7889" chance="3500" /><!-- lightning pendant -->
+		<item id="7901" chance="3100" /><!-- lightning headband -->
+		<item id="8920" chance="2900" /><!-- wand of starstorm -->
+		<item id="18390" chance="1800" /><!-- wand of defiance -->
+		<item id="7900" chance="1400" /><!-- magma monocle -->
+		<item id="7894" chance="1300" /><!-- magma legs -->
+	</loot>
+</monster>

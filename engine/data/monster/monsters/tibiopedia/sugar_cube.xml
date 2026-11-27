@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sugar_Cube), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Sugar Cube" nameDescription="a sugar cube" race="undead" experience="19" speed="480">
+	<health now="68" max="68" />
+	<look type="1753" corpse="53353" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="28" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1" />
+	</attacks>
+	<defenses armor="8" defense="5" />
+	<elements>
+		<element earthPercent="20" />
+		<element icePercent="5" />
+		<element energyPercent="-10" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="No I don't work in the mines right now. That's my day off." />
+		<voice sentence="Catch me if you can!" />
+		<voice sentence="No touching please." />
+	</voices>
+</monster>

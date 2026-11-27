@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Noble_Pet_of_Chayenne), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Noble Pet of Chayenne" nameDescription="a noble pet of chayenne" race="blood" experience="0" speed="220">
+	<health now="1900" max="1900" />
+	<look type="39" corpse="5984" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-220" />
+		<attack name="fire" interval="2000" chance="15" radius="3" target="0" min="-100" max="-200">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" length="7" spread="3" min="-150" max="-250">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" radius="3" target="0" min="-20" max="-20">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="25" />
+	<voices interval="5000" chance="10">
+		<voice sentence="YOU WILL BURN!" yell="1" />
+		<voice sentence="DON'T TOUCH HER, FOOLS!." yell="1" />
+	</voices>
+</monster>

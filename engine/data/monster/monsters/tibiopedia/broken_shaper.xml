@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Broken_Shaper), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Broken Shaper" nameDescription="a broken shaper" race="blood" experience="1800" speed="230">
+	<health now="2200" max="2200" />
+	<look type="932" head="94" body="76" feet="82" corpse="27724" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="98" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+		<attack name="physical" interval="2000" chance="35" range="7" min="0" max="-150">
+			<attribute key="shootEffect" value="smallstone" />
+		</attack>
+		<attack name="physical" interval="2000" chance="35" length="5" spread="0" min="0" max="-100">
+			<attribute key="areaEffect" value="rednote" />
+		</attack>
+	</attacks>
+	<defenses armor="37" defense="25">
+		<defense name="speed" interval="2000" chance="10" speedchange="336" duration="2000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="healing" interval="2000" chance="15" min="0" max="250">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="30" />
+		<element holyPercent="20" />
+		<element icePercent="20" />
+		<element physicalPercent="10" />
+		<element energyPercent="-15" />
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="&lt;grunt&gt;" />
+		<voice sentence="Raar!!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="65" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="2" chance="70320" /><!-- platinum coin -->
+		<item id="27039" countmax="2" chance="20000" /><!-- cave turnip -->
+		<item id="27040" chance="17000" /><!-- ancient belt buckle -->
+		<item id="27041" chance="20000" /><!-- cracked alabaster vase -->
+		<item id="27042" chance="13000" /><!-- rhino horn carving -->
+		<item id="27046" chance="4000" /><!-- ancient coin -->
+		<item id="2260" chance="15000" /><!-- blank rune -->
+		<item id="2666" countmax="2" chance="50320" /><!-- meat -->
+		<item id="5022" countmax="2" chance="5000" /><!-- orichalcum pearl -->
+		<item id="5912" countmax="2" chance="1000" /><!-- blue piece of cloth -->
+		<item id="5913" countmax="2" chance="5000" /><!-- brown piece of cloth -->
+		<item id="5914" countmax="2" chance="2000" /><!-- yellow piece of cloth -->
+		<item id="2195" chance="230" /><!-- boots of haste -->
+		<item id="7591" chance="7000" /><!-- great health potion -->
+		<item id="2396" chance="1000" /><!-- ice rapier -->
+		<item id="2162" chance="1000" /><!-- magic light wand -->
+		<item id="24849" chance="4200" /><!-- onyx chip -->
+		<item id="2214" chance="2000" /><!-- ring of healing -->
+		<item id="2147" chance="3000" /><!-- small ruby -->
+		<item id="2146" chance="5000" /><!-- small sapphire -->
+		<item id="2789" countmax="5" chance="6500" /><!-- brown mushroom -->
+	</loot>
+</monster>

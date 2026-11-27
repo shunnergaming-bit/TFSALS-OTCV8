@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Tamru_The_Black), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Tamru The Black" nameDescription="Tamru The Black" race="blood" experience="11200" speed="220">
+	<health now="15500" max="15500" />
+	<look type="1646" head="76" legs="114" feet="75" addons="3" corpse="48660" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-550" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-210" max="-480">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" range="7" radius="3" target="1" min="-350" max="-400">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" range="7" min="-310" max="-350">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="manadrain" interval="2000" chance="15" range="7" min="-350" max="-410">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" range="7" radius="3" target="1" min="-230" max="-390">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="ice" interval="2000" chance="15" range="7" min="-460" max="-540">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="48" defense="54" />
+	<elements>
+		<element holyPercent="20" />
+		<element icePercent="20" />
+	</elements>
+	<immunities>
+		<immunity energy="1" />
+	</immunities>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2145" chance="20000" /><!-- small diamond -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="35425" chance="20000" /><!-- white gem -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="32717" chance="20000" /><!-- giant sapphire -->
+		<item id="48721" chance="20000" /><!-- weretiger tooth -->
+		<item id="7889" chance="20000" /><!-- lightning pendant -->
+		<item id="2445" chance="20000" /><!-- crystal mace -->
+		<item id="7456" chance="20000" /><!-- noble axe -->
+		<item id="2656" chance="20000" /><!-- blue robe -->
+		<item id="48730" chance="20000" /><!-- moon compass -->
+		<item id="48723" chance="20000" /><!-- silver moon coin -->
+		<item id="48727" chance="20000" /><!-- moon pin -->
+		<item id="24739" chance="20000" /><!-- moonlight crystals -->
+	</loot>
+</monster>

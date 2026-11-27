@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Planedweller), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Planedweller" nameDescription="a planedweller" race="blood" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="1291" corpse="24673" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1200" />
+	</attacks>
+	<defenses armor="8" defense="8" />
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity holy="1" />
+		<immunity ice="1" />
+		<immunity physical="1" />
+	</immunities>
+	<loot>
+		<item id="35959" chance="10420" /><!-- blue marble -->
+		<item id="35961" chance="8590" /><!-- red marble -->
+		<item id="35960" chance="6250" /><!-- green marble -->
+		<item id="35962" chance="4950" /><!-- onyx marble -->
+		<item id="35963" chance="4950" /><!-- versicoloured marble -->
+		<item id="35964" chance="4430" /><!-- turquoise marble -->
+		<item id="30263" chance="4170" /><!-- withered pauldrons -->
+		<item id="35966" chance="2080" /><!-- orange marble -->
+		<item id="35965" chance="1820" /><!-- golden marble -->
+		<item id="35967" chance="780" /><!-- psychedelic marble -->
+	</loot>
+</monster>

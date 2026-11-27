@@ -1,0 +1,12 @@
+# Normalize source code before commits
+*.lua eol=lf 
+*.txt eol=lf 
+*.ot* eol=lf 
+*.cpp eol=lf 
+*.h   eol=lf 
+
+# tfs1098: binaria, ktorych nie wolno normalizowac (nadpisuja "*.ot* eol=lf" wyzej)
+*.otb  binary
+*.otbm binary
+*.dat  binary
+*.spr  binary

@@ -1,0 +1,7 @@
+Font
+  name: bildad-verdana-9px
+  texture: bildad-verdana-9px
+  height: 13
+  glyph-size: 11 13
+  space-width: 3
+  spacing: 0 -4

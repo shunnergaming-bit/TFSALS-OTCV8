@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Darklight_Source), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Darklight Source" nameDescription="a darklight source" race="undead" experience="20870" speed="440">
+	<health now="31550" max="31550" />
+	<look type="1660" corpse="48831" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1200" />
+		<attack name="energy" interval="2500" chance="20" length="8" spread="3" min="-1400" max="-1650">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="holy" interval="2500" chance="20" radius="5" target="0" min="-1500" max="-1600">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="energy" interval="2500" chance="15" radius="5" target="0" min="-1300" max="-1500">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="115" defense="115" />
+	<elements>
+		<element energyPercent="55" />
+		<element icePercent="40" />
+		<element physicalPercent="-10" />
+		<element earthPercent="-10" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="*Fzzzopp!*" />
+	</voices>
+	<loot>
+		<item id="2160" chance="5214" /><!-- crystal coin -->
+		<item id="48841" chance="13215" /><!-- dark obsidian splinter -->
+		<item id="48844" chance="7570" /><!-- darklight core -->
+		<item id="2146" countmax="2" chance="5644" /><!-- small sapphire -->
+		<item id="2158" chance="12909" /><!-- blue gem -->
+		<item id="12613" chance="11596" /><!-- twiceslicer -->
+		<item id="35425" chance="13964" /><!-- white gem -->
+	</loot>
+</monster>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Lord_of_the_Lice), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Lord of the Lice" nameDescription="The Lord of the Lice" race="blood" experience="0" speed="230">
+	<health now="80000" max="80000" />
+	<look type="305" corpse="9871" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-550" poison="100" />
+		<attack name="earth" interval="2000" chance="30" range="7" min="-120" max="-310">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="22" length="8" spread="3" min="-1800" max="-1800">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="15" radius="3" target="0" min="-80" max="-80">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="25" range="7" radius="7" target="0" min="-300" max="-420">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="speed" interval="2000" chance="20" range="7" speedchange="-600" duration="8000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30">
+		<defense name="healing" interval="2000" chance="9" min="250" max="550">
+			<attribute key="areaEffect" value="greenspark" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Feel the fever!" />
+		<voice sentence="Feeling queasy? Heeheehee!" />
+		<voice sentence="Swarm forth, minions!" />
+		<voice sentence="Pox upon you!" />
+		<voice sentence="Take your breath away!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="70" chance="100000" /><!-- gold coin -->
+		<item id="10585" chance="100000" /><!-- mutated rat tail -->
+		<item id="2152" countmax="10" chance="94830" /><!-- platinum coin -->
+		<item id="8473" countmax="10" chance="94830" /><!-- ultimate health potion -->
+		<item id="7590" countmax="10" chance="94830" /><!-- great mana potion -->
+		<item id="7591" countmax="10" chance="94830" /><!-- great health potion -->
+		<item id="2214" chance="100000" /><!-- ring of healing -->
+		<item id="2438" chance="25860" /><!-- epee -->
+		<item id="7884" chance="86200" /><!-- terra mantle -->
+	</loot>
+</monster>

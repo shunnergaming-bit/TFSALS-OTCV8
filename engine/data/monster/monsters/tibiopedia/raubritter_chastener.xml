@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Raubritter_Chastener), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Raubritter Chastener" nameDescription="a raubritter chastener" race="blood" experience="9500" speed="300">
+	<health now="10000" max="10000" />
+	<look type="1902" head="94" legs="21" feet="78" corpse="57680" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-500" />
+		<attack name="fire" interval="2000" chance="15" radius="3" target="0" min="-990" max="-1050">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" radius="3" target="0" min="-460" max="-550">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="holy" interval="2000" chance="15" radius="3" target="0" min="-470" max="-540">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" radius="3" target="0" min="-460" max="-530">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="80" defense="80" />
+	<elements>
+		<element icePercent="25" />
+		<element energyPercent="15" />
+		<element holyPercent="15" />
+		<element firePercent="-6" />
+		<element earthPercent="-12" />
+		<element physicalPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I'll... hunt you... down!" />
+		<voice sentence="Purification! Sal... vation! Deliver..." />
+		<voice sentence="This is ours now!" />
+		<voice sentence="Bow... to the master..." />
+		<voice sentence="You... will be cleansed." />
+	</voices>
+	<loot>
+		<item id="2160" countmax="100" chance="50" /><!-- crystal coin -->
+		<item id="2160" chance="50" /><!-- crystal coin -->
+		<item id="2152" countmax="10" chance="100000" /><!-- platinum coin -->
+		<item id="2147" chance="6700" /><!-- small ruby -->
+		<item id="2150" chance="11150" /><!-- small amethyst -->
+		<item id="2156" chance="5690" /><!-- red gem -->
+		<item id="2153" chance="870" /><!-- violet gem -->
+		<item id="57653" chance="2290" /><!-- silver poniard -->
+		<item id="57655" chance="1930" /><!-- stag parchment -->
+		<item id="7900" chance="3400" /><!-- magma monocle -->
+		<item id="7890" chance="500" /><!-- magma amulet -->
+		<item id="10221" chance="500" /><!-- shockwave amulet -->
+		<item id="26187" chance="500" /><!-- ring of green plasma -->
+		<item id="2189" chance="2340" /><!-- wand of cosmic energy -->
+		<item id="8920" chance="1280" /><!-- wand of starstorm -->
+		<item id="7898" chance="960" /><!-- lightning robe -->
+		<item id="28355" chance="1100" /><!-- wooden spellbook -->
+		<item id="57736" chance="50" /><!-- bottle of Raubritter Lager -->
+	</loot>
+</monster>

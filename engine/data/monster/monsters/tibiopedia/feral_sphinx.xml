@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Feral_Sphinx), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Feral Sphinx" nameDescription="a feral sphinx" race="blood" experience="8450" speed="320">
+	<health now="9800" max="9800" />
+	<look type="1188" head="76" body="75" legs="57" addons="2" corpse="34314" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="fire" interval="2000" chance="15" length="1" spread="0" min="-350" max="-500">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="25" radius="4" target="0" min="-300" max="-500">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="20" range="1" min="-350" max="-550">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+		<attack name="holy" interval="2000" chance="18" length="6" spread="3" min="-400" max="-580">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="90" defense="90">
+		<defense name="healing" interval="2000" chance="20" min="200" max="425">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="20" />
+		<element firePercent="20" />
+		<element deathPercent="-15" />
+		<element icePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I am not as kind as my sisters!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="3" chance="100000" /><!-- platinum coin -->
+		<item id="18415" chance="8740" /><!-- green crystal shard -->
+		<item id="18419" chance="8620" /><!-- cyan crystal fragment -->
+		<item id="2156" chance="8390" /><!-- red gem -->
+		<item id="7890" chance="6060" /><!-- magma amulet -->
+		<item id="2187" chance="5710" /><!-- wand of inferno -->
+		<item id="2146" countmax="2" chance="5590" /><!-- small sapphire -->
+		<item id="2201" chance="5590" /><!-- dragon necklace -->
+		<item id="2158" chance="5480" /><!-- blue gem -->
+		<item id="34093" chance="5480" /><!-- sphinx feather -->
+		<item id="34094" chance="5240" /><!-- sphinx tiara -->
+		<item id="2432" chance="4200" /><!-- fire axe -->
+		<item id="8921" chance="2910" /><!-- wand of draconia -->
+		<item id="2155" chance="2680" /><!-- green gem -->
+		<item id="7900" chance="1400" /><!-- magma monocle -->
+		<item id="7891" chance="1280" /><!-- magma boots -->
+		<item id="7761" countmax="2" chance="1050" /><!-- small enchanted emerald -->
+		<item id="7894" chance="930" /><!-- magma legs -->
+	</loot>
+</monster>

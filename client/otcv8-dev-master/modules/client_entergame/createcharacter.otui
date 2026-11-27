@@ -1,0 +1,320 @@
+CreatorSection < Label
+  font: verdana-11px-rounded
+  color: #e7c766
+  height: 14
+  text-auto-resize: false
+
+CreatorText < Label
+  font: verdana-11px-antialised
+  color: #dfdfdf
+  height: 16
+  text-auto-resize: false
+
+CreatorColumn < Panel
+  background-color: #1b1f26cc
+  border-width: 1
+  border-color: #3b4450
+  padding: 8
+  focusable: false
+
+CreatorBox < ButtonBox
+  height: 20
+  text-align: center
+
+CreatorColorBox < ColorBox
+  size: 13 13
+
+CreatorCreature < UICreature
+  size: 128 128
+  phantom: true
+
+StaticMainWindow
+  id: createCharacterWindow
+  !text: tr('Create Character')
+  size: 700 470
+  visible: false
+  @onEscape: CreateCharacter.hide()
+  @onEnter: CreateCharacter.submit()
+
+  CreatorColumn
+    id: classColumn
+    width: 170
+    anchors.left: parent.left
+    anchors.top: parent.top
+    anchors.bottom: footerSeparator.top
+    margin-bottom: 10
+
+    CreatorSection
+      id: classHeader
+      !text: tr('CLASS')
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: parent.top
+
+    Panel
+      id: vocationPanel
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: prev.bottom
+      margin-top: 4
+      height: 196
+      focusable: false
+      layout:
+        type: verticalBox
+        spacing: 2
+
+    CreatorSection
+      id: sexHeader
+      !text: tr('SEX')
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: maleButton.top
+      margin-bottom: 4
+
+    CreatorBox
+      id: maleButton
+      !text: tr('Male')
+      width: 75
+      anchors.left: parent.left
+      anchors.bottom: hometownHeader.top
+      margin-bottom: 10
+
+    CreatorBox
+      id: femaleButton
+      !text: tr('Female')
+      width: 75
+      anchors.right: parent.right
+      anchors.top: prev.top
+
+    CreatorSection
+      id: hometownHeader
+      !text: tr('HOMETOWN')
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: townSelector.top
+      margin-bottom: 4
+
+    ComboBox
+      id: townSelector
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      menu-scroll: true
+      menu-height: 125
+      menu-scroll-step: 25
+      text-offset: 5 2
+
+  CreatorColumn
+    id: lookColumn
+    width: 288
+    anchors.left: prev.right
+    anchors.top: parent.top
+    anchors.bottom: footerSeparator.top
+    margin-left: 10
+    margin-bottom: 10
+
+    Panel
+      id: previewPanel
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: parent.top
+      height: 176
+      background-color: #11141a
+      border-width: 1
+      border-color: #3b4450
+      focusable: false
+
+      CreatorCreature
+        id: creature
+        anchors.centerIn: parent
+        margin-top: -8
+
+      PreviousButton
+        id: prevOutfit
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 6
+        @onClick: CreateCharacter.changeOutfit(-1)
+
+      NextButton
+        id: nextOutfit
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-right: 6
+        @onClick: CreateCharacter.changeOutfit(1)
+
+      CreatorText
+        id: outfitLabel
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.bottom: parent.bottom
+        margin-bottom: 6
+        text-align: center
+        color: #9aa5b1
+        phantom: true
+
+    CreatorSection
+      !text: tr('COLOR')
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: prev.bottom
+      margin-top: 8
+
+    CreatorBox
+      id: colorHead
+      !text: tr('Head')
+      width: 65
+      anchors.left: parent.left
+      anchors.top: prev.bottom
+      margin-top: 4
+
+    CreatorBox
+      id: colorBody
+      !text: tr('Body')
+      width: 65
+      anchors.left: prev.right
+      anchors.top: prev.top
+      margin-left: 4
+
+    CreatorBox
+      id: colorLegs
+      !text: tr('Legs')
+      width: 65
+      anchors.left: prev.right
+      anchors.top: prev.top
+      margin-left: 4
+
+    CreatorBox
+      id: colorFeet
+      !text: tr('Feet')
+      width: 65
+      anchors.left: prev.right
+      anchors.top: prev.top
+      margin-left: 4
+
+    Panel
+      id: colorPanel
+      width: 265
+      height: 97
+      anchors.horizontalCenter: parent.horizontalCenter
+      anchors.top: prev.bottom
+      margin-top: 8
+      focusable: false
+      layout:
+        type: grid
+        cell-size: 13 13
+        cell-spacing: 1
+        num-columns: 19
+
+  CreatorColumn
+    id: summaryColumn
+    focusable: true
+    width: 190
+    anchors.right: parent.right
+    anchors.top: parent.top
+    anchors.bottom: footerSeparator.top
+    margin-bottom: 10
+
+    CreatorSection
+      !text: tr('NEW CHARACTER')
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: parent.top
+
+    CreatorText
+      !text: tr('Character name')
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: prev.bottom
+      margin-top: 6
+
+    TextEdit
+      id: nameEdit
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: prev.bottom
+      margin-top: 2
+      max-length: 20
+
+    HorizontalSeparator
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: prev.bottom
+      margin-top: 10
+
+    CreatorText
+      id: classNameLabel
+      !text: tr('No class selected')
+      color: #e7c766
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: prev.bottom
+      margin-top: 8
+
+    Label
+      id: classDescriptionLabel
+      font: verdana-11px-antialised
+      color: #b9c2cc
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.top: prev.bottom
+      margin-top: 4
+      height: 120
+      text-align: topLeft
+      text-wrap: true
+
+    HorizontalSeparator
+      id: summarySeparator
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: summarySex.top
+      margin-bottom: 8
+
+    CreatorText
+      id: summarySex
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: summaryTown.top
+      margin-bottom: 2
+
+    CreatorText
+      id: summaryTown
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+
+  HorizontalSeparator
+    id: footerSeparator
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: createButton.top
+    margin-bottom: 10
+
+  Label
+    id: statusLabel
+    font: verdana-11px-rounded
+    color: #e05a4f
+    anchors.left: backButton.right
+    anchors.right: createButton.left
+    anchors.verticalCenter: createButton.verticalCenter
+    margin-left: 10
+    margin-right: 10
+    text-align: center
+    text-wrap: true
+    height: 28
+
+  Button
+    id: backButton
+    !text: tr('Back')
+    width: 100
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    @onClick: CreateCharacter.hide()
+
+  Button
+    id: createButton
+    !text: tr('Create Character')
+    width: 150
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    @onClick: CreateCharacter.submit()

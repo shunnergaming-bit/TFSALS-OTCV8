@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Candy_Horror), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Candy Horror" nameDescription="a candy horror" race="blood" experience="3000" speed="230">
+	<health now="3100" max="3100" />
+	<look type="1739" corpse="53258" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+		<attack name="earth" interval="2000" chance="20" range="6" radius="3" target="1" min="-120" max="-300">
+			<attribute key="areaEffect" value="cake" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" radius="6" target="0" min="-120" max="-350">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" min="-120" max="-350">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="43" defense="24" />
+	<elements>
+		<element deathPercent="50" />
+		<element earthPercent="10" />
+		<element firePercent="5" />
+		<element physicalPercent="5" />
+		<element energyPercent="-10" />
+		<element holyPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="We will devour you ..." />
+		<voice sentence="Wait for us, little treat ..." />
+		<voice sentence="*Horrraa!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="30" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="6" chance="82000" /><!-- platinum coin -->
+		<item id="7632" chance="6510" /><!-- giant shimmering pearl -->
+		<item id="2680" countmax="2" chance="1400" /><!-- strawberry -->
+		<item id="53241" countmax="11" chance="440" /><!-- dark chocolate coin -->
+		<item id="53107" countmax="2" chance="2490" /><!-- gummy rotworm -->
+		<item id="2153" chance="1550" /><!-- violet gem -->
+		<item id="53243" chance="1250" /><!-- brigadeiro -->
+		<item id="26191" chance="5550" /><!-- energy bar -->
+		<item id="8840" countmax="2" chance="1240" /><!-- raspberry -->
+		<item id="7419" chance="502" /><!-- dreaded cleaver -->
+		<item id="2188" chance="1840" /><!-- wand of decay -->
+		<item id="2529" chance="2830" /><!-- black shield -->
+	</loot>
+</monster>

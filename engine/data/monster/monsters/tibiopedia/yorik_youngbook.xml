@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Yorik_Youngbook), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Yorik Youngbook" nameDescription="Yorik Youngbook" race="blood" experience="0" speed="220">
+	<health now="155000" max="155000" />
+	<look type="268" head="21" body="77" legs="79" feet="114" addons="3" corpse="20418" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-2000" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-520" max="-1040">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-650" max="-1300">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="650" max="1300">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="What? How did they get in?" />
+		<voice sentence="Stand together, team!" />
+		<voice sentence="It's time to get serious!" />
+		<voice sentence="You swing like a rookie!" />
+		<voice sentence="Sorry, my guild needs me!" />
+	</voices>
+</monster>

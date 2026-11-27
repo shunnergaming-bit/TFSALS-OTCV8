@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Blight_Mariner), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Blight Mariner" nameDescription="Blight Mariner" race="venom" experience="25500" speed="220">
+	<health now="16500" max="16500" />
+	<look type="1221" head="57" body="29" feet="57" addons="3" corpse="34255" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1100" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-600" max="-1200">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-750" max="-1500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="750" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="DROWN AND SUFFER!" yell="1" />
+		<voice sentence="LET ME HANDLE THIS!" yell="1" />
+		<voice sentence="SHIELD YOUR CAPTAIN, LADS!!!" yell="1" />
+		<voice sentence="My wrath id rooted in the deepest, darkest depths of darkness!" />
+		<voice sentence="I SPIT ON MORTAL LANDSMEN! ALL HANDS!!!" yell="1" />
+		<voice sentence="ALL HANDS ON DECK!!!" yell="1" />
+		<voice sentence="BRRRRLLBLGRRR!!" yell="1" />
+		<voice sentence="IM...PRESS...IVE, MOR...TALS!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="66" chance="100000" /><!-- platinum coin -->
+		<item id="9970" countmax="6" chance="18180" /><!-- small topaz -->
+		<item id="2144" countmax="2" chance="37370" /><!-- black pearl -->
+		<item id="2143" countmax="2" chance="51520" /><!-- white pearl -->
+		<item id="35427" countmax="2" chance="14140" /><!-- moonstone -->
+		<item id="18419" countmax="2" chance="27270" /><!-- cyan crystal fragment -->
+		<item id="24849" countmax="4" chance="21210" /><!-- onyx chip -->
+		<item id="9971" chance="8080" /><!-- gold ingot -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="2166" chance="29290" /><!-- power ring -->
+		<item id="2207" chance="33330" /><!-- sword ring -->
+		<item id="6300" chance="24240" /><!-- death ring -->
+		<item id="2197" chance="7070" /><!-- stone skin amulet -->
+		<item id="2479" chance="12120" /><!-- strange helmet -->
+		<item id="2489" chance="22220" /><!-- dark armor -->
+		<item id="2377" chance="12120" /><!-- two handed sword -->
+		<item id="7386" chance="8080" /><!-- mercenary sword -->
+		<item id="7886" chance="22220" /><!-- terra boots -->
+		<item id="7885" chance="8080" /><!-- terra legs -->
+		<item id="8878" chance="10100" /><!-- crystalline armor -->
+		<item id="56434" chance="6060" /><!-- etcher -->
+		<item id="56579" chance="10100" /><!-- proficiency catalyst -->
+	</loot>
+</monster>

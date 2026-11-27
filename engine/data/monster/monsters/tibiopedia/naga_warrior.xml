@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Naga_Warrior), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Naga Warrior" nameDescription="a naga warrior" race="blood" experience="5480" speed="360">
+	<health now="5530" max="5530" />
+	<look type="1539" head="85" body="1" legs="85" feet="105" addons="3" corpse="44256" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="physical" interval="2000" chance="100" min="-120" max="-340" />
+		<attack name="physical" interval="2500" chance="30" range="3" min="-320" max="-430">
+			<attribute key="areaEffect" value="yellowsmoke" />
+		</attack>
+		<attack name="death" interval="3000" chance="35" range="7" radius="3" target="1" min="-360" max="-415">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="lifedrain" interval="3500" chance="35" radius="4" target="0" min="-360" max="-386">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="78" defense="110" />
+	<elements>
+		<element physicalPercent="20" />
+		<element deathPercent="10" />
+		<element icePercent="10" />
+		<element firePercent="10" />
+		<element energyPercent="-5" />
+		<element earthPercent="-5" />
+		<element holyPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Fear the wrath of the wronged!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="20" chance="100000" /><!-- platinum coin -->
+		<item id="2379" chance="38810" /><!-- dagger -->
+		<item id="7588" countmax="2" chance="14930" /><!-- strong health potion -->
+		<item id="44445" countmax="3" chance="10600" /><!-- naga warrior scales -->
+		<item id="44443" countmax="3" chance="6420" /><!-- naga earring -->
+		<item id="2419" chance="5520" /><!-- scimitar -->
+		<item id="44442" chance="3730" /><!-- naga armring -->
+		<item id="2463" chance="2990" /><!-- plate armor -->
+		<item id="20139" chance="2090" /><!-- spiky club -->
+		<item id="2409" chance="1940" /><!-- serpent sword -->
+		<item id="18414" chance="2640" /><!-- violet crystal shard -->
+		<item id="2412" chance="1490" /><!-- katana -->
+		<item id="7383" chance="600" /><!-- relic sword -->
+		<item id="2476" chance="1100" /><!-- knight armor -->
+		<item id="7441" chance="300" /><!-- ice cube -->
+	</loot>
+</monster>

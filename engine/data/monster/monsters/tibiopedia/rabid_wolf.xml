@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Rabid_Wolf), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Rabid Wolf" nameDescription="a rabid wolf" race="blood" experience="90" speed="180">
+	<health now="75" max="75" />
+	<look type="27" corpse="2826" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+	</attacks>
+	<defenses armor="1" defense="1" />
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2666" chance="24110" /><!-- meat -->
+		<item id="2544" countmax="9" chance="47490" /><!-- arrow -->
+		<item id="8704" chance="9070" /><!-- small health potion -->
+		<item id="7620" chance="6680" /><!-- mana potion -->
+		<item id="5897" chance="7400" /><!-- wolf paw -->
+		<item id="2148" countmax="19" chance="43680" /><!-- gold coin -->
+	</loot>
+</monster>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Burning_Book), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Burning Book" nameDescription="a burning book" race="venom" experience="13200" speed="440">
+	<health now="18000" max="18000" />
+	<look type="1061" head="79" body="113" legs="78" feet="112" corpse="31410" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-200" max="-700" />
+		<attack name="fire" interval="1000" chance="15" range="7" min="-500" max="-780">
+			<attribute key="shootEffect" value="flammingarrow" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="physical" interval="1500" chance="12" radius="3" target="0" min="-500" max="-900">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="10" length="5" spread="0" min="-400" max="-850">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="fire" interval="2000" chance="12" radius="3" target="0" min="-400" max="-775">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="33" />
+	<elements>
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity fire="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Aaaah... Burning passion can be fatal!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="28" chance="89960" /><!-- platinum coin -->
+		<item id="31225" countmax="7" chance="3000" /><!-- book page -->
+		<item id="6500" countmax="5" chance="3000" /><!-- demonic essence -->
+		<item id="2150" countmax="4" chance="2000" /><!-- small amethyst -->
+		<item id="2419" chance="3000" /><!-- scimitar -->
+		<item id="31222" countmax="2" chance="2000" /><!-- silken bookmark -->
+		<item id="7899" chance="2000" /><!-- magma coat -->
+		<item id="2515" chance="1500" /><!-- guardian shield -->
+		<item id="5944" countmax="4" chance="3000" /><!-- soul orb -->
+		<item id="2185" chance="3000" /><!-- necrotic rod -->
+		<item id="7900" chance="1500" /><!-- magma monocle -->
+		<item id="6300" chance="1200" /><!-- death ring -->
+		<item id="2165" chance="1800" /><!-- stealth ring -->
+		<item id="7451" chance="8990" /><!-- shadow sceptre -->
+	</loot>
+</monster>

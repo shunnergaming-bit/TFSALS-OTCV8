@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sir_Leonard), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Sir Leonard" nameDescription="Sir Leonard" race="venom" experience="26000" speed="220">
+	<health now="22000" max="22000" />
+	<look type="1847" body="38" legs="63" feet="95" addons="3" corpse="6079" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1100" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-600" max="-1200">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-750" max="-1500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="750" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="5">
+		<summon name="Crusader Guardian" interval="2000" chance="10" max="5" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Joran! Each pen is indeed mightier than *your* sword!" />
+		<voice sentence="Miserable wretch! You won't save Tibia's colours!" />
+		<voice sentence="Yvette! Your annoying fiddling will not save you and your would-be lover!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="20" chance="100000" /><!-- platinum coin -->
+		<item id="2155" chance="9200" /><!-- green gem -->
+		<item id="35425" chance="6750" /><!-- white gem -->
+		<item id="2169" chance="8590" /><!-- time ring -->
+		<item id="2208" chance="8590" /><!-- axe ring -->
+		<item id="6300" chance="10430" /><!-- death ring -->
+		<item id="2172" chance="20860" /><!-- bronze amulet -->
+		<item id="2170" chance="18400" /><!-- silver amulet -->
+		<item id="2200" chance="23930" /><!-- protection amulet -->
+		<item id="2197" chance="3680" /><!-- stone skin amulet -->
+		<item id="23541" chance="610" /><!-- gearwheel chain -->
+		<item id="2532" chance="4910" /><!-- ancient shield -->
+		<item id="2475" chance="10430" /><!-- warrior helmet -->
+		<item id="2430" chance="4910" /><!-- knight axe -->
+		<item id="2477" chance="11040" /><!-- knight legs -->
+		<item id="2476" chance="4290" /><!-- knight armor -->
+		<item id="56433" chance="3070" /><!-- blank imbuement scroll -->
+		<item id="56579" chance="3680" /><!-- proficiency catalyst -->
+		<item id="56261" chance="20000" /><!-- ink blade -->
+		<item id="56265" chance="1230" /><!-- ink brush -->
+		<item id="56263" chance="1840" /><!-- ink claw -->
+		<item id="56262" chance="1230" /><!-- ink quill -->
+		<item id="56264" chance="610" /><!-- ink vine -->
+	</loot>
+</monster>

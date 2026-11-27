@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Disgusting_Ooze), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Disgusting Ooze" nameDescription="a disgusting ooze" race="venom" experience="3700" speed="260">
+	<health now="3650" max="3650" />
+	<look type="238" corpse="6532" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="85" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-240" poison="300" />
+		<attack name="lifedrain" interval="2000" chance="13" range="7" min="-160" max="-295">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="speed" interval="2000" chance="9" range="7" speedchange="-600" duration="8000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="speed" interval="2000" chance="6" range="7" speedchange="-600" duration="8000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="speed" interval="2000" chance="8" range="7" speedchange="-600" duration="8000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="10" radius="8" target="0" min="-500" max="-500">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="10" length="8" spread="0" min="-725" max="-725">
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+		<attack name="earth" interval="2000" chance="14" radius="3" target="0" min="-120" max="-170">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="15" defense="15">
+		<defense name="healing" interval="2000" chance="15" min="250" max="450">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="72" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="6" chance="95660" /><!-- platinum coin -->
+		<item id="6500" chance="20340" /><!-- demonic essence -->
+		<item id="5944" chance="20130" /><!-- soul orb -->
+		<item id="9967" chance="14190" /><!-- glob of acid slime -->
+		<item id="9968" chance="11550" /><!-- glob of tar -->
+		<item id="2151" chance="5930" /><!-- talon -->
+		<item id="2149" countmax="3" chance="5400" /><!-- small emerald -->
+		<item id="2147" countmax="2" chance="2750" /><!-- small ruby -->
+		<item id="2145" countmax="2" chance="2650" /><!-- small diamond -->
+		<item id="6300" chance="2440" /><!-- death ring -->
+		<item id="2156" chance="1590" /><!-- red gem -->
+		<item id="2154" chance="1380" /><!-- yellow gem -->
+		<item id="2155" chance="640" /><!-- green gem -->
+		<item id="2158" chance="320" /><!-- blue gem -->
+	</loot>
+</monster>

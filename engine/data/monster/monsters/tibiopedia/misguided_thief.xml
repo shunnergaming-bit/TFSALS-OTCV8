@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Misguided_Thief), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Misguided Thief" nameDescription="a misguided thief" race="blood" experience="1200" speed="260" manacost="390">
+	<health now="1600" max="1600" />
+	<look type="684" head="58" body="40" legs="60" feet="116" corpse="20515" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-225" />
+		<attack name="fire" interval="2000" chance="20" range="7" min="-100" max="-150">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="35">
+		<defense name="healing" interval="1000" chance="20" min="200" max="450">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="30" />
+		<element physicalPercent="20" />
+		<element icePercent="10" />
+		<element holyPercent="-30" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I spotted you!" />
+		<voice sentence="Let me show you your destiny!" />
+		<voice sentence="There is no escape now, friend." />
+	</voices>
+	<loot>
+		<item id="2148" countmax="80" chance="100000" /><!-- gold coin -->
+		<item id="7589" chance="9660" /><!-- strong mana potion -->
+		<item id="2156" chance="5680" /><!-- red gem -->
+		<item id="2671" chance="58520" /><!-- ham -->
+		<item id="7588" chance="5680" /><!-- strong health potion -->
+		<item id="2666" chance="47160" /><!-- meat -->
+		<item id="2154" chance="6250" /><!-- yellow gem -->
+		<item id="27952" chance="6250" /><!-- rubbish amulet -->
+		<item id="18418" chance="570" /><!-- blue crystal splinter -->
+	</loot>
+</monster>

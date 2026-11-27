@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Capricious_Phantom), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Capricious Phantom" nameDescription="a capricious phantom" race="undead" experience="17230" speed="480">
+	<health now="30000" max="30000" />
+	<look type="1298" head="81" body="114" legs="85" feet="83" corpse="36777" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+		<attack name="earth" interval="3000" chance="20" range="7" radius="3" target="1" min="-850" max="-1200">
+			<attribute key="shootEffect" value="poisonarrow" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" length="6" spread="4" min="-700" max="-1050">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="ice" interval="3000" chance="20" radius="3" target="0" min="-850" max="-900">
+			<attribute key="areaEffect" value="icetornado" />
+		</attack>
+		<attack name="ice" interval="3000" chance="20" range="7" radius="4" target="1" min="-850" max="-1100">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="2000" chance="15" range="7" min="-1100" max="-1300">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<elements>
+		<element earthPercent="50" />
+		<element physicalPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I hope you can't swim." />
+		<voice sentence="Troubled Water. Troubled you!" />
+		<voice sentence="You should shiver!" />
+		<voice sentence="You will leak blood." />
+	</voices>
+	<loot>
+		<item id="2160" chance="77650" /><!-- crystal coin -->
+		<item id="8472" countmax="5" chance="61410" /><!-- great spirit potion -->
+		<item id="2158" chance="9410" /><!-- blue gem -->
+		<item id="9971" chance="9410" /><!-- gold ingot -->
+		<item id="36794" chance="7530" /><!-- capricious heart -->
+		<item id="2153" chance="4710" /><!-- violet gem -->
+		<item id="36801" chance="2350" /><!-- capricious robe -->
+		<item id="26185" chance="1880" /><!-- ring of blue plasma -->
+		<item id="24741" chance="1650" /><!-- fur armor -->
+		<item id="2664" chance="1410" /><!-- wood cape -->
+		<item id="26198" chance="1180" /><!-- collar of blue plasma -->
+		<item id="18412" chance="940" /><!-- glacial rod -->
+		<item id="15644" chance="940" /><!-- ornate crossbow -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

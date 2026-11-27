@@ -1,0 +1,22 @@
+{
+  "_": "Wlasne napisy-efekty w stylu efektu 612 z klienta RA (LEVEL UP!). Generator: client/make-text-effects.py, notatka: notes/27-efekty-ra.md. Kolejnosc efektow = kolejnosc numerow po dolaczeniu paczki. Dolaczonej paczki nie zmieniac - nowe napisy dopisywac jako nowy wpis w 'packs' z nowym plikiem.",
+  "packs": [
+    {
+      "file": "text-effects-20261122.pack",
+      "effects": [
+        {"name": "critical", "text": ["CRITICAL!"], "color": "#ff4a3d"},
+        {"name": "overkill", "text": ["OVERKILL!"], "color": "#ff7a2e"},
+        {"name": "evaded", "text": ["EVADED!"], "color": "#3fd6c0"},
+        {"name": "rarity-magic", "text": ["MAGIC!"], "color": "#6a9bff"},
+        {"name": "rarity-rare", "text": ["RARE!"], "color": "#b45ef7"},
+        {"name": "rarity-legendary", "text": ["LEGENDARY!"], "color": "#ffd24a"},
+        {"name": "rarity-unique", "text": ["UNIQUE!"], "color": "#d08a3c"},
+        {"name": "rarity-mythic", "text": ["MYTHIC!"], "color": "#3fdc84"},
+        {"name": "corrupted", "text": ["CORRUPTED!"], "color": "#e0404a"},
+        {"name": "socketed", "text": ["SOCKETED!"], "color": "#45b9ed"},
+        {"name": "fate-point", "text": ["FATE", "POINT!"], "color": "#8de5ff"},
+        {"name": "dungeon-clear", "text": ["DUNGEON", "CLEAR!"], "color": "#83d64b"}
+      ]
+    }
+  ]
+}

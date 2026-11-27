@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mitmah_Scout), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Mitmah Scout" nameDescription="a mitmah scout" race="venom" experience="3230" speed="280">
+	<health now="3940" max="3940" />
+	<look type="1709" corpse="26048" />
+	<targetchange interval="2000" chance="15" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-200" />
+		<attack name="physical" interval="2000" chance="20" radius="4" target="0" min="-250" max="-400">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="energy" interval="2000" chance="25" range="5" min="-200" max="-400">
+			<attribute key="shootEffect" value="powerbolt" />
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="40">
+		<defense name="healing" interval="2000" chance="5" min="50" max="180">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="15" />
+		<element icePercent="15" />
+		<element firePercent="10" />
+		<element physicalPercent="5" />
+		<element energyPercent="-5" />
+		<element holyPercent="-10" />
+		<element earthPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Die for us!" />
+		<voice sentence="Humans ought to be extinct!" />
+		<voice sentence="This belongs to us now!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="10" chance="100000" /><!-- platinum coin -->
+		<item id="49429" chance="17180" /><!-- broken Mitmah necklace -->
+		<item id="18417" chance="7620" /><!-- brown crystal splinter -->
+		<item id="7632" chance="7400" /><!-- giant shimmering pearl -->
+		<item id="18416" chance="6890" /><!-- green crystal splinter -->
+		<item id="7588" countmax="3" chance="6170" /><!-- strong health potion -->
+		<item id="24850" chance="4080" /><!-- opal -->
+		<item id="24849" chance="3670" /><!-- onyx chip -->
+		<item id="9971" chance="2880" /><!-- gold ingot -->
+		<item id="2154" chance="2450" /><!-- yellow gem -->
+		<item id="27618" chance="2410" /><!-- prismatic quartz -->
+		<item id="2133" chance="1810" /><!-- ruby necklace -->
+		<item id="45520" chance="1340" /><!-- gold-brocaded cloth -->
+		<item id="18436" countmax="10" chance="1270" /><!-- drill bolt -->
+		<item id="2157" chance="320" /><!-- gold nugget -->
+		<item id="15644" chance="140" /><!-- ornate crossbow -->
+	</loot>
+</monster>

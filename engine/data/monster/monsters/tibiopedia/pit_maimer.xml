@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Pit_Maimer), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Pit Maimer" nameDescription="a pit maimer" race="blood" experience="0" speed="220">
+	<health now="1200" max="1200" />
+	<look type="881" head="38" body="86" legs="19" feet="97" addons="1" corpse="9923" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-168" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-52" max="-104">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="27" />
+</monster>

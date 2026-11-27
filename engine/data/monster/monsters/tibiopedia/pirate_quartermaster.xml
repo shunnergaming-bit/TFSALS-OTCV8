@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Pirate_Quartermaster), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Pirate Quartermaster" nameDescription="a pirate quartermaster" race="blood" experience="95" speed="170">
+	<health now="80" max="80" />
+	<look type="151" head="115" body="19" legs="5" feet="40" addons="2" corpse="58094" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-30" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-18" max="-36">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+	</attacks>
+	<defenses armor="3" defense="3" />
+	<elements>
+		<element holyPercent="5" />
+		<element icePercent="5" />
+		<element energyPercent="-5" />
+		<element earthPercent="-5" />
+		<element firePercent="-5" />
+	</elements>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="7620" chance="31310" /><!-- mana potion -->
+		<item id="57993" chance="5450" /><!-- gold tooth -->
+		<item id="5792" chance="400" /><!-- die -->
+		<item id="5918" chance="1620" /><!-- pirate knee breeches -->
+		<item id="5927" chance="810" /><!-- pirate bag -->
+		<item id="6098" chance="20000" /><!-- eye patch -->
+		<item id="6097" chance="200" /><!-- hook -->
+		<item id="6126" chance="200" /><!-- peg leg -->
+		<item id="2148" countmax="20" chance="58180" /><!-- gold coin -->
+	</loot>
+</monster>

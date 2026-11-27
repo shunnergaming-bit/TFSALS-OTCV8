@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lion_Hydra), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Lion Hydra" nameDescription="a lion hydra" race="venom" experience="2600" speed="230">
+	<health now="2760" max="2760" />
+	<look type="1859" corpse="56553" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-250" />
+		<attack name="fire" interval="2000" chance="15" range="7" min="-250" max="-300">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="holy" interval="2000" chance="15" radius="3" target="0" min="-210" max="-250">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="42" defense="42">
+		<defense name="speed" interval="2000" chance="10" speedchange="300" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="-5" />
+		<element earthPercent="-5" />
+		<element deathPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Roar-hiss ... hiss ... roarrr!" />
+		<voice sentence="Roarrr!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="11" chance="63710" /><!-- platinum coin -->
+		<item id="2671" countmax="2" chance="3510" /><!-- ham -->
+		<item id="2145" countmax="2" chance="3080" /><!-- small diamond -->
+		<item id="2134" chance="2840" /><!-- silver brooch -->
+		<item id="24849" chance="1810" /><!-- onyx chip -->
+		<item id="9971" chance="240" /><!-- gold ingot -->
+		<item id="11199" chance="2290" /><!-- hydra head -->
+		<item id="56417" chance="7100" /><!-- sealing wax -->
+		<item id="7413" chance="1070" /><!-- titan axe -->
+		<item id="10219" chance="1070" /><!-- sacred tree amulet -->
+		<item id="2536" chance="280" /><!-- medusa shield -->
+		<item id="2148" countmax="100" chance="81930" /><!-- gold coin -->
+	</loot>
+</monster>

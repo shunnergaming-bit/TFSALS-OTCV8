@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Darklight_Striker), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Darklight Striker" nameDescription="a darklight striker" race="undead" experience="20650" speed="420">
+	<health now="29700" max="29700" />
+	<look type="1661" corpse="48835" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2500" min="0" max="-1100" />
+		<attack name="energy" interval="2500" chance="15" length="8" spread="3" min="-1400" max="-1650">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="holy" interval="2500" chance="15" radius="5" target="0" min="-1100" max="-1600">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="energy" interval="2500" chance="10" radius="5" target="0" min="-1300" max="-1500">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="holy" interval="2000" chance="15" range="7" min="-800" max="-1200">
+			<attribute key="shootEffect" value="smallholy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="physical" interval="2500" chance="10" radius="3" target="0" min="-1500" max="-1900">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="112" defense="112" />
+	<elements>
+		<element energyPercent="35" />
+		<element icePercent="30" />
+		<element physicalPercent="10" />
+		<element holyPercent="10" />
+		<element earthPercent="-15" />
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="*Brrrzzup!*" />
+	</voices>
+	<loot>
+		<item id="2160" chance="14380" /><!-- crystal coin -->
+		<item id="48844" chance="9783" /><!-- darklight core -->
+		<item id="9970" countmax="3" chance="11140" /><!-- small topaz -->
+		<item id="2396" chance="5104" /><!-- ice rapier -->
+		<item id="48841" chance="14185" /><!-- dark obsidian splinter -->
+		<item id="2158" chance="7355" /><!-- blue gem -->
+		<item id="2445" chance="8812" /><!-- crystal mace -->
+		<item id="11302" chance="5572" /><!-- Zaoan helmet -->
+	</loot>
+</monster>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Monk's_Apparition), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Monk's Apparition" nameDescription="a monk's apparition" race="blood" experience="21130" speed="470">
+	<health now="25000" max="25000" />
+	<look type="1824" head="38" body="76" feet="78" addons="2" corpse="6081" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-850" />
+		<attack name="ice" interval="3000" chance="31" range="7" radius="4" target="1" min="-1080" max="-1300">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="ice" interval="9500" chance="37" range="7" min="-1100" max="-1300">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="holy" interval="4000" chance="55" range="7" min="-1100" max="-1250">
+			<attribute key="shootEffect" value="holy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="3000" chance="23" radius="4" target="0" min="-1250" max="-1400">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<elements>
+		<element holyPercent="40" />
+		<element icePercent="30" />
+		<element physicalPercent="20" />
+		<element firePercent="-11" />
+		<element deathPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Healing is what I do best." />
+		<voice sentence="I'll take your place when you are gone." />
+	</voices>
+	<loot>
+		<item id="2160" chance="80700" /><!-- crystal coin -->
+		<item id="2181" chance="17540" /><!-- terra rod -->
+		<item id="7590" countmax="3" chance="17110" /><!-- great mana potion -->
+		<item id="2158" chance="12720" /><!-- blue gem -->
+		<item id="2155" chance="6580" /><!-- green gem -->
+		<item id="2197" chance="4820" /><!-- stone skin amulet -->
+		<item id="7888" chance="3510" /><!-- glacier amulet -->
+		<item id="10219" chance="3070" /><!-- sacred tree amulet -->
+		<item id="8912" chance="2190" /><!-- springsprout rod -->
+		<item id="8910" chance="2190" /><!-- underworld rod -->
+		<item id="2171" chance="1750" /><!-- platinum amulet -->
+		<item id="7897" chance="880" /><!-- glacier robe -->
+		<item id="26200" chance="440" /><!-- collar of red plasma -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

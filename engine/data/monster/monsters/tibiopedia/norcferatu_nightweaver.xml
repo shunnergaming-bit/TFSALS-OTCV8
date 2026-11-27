@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Norcferatu_Nightweaver), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Norcferatu Nightweaver" nameDescription="a norcferatu nightweaver" race="blood" experience="6370" speed="270">
+	<health now="6100" max="6100" />
+	<look type="1851" corpse="56520" />
+	<targetchange interval="2000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-320" />
+		<attack name="death" interval="2000" chance="15" range="7" radius="3" target="1" min="-370" max="-410">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="speed" interval="2000" chance="15" range="7" speedchange="-600" duration="8000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" range="7" min="-340" max="-400">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" radius="3" target="0" min="-320" max="-345">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60">
+		<defense name="healing" interval="2000" chance="15" min="15" max="45">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="25" />
+		<element energyPercent="10" />
+		<element holyPercent="5" />
+		<element earthPercent="-5" />
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="See the shadows lurking!" />
+		<voice sentence="GARRRR!" yell="1" />
+		<voice sentence="Fear the night!" />
+		<voice sentence="Darkness shall engulf you!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="22" chance="69570" /><!-- platinum coin -->
+		<item id="28393" countmax="2" chance="6520" /><!-- rainbow quartz -->
+		<item id="7589" countmax="2" chance="6520" /><!-- strong mana potion -->
+		<item id="6300" chance="20000" /><!-- death ring -->
+		<item id="7890" chance="20000" /><!-- magma amulet -->
+		<item id="56471" chance="10870" /><!-- blood hood -->
+		<item id="56470" chance="4350" /><!-- spiked bracers -->
+		<item id="56478" chance="20000" /><!-- norcferatu talisman -->
+		<item id="56266" chance="20000" /><!-- greater garlic necklace -->
+		<item id="56465" chance="20000" /><!-- piece of frozen night -->
+		<item id="18390" chance="20000" /><!-- wand of defiance -->
+	</loot>
+</monster>

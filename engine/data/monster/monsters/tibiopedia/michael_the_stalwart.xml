@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Michael_the_Stalwart), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Michael the Stalwart" nameDescription="Michael the Stalwart" race="blood" experience="75000" speed="220">
+	<health now="60000" max="60000" />
+	<look type="1900" head="113" body="31" legs="19" feet="56" addons="3" corpse="57837" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-2000" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-520" max="-1040">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-650" max="-1300">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="650" max="1300">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Fight me, outsider!" />
+		<voice sentence="You think you have this under control?" />
+		<voice sentence="This will be the end of you" />
+	</voices>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2146" chance="20000" /><!-- small sapphire -->
+		<item id="2147" chance="20000" /><!-- small ruby -->
+		<item id="2145" chance="20000" /><!-- small diamond -->
+		<item id="2143" chance="20000" /><!-- white pearl -->
+		<item id="2144" chance="20000" /><!-- black pearl -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="35425" chance="20000" /><!-- white gem -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="2155" chance="20000" /><!-- green gem -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="2153" chance="20000" /><!-- violet gem -->
+		<item id="9971" chance="20000" /><!-- gold ingot -->
+		<item id="57735" chance="20000" /><!-- personal letter of Michael the Stalwart I -->
+		<item id="57813" chance="20000" /><!-- personal letter of Michael the Stalwart II -->
+		<item id="57814" chance="20000" /><!-- personal letter of Michael the Stalwart III -->
+		<item id="57653" chance="20000" /><!-- silver poniard -->
+		<item id="57749" chance="20000" /><!-- salvaged bronze parts -->
+		<item id="2207" chance="20000" /><!-- sword ring -->
+		<item id="6300" chance="20000" /><!-- death ring -->
+		<item id="2521" chance="20000" /><!-- dark shield -->
+		<item id="2479" chance="20000" /><!-- strange helmet -->
+		<item id="2489" chance="20000" /><!-- dark armor -->
+		<item id="7386" chance="20000" /><!-- mercenary sword -->
+		<item id="57654" chance="20000" /><!-- cuirass plate -->
+		<item id="7885" chance="20000" /><!-- terra legs -->
+		<item id="2519" chance="20000" /><!-- crown shield -->
+		<item id="24741" chance="20000" /><!-- fur armor -->
+		<item id="8878" chance="20000" /><!-- crystalline armor -->
+		<item id="57628" chance="20000" /><!-- repair kit for boats -->
+	</loot>
+</monster>

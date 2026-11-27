@@ -1,0 +1,96 @@
+// Imported after the shared quest window styles only for the Flash layout.
+// Keep the tracker callbacks shared with the Retro implementation; the dock is
+// opened by QuestOrbButton (the Q on the health orb), which needs no override
+// here because it inherits the layout's own Button style.
+QuestTrackerLabel < Panel
+  height: 36
+  focusable: true
+  phantom: false
+  change-cursor-image: true
+  cursor: pointer
+  padding: 8
+  image-source: /images/flash/panel
+  image-repeated: true
+  image-color: #ffffff
+  border-width: 1
+  border-color: #5d6b6a
+  layout:
+    type: verticalBox
+    fit-children: true
+
+  $hover !on:
+    image-source: /images/flash/teal
+    image-color: #d1dedc
+    border-color: #958c65
+
+  $on:
+    image-source: /images/flash/teal
+    image-color: #ffffff
+    border-color: #b6aa78
+
+  $!first:
+    margin-top: 6
+
+  Label
+    id: questName
+    color: #dfd0a0
+    font: verdana-11px-antialised
+    text-align: left
+    text-auto-resize: true
+    phantom: true
+
+  Label
+    id: description
+    color: #c5d2d3
+    margin-top: 5
+    text-align: left
+    text-wrap: true
+    text-auto-resize: true
+    phantom: true
+
+QuestTracker < Panel
+  id: questTracker
+  background-color: #00000000
+  border-width: 0
+
+  Panel
+    id: contentsPanel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: questLogButton.top
+    margin: 8 0 8 12
+
+    ScrollablePanel
+      id: list
+      anchors.fill: parent
+      margin-right: 17
+      vertical-scrollbar: scrollBar
+      layout:
+        type: verticalBox
+        fit-children: false
+
+    VerticalScrollBar
+      id: scrollBar
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      anchors.right: parent.right
+      width: 13
+      step: 24
+      pixels-scroll: true
+
+  Button
+    id: questLogButton
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin: 0 17 10 12
+    height: 24
+    text: Quest Log
+    color: #dfd0a0
+    change-cursor-image: true
+    cursor: pointer
+    @onClick: modules.game_questlog.toggleQuestLog()
+
+    $hover !disabled:
+      color: #f0e5bb

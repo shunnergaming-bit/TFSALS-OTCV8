@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sugar_Daddy), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Sugar Daddy" nameDescription="Sugar Daddy" race="blood" experience="15500" speed="500">
+	<health now="9500" max="9500" />
+	<look type="1764" addons="2" corpse="22489" />
+	<targetchange interval="2000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="98" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-550" />
+		<attack name="death" interval="2000" chance="20" range="6" min="-300" max="-500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="18" radius="12" target="0" min="-200" max="-300">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+		<attack name="earth" interval="2000" chance="18" radius="12" target="0" min="-250" max="-410">
+			<attribute key="areaEffect" value="hearts" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="3000" chance="25" min="400" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="320" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="SUGAR!!!" />
+		<voice sentence="Sweet vengeance!" />
+		<voice sentence="Let me have a bite!" />
+		<voice sentence="YOU HAVE BAD BREATH, TAKE A MINT!!!" />
+		<voice sentence="I LOOOOOOVE CHOCOLATE TRUFFLES!!!" />
+		<voice sentence="Yummy!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="95" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="11" chance="100000" /><!-- platinum coin -->
+		<item id="7759" chance="8900" /><!-- small enchanted sapphire -->
+		<item id="2156" chance="94465" /><!-- red gem -->
+		<item id="35425" chance="5600" /><!-- white gem -->
+		<item id="53105" chance="1000" /><!-- peppermint backpack -->
+		<item id="50634" chance="555" /><!-- biscuit barrier -->
+		<item id="50635" chance="1009" /><!-- candy-coated quiver -->
+		<item id="50630" chance="555" /><!-- cocoa grimoire -->
+		<item id="50631" chance="555" /><!-- creamy grimoire -->
+		<item id="50632" chance="2300" /><!-- candy necklace -->
+		<item id="50633" chance="7650" /><!-- ring of temptation -->
+		<item id="53245" chance="11655" /><!-- churro heart -->
+		<item id="53241" chance="46555" /><!-- dark chocolate coin -->
+		<item id="53243" chance="15300" /><!-- brigadeiro -->
+		<item id="50633" chance="14650" /><!-- ring of temptation -->
+		<item id="53240" chance="54465" /><!-- milk chocolate coin -->
+		<item id="53247" chance="2367" /><!-- pastry dragon -->
+	</loot>
+</monster>

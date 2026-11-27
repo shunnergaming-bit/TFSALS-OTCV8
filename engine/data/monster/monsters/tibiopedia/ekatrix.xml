@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ekatrix), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ekatrix" nameDescription="Ekatrix" race="blood" experience="200" speed="102">
+	<health now="500" max="500" />
+	<look type="54" corpse="20535" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="30" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-20" />
+		<attack name="fire" interval="2000" chance="20" range="5" min="-30" max="-60">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="firefield" interval="2000" chance="10" range="5" radius="1" target="1">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+	</attacks>
+	<defenses armor="10" defense="10" />
+	<elements>
+		<element earthPercent="20" />
+	</elements>
+	<immunities>
+		<immunity energy="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="60" chance="100000" /><!-- gold coin -->
+		<item id="10569" chance="100000" /><!-- witch broom -->
+		<item id="2654" chance="64500" /><!-- cape -->
+		<item id="2129" chance="41670" /><!-- wolf tooth chain -->
+		<item id="2551" chance="37500" /><!-- broom -->
+		<item id="2651" chance="37500" /><!-- coat -->
+		<item id="2687" countmax="10" chance="25000" /><!-- cookie -->
+		<item id="2800" chance="11333" /><!-- star herb -->
+		<item id="13537" chance="2940" /><!-- bag of apple slices -->
+		<item id="2185" chance="2940" /><!-- necrotic rod -->
+	</loot>
+</monster>

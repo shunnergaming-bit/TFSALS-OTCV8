@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ravenous_Hunger), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ravenous Hunger" nameDescription="Ravenous Hunger" race="blood" experience="0" speed="280">
+	<health now="100000" max="100000" />
+	<look type="556" corpse="6324" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+	</attacks>
+	<defenses armor="35" defense="50" />
+	<immunities>
+		<immunity death="1" />
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="4">
+		<summon name="Mutated Bat" interval="2000" chance="100" max="1" />
+		<summon name="Mutated Bat" interval="2000" chance="100" max="1" />
+		<summon name="Mutated Bat" interval="2000" chance="100" max="1" />
+		<summon name="Mutated Bat" interval="2000" chance="100" max="1" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="SU-*burp* SUFFEEER!" />
+	</voices>
+	<loot>
+		<item id="28399" chance="67000" /><!-- bed of nails -->
+		<item id="2146" countmax="10" chance="21000" /><!-- small sapphire -->
+		<item id="8472" countmax="5" chance="33230" /><!-- great spirit potion -->
+		<item id="2154" chance="12000" /><!-- yellow gem -->
+		<item id="7633" chance="5000" /><!-- giant shimmering pearl -->
+		<item id="2152" countmax="30" chance="68299" /><!-- platinum coin -->
+		<item id="7895" chance="18000" /><!-- lightning legs -->
+		<item id="10219" chance="15000" /><!-- sacred tree amulet -->
+		<item id="2664" chance="9000" /><!-- wood cape -->
+		<item id="25377" chance="1532" /><!-- gold token -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2149" countmax="10" chance="19000" /><!-- small emerald -->
+		<item id="7590" countmax="5" chance="31230" /><!-- great mana potion -->
+		<item id="2156" chance="12000" /><!-- red gem -->
+		<item id="24637" chance="11000" /><!-- oriental shoes -->
+		<item id="28400" chance="42000" /><!-- torn shirt -->
+		<item id="28398" chance="32000" /><!-- fig leaf -->
+		<item id="12410" chance="35000" /><!-- luminous orb -->
+		<item id="28355" chance="4500" /><!-- wooden spellbook -->
+		<item id="2507" chance="16000" /><!-- elven legs -->
+		<item id="2145" countmax="10" chance="21000" /><!-- small diamond -->
+		<item id="8473" countmax="5" chance="28230" /><!-- ultimate health potion -->
+		<item id="26191" countmax="5" chance="53000" /><!-- energy bar -->
+		<item id="2155" chance="12000" /><!-- green gem -->
+		<item id="12608" chance="4000" /><!-- broken key ring -->
+		<item id="18411" chance="10000" /><!-- muck rod -->
+		<item id="26165" chance="100000" /><!-- mysterious remains -->
+		<item id="12630" chance="400" /><!-- cobra crown -->
+		<item id="25172" chance="2500" /><!-- silver token -->
+		<item id="2505" chance="3000" /><!-- elven mail -->
+	</loot>
+</monster>

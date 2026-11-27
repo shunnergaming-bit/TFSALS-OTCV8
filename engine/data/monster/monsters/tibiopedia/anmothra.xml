@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Anmothra), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Anmothra" nameDescription="Anmothra" race="venom" experience="10000" speed="220">
+	<health now="2000" max="2000" />
+	<look type="363" corpse="15354" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-170" />
+		<attack name="fire" interval="2000" chance="15" length="7" spread="3" min="-100" max="-250">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" radius="3" target="0" min="-100" max="-160">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="48" defense="46" />
+	<elements>
+		<element energyPercent="25" />
+		<element holyPercent="10" />
+		<element deathPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity fire="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Sanguis meus et anima mea in gratiam illorum quas diligo." />
+		<voice sentence="And death for those who do not see." />
+	</voices>
+	<loot>
+		<item id="2151" chance="20000" /><!-- talon -->
+	</loot>
+</monster>

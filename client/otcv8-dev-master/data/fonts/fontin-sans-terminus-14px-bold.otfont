@@ -1,0 +1,7 @@
+Font
+  name: fontin-sans-terminus-14px-bold
+  texture: fontin-sans-terminus-14px-bold
+  height: 16
+  glyph-size: 15 16
+  space-width: 3
+  y-offset: 2

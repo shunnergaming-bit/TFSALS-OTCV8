@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cobra_Scout), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Cobra Scout" nameDescription="a cobra scout" race="blood" experience="7310" speed="300">
+	<health now="8500" max="8500" />
+	<look type="1217" head="1" body="1" legs="102" feet="78" addons="2" corpse="34291" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-500" />
+		<attack name="earth" interval="2000" chance="22" min="-350" max="-450">
+			<attribute key="shootEffect" value="sniperarrow" />
+		</attack>
+		<attack name="earth" interval="2000" chance="16" radius="4" target="1" min="-300" max="-420">
+			<attribute key="shootEffect" value="poisonarrow" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="physical" interval="2000" chance="12" radius="3" target="0" min="-300" max="-380">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="81" defense="81" />
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Think I can't see you? Think again..." />
+		<voice sentence="You don't stand a chance!" />
+		<voice sentence="What are you looking for?" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="9" chance="74000" /><!-- platinum coin -->
+		<item id="7850" countmax="28" chance="19490" /><!-- earth arrow -->
+		<item id="2197" chance="6800" /><!-- stone skin amulet -->
+		<item id="9971" chance="5750" /><!-- gold ingot -->
+		<item id="20098" chance="13800" /><!-- cheesy figurine -->
+		<item id="24850" countmax="5" chance="23800" /><!-- opal -->
+		<item id="34334" chance="15450" /><!-- cobra crest -->
+		<item id="2149" countmax="2" chance="3000" /><!-- small emerald -->
+		<item id="2153" chance="1300" /><!-- violet gem -->
+		<item id="2154" chance="3060" /><!-- yellow gem -->
+		<item id="2155" chance="1210" /><!-- green gem -->
+		<item id="2156" chance="4800" /><!-- red gem -->
+		<item id="10219" chance="5100" /><!-- sacred tree amulet -->
+		<item id="18415" chance="2130" /><!-- green crystal shard -->
+		<item id="26189" chance="740" /><!-- ring of red plasma -->
+	</loot>
+</monster>

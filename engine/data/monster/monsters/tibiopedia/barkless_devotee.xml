@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Barkless_Devotee), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Barkless Devotee" nameDescription="a barkless devotee" race="blood" experience="2200" speed="300">
+	<health now="2200" max="2200" />
+	<look type="990" corpse="6012" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-150" />
+		<attack name="earth" interval="2000" chance="20" range="7" radius="4" target="1" min="-250" max="-420">
+			<attribute key="shootEffect" value="spear" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" radius="6" target="0" min="0" max="-150">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="35" />
+	<elements>
+		<element energyPercent="17" />
+		<element deathPercent="15" />
+		<element icePercent="15" />
+		<element firePercent="10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Prepare yourself!" />
+		<voice sentence="You are not loved by this world!" />
+		<voice sentence="Pain and suffering!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="48000" /><!-- gold coin -->
+		<item id="2148" countmax="99" chance="48000" /><!-- gold coin -->
+		<item id="28399" chance="1540" /><!-- bed of nails -->
+		<item id="28398" chance="4050" /><!-- fig leaf -->
+		<item id="28400" chance="970" /><!-- torn shirt -->
+	</loot>
+</monster>

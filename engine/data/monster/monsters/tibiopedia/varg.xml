@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Varg), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Varg" nameDescription="a varg" race="blood" experience="5630" speed="300">
+	<health now="5400" max="5400" />
+	<look type="1855" corpse="56537" />
+	<targetchange interval="2000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="energy" interval="2000" chance="15" range="7" min="-230" max="-260">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="7" min="-270" max="-320">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" range="7" min="-210" max="-230">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" range="7" radius="3" target="1" min="-310" max="-345">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="63" defense="63" />
+	<elements>
+		<element deathPercent="25" />
+		<element energyPercent="10" />
+		<element holyPercent="5" />
+		<element physicalPercent="5" />
+		<element icePercent="-5" />
+		<element firePercent="-5" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="WHOOOOO!" yell="1" />
+		<voice sentence="GARRRR!" yell="1" />
+		<voice sentence="&lt;Drool&gt;" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="30" chance="72500" /><!-- platinum coin -->
+		<item id="24849" countmax="3" chance="2500" /><!-- onyx chip -->
+		<item id="7632" chance="10000" /><!-- giant shimmering pearl -->
+		<item id="7365" countmax="3" chance="5000" /><!-- onyx arrow -->
+		<item id="5894" countmax="2" chance="5000" /><!-- bat wing -->
+		<item id="10602" chance="5000" /><!-- vampire teeth -->
+		<item id="56478" chance="20000" /><!-- norcferatu talisman -->
+		<item id="56466" chance="5000" /><!-- ritual bone knife -->
+		<item id="10016" chance="20000" /><!-- batwing hat -->
+	</loot>
+</monster>

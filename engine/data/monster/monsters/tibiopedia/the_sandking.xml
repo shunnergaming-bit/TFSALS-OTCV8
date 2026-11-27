@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Sandking), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Sandking" nameDescription="The Sandking" race="venom" experience="0" speed="250">
+	<health now="50000" max="50000" />
+	<look type="1013" corpse="28522" />
+	<targetchange interval="5000" chance="30" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="earth" interval="2000" chance="20" range="4" radius="4" target="1" min="0" max="-500">
+			<attribute key="areaEffect" value="stones" />
+		</attack>
+		<attack name="speed" interval="2000" chance="20" radius="5" target="0" speedchange="-650" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30" />
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="CRRRK!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2150" countmax="10" chance="21000" /><!-- small amethyst -->
+		<item id="2149" countmax="10" chance="19000" /><!-- small emerald -->
+		<item id="2156" chance="12000" /><!-- red gem -->
+		<item id="2152" countmax="30" chance="68299" /><!-- platinum coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2145" countmax="10" chance="21000" /><!-- small diamond -->
+		<item id="2155" chance="12000" /><!-- green gem -->
+		<item id="12410" chance="35000" /><!-- luminous orb -->
+		<item id="7590" countmax="10" chance="31230" /><!-- great mana potion -->
+		<item id="8473" countmax="10" chance="28230" /><!-- ultimate health potion -->
+		<item id="12630" chance="400" /><!-- cobra crown -->
+		<item id="25172" chance="2500" /><!-- silver token -->
+		<item id="25377" chance="1532" /><!-- gold token -->
+		<item id="9970" countmax="10" chance="11520" /><!-- small topaz -->
+		<item id="2158" chance="21892" /><!-- blue gem -->
+		<item id="2154" chance="29460" /><!-- yellow gem -->
+		<item id="5904" chance="18920" /><!-- magic sulphur -->
+		<item id="7440" chance="2000" /><!-- mastermind potion -->
+		<item id="22396" countmax="2" chance="12000" /><!-- cluster of solace -->
+		<item id="2183" chance="3470" /><!-- hailstorm rod -->
+		<item id="2153" chance="1000" /><!-- violet gem -->
+		<item id="2214" chance="20000" /><!-- ring of healing -->
+		<item id="2147" countmax="10" chance="7360" /><!-- small ruby -->
+		<item id="7632" chance="28540" /><!-- giant shimmering pearl -->
+		<item id="2436" chance="13790" /><!-- skull staff -->
+		<item id="15490" chance="13790" /><!-- grasshopper legs -->
+		<item id="5892" countmax="2" chance="10000" /><!-- huge chunk of crude iron -->
+		<item id="7404" chance="430" /><!-- assassin dagger -->
+		<item id="7417" chance="6666" /><!-- runed sword -->
+		<item id="2451" chance="200" /><!-- djinn blade -->
+		<item id="18415" countmax="3" chance="10000" /><!-- green crystal shard -->
+		<item id="18414" countmax="3" chance="10000" /><!-- violet crystal shard -->
+		<item id="18413" countmax="3" chance="10000" /><!-- blue crystal shard -->
+		<item id="8472" chance="4800" /><!-- great spirit potion -->
+		<item id="18451" chance="7030" /><!-- crystalline axe -->
+		<item id="2453" chance="200" /><!-- arcane staff -->
+		<item id="28016" chance="400" /><!-- heart of the mountain -->
+	</loot>
+</monster>

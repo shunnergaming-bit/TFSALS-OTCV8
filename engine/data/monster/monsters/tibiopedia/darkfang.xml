@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Darkfang), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Darkfang" nameDescription="Darkfang" race="blood" experience="4000" speed="250">
+	<health now="4800" max="4800" />
+	<look type="308" corpse="20380" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-290" />
+		<attack name="lifedrain" interval="2000" chance="15" radius="8" target="0" min="-100" max="-300">
+			<attribute key="areaEffect" value="rednote" />
+		</attack>
+		<attack name="physical" interval="2000" chance="18" radius="3" target="0" min="200" max="340">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="speed" interval="2000" chance="15" range="7" speedchange="-600" duration="20000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="45">
+		<defense name="healing" interval="4000" chance="15" min="150" max="345">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="70" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Gloom Wolf" interval="2000" chance="20" max="2" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="You are my next meal! Grrr!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="10" chance="100000" /><!-- platinum coin -->
+		<item id="7439" countmax="3" chance="100000" /><!-- berserk potion -->
+		<item id="2144" countmax="3" chance="100000" /><!-- black pearl -->
+		<item id="24849" countmax="5" chance="100000" /><!-- onyx chip -->
+		<item id="7759" countmax="10" chance="100000" /><!-- small enchanted sapphire -->
+		<item id="8473" countmax="5" chance="100000" /><!-- ultimate health potion -->
+		<item id="2171" chance="100000" /><!-- platinum amulet -->
+		<item id="2197" chance="100000" /><!-- stone skin amulet -->
+		<item id="2169" chance="100000" /><!-- time ring -->
+		<item id="2805" countmax="2" chance="100000" /><!-- troll green -->
+		<item id="11234" countmax="2" chance="100000" /><!-- werewolf fur -->
+		<item id="5897" countmax="2" chance="100000" /><!-- wolf paw -->
+		<item id="7428" chance="400" /><!-- bonebreaker -->
+		<item id="7419" chance="400" /><!-- dreaded cleaver -->
+		<item id="24716" chance="400" /><!-- werewolf amulet -->
+		<item id="7394" chance="100000" /><!-- wolf trophy -->
+		<item id="25172" chance="250" /><!-- silver token -->
+		<item id="24740" chance="100" /><!-- wolf backpack -->
+	</loot>
+</monster>

@@ -1,0 +1,70 @@
+DungeonLabel < UILabel
+  font: verdana-11px-rounded
+  color: #dddddd
+  height: 20
+  text-auto-resize: false
+
+Panel
+  id: dungeonPanel
+  width: 310
+  height: 305
+  anchors.left: parent.left
+  anchors.bottom: parent.bottom
+  margin-left: 10
+  margin-bottom: 10
+  background-color: #303034ee
+  border-width: 2
+  border-color: #c8c8c8
+  padding: 8
+  focusable: false
+  phantom: true
+  visible: false
+  layout:
+    type: verticalBox
+    spacing: 3
+
+  DungeonLabel
+    id: title
+    text-align: center
+    color: #ffffff
+
+  HorizontalSeparator
+
+  DungeonLabel
+    id: difficulty
+    color: #e7c766
+
+  DungeonLabel
+    id: timer
+    color: #e7c766
+
+  DungeonLabel
+    id: entries
+
+  ProgressBar
+    id: progress
+    height: 18
+    background-color: #27815e
+    text: 0 / 1
+
+  DungeonLabel
+    text: CREATURES
+    color: #e7c766
+
+  DungeonLabel
+    id: guardian
+
+  DungeonLabel
+    id: boss
+
+  HorizontalSeparator
+
+  DungeonLabel
+    text: MAP MODIFIERS
+    color: #e7c766
+
+  DungeonLabel
+    id: affixes
+    height: 58
+    text-wrap: true
+    text-align: topLeft

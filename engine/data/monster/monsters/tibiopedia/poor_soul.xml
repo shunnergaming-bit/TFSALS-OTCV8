@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Poor_Soul), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Poor Soul" nameDescription="a poor soul" race="undead" experience="0" speed="280">
+	<health now="500" max="500" />
+	<look type="1296" corpse="36461" />
+	<targetchange interval="4000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-250" max="-450" />
+	</attacks>
+	<defenses armor="105" defense="90" />
+	<elements>
+		<element drownPercent="-300" />
+	</elements>
+	<immunities>
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I have a head start." />
+		<voice sentence="Look into my eyes! No, the other ones!" />
+		<voice sentence="The mirrors can't contain the night!" />
+	</voices>
+	<loot>
+		<item id="2160" chance="70540" /><!-- crystal coin -->
+		<item id="8473" countmax="7" chance="12220" /><!-- ultimate health potion -->
+		<item id="2153" chance="4560" /><!-- violet gem -->
+		<item id="2155" chance="5760" /><!-- green gem -->
+		<item id="2158" chance="4960" /><!-- blue gem -->
+		<item id="8911" chance="5920" /><!-- northwind rod -->
+		<item id="10219" chance="5520" /><!-- sacred tree amulet -->
+		<item id="36589" chance="7920" /><!-- apron -->
+		<item id="2183" chance="7220" /><!-- hailstorm rod -->
+		<item id="7892" chance="2520" /><!-- glacier shoes -->
+		<item id="7897" chance="2220" /><!-- glacier robe -->
+		<item id="2197" chance="5920" /><!-- stone skin amulet -->
+		<item id="26189" chance="4892" /><!-- ring of red plasma -->
+		<item id="36588" chance="3520" /><!-- head -->
+		<item id="18412" chance="620" /><!-- glacial rod -->
+		<item id="36680" chance="650" /><!-- gruesome fan -->
+	</loot>
+</monster>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Aspect_of_Power), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Aspect of Power" nameDescription="an aspect of power" race="undead" experience="0" speed="350">
+	<health now="24000" max="24000" />
+	<look type="1297" corpse="36465" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-800" />
+		<attack name="earth" interval="1700" chance="15" radius="3" target="1" min="-400" max="-950">
+			<attribute key="shootEffect" value="envenomedarrow" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="energy" interval="1700" chance="25" length="4" spread="0" min="-300" max="-850">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="death" interval="1700" chance="35" radius="3" target="0" min="-700" max="-1550">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40">
+		<defense name="outfit" interval="4000" chance="30" duration="4000" monster="Goshnar's Malice" />
+		<defense name="outfit" interval="4000" chance="30" duration="4000" monster="Goshnar's Cruelty" />
+		<defense name="outfit" interval="4000" chance="30" duration="4000" monster="Goshnar's Hatred" />
+		<defense name="outfit" interval="4000" chance="30" duration="4000" monster="Goshnar's Spite" />
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+</monster>

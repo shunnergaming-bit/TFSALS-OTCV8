@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Charged_Imp), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Charged Imp" nameDescription="a charged imp" race="blood" experience="0" speed="220">
+	<health now="10500" max="10500" />
+	<look type="1804" corpse="6002" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="physical" interval="2000" chance="25" range="7" min="-288" max="-576">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-360" max="-720">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="35" />
+	<elements>
+		<element holyPercent="-15" />
+		<element energyPercent="-15" />
+		<element earthPercent="-20" />
+	</elements>
+</monster>

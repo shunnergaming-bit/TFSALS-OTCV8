@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lamassu), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Lamassu" nameDescription="a lamassu" race="blood" experience="9000" speed="320">
+	<health now="8700" max="8700" />
+	<look type="1190" head="50" body="2" feet="76" corpse="34050" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-500" />
+		<attack name="holy" interval="2000" chance="20" radius="1" target="0" min="-400" max="-500">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="holy" interval="2000" chance="20" radius="3" target="0" min="-300" max="-500">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="20" range="5" radius="2" target="1" min="-300" max="-405">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="smallplants" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="82" />
+	<elements>
+		<element earthPercent="20" />
+		<element holyPercent="20" />
+		<element deathPercent="-30" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Be gone, mortal! This is not your place!" />
+		<voice sentence="I won't tolerate any sacrilege!" />
+		<voice sentence="I guard this site in Suon's name!" />
+	</voices>
+	<loot>
+		<item id="2152" chance="100000" /><!-- platinum coin -->
+		<item id="34098" countmax="5" chance="13400" /><!-- lamassu horn -->
+		<item id="18420" chance="10500" /><!-- red crystal fragment -->
+		<item id="7887" chance="10000" /><!-- terra amulet -->
+		<item id="34097" chance="7700" /><!-- lamassu hoof -->
+		<item id="18414" chance="6800" /><!-- violet crystal shard -->
+		<item id="18413" chance="6500" /><!-- blue crystal shard -->
+		<item id="2156" chance="6200" /><!-- red gem -->
+		<item id="7903" chance="5900" /><!-- terra hood -->
+		<item id="10219" chance="2300" /><!-- sacred tree amulet -->
+		<item id="2198" chance="2000" /><!-- elven amulet -->
+		<item id="2153" chance="1700" /><!-- violet gem -->
+	</loot>
+</monster>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Maw), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Maw" nameDescription="Maw" race="venom" experience="6400" speed="220">
+	<health now="8200" max="8200" />
+	<look type="458" corpse="15354" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="physical" interval="2000" chance="15" length="7" spread="0" min="-500" max="-700">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" range="7" min="-175" max="-300">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="45" />
+	<elements>
+		<element physicalPercent="60" />
+		<element energyPercent="50" />
+		<element firePercent="50" />
+		<element deathPercent="40" />
+	</elements>
+	<immunities>
+		<immunity earth="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Kropp!" />
+		<voice sentence="Zopp!" />
+	</voices>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="15486" chance="20000" /><!-- compound eye -->
+		<item id="15480" chance="20000" /><!-- kollos shell -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="2144" chance="20000" /><!-- black pearl -->
+		<item id="2147" chance="20000" /><!-- small ruby -->
+		<item id="9971" chance="20000" /><!-- gold ingot -->
+		<item id="15572" chance="20000" /><!-- gooey mass -->
+		<item id="7632" chance="20000" /><!-- giant shimmering pearl -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="15492" chance="20000" /><!-- hive scythe -->
+		<item id="15643" chance="1000" /><!-- hive bow -->
+		<item id="15491" chance="1000" /><!-- carapace shield -->
+		<item id="15622" chance="20000" /><!-- dung ball -->
+	</loot>
+</monster>

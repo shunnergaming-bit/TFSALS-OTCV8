@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Evil_Prospector), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Evil Prospector" nameDescription="an evil prospector" race="undead" experience="9800" speed="440">
+	<health now="8500" max="8500" />
+	<look type="1268" body="14" feet="34" corpse="35266" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-500" />
+		<attack name="earth" interval="1700" chance="15" radius="3" target="1" min="-250" max="-550">
+			<attribute key="shootEffect" value="envenomedarrow" />
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+		<attack name="energy" interval="1700" chance="25" length="4" spread="0" min="-250" max="-550">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="death" interval="1700" chance="35" radius="3" target="0" min="-250" max="-550">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="holy" interval="1700" chance="35" radius="3" target="0" min="-250" max="-400">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="energy" interval="1700" chance="13" range="4" radius="4" target="1" min="-400" max="-450">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="40" />
+	<elements>
+		<element physicalPercent="65" />
+		<element holyPercent="35" />
+		<element energyPercent="30" />
+		<element firePercent="-5" />
+		<element icePercent="-5" />
+		<element deathPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="IS IT JUST ME OR DO I SEE SOMEONE NOT WORKING IN HERE?!" yell="1" />
+		<voice sentence="WHAT HAVE WE HERE?!" yell="1" />
+		<voice sentence="DO I HAVE TO DO EVERYTHING MYSELF!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="35381" countmax="2" chance="17110" /><!-- spectral silver nugget -->
+		<item id="8920" chance="13160" /><!-- wand of starstorm -->
+		<item id="7889" chance="9210" /><!-- lightning pendant -->
+		<item id="2127" chance="3950" /><!-- emerald bangle -->
+		<item id="2161" chance="2630" /><!-- strange talisman -->
+		<item id="18390" chance="2630" /><!-- wand of defiance -->
+		<item id="7901" chance="1320" /><!-- lightning headband -->
+	</loot>
+</monster>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/True_Midnight_Asura), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="True Midnight Asura" nameDescription="a true midnight asura" race="blood" experience="8200" speed="340">
+	<health now="9000" max="9000" />
+	<look type="1068" body="76" legs="53" addons="1" corpse="31273" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="death" interval="2000" chance="20" range="5" min="-500" max="-650">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="manadrain" interval="2000" chance="10" range="7" min="-50" max="-280" />
+		<attack name="lifedrain" interval="2000" chance="10" length="8" spread="0" min="-100" max="-240">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" length="8" spread="0" min="-500" max="-700">
+			<attribute key="areaEffect" value="blacksmoke" />
+		</attack>
+		<attack name="speed" interval="2000" chance="15" radius="1" target="1" speedchange="-100" duration="30000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="75" defense="55">
+		<defense name="healing" interval="2000" chance="15" min="50" max="100">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="320" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="invisible" interval="2000" chance="20" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="30" />
+		<element icePercent="10" />
+		<element firePercent="10" />
+		<element energyPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Death and darkness!" />
+		<voice sentence="Embrace the night!" />
+	</voices>
+	<loot>
+		<item id="2153" chance="1390" /><!-- violet gem -->
+		<item id="2160" chance="5760" /><!-- crystal coin -->
+		<item id="28415" countmax="3" chance="4090" /><!-- royal star -->
+		<item id="2152" countmax="8" chance="100000" /><!-- platinum coin -->
+		<item id="7368" countmax="5" chance="9210" /><!-- assassin star -->
+		<item id="2144" countmax="2" chance="9870" /><!-- black pearl -->
+		<item id="6558" chance="20540" /><!-- concentrated demonic blood -->
+		<item id="6500" chance="10730" /><!-- demonic essence -->
+		<item id="2145" countmax="2" chance="15630" /><!-- small diamond -->
+		<item id="2149" countmax="2" chance="7750" /><!-- small emerald -->
+		<item id="2147" countmax="2" chance="7830" /><!-- small ruby -->
+		<item id="2146" countmax="2" chance="12690" /><!-- small sapphire -->
+		<item id="9970" countmax="2" chance="8120" /><!-- small topaz -->
+		<item id="7591" countmax="2" chance="19960" /><!-- great health potion -->
+		<item id="2143" countmax="2" chance="8170" /><!-- white pearl -->
+		<item id="7404" chance="980" /><!-- assassin dagger -->
+		<item id="2158" chance="1020" /><!-- blue gem -->
+		<item id="2656" chance="900" /><!-- blue robe -->
+		<item id="9971" chance="900" /><!-- gold ingot -->
+		<item id="24630" chance="12440" /><!-- golden lotus brooch -->
+		<item id="2185" chance="3610" /><!-- necrotic rod -->
+		<item id="24637" chance="1820" /><!-- oriental shoes -->
+		<item id="24631" chance="12790" /><!-- peacock feather fan -->
+		<item id="8889" chance="930" /><!-- skullcracker armor -->
+		<item id="2134" chance="10060" /><!-- silver brooch -->
+		<item id="2170" chance="2020" /><!-- silver amulet -->
+		<item id="5944" chance="10020" /><!-- soul orb -->
+		<item id="8902" chance="900" /><!-- spellbook of mind control -->
+		<item id="3967" chance="2290" /><!-- tribal mask -->
+		<item id="8910" chance="990" /><!-- underworld rod -->
+		<item id="2154" chance="900" /><!-- yellow gem -->
+		<item id="2124" chance="930" /><!-- crystal ring -->
+		<item id="7762" countmax="3" chance="1441" /><!-- small enchanted amethyst -->
+	</loot>
+</monster>

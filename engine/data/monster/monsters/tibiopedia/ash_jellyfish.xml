@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ash_Jellyfish), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Ash Jellyfish" nameDescription="Ash Jellyfish" race="blood" experience="0" speed="220">
+	<health now="5250" max="5250" />
+	<look type="452" corpse="15284" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-352" />
+		<attack name="ice" interval="2000" chance="15" range="7" min="-100" max="-200">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="ice" interval="2000" chance="10" radius="3" target="0" min="-125" max="-250">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="40">
+		<defense name="healing" interval="2000" chance="10" min="125" max="250">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<loot>
+		<item id="2670" chance="54840" /><!-- shrimp -->
+		<item id="13757" chance="45160" /><!-- coal -->
+	</loot>
+</monster>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Truffle), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Truffle" nameDescription="a Truffle" race="undead" experience="15" speed="290">
+	<health now="70" max="70" />
+	<look type="1750" corpse="31467" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="70" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1" />
+	</attacks>
+	<defenses armor="13" defense="5" />
+	<elements>
+		<element earthPercent="30" />
+		<element deathPercent="10" />
+		<element holyPercent="-5" />
+		<element icePercent="-5" />
+		<element firePercent="-10" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="What a beautiful day in Candia." />
+		<voice sentence="Time for a bath in the Hot Milk Springs, I guess." />
+		<voice sentence="What should I bake next?" />
+	</voices>
+</monster>

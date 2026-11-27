@@ -1,0 +1,48 @@
+TextMessageLabel < UILabel
+  font: verdana-11px-rounded
+  text-align: center
+  text-wrap: true
+  text-auto-resize: true
+  margin-bottom: 2
+  visible: false
+  // czarny cien pod tekstem - bez niego zielone komunikaty gina na jasnym tle
+  shadow: true
+
+Panel
+  anchors.fill: gameMapPanel
+  focusable: false
+
+  Panel
+    id: centerTextMessagePanel
+    layout:
+      type: verticalBox
+      fit-children: true
+    width: 360
+    anchors.centerIn: parent
+
+    TextMessageLabel
+      id: highCenterLabel
+    TextMessageLabel
+      id: middleCenterLabel
+    TextMessageLabel
+      id: lowCenterLabel
+
+  TextMessageLabel
+    id: privateLabel
+    anchors.top: parent.top
+    anchors.bottom: centerTextMessagePanel.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    text-auto-resize: false
+    width: 275
+
+  // Komunikaty statusowe ida nad pasek cooldownow (game_cooldown/cooldownbar.otui).
+  // Ponizsze margin-bottom to tylko wartosc startowa (= wysokosc tamtego paska);
+  // wlasciwa ustawia updateStatusOffset w textmessage.lua, bo w widoku rozszerzonym
+  // pasek stoi nad czatem, a ten panel siega pod niego. Przezroczysta przerwa nad
+  // ikonami (statusSeparator) robi odstep miedzy tekstem a ikonami.
+  TextMessageLabel
+    id: statusLabel
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-bottom: 28

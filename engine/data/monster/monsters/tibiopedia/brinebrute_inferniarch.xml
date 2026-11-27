@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Brinebrute_Inferniarch), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Brinebrute Inferniarch" nameDescription="a brinebrute inferniarch" race="fire" experience="20300" speed="320">
+	<health now="32000" max="32000" />
+	<look type="1794" corpse="54989" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-520" max="-600" />
+	</attacks>
+	<defenses armor="80" defense="15">
+		<defense name="healing" interval="2000" chance="5" min="100" max="150">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="20" />
+		<element energyPercent="15" />
+		<element icePercent="10" />
+		<element deathPercent="-10" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Garrr...Garrr!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="40" chance="5000" /><!-- platinum coin -->
+		<item id="39362" chance="1500" /><!-- red gem -->
+		<item id="18415" countmax="2" chance="900" /><!-- green crystal shard -->
+		<item id="18418" chance="300" /><!-- blue crystal splinter -->
+		<item id="8473" countmax="3" chance="1500" /><!-- ultimate health potion -->
+		<item id="55092" chance="800" /><!-- bloodstained scythe -->
+		<item id="2497" chance="800" /><!-- crusader helmet -->
+		<item id="8472" countmax="5" chance="1500" /><!-- great spirit potion -->
+		<item id="18413" countmax="2" chance="300" /><!-- blue crystal shard -->
+		<item id="18416" chance="300" /><!-- green crystal splinter -->
+		<item id="2197" chance="500" /><!-- stone skin amulet -->
+		<item id="54885" chance="4761" /><!-- demonic matter -->
+		<item id="2179" chance="200" /><!-- gold ring -->
+		<item id="2520" chance="150" /><!-- demon shield -->
+		<item id="55047" chance="2000" /><!-- brinebrute claw -->
+		<item id="2146" countmax="4" chance="1500" /><!-- small sapphire -->
+		<item id="18414" countmax="2" chance="1500" /><!-- violet crystal shard -->
+		<item id="18417" chance="300" /><!-- brown crystal splinter -->
+		<item id="2164" chance="900" /><!-- might ring -->
+		<item id="2214" chance="900" /><!-- ring of healing -->
+		<item id="2393" chance="300" /><!-- giant sword -->
+		<item id="54900" chance="100" /><!-- demonic core essence -->
+		<item id="54899" chance="155" /><!-- mummified demon finger -->
+		<item id="7382" chance="300" /><!-- demonrage sword -->
+	</loot>
+</monster>

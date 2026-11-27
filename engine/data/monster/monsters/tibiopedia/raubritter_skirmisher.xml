@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Raubritter_Skirmisher), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Raubritter Skirmisher" nameDescription="a raubritter skirmisher" race="blood" experience="8550" speed="320">
+	<health now="11000" max="11000" />
+	<look type="1900" head="94" body="19" legs="58" feet="56" corpse="57672" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-420" />
+		<attack name="physical" interval="2000" chance="40" range="7" min="-320" max="-500">
+			<attribute key="shootEffect" value="arrow" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" range="7" radius="3" target="1" min="-500" max="-630">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" length="7" spread="3" min="-540" max="-630">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" radius="3" target="0" min="-310" max="-480">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="120" defense="120" />
+	<elements>
+		<element icePercent="20" />
+		<element holyPercent="15" />
+		<element energyPercent="9" />
+		<element earthPercent="-6" />
+		<element physicalPercent="-12" />
+		<element firePercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I'll... hunt you... down!" />
+		<voice sentence="This is ours now!" />
+		<voice sentence="Purification! Sal... vation! Deliver..." />
+		<voice sentence="Nnnooo... not... yesss, KILL!" />
+		<voice sentence="Out... sider, hrngh!" />
+		<voice sentence="Must... resist!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="10" chance="100000" /><!-- platinum coin -->
+		<item id="2179" chance="1990" /><!-- gold ring -->
+		<item id="9971" chance="1090" /><!-- gold ingot -->
+		<item id="57653" chance="2050" /><!-- silver poniard -->
+		<item id="57654" chance="4220" /><!-- cuirass plate -->
+		<item id="24741" chance="1000" /><!-- fur armor -->
+		<item id="7386" chance="1110" /><!-- mercenary sword -->
+		<item id="2487" chance="800" /><!-- crown armor -->
+		<item id="2519" chance="940" /><!-- crown shield -->
+		<item id="55141" chance="180" /><!-- ring of orange plasma -->
+		<item id="26189" chance="110" /><!-- ring of red plasma -->
+		<item id="57629" chance="50" /><!-- marinated sturgeon -->
+	</loot>
+</monster>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Gingerbread_Man), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Gingerbread Man" nameDescription="a gingerbread man" race="undead" experience="22" speed="230">
+	<health now="85" max="85" />
+	<look type="1738" corpse="53254" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="85" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1" />
+	</attacks>
+	<defenses armor="13" defense="5" />
+	<elements>
+		<element earthPercent="40" />
+		<element deathPercent="20" />
+		<element physicalPercent="20" />
+		<element holyPercent="10" />
+		<element firePercent="-10" />
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="I was baked just a few days ago. So much to discover here!" />
+		<voice sentence="Have you seen my truffle baker?" />
+		<voice sentence="I should visit the Candy Carnival." />
+	</voices>
+</monster>

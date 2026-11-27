@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Vemiath), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Vemiath" nameDescription="Vemiath" race="undead" experience="3250000" speed="500">
+	<health now="350000" max="350000" />
+	<look type="1668" corpse="49012" />
+	<targetchange interval="10000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="98" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-1500" max="-2500" />
+		<attack name="fire" interval="3000" chance="20" length="10" spread="3" min="-500" max="-1000" />
+		<attack name="speed" interval="2000" chance="25" radius="7" target="0" speedchange="-600" duration="15000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="ice" interval="2000" chance="15" radius="5" target="0" min="-300" max="-700" />
+		<attack name="death" interval="2000" chance="20" length="10" spread="3" min="-500" max="-800">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="2000" chance="20" length="8" spread="3" min="-500" max="-800">
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+	</attacks>
+	<defenses armor="105" defense="105">
+		<defense name="healing" interval="3000" chance="10" min="800" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="The light... that... drains!" />
+		<voice sentence="RAAAR!" />
+		<voice sentence="WILL ... PUNISH ... YOU!" />
+		<voice sentence="Darkness ... devours!" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="100" chance="8852" /><!-- crystal coin -->
+		<item id="2160" countmax="25" chance="8852" /><!-- crystal coin -->
+		<item id="26029" countmax="100" chance="11337" /><!-- ultimate mana potion -->
+		<item id="26029" countmax="100" chance="11337" /><!-- ultimate mana potion -->
+		<item id="26029" countmax="11" chance="11337" /><!-- ultimate mana potion -->
+		<item id="32716" chance="6423" /><!-- giant emerald -->
+		<item id="26031" countmax="100" chance="8385" /><!-- supreme health potion -->
+		<item id="26031" countmax="79" chance="8385" /><!-- supreme health potion -->
+		<item id="2154" countmax="5" chance="8604" /><!-- yellow gem -->
+		<item id="7439" countmax="45" chance="9395" /><!-- berserk potion -->
+		<item id="2158" countmax="5" chance="14144" /><!-- blue gem -->
+		<item id="2155" countmax="4" chance="6221" /><!-- green gem -->
+		<item id="7443" countmax="26" chance="6530" /><!-- bullseye potion -->
+		<item id="7440" countmax="44" chance="5700" /><!-- mastermind potion -->
+		<item id="26030" countmax="25" chance="9216" /><!-- ultimate spirit potion -->
+		<item id="35279" chance="11191" /><!-- giant topaz -->
+		<item id="35278" chance="8527" /><!-- giant amethyst -->
+		<item id="9971" chance="10866" /><!-- gold ingot -->
+		<item id="2156" chance="8945" /><!-- red gem -->
+		<item id="32709" chance="11502" /><!-- dragon figurine -->
+		<item id="36434" chance="9302" /><!-- raw watermelon tourmaline -->
+		<item id="48958" chance="7914" /><!-- Vemiath's infused basalt -->
+		<item id="2153" chance="7210" /><!-- violet gem -->
+	</loot>
+</monster>

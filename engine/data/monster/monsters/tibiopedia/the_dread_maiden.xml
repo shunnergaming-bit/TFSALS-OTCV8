@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_Dread_Maiden), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The Dread Maiden" nameDescription="The Dread Maiden" race="undead" experience="72000" speed="250">
+	<health now="300000" max="300000" />
+	<look type="1278" corpse="35400" />
+	<targetchange interval="60000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-600" poison="4" />
+		<attack name="death" interval="2000" chance="35" radius="4" target="1" min="-350" max="-750">
+			<attribute key="shootEffect" value="death" />
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+		<attack name="death" interval="4000" chance="50" length="7" min="-600" max="-1500">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="physical" interval="2000" chance="40" radius="3" target="0" min="-400" max="-1000">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="170" defense="170">
+		<defense name="speed" interval="10000" chance="40" speedchange="510" duration="20000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+		<defense name="healing" interval="5000" chance="60" min="1000" max="2500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity death="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="You will be mine for eternity!" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="2" chance="100000" /><!-- crystal coin -->
+		<item id="35426" chance="48000" /><!-- diamond -->
+		<item id="35425" chance="48000" /><!-- white gem -->
+		<item id="26029" countmax="11" chance="44000" /><!-- ultimate mana potion -->
+		<item id="35427" countmax="2" chance="40000" /><!-- moonstone -->
+		<item id="26030" countmax="9" chance="36000" /><!-- ultimate spirit potion -->
+		<item id="35428" chance="20000" /><!-- silver hand mirror -->
+		<item id="26031" countmax="9" chance="20000" /><!-- supreme health potion -->
+		<item id="7443" countmax="16" chance="16000" /><!-- bullseye potion -->
+		<item id="35429" chance="16000" /><!-- ivory comb -->
+		<item id="35282" chance="12000" /><!-- amber -->
+		<item id="7439" countmax="15" chance="12000" /><!-- berserk potion -->
+		<item id="7440" countmax="15" chance="12000" /><!-- mastermind potion -->
+		<item id="35359" countmax="3" chance="8000" /><!-- death toll -->
+		<item id="35245" chance="4000" /><!-- angel figurine -->
+		<item id="35430" chance="4000" /><!-- cursed bone -->
+		<item id="35252" chance="4000" /><!-- dark bell -->
+		<item id="35278" chance="4000" /><!-- giant amethyst -->
+		<item id="35251" chance="4000" /><!-- jagged sickle -->
+		<item id="35247" chance="4000" /><!-- soulforged lantern -->
+		<item id="35275" chance="730" /><!-- pair of nightmare boots -->
+		<item id="35287" chance="730" /><!-- ghost claw -->
+		<item id="35286" chance="730" /><!-- spooky hood -->
+	</loot>
+</monster>

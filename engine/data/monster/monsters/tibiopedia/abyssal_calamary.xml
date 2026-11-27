@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Abyssal_Calamary), zrodla: canary, tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Abyssal Calamary" nameDescription="an abyssal calamary" race="blood" experience="200" speed="280">
+	<health now="300" max="300" />
+	<look type="451" corpse="15280" />
+	<targetchange interval="2000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="89" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-40" />
+		<attack name="drunk" interval="2000" chance="10" range="7" duration="5000">
+			<attribute key="areaEffect" value="stun" />
+		</attack>
+	</attacks>
+	<defenses armor="12" defense="13" />
+	<elements>
+		<element physicalPercent="-5" />
+		<element energyPercent="-5" />
+	</elements>
+	<immunities>
+		<immunity drown="1" />
+		<immunity earth="1" />
+		<immunity fire="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2670" chance="9680" /><!-- shrimp -->
+		<item id="2667" chance="10770" /><!-- fish -->
+		<item id="2144" chance="1500" /><!-- black pearl -->
+		<item id="2143" chance="830" /><!-- white pearl -->
+		<item id="2146" countmax="3" chance="250" /><!-- small sapphire -->
+		<item id="2147" countmax="3" chance="500" /><!-- small ruby -->
+		<item id="2150" countmax="3" chance="750" /><!-- small amethyst -->
+	</loot>
+</monster>

@@ -1,0 +1,155 @@
+<!-- Czary Duelista (notes/28-czary-duelist.md, lib/core/spells_duelist.lua): rzucane od 1 punktu
+     w drzewku (PROFESSION_SPELLS.checkCast); spellid = 10000 + id czaru w drzewku. Pasywy nie maja wpisu.
+     Aury (Blood Leech, Arena Stance, Goading Presence) placa rezerwacja many - mana="0". Heroic Leap ma
+     mana="0": mana i cooldown schodza przy skoku (DUELIST.leap). Banner of Valor (908) zostaje
+     sztandarem pod spellid 212 (support/banner_of_valor.lua) - czeka na decyzje usera. -->
+<instant group="attack" spellid="10701" name="Slash" words="slash" level="1" mana="8" range="1" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="duelist/slash.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="support" spellid="10702" name="Blood Leech" words="blood leech" level="1" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="duelist/blood_leech.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10703" name="Culling Strike" words="culling strike" level="6" mana="12" range="1" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="duelist/culling_strike.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10704" name="Sever" words="sever" level="12" mana="18" range="1" needtarget="1" blockwalls="1" cooldown="4000" groupcooldown="1000" script="duelist/sever.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10705" name="Vital Drain" words="vital drain" level="12" mana="25" cooldown="8000" groupcooldown="1000" script="duelist/vital_drain.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10710" name="Massacre" words="massacre" level="36" mana="45" range="1" needtarget="1" blockwalls="1" cooldown="12000" groupcooldown="1000" script="duelist/massacre.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="support" spellid="10712" name="Death Dealer" words="death dealer" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="duelist/death_dealer.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10801" name="Riposte" words="riposte" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="duelist/riposte.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="support" spellid="10802" name="Parry" words="parry" level="1" mana="15" aggressive="0" selftarget="1" cooldown="12000" groupcooldown="1000" script="duelist/parry.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10803" name="Sand Toss" words="sand toss" level="6" mana="15" direction="1" cooldown="8000" groupcooldown="1000" script="duelist/sand_toss.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10804" name="Dragnet" words="dragnet" level="12" mana="20" range="4" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="duelist/dragnet.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="support" spellid="10805" name="Arena Stance" words="arena stance" level="12" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="duelist/arena_stance.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10807" name="Shield Toss" words="shield toss" level="24" mana="30" direction="1" cooldown="8000" groupcooldown="1000" script="duelist/shield_toss.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="support" spellid="10808" name="Blade Wall" words="blade wall" level="24" mana="25" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="duelist/blade_wall.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10809" name="Salute the Crowd" words="salute the crowd" level="30" mana="20" cooldown="15000" groupcooldown="1000" script="duelist/salute_the_crowd.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10810" name="Colosseum" words="colosseum" level="36" mana="60" cooldown="40000" groupcooldown="1000" script="duelist/colosseum.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="support" spellid="10812" name="Undefeated" words="undefeated" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="duelist/undefeated.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10901" name="Valiant Strike" words="valiant strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="duelist/valiant_strike.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="healing" spellid="10902" name="Fortitude" words="fortitude" level="1" mana="20" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="duelist/fortitude.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="support" spellid="10903" name="Taunt" words="taunt" level="6" mana="20" cooldown="10000" groupcooldown="1000" script="duelist/taunt.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10904" name="Impale" words="impale" level="12" mana="18" range="1" needtarget="1" blockwalls="1" cooldown="5000" groupcooldown="1000" script="duelist/impale.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="support" spellid="10905" name="Goading Presence" words="goading presence" level="12" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="duelist/goading_presence.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10907" name="Heroic Leap" words="heroic leap" level="24" mana="0" cooldown="1000" groupcooldown="1000" script="duelist/heroic_leap.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="attack" spellid="10910" name="Crowning Blow" words="crowning blow" level="36" mana="40" range="1" needtarget="1" blockwalls="1" cooldown="10000" groupcooldown="1000" script="duelist/crowning_blow.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>
+<instant group="support" spellid="10912" name="Living Legend" words="living legend" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="duelist/living_legend.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+</instant>

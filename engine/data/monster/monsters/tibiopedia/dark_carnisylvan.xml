@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Dark_Carnisylvan), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Dark Carnisylvan" nameDescription="a dark carnisylvan" race="venom" experience="4400" speed="220">
+	<health now="7500" max="7500" />
+	<look type="1418" head="76" body="57" feet="19" addons="2" corpse="39548" />
+	<targetchange interval="2000" chance="25" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="death" interval="2700" chance="40" range="2" radius="7" target="1" min="-200" max="-500">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="70" range="5" min="-350" max="-450">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="41" defense="41">
+		<defense name="healing" interval="2000" chance="15" min="80" max="210">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="10" speedchange="330" duration="8000">
+			<attribute key="areaEffect" value="blackspark" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="10" />
+		<element icePercent="-10" />
+		<element firePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="19" chance="70000" /><!-- platinum coin -->
+		<item id="2230" chance="39690" /><!-- bone -->
+		<item id="39461" countmax="4" chance="17490" /><!-- carnisylvan finger -->
+		<item id="39462" countmax="5" chance="11490" /><!-- carnisylvan bark -->
+		<item id="7590" countmax="4" chance="9660" /><!-- great mana potion -->
+		<item id="8910" chance="4440" /><!-- underworld rod -->
+		<item id="8920" chance="3660" /><!-- wand of starstorm -->
+		<item id="2183" chance="3660" /><!-- hailstorm rod -->
+		<item id="8912" chance="2610" /><!-- springsprout rod -->
+		<item id="2175" chance="2350" /><!-- spellbook -->
+		<item id="8901" chance="3390" /><!-- spellbook of warding -->
+		<item id="2179" chance="780" /><!-- gold ring -->
+		<item id="28354" chance="520" /><!-- butterfly ring -->
+		<item id="39463" chance="1040" /><!-- human teeth -->
+	</loot>
+</monster>

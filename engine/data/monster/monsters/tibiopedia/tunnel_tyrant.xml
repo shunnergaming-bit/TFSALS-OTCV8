@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Tunnel_Tyrant), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Tunnel Tyrant" nameDescription="a tunnel tyrant" race="blood" experience="4420" speed="240">
+	<health now="5200" max="5200" />
+	<look type="1035" corpse="30211" />
+	<targetchange interval="10000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-190" max="-300">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="death" interval="2000" chance="15" range="3" length="6" spread="3" min="-70" max="-160">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" range="3" length="6" spread="3" min="-90" max="-160">
+			<attribute key="areaEffect" value="fire" />
+		</attack>
+		<attack name="earth" interval="2000" chance="10" range="7" radius="3" target="1" min="-230" max="-450">
+			<attribute key="shootEffect" value="smallearth" />
+			<attribute key="areaEffect" value="stones" />
+		</attack>
+	</attacks>
+	<defenses armor="76" defense="5" />
+	<elements>
+		<element energyPercent="20" />
+		<element icePercent="-30" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="naps naps naps" />
+		<voice sentence="gzzzz gzzzzzzz gzzzzzzzz" />
+	</voices>
+	<loot>
+		<item id="7759" chance="11910" /><!-- small enchanted sapphire -->
+		<item id="7760" chance="9040" /><!-- small enchanted ruby -->
+		<item id="2153" chance="7750" /><!-- violet gem -->
+		<item id="10609" chance="10190" /><!-- lump of dirt -->
+		<item id="30251" chance="24100" /><!-- tunnel tyrant head -->
+		<item id="30252" chance="12480" /><!-- tunnel tyrant shell -->
+		<item id="2155" chance="2300" /><!-- green gem -->
+		<item id="2158" chance="3010" /><!-- blue gem -->
+		<item id="2445" chance="1580" /><!-- crystal mace -->
+		<item id="26164" chance="3010" /><!-- energy vein -->
+		<item id="8878" chance="860" /><!-- crystalline armor -->
+		<item id="30309" chance="1850" /><!-- suspicious device -->
+	</loot>
+</monster>

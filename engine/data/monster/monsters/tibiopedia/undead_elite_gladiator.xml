@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Undead_Elite_Gladiator), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Undead Elite Gladiator" nameDescription="an undead elite gladiator" race="undead" experience="5700" speed="300">
+	<health now="8000" max="8000" />
+	<look type="306" corpse="9823" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="100" max="550" />
+		<attack name="physical" interval="1500" chance="20" range="7" min="300" max="550">
+			<attribute key="shootEffect" value="whirlwindsword" />
+		</attack>
+		<attack name="lifedrain" interval="1000" chance="15" range="5" radius="3" target="0" min="300" max="500">
+			<attribute key="areaEffect" value="blackspark" />
+		</attack>
+	</attacks>
+	<defenses armor="85" defense="45">
+		<defense name="invisible" interval="2000" chance="15" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="80" />
+		<element energyPercent="20" />
+		<element holyPercent="10" />
+		<element deathPercent="-5" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="40" chance="44000" /><!-- platinum coin -->
+		<item id="8872" chance="500" /><!-- belted cape -->
+		<item id="8473" countmax="2" chance="500" /><!-- ultimate health potion -->
+		<item id="2399" countmax="18" chance="500" /><!-- throwing star -->
+		<item id="2430" chance="250" /><!-- knight axe -->
+		<item id="2419" chance="500" /><!-- scimitar -->
+		<item id="2200" chance="250" /><!-- protection amulet -->
+		<item id="3965" chance="250" /><!-- hunting spear -->
+		<item id="10573" chance="250" /><!-- broken gladiator shield -->
+		<item id="2490" chance="250" /><!-- dark helmet -->
+		<item id="5885" chance="250" /><!-- flask of warrior's sweat -->
+		<item id="2463" chance="250" /><!-- plate armor -->
+		<item id="2647" chance="250" /><!-- plate legs -->
+		<item id="2377" chance="250" /><!-- two handed sword -->
+		<item id="7591" countmax="2" chance="250" /><!-- great health potion -->
+		<item id="2165" chance="230" /><!-- stealth ring -->
+		<item id="2497" chance="150" /><!-- crusader helmet -->
+		<item id="7383" chance="150" /><!-- relic sword -->
+	</loot>
+</monster>

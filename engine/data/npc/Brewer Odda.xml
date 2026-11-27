@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Brewer Odda" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="140" head="78" body="94" legs="40" feet="114" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Thirsty, |PLAYERNAME|? Ask me for a {trade} - the beer is cold." />
+		<parameter key="message_farewell" value="Come back when your mug is empty, |PLAYERNAME|." />
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="mug of beer,2012,5,3;mug of wine,2012,10,15;mug of water,2012,2,1" />
+	</parameters>
+</npc>

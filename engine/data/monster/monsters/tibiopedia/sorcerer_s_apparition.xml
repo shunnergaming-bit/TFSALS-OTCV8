@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Sorcerer's_Apparition), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Sorcerer's Apparition" nameDescription="a sorcerer's apparition" race="blood" experience="21130" speed="470">
+	<health now="25000" max="25000" />
+	<look type="138" head="95" body="114" legs="52" feet="76" corpse="6081" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-900" />
+		<attack name="ice" interval="4000" chance="26" range="7" radius="4" target="1" min="-1080" max="-1300">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="ice" interval="3000" chance="20" radius="3" target="0" min="-1100" max="-1300">
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="ice" interval="5000" chance="34" range="7" min="-1100" max="-1300">
+			<attribute key="shootEffect" value="ice" />
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="ice" interval="9500" chance="52" range="7" min="-1100" max="-1300">
+			<attribute key="shootEffect" value="smallice" />
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="holy" interval="3000" chance="14" range="7" min="-1100" max="-1250">
+			<attribute key="shootEffect" value="holy" />
+			<attribute key="areaEffect" value="holydamage" />
+		</attack>
+		<attack name="holy" interval="4000" chance="19" radius="4" target="0" min="-1250" max="-1400">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100" />
+	<elements>
+		<element holyPercent="40" />
+		<element icePercent="30" />
+		<element deathPercent="-20" />
+		<element physicalPercent="-20" />
+		<element firePercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I'll take your place when you are gone." />
+	</voices>
+	<loot>
+		<item id="2160" chance="79040" /><!-- crystal coin -->
+		<item id="7590" countmax="3" chance="62450" /><!-- great mana potion -->
+		<item id="2158" chance="5240" /><!-- blue gem -->
+		<item id="26189" chance="4370" /><!-- ring of red plasma -->
+		<item id="8922" chance="4370" /><!-- wand of voodoo -->
+		<item id="26187" chance="3490" /><!-- ring of green plasma -->
+		<item id="26185" chance="3060" /><!-- ring of blue plasma -->
+		<item id="2153" chance="2620" /><!-- violet gem -->
+		<item id="7888" chance="2620" /><!-- glacier amulet -->
+		<item id="18409" chance="2180" /><!-- wand of everblazing -->
+		<item id="18390" chance="1750" /><!-- wand of defiance -->
+		<item id="8920" chance="1310" /><!-- wand of starstorm -->
+		<item id="2197" chance="1310" /><!-- stone skin amulet -->
+		<item id="23539" chance="440" /><!-- alloy legs -->
+		<item id="36765" chance="15" /><!-- bag you desire -->
+	</loot>
+</monster>

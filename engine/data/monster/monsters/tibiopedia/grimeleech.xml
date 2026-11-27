@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Grimeleech), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Grimeleech" nameDescription="a grimeleech" race="undead" experience="7216" speed="340">
+	<health now="9500" max="9500" />
+	<look type="855" corpse="25436" />
+	<targetchange interval="3000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-320" />
+		<attack name="lifedrain" interval="2000" chance="14" range="7" min="100" max="-565">
+			<attribute key="shootEffect" value="death" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="12" length="8" spread="0" min="-150" max="-220">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+		<attack name="death" interval="2000" chance="13" radius="4" target="0" min="-225" max="-375">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="65" defense="30">
+		<defense name="healing" interval="2000" chance="16" min="130" max="205">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="12" speedchange="532" duration="4000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="60" />
+		<element earthPercent="40" />
+		<element firePercent="20" />
+		<element energyPercent="-5" />
+	</elements>
+	<immunities>
+		<immunity drown="1" />
+		<immunity lifedrain="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Death... Taste!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="97" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="8" chance="100000" /><!-- platinum coin -->
+		<item id="7590" countmax="3" chance="34850" /><!-- great mana potion -->
+		<item id="7591" countmax="3" chance="34290" /><!-- great health potion -->
+		<item id="8472" countmax="3" chance="30860" /><!-- great spirit potion -->
+		<item id="6500" chance="19240" /><!-- demonic essence -->
+		<item id="25386" chance="19080" /><!-- some grimeleech wings -->
+		<item id="2795" countmax="5" chance="15360" /><!-- fire mushroom -->
+		<item id="2796" countmax="5" chance="14800" /><!-- green mushroom -->
+		<item id="2145" countmax="5" chance="11290" /><!-- small diamond -->
+		<item id="2147" countmax="5" chance="10750" /><!-- small ruby -->
+		<item id="9970" countmax="5" chance="9660" /><!-- small topaz -->
+		<item id="2150" countmax="5" chance="9640" /><!-- small amethyst -->
+		<item id="8910" chance="6890" /><!-- underworld rod -->
+		<item id="8922" chance="4810" /><!-- wand of voodoo -->
+		<item id="2156" chance="3930" /><!-- red gem -->
+		<item id="2154" chance="2900" /><!-- yellow gem -->
+		<item id="2462" chance="1360" /><!-- devil helmet -->
+		<item id="7894" chance="1150" /><!-- magma legs -->
+		<item id="2520" chance="1010" /><!-- demon shield -->
+		<item id="7418" chance="930" /><!-- nightmare blade -->
+		<item id="2158" chance="780" /><!-- blue gem -->
+		<item id="25523" chance="720" /><!-- rift crossbow -->
+		<item id="2645" chance="640" /><!-- steel boots -->
+		<item id="25382" chance="620" /><!-- rift shield -->
+		<item id="25383" chance="580" /><!-- rift lance -->
+		<item id="25522" chance="370" /><!-- rift bow -->
+		<item id="7414" chance="210" /><!-- abyss hammer -->
+		<item id="7388" chance="180" /><!-- vile axe -->
+		<item id="2472" chance="60" /><!-- magic plate armor -->
+	</loot>
+</monster>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Mega_Dragon), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Mega Dragon" nameDescription="a mega dragon" race="blood" experience="7180" speed="340">
+	<health now="7920" max="7920" />
+	<look type="1712" corpse="49654" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="physical" interval="2500" chance="15" range="2" min="-250" max="-350">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="fire" interval="2500" chance="20" length="8" spread="4" min="-250" max="-300">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="2500" chance="15" range="7" radius="4" target="1" min="-200" max="-300">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="physical" interval="3000" chance="5" radius="4" target="1" min="-200" max="-350">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="death" interval="2500" chance="15" range="7" min="-200" max="-350">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="76" defense="76" />
+	<elements>
+		<element deathPercent="20" />
+		<element icePercent="20" />
+		<element firePercent="20" />
+		<element energyPercent="-10" />
+		<element earthPercent="-10" />
+		<element holyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Just Look at me!" />
+		<voice sentence="I'll stare you down" />
+		<voice sentence="Let me have a look" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="48" chance="50780" /><!-- platinum coin -->
+		<item id="49734" chance="8670" /><!-- Nimmersatt's seal -->
+		<item id="2156" chance="10090" /><!-- red gem -->
+		<item id="49735" chance="4720" /><!-- molten dragon essence -->
+		<item id="27618" chance="4460" /><!-- prismatic quartz -->
+		<item id="28393" countmax="2" chance="4430" /><!-- rainbow quartz -->
+		<item id="2158" chance="6790" /><!-- blue gem -->
+		<item id="49736" chance="1850" /><!-- mega dragon heart -->
+		<item id="2153" chance="1470" /><!-- violet gem -->
+		<item id="7402" chance="130" /><!-- dragon slayer -->
+	</loot>
+</monster>

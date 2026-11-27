@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Plagueroot), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Plagueroot" nameDescription="Plagueroot" race="venom" experience="55000" speed="170">
+	<health now="320000" max="320000" />
+	<look type="1121" corpse="32678" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="6160" />
+		<attack name="firecondition" interval="1000" chance="7" range="2" min="-1000" max="-1000">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+		<attack name="physical" interval="1000" chance="7" radius="6" target="0" min="-350" max="-1050">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="1000" chance="50" radius="5" target="0" min="-20" max="-100">
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+		<attack name="firefield" interval="1000" chance="4" radius="8" target="0">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="1000" chance="34" range="7" radius="7" target="1" min="-350" max="-650">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="fire" interval="1000" chance="13" length="8" spread="0" min="-250" max="-600">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="1000" chance="10" length="8" spread="0" min="-350" max="-600">
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+	</attacks>
+	<defenses armor="60" defense="60">
+		<defense name="healing" interval="1000" chance="15" min="500" max="1000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="healing" interval="1000" chance="25" min="200" max="300">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="1000" chance="10" speedchange="1800" duration="3000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Plagueroot feeds on the node!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="25172" countmax="3" chance="100000" /><!-- silver token -->
+		<item id="26165" chance="100000" /><!-- mysterious remains -->
+		<item id="5892" chance="100000" /><!-- huge chunk of crude iron -->
+		<item id="2114" chance="100000" /><!-- piggy bank -->
+		<item id="26191" chance="100000" /><!-- energy bar -->
+		<item id="28415" countmax="100" chance="80000" /><!-- royal star -->
+		<item id="28415" countmax="84" chance="80000" /><!-- royal star -->
+		<item id="26029" countmax="22" chance="80000" /><!-- ultimate mana potion -->
+		<item id="26031" countmax="13" chance="60000" /><!-- supreme health potion -->
+		<item id="25377" countmax="3" chance="60000" /><!-- gold token -->
+		<item id="2156" chance="60000" /><!-- red gem -->
+		<item id="7440" countmax="13" chance="40000" /><!-- mastermind potion -->
+		<item id="32711" chance="40000" /><!-- crunor idol -->
+		<item id="7443" chance="20000" /><!-- bullseye potion -->
+		<item id="26030" chance="20000" /><!-- ultimate spirit potion -->
+		<item id="7439" chance="20000" /><!-- berserk potion -->
+		<item id="9971" chance="20000" /><!-- gold ingot -->
+		<item id="2153" chance="20000" /><!-- violet gem -->
+		<item id="32825" chance="20000" /><!-- pomegranate -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="7633" chance="20000" /><!-- giant shimmering pearl -->
+		<item id="32743" chance="20000" /><!-- Plagueroot offshoot -->
+		<item id="2436" chance="20000" /><!-- skull staff -->
+		<item id="2152" chance="100000" /><!-- platinum coin -->
+		<item id="25172" countmax="5" chance="95920" /><!-- silver token -->
+		<item id="2114" chance="93880" /><!-- piggy bank -->
+		<item id="26165" chance="91840" /><!-- mysterious remains -->
+		<item id="26191" chance="87760" /><!-- energy bar -->
+		<item id="25377" chance="61220" /><!-- gold token -->
+		<item id="26030" countmax="20" chance="59180" /><!-- ultimate spirit potion -->
+		<item id="26029" countmax="20" chance="57140" /><!-- ultimate mana potion -->
+		<item id="28415" chance="48980" /><!-- royal star -->
+		<item id="26031" countmax="20" chance="46940" /><!-- supreme health potion -->
+		<item id="2154" countmax="2" chance="40820" /><!-- yellow gem -->
+		<item id="5892" chance="38780" /><!-- huge chunk of crude iron -->
+		<item id="2160" countmax="3" chance="26530" /><!-- crystal coin -->
+		<item id="7440" chance="22450" /><!-- mastermind potion -->
+		<item id="9971" chance="22450" /><!-- gold ingot -->
+		<item id="7443" chance="20410" /><!-- bullseye potion -->
+		<item id="7439" chance="16329" /><!-- berserk potion -->
+		<item id="2436" chance="16329" /><!-- skull staff -->
+		<item id="32825" chance="16329" /><!-- pomegranate -->
+		<item id="26198" chance="14290" /><!-- collar of blue plasma -->
+		<item id="2158" chance="12240" /><!-- blue gem -->
+		<item id="2155" chance="12240" /><!-- green gem -->
+		<item id="26185" chance="10200" /><!-- ring of blue plasma -->
+		<item id="2153" countmax="2" chance="8160" /><!-- violet gem -->
+		<item id="26199" chance="8160" /><!-- collar of green plasma -->
+		<item id="26200" chance="8160" /><!-- collar of red plasma -->
+		<item id="26187" chance="8160" /><!-- ring of green plasma -->
+		<item id="26189" chance="6120" /><!-- ring of red plasma -->
+		<item id="7427" chance="6120" /><!-- chaos mace -->
+		<item id="32743" chance="6120" /><!-- Plagueroot offshoot -->
+		<item id="5904" chance="6120" /><!-- magic sulphur -->
+		<item id="32073" chance="4080" /><!-- living vine bow -->
+		<item id="32716" chance="4080" /><!-- giant emerald -->
+		<item id="5809" chance="4080" /><!-- soul stone -->
+		<item id="32074" chance="4080" /><!-- living armor -->
+		<item id="32826" chance="2040" /><!-- turquoise tendril lantern -->
+		<item id="2123" chance="2040" /><!-- ring of the sky -->
+		<item id="7414" chance="2040" /><!-- abyss hammer -->
+		<item id="2453" chance="3130" /><!-- arcane staff -->
+	</loot>
+</monster>

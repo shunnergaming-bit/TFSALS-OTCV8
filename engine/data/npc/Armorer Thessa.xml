@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Armorer Thessa" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="139" head="96" body="38" legs="19" feet="95" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Well met, |PLAYERNAME|. Plate, dark steel and shields that hold - ask me for a {trade}." />
+		<parameter key="message_farewell" value="May it turn every blade, |PLAYERNAME|." />
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="studded helmet,2482,63;studded legs,2468,50;iron helmet,2459,390;soldier helmet,2481,110;viking helmet,2473,265;plate armor,2463,1200;plate legs,2647,900;dark helmet,2490,1000;dark armor,2489,1500;copper shield,2530,150;battle shield,2513,235;dwarven shield,2525,500;dark shield,2521,1100" />
+		<parameter key="shop_sellable" value="studded helmet,2482,20;studded legs,2468,15;iron helmet,2459,150;soldier helmet,2481,16;viking helmet,2473,66;plate armor,2463,400;plate legs,2647,115;dark helmet,2490,250;dark armor,2489,400;copper shield,2530,50;battle shield,2513,95;dwarven shield,2525,100;dark shield,2521,400" />
+	</parameters>
+</npc>

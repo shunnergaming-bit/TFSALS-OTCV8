@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Court_Warlock), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Court Warlock" nameDescription="Court Warlock" race="blood" experience="147000" speed="220">
+	<health now="120000" max="120000" />
+	<look type="1903" corpse="57684" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-2000" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-520" max="-1040">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="3" target="0" min="-650" max="-1300">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="2000" chance="10" min="650" max="1300">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I welcome you, towitness the spectacular destruction of the outside menace that cost so many of your dear bretheren's lives!" />
+		<voice sentence="You're just flies in my bed-chamber." />
+		<voice sentence="Oh? Maybe it shold get a little more COSY IN HERE!" />
+		<voice sentence="Enough of this! Stop gawking and GET OVER THERE TO FINIFH IT!" />
+		<voice sentence="DO I REALLY HAVE TO DO EVERYTHING... EEEVERYTHIIING MYSELF!" yell="1" />
+		<voice sentence="Your medding with my affairs was a grave mistake!" />
+		<voice sentence="NO, not like this, not without… NOOO!!!" />
+	</voices>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="35278" chance="20000" /><!-- giant amethyst -->
+		<item id="32717" chance="20000" /><!-- giant sapphire -->
+		<item id="32716" chance="20000" /><!-- giant emerald -->
+		<item id="32715" chance="20000" /><!-- giant ruby -->
+		<item id="7589" chance="20000" /><!-- strong mana potion -->
+		<item id="7590" chance="20000" /><!-- great mana potion -->
+		<item id="8472" chance="20000" /><!-- great spirit potion -->
+		<item id="26029" chance="20000" /><!-- ultimate mana potion -->
+		<item id="26030" chance="20000" /><!-- ultimate spirit potion -->
+		<item id="8473" chance="20000" /><!-- ultimate health potion -->
+		<item id="26031" chance="20000" /><!-- supreme health potion -->
+		<item id="49594" chance="20000" /><!-- guardian gem -->
+		<item id="49597" chance="20000" /><!-- marksman gem -->
+		<item id="49603" chance="20000" /><!-- mystic gem -->
+		<item id="49600" chance="20000" /><!-- sage gem -->
+		<item id="54363" chance="20000" /><!-- spiritualist gem -->
+		<item id="49595" chance="20000" /><!-- greater guardian gem -->
+		<item id="49598" chance="20000" /><!-- greater marksman gem -->
+		<item id="49604" chance="20000" /><!-- greater mystic gem -->
+		<item id="49601" chance="20000" /><!-- greater sage gem -->
+		<item id="54364" chance="20000" /><!-- greater spiritualist gem -->
+		<item id="2164" chance="20000" /><!-- might ring -->
+		<item id="6300" chance="20000" /><!-- death ring -->
+		<item id="2178" chance="20000" /><!-- mind stone -->
+		<item id="9969" chance="20000" /><!-- black skull -->
+		<item id="18390" chance="20000" /><!-- wand of defiance -->
+		<item id="2436" chance="20000" /><!-- skull staff -->
+		<item id="7900" chance="20000" /><!-- magma monocle -->
+		<item id="7901" chance="20000" /><!-- lightning headband -->
+		<item id="7902" chance="20000" /><!-- glacier mask -->
+		<item id="7903" chance="20000" /><!-- terra hood -->
+		<item id="7884" chance="20000" /><!-- terra mantle -->
+		<item id="7899" chance="20000" /><!-- magma coat -->
+		<item id="7898" chance="20000" /><!-- lightning robe -->
+		<item id="7897" chance="20000" /><!-- glacier robe -->
+		<item id="28355" chance="20000" /><!-- wooden spellbook -->
+		<item id="57738" chance="20000" /><!-- broken staff of mind control -->
+		<item id="57737" chance="20000" /><!-- twisted marionette -->
+		<item id="57343" chance="20000" /><!-- stag shinguards -->
+		<item id="57344" chance="20000" /><!-- stag boots -->
+		<item id="57345" chance="20000" /><!-- stag footwraps -->
+		<item id="57347" chance="20000" /><!-- stag scrolls -->
+		<item id="57346" chance="20000" /><!-- stag spellbook -->
+		<item id="57348" chance="20000" /><!-- stag shield -->
+		<item id="57339" chance="20000" /><!-- stag helmet -->
+		<item id="57342" chance="20000" /><!-- stag legs -->
+		<item id="57341" chance="20000" /><!-- stag plate -->
+		<item id="57340" chance="20000" /><!-- stag robe -->
+	</loot>
+</monster>

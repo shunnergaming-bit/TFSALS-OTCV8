@@ -1,0 +1,159 @@
+	<!-- Czary Maraudera (notes/28-czary-marauder.md, lib/core/spells_marauder.lua): rzucane od 1 punktu
+	     w drzewku (PROFESSION_SPELLS.checkCast); spellid = 10000 + id czaru w drzewku. Czary z celownikiem
+	     (Earthquake, totemy) maja mana="0" - mana i cooldown schodza po wskazaniu kratki (MARAUDER.aimed). -->
+	<instant group="attack" spellid="10101" name="Crushing Blow" words="crushing blow" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="marauder/crushing_blow.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10102" name="Iron Skin" words="iron skin" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="marauder/iron_skin.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10201" name="Flame Strike" words="flame strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="marauder/flame_strike.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10202" name="Ancestral Ward" words="ancestral ward" level="1" mana="20" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="marauder/ancestral_ward.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10301" name="Rage Strike" words="rage strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="marauder/rage_strike.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10302" name="Blood Rage" words="blood rage" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="marauder/blood_rage.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10103" name="Shield Bash" words="shield bash" level="6" mana="15" range="1" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" script="marauder/shield_bash.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10104" name="Ground Slam" words="ground slam" level="12" mana="25" direction="1" cooldown="5000" groupcooldown="1000" script="marauder/ground_slam.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10106" name="Immovable" words="immovable" level="18" mana="30" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="marauder/immovable.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10107" name="Earthquake" words="earthquake" level="24" mana="0" cooldown="1000" groupcooldown="1000" script="marauder/earthquake.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10110" name="Unstoppable Charge" words="unstoppable charge" level="36" mana="40" range="5" needtarget="1" blockwalls="1" cooldown="12000" groupcooldown="1000" script="marauder/unstoppable_charge.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10112" name="Colossus" words="colossus" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="marauder/colossus.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10203" name="Molten Strike" words="molten strike" level="6" mana="20" range="1" needtarget="1" blockwalls="1" cooldown="4000" groupcooldown="1000" script="marauder/molten_strike.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10204" name="Searing Totem" words="searing totem" level="12" mana="0" cooldown="1000" groupcooldown="1000" script="marauder/searing_totem.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10206" name="Infernal Cry" words="infernal cry" level="18" mana="25" cooldown="15000" groupcooldown="1000" script="marauder/infernal_cry.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10207" name="Warchief Totem" words="warchief totem" level="24" mana="0" cooldown="1000" groupcooldown="1000" script="marauder/warchief_totem.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10209" name="Blazing Fury" words="blazing fury" level="30" mana="35" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="marauder/blazing_fury.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10210" name="Volcanic Fissure" words="volcanic fissure" level="36" mana="50" direction="1" cooldown="12000" groupcooldown="1000" script="marauder/volcanic_fissure.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10212" name="Living Volcano" words="living volcano" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="marauder/living_volcano.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10303" name="Frenzy" words="frenzy" level="6" mana="12" range="1" needtarget="1" blockwalls="1" cooldown="1000" groupcooldown="1000" script="marauder/frenzy.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10304" name="Cleave" words="cleave" level="12" mana="18" direction="1" cooldown="3000" groupcooldown="1000" script="marauder/cleave.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10305" name="Battle Cry" words="battle cry" level="12" mana="20" cooldown="15000" groupcooldown="1000" script="marauder/battle_cry.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10307" name="Whirlwind" words="whirlwind" level="24" mana="35" cooldown="8000" groupcooldown="1000" script="marauder/whirlwind.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="healing" spellid="10309" name="Blood Frenzy" words="blood frenzy" level="30" mana="20" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="marauder/blood_frenzy.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10310" name="Rampage" words="rampage" level="36" mana="40" aggressive="0" selftarget="1" cooldown="60000" groupcooldown="1000" script="marauder/rampage.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10312" name="Berserk" words="berserk" level="42" mana="60" aggressive="0" selftarget="1" cooldown="90000" groupcooldown="1000" script="marauder/berserk.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>

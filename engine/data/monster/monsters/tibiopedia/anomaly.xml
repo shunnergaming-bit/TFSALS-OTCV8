@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Anomaly), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Anomaly" nameDescription="anomaly" race="venom" experience="120000" speed="400">
+	<health now="290000" max="290000" />
+	<look type="876" head="38" body="79" legs="76" feet="79" addons="1" corpse="26220" />
+	<targetchange interval="2000" chance="25" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-300" max="-1400" />
+		<attack name="death" interval="2000" chance="25" radius="4" target="1" min="-300" max="-600">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="25" length="7" spread="3" min="-500" max="-900">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="2000" chance="25" length="9" spread="0" min="-600" max="-1000">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="25" length="9" spread="0" min="-300" max="-600">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="100" defense="100">
+		<defense name="healing" interval="2000" chance="30" min="150" max="400">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="-20" />
+		<element energyPercent="-20" />
+		<element holyPercent="-20" />
+		<element firePercent="-20" />
+		<element earthPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity drown="1" />
+		<immunity lifedrain="1" />
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Brzlll! Brzzzl!" />
+	</voices>
+	<loot>
+		<item id="25377" countmax="4" chance="100000" /><!-- gold token -->
+		<item id="26165" chance="100000" /><!-- mysterious remains -->
+		<item id="26166" chance="100000" /><!-- odd organ -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="30" chance="100000" /><!-- platinum coin -->
+		<item id="18413" countmax="3" chance="8000" /><!-- blue crystal shard -->
+		<item id="18414" countmax="3" chance="8000" /><!-- violet crystal shard -->
+		<item id="18415" countmax="3" chance="8000" /><!-- green crystal shard -->
+		<item id="2150" countmax="10" chance="8000" /><!-- small amethyst -->
+		<item id="2145" countmax="10" chance="8000" /><!-- small diamond -->
+		<item id="9970" countmax="10" chance="8000" /><!-- small topaz -->
+		<item id="7590" countmax="10" chance="8000" /><!-- great mana potion -->
+		<item id="8472" countmax="5" chance="8000" /><!-- great spirit potion -->
+		<item id="8473" countmax="5" chance="8000" /><!-- ultimate health potion -->
+		<item id="26201" countmax="5" chance="8000" /><!-- energy drink -->
+		<item id="2154" chance="8000" /><!-- yellow gem -->
+		<item id="2158" chance="6000" /><!-- blue gem -->
+		<item id="2155" chance="6000" /><!-- green gem -->
+		<item id="26198" chance="3500" /><!-- collar of blue plasma -->
+		<item id="26185" chance="3500" /><!-- ring of blue plasma -->
+		<item id="26187" chance="3500" /><!-- ring of green plasma -->
+		<item id="26167" chance="8000" /><!-- curious matter -->
+		<item id="26175" chance="8000" /><!-- frozen lightning -->
+		<item id="18450" chance="4000" /><!-- crystalline sword -->
+		<item id="7901" chance="4000" /><!-- lightning headband -->
+		<item id="7427" chance="3000" /><!-- chaos mace -->
+		<item id="7451" chance="3000" /><!-- shadow sceptre -->
+		<item id="8901" chance="3000" /><!-- spellbook of warding -->
+		<item id="7895" chance="2500" /><!-- lightning legs -->
+		<item id="7898" chance="2500" /><!-- lightning robe -->
+		<item id="26130" chance="1600" /><!-- tiara of power -->
+		<item id="26133" chance="1600" /><!-- void boots -->
+		<item id="6553" chance="1600" /><!-- ruthless axe -->
+		<item id="7633" countmax="3" chance="1600" /><!-- giant shimmering pearl -->
+	</loot>
+</monster>

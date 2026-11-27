@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Orclops_Doomhauler), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Orclops Doomhauler" nameDescription="an orclops doomhauler" race="blood" experience="1450" speed="240">
+	<health now="1700" max="1700" />
+	<look type="934" corpse="27734" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="15" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="physical" interval="2000" chance="35" range="7" min="-117" max="-220">
+			<attribute key="shootEffect" value="largerock" />
+		</attack>
+		<attack name="cursecondition" interval="2000" chance="50" radius="4" target="1" min="-200" max="-200">
+			<attribute key="shootEffect" value="whirlwindclub" />
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+	</attacks>
+	<defenses armor="35" defense="25">
+		<defense name="speed" interval="2000" chance="10" speedchange="336" duration="2000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="30" />
+		<element firePercent="15" />
+		<element deathPercent="10" />
+		<element physicalPercent="10" />
+		<element energyPercent="-10" />
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Me mash!" />
+		<voice sentence="GRRRRR!" yell="1" />
+		<voice sentence="Muhahaha!" />
+		<voice sentence="Me strong, you weak!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="50320" /><!-- gold coin -->
+		<item id="2148" countmax="85" chance="50320" /><!-- gold coin -->
+		<item id="2788" countmax="3" chance="50320" /><!-- red mushroom -->
+		<item id="7588" chance="50320" /><!-- strong health potion -->
+		<item id="2194" chance="20000" /><!-- mysterious fetish -->
+		<item id="2428" chance="50320" /><!-- orcish axe -->
+		<item id="27036" chance="20000" /><!-- bone toothpick -->
+		<item id="27037" chance="4900" /><!-- beetle carapace -->
+		<item id="27038" countmax="2" chance="1800" /><!-- bug meat -->
+		<item id="2144" countmax="2" chance="12750" /><!-- black pearl -->
+		<item id="2147" countmax="3" chance="2510" /><!-- small ruby -->
+		<item id="7452" chance="1940" /><!-- spiked squelcher -->
+		<item id="8843" countmax="2" chance="1000" /><!-- onion -->
+		<item id="9970" countmax="3" chance="8870" /><!-- small topaz -->
+		<item id="18417" chance="9700" /><!-- brown crystal splinter -->
+		<item id="20108" chance="15290" /><!-- pair of iron fists -->
+		<item id="3953" chance="910" /><!-- war drum -->
+		<item id="7439" chance="910" /><!-- berserk potion -->
+		<item id="11374" chance="910" /><!-- beetle necklace -->
+		<item id="26467" chance="300" /><!-- reinvigorating seeds -->
+	</loot>
+</monster>

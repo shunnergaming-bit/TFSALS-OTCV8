@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Thanatursus), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Thanatursus" nameDescription="a thanatursus" race="blood" experience="6300" speed="360">
+	<health now="7200" max="7200" />
+	<look type="1134" corpse="32725" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-200" max="-450" />
+		<attack name="holy" interval="2000" chance="20" radius="3" target="1" min="-250" max="-400">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" length="4" spread="0" min="-280" max="-450">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" radius="6" target="1" min="-250" max="-400">
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+	</attacks>
+	<defenses armor="78" defense="25">
+		<defense name="healing" interval="2000" chance="14" min="150" max="250">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="50" />
+		<element physicalPercent="30" />
+		<element holyPercent="20" />
+		<element deathPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity drown="1" />
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Uuuuuuuuuaaaaaarg!!!" />
+		<voice sentence="Nobody will ever escape from this place, muwahaha!!!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="17" chance="100000" /><!-- platinum coin -->
+		<item id="2666" countmax="3" chance="90000" /><!-- meat -->
+		<item id="8472" countmax="3" chance="50000" /><!-- great spirit potion -->
+		<item id="8473" chance="50000" /><!-- ultimate health potion -->
+		<item id="11223" chance="17000" /><!-- essence of a bad dream -->
+		<item id="2430" chance="14000" /><!-- knight axe -->
+		<item id="23546" chance="12000" /><!-- mino shield -->
+		<item id="7886" chance="7000" /><!-- terra boots -->
+		<item id="7903" chance="6400" /><!-- terra hood -->
+		<item id="3962" chance="500" /><!-- beastslayer axe -->
+		<item id="2529" chance="3500" /><!-- black shield -->
+		<item id="10550" chance="4200" /><!-- bloody pincers -->
+		<item id="2521" chance="1500" /><!-- dark shield -->
+		<item id="2425" chance="1500" /><!-- obsidian lance -->
+		<item id="2405" chance="1100" /><!-- sickle -->
+		<item id="7413" chance="1100" /><!-- titan axe -->
+		<item id="2189" chance="400" /><!-- wand of cosmic energy -->
+		<item id="18390" chance="400" /><!-- wand of defiance -->
+		<item id="15451" chance="400" /><!-- warrior's axe -->
+		<item id="15453" chance="400" /><!-- warrior's shield -->
+	</loot>
+</monster>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Goggle_Cake), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Goggle Cake" nameDescription="a goggle cake" race="undead" experience="2700" speed="244">
+	<health now="2700" max="2700" />
+	<look type="1740" body="10" legs="115" feet="54" corpse="18466" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-350" />
+		<attack name="energy" interval="2000" chance="20" range="7" min="-170" max="-300">
+			<attribute key="shootEffect" value="explosion" />
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="ice" interval="2000" chance="20" range="6" min="-120" max="-260">
+			<attribute key="shootEffect" value="explosion" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="38" />
+	<elements>
+		<element deathPercent="15" />
+		<element icePercent="15" />
+		<element energyPercent="15" />
+		<element holyPercent="5" />
+		<element physicalPercent="5" />
+		<element earthPercent="-5" />
+		<element firePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity drown="1" />
+		<immunity lifedrain="1" />
+		<immunity manadrain="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Give me your sweets! They are mine to devour!" />
+		<voice sentence="Hm? Where ... where are you now?" />
+		<voice sentence="Hunger!" />
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="10" chance="80540" /><!-- platinum coin -->
+		<item id="7759" countmax="5" chance="6730" /><!-- small enchanted sapphire -->
+		<item id="2404" chance="5710" /><!-- combat knife -->
+		<item id="7590" chance="5690" /><!-- great mana potion -->
+		<item id="28393" countmax="3" chance="3810" /><!-- rainbow quartz -->
+		<item id="2146" countmax="2" chance="3590" /><!-- small sapphire -->
+		<item id="2156" chance="2660" /><!-- red gem -->
+		<item id="8870" chance="1740" /><!-- spirit cloak -->
+		<item id="53107" chance="1690" /><!-- gummy rotworm -->
+		<item id="53245" chance="1520" /><!-- churro heart -->
+		<item id="7888" chance="1020" /><!-- glacier amulet -->
+		<item id="2328" chance="1000" /><!-- egg -->
+		<item id="53240" countmax="15" chance="780" /><!-- milk chocolate coin -->
+		<item id="2692" chance="690" /><!-- flour -->
+		<item id="2687" countmax="2" chance="520" /><!-- cookie -->
+		<item id="7897" chance="500" /><!-- glacier robe -->
+		<item id="2438" chance="400" /><!-- epee -->
+		<item id="2396" chance="210" /><!-- ice rapier -->
+		<item id="6394" chance="140" /><!-- cream cake -->
+	</loot>
+</monster>

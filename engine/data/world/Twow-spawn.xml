@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spawns>
+  <spawn centerx="4198" centery="3198" centerz="4" radius="5">
+    <monster name="Hunter" x="0" y="-3" z="4" spawntime="60"/>
+    <monster name="Hunter" x="1" y="0" z="4" spawntime="60"/>
+    <monster name="Hunter" x="-2" y="1" z="4" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4442" centery="3054" centerz="5" radius="2">
+    <monster name="Chicken" x="-1" y="-2" z="5" spawntime="60"/>
+    <monster name="Chicken" x="1" y="-2" z="5" spawntime="60"/>
+    <monster name="Chicken" x="0" y="-1" z="5" spawntime="60"/>
+    <monster name="Chicken" x="2" y="-1" z="5" spawntime="60"/>
+    <monster name="Chicken" x="-1" y="1" z="5" spawntime="60"/>
+    <monster name="Chicken" x="2" y="1" z="5" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4198" centery="3197" centerz="5" radius="5">
+    <monster name="Valkyrie" x="0" y="-2" z="5" spawntime="60"/>
+    <monster name="Valkyrie" x="-2" y="1" z="5" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4262" centery="3214" centerz="5" radius="5"/>
+  <spawn centerx="4270" centery="3215" centerz="5" radius="5">
+    <monster name="Dragon Hatchling" x="-1" y="-4" z="5" spawntime="60"/>
+    <monster name="Dragon Lord Hatchling" x="1" y="0" z="5" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4244" centery="3247" centerz="5" radius="5">
+    <monster name="Dragon" x="-2" y="2" z="5" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4135" centery="2909" centerz="6" radius="2">
+    <monster name="Chicken" x="0" y="-1" z="6" spawntime="60"/>
+    <monster name="Chicken" x="2" y="-1" z="6" spawntime="60"/>
+    <monster name="Chicken" x="1" y="0" z="6" spawntime="60"/>
+    <monster name="Chicken" x="2" y="0" z="6" spawntime="60"/>
+    <monster name="Chicken" x="-1" y="1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4252" centery="3012" centerz="6" radius="5">
+    <monster name="Troll" x="1" y="-4" z="6" spawntime="60"/>
+    <monster name="spider" x="-1" y="-3" z="6" spawntime="60"/>
+    <monster name="Troll" x="0" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4274" centery="3033" centerz="6" radius="5">
+    <monster name="Bear" x="-1" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4254" centery="3037" centerz="6" radius="5">
+    <monster name="Wolf" x="-3" y="-5" z="6" spawntime="60"/>
+    <monster name="Snake" x="0" y="-5" z="6" spawntime="60"/>
+    <monster name="Deer" x="2" y="-2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4268" centery="3044" centerz="6" radius="5">
+    <monster name="Deer" x="-1" y="4" z="6" spawntime="60"/>
+    <monster name="Wolf" x="-2" y="5" z="6" spawntime="60"/>
+    <monster name="Wolf" x="5" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4223" centery="3049" centerz="6" radius="5">
+    <monster name="Snake" x="-5" y="-1" z="6" spawntime="60"/>
+    <monster name="Deer" x="-2" y="-1" z="6" spawntime="60"/>
+    <monster name="Wolf" x="-5" y="1" z="6" spawntime="60"/>
+    <monster name="Bug" x="-3" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4256" centery="3049" centerz="6" radius="5">
+    <monster name="Deer" x="-2" y="-3" z="6" spawntime="60"/>
+    <monster name="Wolf" x="1" y="-3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4216" centery="3057" centerz="6" radius="5">
+    <monster name="Bug" x="-3" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4239" centery="3061" centerz="6" radius="5">
+    <monster name="Dog" x="1" y="-2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4283" centery="3063" centerz="6" radius="5">
+    <monster name="Snake" x="-1" y="-3" z="6" spawntime="60"/>
+    <monster name="Snake" x="2" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4268" centery="3065" centerz="6" radius="5">
+    <monster name="Snake" x="1" y="-3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4225" centery="3067" centerz="6" radius="5">
+    <monster name="Blue Butterfly" x="-3" y="-5" z="6" spawntime="60"/>
+    <monster name="Deer" x="-5" y="-4" z="6" spawntime="60"/>
+    <monster name="Deer" x="4" y="-4" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="1" y="-3" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="4" y="3" z="6" spawntime="60"/>
+    <monster name="Deer" x="1" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4259" centery="3067" centerz="6" radius="5">
+    <monster name="Seagull" x="-1" y="1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4275" centery="3077" centerz="6" radius="5">
+    <monster name="Chicken" x="-3" y="-3" z="6" spawntime="60"/>
+    <monster name="Chicken" x="-1" y="0" z="6" spawntime="60"/>
+    <monster name="Chicken" x="5" y="0" z="6" spawntime="60"/>
+    <monster name="Chicken" x="-2" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4160" centery="3082" centerz="6" radius="5">
+    <monster name="Rabbit" x="4" y="-5" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="-3" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4281" centery="3086" centerz="6" radius="5">
+    <monster name="Wolf" x="2" y="-2" z="6" spawntime="60"/>
+    <monster name="Wolf" x="-3" y="1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4174" centery="3089" centerz="6" radius="5">
+    <monster name="Wolf" x="-3" y="-4" z="6" spawntime="60"/>
+    <monster name="Wolf" x="5" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4226" centery="3100" centerz="6" radius="5"/>
+  <spawn centerx="4200" centery="3105" centerz="6" radius="14">
+    <monster name="Bandit" x="5" y="-5" z="6" spawntime="60"/>
+    <monster name="Bandit" x="-6" y="-4" z="6" spawntime="60"/>
+    <monster name="Bandit" x="13" y="-1" z="6" spawntime="60"/>
+    <monster name="Bandit" x="10" y="1" z="6" spawntime="60"/>
+    <monster name="Wolf" x="-10" y="8" z="6" spawntime="60"/>
+    <monster name="Wolf" x="12" y="10" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="-3" y="14" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4379" centery="3106" centerz="6" radius="2">
+    <monster name="Pig" x="-2" y="-1" z="6" spawntime="60"/>
+    <monster name="Pig" x="-1" y="1" z="6" spawntime="60"/>
+    <monster name="Pig" x="1" y="1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4238" centery="3116" centerz="6" radius="5">
+    <monster name="Wolf" x="0" y="-4" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="-4" y="-3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4225" centery="3127" centerz="6" radius="5">
+    <monster name="Wolf" x="-5" y="0" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="-1" y="0" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4237" centery="3128" centerz="6" radius="5">
+    <monster name="Bandit" x="1" y="-2" z="6" spawntime="60"/>
+    <monster name="Wolf" x="-3" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4251" centery="3128" centerz="6" radius="5">
+    <monster name="Bandit" x="2" y="-5" z="6" spawntime="60"/>
+    <monster name="Wolf" x="5" y="-2" z="6" spawntime="60"/>
+    <monster name="Bandit" x="-2" y="0" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4284" centery="3181" centerz="6" radius="5">
+    <monster name="spider" x="-3" y="-4" z="6" spawntime="60"/>
+    <monster name="Poison spider" x="-4" y="0" z="6" spawntime="60"/>
+    <monster name="Tarantula" x="2" y="0" z="6" spawntime="60"/>
+    <monster name="spider" x="0" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4295" centery="3181" centerz="6" radius="5"/>
+  <spawn centerx="4204" centery="3188" centerz="6" radius="5">
+    <monster name="Valkyrie" x="5" y="-5" z="6" spawntime="60"/>
+    <monster name="Wild Warrior" x="-5" y="0" z="6" spawntime="60"/>
+    <monster name="Valkyrie" x="2" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4302" centery="3190" centerz="6" radius="5">
+    <monster name="spider" x="4" y="-5" z="6" spawntime="60"/>
+    <monster name="Poison spider" x="5" y="-5" z="6" spawntime="60"/>
+    <monster name="Tarantula" x="-1" y="0" z="6" spawntime="60"/>
+    <monster name="Poison spider" x="3" y="4" z="6" spawntime="60"/>
+    <monster name="spider" x="2" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4100" centery="3194" centerz="6" radius="5">
+    <monster name="Bug" x="-3" y="-5" z="6" spawntime="60"/>
+    <monster name="Crypt shambler" x="-4" y="1" z="6" spawntime="60"/>
+    <monster name="Bug" x="-5" y="2" z="6" spawntime="60"/>
+    <monster name="Ghoul" x="5" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4143" centery="3196" centerz="6" radius="5">
+    <monster name="Skeleton" x="4" y="-4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4153" centery="3196" centerz="6" radius="5">
+    <monster name="Ghoul" x="-1" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4189" centery="3196" centerz="6" radius="5">
+    <monster name="Wild Warrior" x="-5" y="-5" z="6" spawntime="60"/>
+    <monster name="Valkyrie" x="1" y="-5" z="6" spawntime="60"/>
+    <monster name="Valkyrie" x="0" y="-2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4197" centery="3197" centerz="6" radius="5"/>
+  <spawn centerx="4134" centery="3199" centerz="6" radius="5"/>
+  <spawn centerx="4259" centery="3199" centerz="6" radius="5">
+    <monster name="Dragon" x="0" y="-2" z="6" spawntime="60"/>
+    <monster name="Dragon Hatchling" x="4" y="2" z="6" spawntime="60"/>
+    <monster name="Dragon" x="-3" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4333" centery="3199" centerz="6" radius="5">
+    <monster name="Wolf" x="-4" y="-4" z="6" spawntime="60"/>
+    <monster name="Wolf" x="3" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4272" centery="3200" centerz="6" radius="5">
+    <monster name="Dragon" x="3" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4098" centery="3203" centerz="6" radius="5">
+    <monster name="Ghoul" x="3" y="-2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4108" centery="3203" centerz="6" radius="5"/>
+  <spawn centerx="4140" centery="3204" centerz="6" radius="5"/>
+  <spawn centerx="4116" centery="3205" centerz="6" radius="5"/>
+  <spawn centerx="4281" centery="3206" centerz="6" radius="5">
+    <monster name="Dragon Hatchling" x="3" y="-5" z="6" spawntime="60"/>
+    <monster name="Dragon Hatchling" x="-5" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4149" centery="3207" centerz="6" radius="5">
+    <monster name="spider" x="3" y="-3" z="6" spawntime="60"/>
+    <monster name="Ghoul" x="-3" y="0" z="6" spawntime="60"/>
+    <monster name="Poison spider" x="2" y="4" z="6" spawntime="60"/>
+    <monster name="spider" x="3" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4205" centery="3207" centerz="6" radius="5">
+    <monster name="Wild Warrior" x="-4" y="-4" z="6" spawntime="60"/>
+    <monster name="Hunter" x="4" y="-3" z="6" spawntime="60"/>
+    <monster name="Valkyrie" x="-5" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4294" centery="3209" centerz="6" radius="5">
+    <monster name="Dragon" x="3" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4127" centery="3210" centerz="6" radius="5">
+    <monster name="Skeleton" x="-1" y="-1" z="6" spawntime="60"/>
+    <monster name="Skeleton" x="4" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4321" centery="3210" centerz="6" radius="5">
+    <monster name="Wolf" x="-2" y="-4" z="6" spawntime="60"/>
+    <monster name="Wolf" x="3" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4236" centery="3211" centerz="6" radius="5">
+    <monster name="Dragon Lord" x="1" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4139" centery="3213" centerz="6" radius="5"/>
+  <spawn centerx="4251" centery="3213" centerz="6" radius="5">
+    <monster name="Dragon Hatchling" x="-3" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4098" centery="3214" centerz="6" radius="5">
+    <monster name="Crypt shambler" x="-2" y="-4" z="6" spawntime="60"/>
+    <monster name="Crypt shambler" x="0" y="-2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4186" centery="3214" centerz="6" radius="5">
+    <monster name="Skunk" x="-5" y="-5" z="6" spawntime="60"/>
+    <monster name="Valkyrie" x="-2" y="-5" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="2" y="-4" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="-2" y="-3" z="6" spawntime="60"/>
+    <monster name="Valkyrie" x="1" y="0" z="6" spawntime="60"/>
+    <monster name="Deer" x="-4" y="2" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="0" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4266" centery="3216" centerz="6" radius="5">
+    <monster name="Dragon Lord Hatchling" x="-1" y="-2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4109" centery="3218" centerz="6" radius="5">
+    <monster name="Ghoul" x="-2" y="-2" z="6" spawntime="60"/>
+    <monster name="Skeleton Warrior" x="-3" y="0" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4151" centery="3219" centerz="6" radius="5">
+    <monster name="Crypt shambler" x="-5" y="-4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4119" centery="3221" centerz="6" radius="5"/>
+  <spawn centerx="4296" centery="3221" centerz="6" radius="5">
+    <monster name="Dragon Hatchling" x="0" y="-4" z="6" spawntime="60"/>
+    <monster name="Dragon Hatchling" x="4" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4127" centery="3223" centerz="6" radius="5">
+    <monster name="Skeleton" x="5" y="-5" z="6" spawntime="60"/>
+    <monster name="Crypt shambler" x="5" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4238" centery="3223" centerz="6" radius="5">
+    <monster name="Dragon Lord Hatchling" x="-4" y="-3" z="6" spawntime="60"/>
+    <monster name="Dragon Lord Hatchling" x="1" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4142" centery="3226" centerz="6" radius="5">
+    <monster name="Skeleton" x="1" y="-2" z="6" spawntime="60"/>
+    <monster name="Skeleton" x="5" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4316" centery="3226" centerz="6" radius="5">
+    <monster name="War Wolf" x="-3" y="-4" z="6" spawntime="60"/>
+    <monster name="Wolf" x="0" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4205" centery="3229" centerz="6" radius="5">
+    <monster name="Deer" x="5" y="-5" z="6" spawntime="60"/>
+    <monster name="Bear" x="-5" y="-4" z="6" spawntime="60"/>
+    <monster name="Bear" x="4" y="-1" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="-3" y="0" z="6" spawntime="60"/>
+    <monster name="Deer" x="-5" y="2" z="6" spawntime="60"/>
+    <monster name="Bear" x="0" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4261" centery="3229" centerz="6" radius="5">
+    <monster name="Dragon Hatchling" x="-4" y="-2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4364" centery="3229" centerz="6" radius="5">
+    <monster name="Deer" x="-1" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4128" centery="3232" centerz="6" radius="5"/>
+  <spawn centerx="4114" centery="3233" centerz="6" radius="5">
+    <monster name="Bug" x="-4" y="-5" z="6" spawntime="60"/>
+    <monster name="Skeleton Warrior" x="-2" y="-3" z="6" spawntime="60"/>
+    <monster name="Crypt shambler" x="-3" y="0" z="6" spawntime="60"/>
+    <monster name="Ghoul" x="1" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4297" centery="3234" centerz="6" radius="5">
+    <monster name="Dragon Hatchling" x="-2" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4148" centery="3235" centerz="6" radius="5">
+    <monster name="Skeleton Warrior" x="1" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4218" centery="3236" centerz="6" radius="5"/>
+  <spawn centerx="4414" centery="3236" centerz="6" radius="5">
+    <monster name="Deer" x="4" y="-3" z="6" spawntime="60"/>
+    <monster name="Snake" x="-3" y="-2" z="6" spawntime="60"/>
+    <monster name="Deer" x="-1" y="-1" z="6" spawntime="60"/>
+    <monster name="Snake" x="3" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4121" centery="3239" centerz="6" radius="5">
+    <monster name="Ghoul" x="4" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4132" centery="3239" centerz="6" radius="5">
+    <monster name="Skeleton Warrior" x="-4" y="2" z="6" spawntime="60"/>
+    <monster name="Bug" x="-4" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4271" centery="3239" centerz="6" radius="5">
+    <monster name="Dragon Hatchling" x="-1" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4246" centery="3241" centerz="6" radius="5">
+    <monster name="Dragon Hatchling" x="1" y="-4" z="6" spawntime="60"/>
+    <monster name="Dragon" x="2" y="0" z="6" spawntime="60"/>
+    <monster name="Dragon Hatchling" x="-1" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4290" centery="3243" centerz="6" radius="5">
+    <monster name="Dragon Hatchling" x="4" y="-2" z="6" spawntime="60"/>
+    <monster name="Dragon Hatchling" x="-4" y="1" z="6" spawntime="60"/>
+    <monster name="Dragon Hatchling" x="-1" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4255" centery="3249" centerz="6" radius="5">
+    <monster name="Dragon Hatchling" x="-2" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4338" centery="3249" centerz="6" radius="5"/>
+  <spawn centerx="4406" centery="3255" centerz="6" radius="5">
+    <monster name="Skunk" x="-2" y="-5" z="6" spawntime="60"/>
+    <monster name="Bear" x="4" y="-4" z="6" spawntime="60"/>
+    <monster name="Rabbit" x="-5" y="-2" z="6" spawntime="60"/>
+    <monster name="Bear" x="-4" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4305" centery="3258" centerz="6" radius="5">
+    <monster name="Bug" x="5" y="-4" z="6" spawntime="60"/>
+    <monster name="Bug" x="-5" y="-2" z="6" spawntime="60"/>
+    <monster name="Wolf" x="1" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4384" centery="3262" centerz="6" radius="5">
+    <monster name="Deer" x="0" y="-4" z="6" spawntime="60"/>
+    <monster name="Smuggler" x="2" y="-3" z="6" spawntime="60"/>
+    <monster name="Bandit" x="4" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4159" centery="3265" centerz="6" radius="5">
+    <monster name="Wolf" x="0" y="-4" z="6" spawntime="60"/>
+    <monster name="Deer" x="-3" y="0" z="6" spawntime="60"/>
+    <monster name="Deer" x="-1" y="2" z="6" spawntime="60"/>
+    <monster name="Wolf" x="4" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4362" centery="3265" centerz="6" radius="5">
+    <monster name="Bandit" x="5" y="0" z="6" spawntime="60"/>
+    <monster name="Smuggler" x="-4" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4139" centery="3272" centerz="6" radius="5">
+    <monster name="Wolf" x="-3" y="-4" z="6" spawntime="60"/>
+    <monster name="Deer" x="0" y="-4" z="6" spawntime="60"/>
+    <monster name="Wolf" x="3" y="3" z="6" spawntime="60"/>
+    <monster name="Wolf" x="-5" y="5" z="6" spawntime="60"/>
+    <monster name="Deer" x="-3" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4372" centery="3277" centerz="6" radius="5">
+    <monster name="Deer" x="5" y="-5" z="6" spawntime="60"/>
+    <monster name="Smuggler" x="0" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4151" centery="3288" centerz="6" radius="5">
+    <monster name="Bear" x="-4" y="-3" z="6" spawntime="60"/>
+    <monster name="Wolf" x="4" y="-3" z="6" spawntime="60"/>
+    <monster name="Deer" x="0" y="2" z="6" spawntime="60"/>
+    <monster name="Wolf" x="-4" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4328" centery="3288" centerz="6" radius="5">
+    <monster name="Deer" x="-3" y="-4" z="6" spawntime="60"/>
+    <monster name="Bear" x="1" y="-2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4386" centery="3293" centerz="6" radius="5">
+    <monster name="Ghoul" x="2" y="-5" z="6" spawntime="60"/>
+    <monster name="Ghoul" x="5" y="-2" z="6" spawntime="60"/>
+    <monster name="Ghoul" x="-1" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4359" centery="3294" centerz="6" radius="5">
+    <monster name="Ghoul" x="0" y="-3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4374" centery="3295" centerz="6" radius="5"/>
+  <spawn centerx="4346" centery="3296" centerz="6" radius="5">
+    <monster name="Ghoul" x="-3" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4190" centery="3302" centerz="6" radius="5">
+    <monster name="Werewolf" x="0" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4367" centery="3304" centerz="6" radius="5">
+    <monster name="Ghoul" x="-1" y="-1" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4347" centery="3306" centerz="6" radius="5"/>
+  <spawn centerx="4359" centery="3306" centerz="6" radius="5">
+    <monster name="Ghoul" x="-1" y="-5" z="6" spawntime="60"/>
+    <monster name="Ghoul" x="4" y="4" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4374" centery="3309" centerz="6" radius="5">
+    <monster name="Ghoul" x="5" y="-2" z="6" spawntime="60"/>
+    <monster name="Ghoul" x="1" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4315" centery="3310" centerz="6" radius="5">
+    <monster name="Bandit" x="-4" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4299" centery="3311" centerz="6" radius="12">
+    <monster name="Wolf" x="10" y="-11" z="6" spawntime="60"/>
+    <monster name="Bandit" x="-12" y="-9" z="6" spawntime="60"/>
+    <monster name="Bandit" x="-2" y="-8" z="6" spawntime="60"/>
+    <monster name="Bandit" x="12" y="-7" z="6" spawntime="60"/>
+    <monster name="Wolf" x="-7" y="0" z="6" spawntime="60"/>
+    <monster name="Bandit" x="-3" y="3" z="6" spawntime="60"/>
+    <monster name="Bandit" x="-12" y="6" z="6" spawntime="60"/>
+    <monster name="Wolf" x="1" y="10" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4174" centery="3316" centerz="6" radius="5">
+    <monster name="Bear" x="-4" y="-3" z="6" spawntime="60"/>
+    <monster name="Bear" x="4" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4255" centery="3316" centerz="6" radius="5">
+    <monster name="Sheep" x="-2" y="-2" z="6" spawntime="60"/>
+    <monster name="Sheep" x="4" y="0" z="6" spawntime="60"/>
+    <monster name="Sheep" x="-3" y="2" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4349" centery="3317" centerz="6" radius="5">
+    <monster name="Ghoul" x="2" y="1" z="6" spawntime="60"/>
+    <monster name="Ghoul" x="0" y="5" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4362" centery="3318" centerz="6" radius="5"/>
+  <spawn centerx="4264" centery="3319" centerz="6" radius="5">
+    <monster name="Sheep" x="0" y="-1" z="6" spawntime="60"/>
+    <monster name="Sheep" x="2" y="1" z="6" spawntime="60"/>
+    <monster name="Sheep" x="-1" y="3" z="6" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4247" centery="2980" centerz="7" radius="5">
+    <monster name="Troll" x="-2" y="-2" z="7" spawntime="60"/>
+    <monster name="Troll" x="0" y="-1" z="7" spawntime="60"/>
+    <monster name="Troll" x="-2" y="1" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4263" centery="2985" centerz="7" radius="5">
+    <monster name="Troll" x="-3" y="-1" z="7" spawntime="60"/>
+    <monster name="Troll" x="1" y="0" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4279" centery="2985" centerz="7" radius="5">
+    <monster name="Troll" x="-3" y="0" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4286" centery="2997" centerz="7" radius="5">
+    <monster name="Troll" x="1" y="-5" z="7" spawntime="60"/>
+    <monster name="Troll" x="-1" y="-2" z="7" spawntime="60"/>
+    <monster name="Troll" x="-1" y="3" z="7" spawntime="60"/>
+    <monster name="Troll" x="3" y="3" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4260" centery="3004" centerz="7" radius="5">
+    <monster name="Troll" x="4" y="-5" z="7" spawntime="60"/>
+    <monster name="Troll" x="-4" y="0" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4270" centery="3012" centerz="7" radius="5">
+    <monster name="Troll" x="-4" y="-3" z="7" spawntime="60"/>
+    <monster name="Troll" x="-1" y="-1" z="7" spawntime="60"/>
+    <monster name="Poison spider" x="4" y="5" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4281" centery="3020" centerz="7" radius="5">
+    <monster name="spider" x="-4" y="-3" z="7" spawntime="60"/>
+    <monster name="Poison spider" x="1" y="2" z="7" spawntime="60"/>
+    <monster name="spider" x="3" y="3" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4219" centery="3022" centerz="7" radius="5">
+    <monster name="Cave Rat" x="-3" y="2" z="7" spawntime="60"/>
+    <monster name="Cave Rat" x="-1" y="2" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4229" centery="3030" centerz="7" radius="5">
+    <monster name="Rat" x="0" y="1" z="7" spawntime="60"/>
+    <monster name="Rat" x="4" y="4" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4218" centery="3031" centerz="7" radius="5">
+    <monster name="Rat" x="-3" y="-1" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4231" centery="3039" centerz="7" radius="5"/>
+  <spawn centerx="4218" centery="3050" centerz="7" radius="5">
+    <monster name="Rat" x="-2" y="-1" z="7" spawntime="60"/>
+    <monster name="Rat" x="2" y="0" z="7" spawntime="60"/>
+    <monster name="Rat" x="0" y="4" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4205" centery="3052" centerz="7" radius="5">
+    <monster name="Cave Rat" x="2" y="-3" z="7" spawntime="60"/>
+    <monster name="Cave Rat" x="0" y="1" z="7" spawntime="60"/>
+    <monster name="Rat" x="5" y="1" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4231" centery="3052" centerz="7" radius="5">
+    <monster name="Rat" x="2" y="-4" z="7" spawntime="60"/>
+    <monster name="Rat" x="-3" y="1" z="7" spawntime="60"/>
+    <monster name="Rat" x="5" y="1" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4243" centery="3052" centerz="7" radius="5">
+    <monster name="Rat" x="1" y="-3" z="7" spawntime="60"/>
+    <monster name="Rat" x="4" y="2" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4214" centery="3060" centerz="7" radius="5"/>
+  <spawn centerx="4245" centery="3063" centerz="7" radius="5"/>
+  <spawn centerx="4229" centery="3064" centerz="7" radius="5">
+    <monster name="Rat" x="4" y="-3" z="7" spawntime="60"/>
+    <monster name="Rat" x="-1" y="-1" z="7" spawntime="60"/>
+    <monster name="Rat" x="4" y="4" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4256" centery="3069" centerz="7" radius="5">
+    <monster name="Rat" x="1" y="0" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4245" centery="3073" centerz="7" radius="5">
+    <monster name="Rat" x="-2" y="-4" z="7" spawntime="60"/>
+    <monster name="Cave Rat" x="3" y="-3" z="7" spawntime="60"/>
+    <monster name="Rat" x="0" y="-2" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4272" centery="3074" centerz="7" radius="5">
+    <monster name="Rat" x="-3" y="-3" z="7" spawntime="60"/>
+    <monster name="Rat" x="5" y="-2" z="7" spawntime="60"/>
+    <monster name="Rat" x="-5" y="-1" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4132" centery="3198" centerz="7" radius="5">
+    <monster name="Banshee" x="3" y="4" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4127" centery="3203" centerz="7" radius="5">
+    <monster name="Necromancer" x="-4" y="-1" z="7" spawntime="60"/>
+    <monster name="Crypt shambler" x="-5" y="1" z="7" spawntime="60"/>
+    <monster name="Crypt shambler" x="-3" y="1" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4128" centery="3210" centerz="7" radius="5">
+    <monster name="Necromancer" x="-5" y="1" z="7" spawntime="60"/>
+    <monster name="Necromancer" x="4" y="4" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4135" centery="3214" centerz="7" radius="5"/>
+  <spawn centerx="4146" centery="3217" centerz="7" radius="5">
+    <monster name="Banshee" x="-1" y="-3" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4133" centery="3219" centerz="7" radius="5">
+    <monster name="Crypt shambler" x="-2" y="1" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4144" centery="3224" centerz="7" radius="5">
+    <monster name="Crypt shambler" x="2" y="0" z="7" spawntime="60"/>
+    <monster name="Crypt shambler" x="-1" y="2" z="7" spawntime="60"/>
+    <monster name="Necromancer" x="2" y="2" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4132" centery="3228" centerz="7" radius="5">
+    <monster name="Crypt shambler" x="3" y="-2" z="7" spawntime="60"/>
+    <monster name="Crypt shambler" x="-2" y="-1" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4378" centery="3285" centerz="7" radius="5">
+    <monster name="Crypt shambler" x="-2" y="-3" z="7" spawntime="60"/>
+    <monster name="Crypt shambler" x="4" y="-2" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4387" centery="3285" centerz="7" radius="5">
+    <monster name="Ghoul" x="-1" y="0" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4186" centery="3288" centerz="7" radius="5">
+    <monster name="Ghoul" x="3" y="-3" z="7" spawntime="60"/>
+    <monster name="Ghoul" x="-1" y="0" z="7" spawntime="60"/>
+    <monster name="Mutated Human" x="2" y="0" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4197" centery="3290" centerz="7" radius="5"/>
+  <spawn centerx="4222" centery="3293" centerz="7" radius="5">
+    <monster name="Scorpion" x="5" y="-3" z="7" spawntime="60"/>
+    <monster name="Ghoul" x="-1" y="-2" z="7" spawntime="60"/>
+    <monster name="Ghoul" x="-3" y="5" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4208" centery="3294" centerz="7" radius="5">
+    <monster name="Mutated Human" x="1" y="-3" z="7" spawntime="60"/>
+    <monster name="Ghoul" x="-2" y="-1" z="7" spawntime="60"/>
+    <monster name="Scorpion" x="-5" y="4" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4192" centery="3302" centerz="7" radius="5">
+    <monster name="Mutated Human" x="-1" y="-1" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4221" centery="3306" centerz="7" radius="5">
+    <monster name="Ghoul" x="-3" y="-3" z="7" spawntime="60"/>
+    <monster name="Bug" x="-1" y="2" z="7" spawntime="60"/>
+    <monster name="Bug" x="-5" y="4" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4207" centery="3308" centerz="7" radius="5">
+    <monster name="Ghoul" x="4" y="-5" z="7" spawntime="60"/>
+    <monster name="Skeleton" x="-2" y="-2" z="7" spawntime="60"/>
+    <monster name="Skeleton" x="2" y="-2" z="7" spawntime="60"/>
+    <monster name="Demon Skeleton" x="-1" y="3" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4196" centery="3312" centerz="7" radius="5">
+    <monster name="Poison spider" x="1" y="-3" z="7" spawntime="60"/>
+    <monster name="spider" x="-1" y="0" z="7" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4273" centery="2965" centerz="8" radius="5">
+    <monster name="Troll" x="0" y="-3" z="8" spawntime="60"/>
+    <monster name="Minotaur" x="2" y="-3" z="8" spawntime="60"/>
+    <monster name="Minotaur" x="-3" y="-1" z="8" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4282" centery="2968" centerz="8" radius="5">
+    <monster name="Troll" x="-2" y="-4" z="8" spawntime="60"/>
+    <monster name="Goblin" x="1" y="-4" z="8" spawntime="60"/>
+    <monster name="Goblin" x="2" y="-1" z="8" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4266" centery="2976" centerz="8" radius="5">
+    <monster name="Goblin" x="-2" y="-4" z="8" spawntime="60"/>
+    <monster name="Troll" x="-1" y="-1" z="8" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4258" centery="2978" centerz="8" radius="5">
+    <monster name="Skeleton" x="-2" y="-4" z="8" spawntime="60"/>
+    <monster name="Skeleton" x="1" y="0" z="8" spawntime="60"/>
+    <monster name="Minotaur" x="-5" y="1" z="8" spawntime="60"/>
+    <monster name="Troll" x="-3" y="4" z="8" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4274" centery="2970" centerz="9" radius="5">
+    <monster name="Goblin" x="0" y="-3" z="9" spawntime="60"/>
+    <monster name="Troll" x="-2" y="-2" z="9" spawntime="60"/>
+    <monster name="Troll" x="3" y="-2" z="9" spawntime="60"/>
+    <monster name="Minotaur" x="-3" y="3" z="9" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4259" centery="2971" centerz="9" radius="5">
+    <monster name="Goblin" x="-4" y="-3" z="9" spawntime="60"/>
+    <monster name="Troll" x="1" y="-2" z="9" spawntime="60"/>
+    <monster name="Minotaur" x="-3" y="-1" z="9" spawntime="60"/>
+    <monster name="Minotaur" x="4" y="4" z="9" spawntime="60"/>
+  </spawn>
+  <spawn centerx="4276" centery="2981" centerz="9" radius="5">
+    <monster name="Goblin" x="-2" y="-1" z="9" spawntime="60"/>
+    <monster name="Goblin" x="2" y="0" z="9" spawntime="60"/>
+    <monster name="Goblin" x="0" y="1" z="9" spawntime="60"/>
+  </spawn>
+</spawns>

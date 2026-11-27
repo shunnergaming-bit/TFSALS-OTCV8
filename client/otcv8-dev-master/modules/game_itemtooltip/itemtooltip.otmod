@@ -1,0 +1,10 @@
+Module
+  name: game_itemtooltip
+  description: Podpowiedzi o przedmiotach lezacych na ziemi (tfs1098)
+  author: tfs1098
+  sandboxed: true
+  scripts: [ itemtooltip ]
+  @onLoad: init()
+  @onUnload: terminate()
+  dependencies:
+    - game_interface

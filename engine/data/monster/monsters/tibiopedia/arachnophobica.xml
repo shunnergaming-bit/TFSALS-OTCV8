@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Arachnophobica), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Arachnophobica" nameDescription="an arachnophobica" race="blood" experience="4700" speed="400">
+	<health now="5000" max="5000" />
+	<look type="1135" corpse="32729" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-350" />
+		<attack name="ice" interval="2000" chance="20" length="7" spread="3" min="-250" max="-350">
+			<attribute key="areaEffect" value="icearea" />
+		</attack>
+		<attack name="energy" interval="2000" chance="20" length="7" spread="3" min="-250" max="-350">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" radius="4" target="1" min="-250" max="-350">
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" range="7" min="-200" max="-300">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="smallclouds" />
+		</attack>
+	</attacks>
+	<defenses armor="70" defense="0">
+		<defense name="healing" interval="2000" chance="10" min="150" max="250">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="50" />
+		<element energyPercent="50" />
+		<element holyPercent="-40" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Tip tap tip tap!" />
+		<voice sentence="Zip zip zip!!!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="14" chance="100000" /><!-- platinum coin -->
+		<item id="8472" countmax="3" chance="100000" /><!-- great spirit potion -->
+		<item id="11223" chance="15000" /><!-- essence of a bad dream -->
+		<item id="2167" chance="12050" /><!-- energy ring -->
+		<item id="2170" chance="15000" /><!-- silver amulet -->
+		<item id="2207" chance="11050" /><!-- sword ring -->
+		<item id="8859" chance="11800" /><!-- spider fangs -->
+		<item id="2178" chance="17800" /><!-- mind stone -->
+		<item id="2189" chance="17800" /><!-- wand of cosmic energy -->
+		<item id="7890" chance="8900" /><!-- magma amulet -->
+		<item id="2198" chance="8100" /><!-- elven amulet -->
+		<item id="26200" chance="10590" /><!-- collar of red plasma -->
+		<item id="10219" chance="7500" /><!-- sacred tree amulet -->
+		<item id="5879" chance="6500" /><!-- spider silk -->
+		<item id="2168" chance="5560" /><!-- life ring -->
+		<item id="2176" chance="7800" /><!-- orb -->
+		<item id="8910" chance="7120" /><!-- underworld rod -->
+		<item id="26185" chance="1000" /><!-- ring of blue plasma -->
+		<item id="2214" chance="9120" /><!-- ring of healing -->
+		<item id="2161" chance="8110" /><!-- strange talisman -->
+		<item id="2208" chance="7220" /><!-- axe ring -->
+		<item id="2166" chance="6080" /><!-- power ring -->
+		<item id="6300" chance="7502" /><!-- death ring -->
+		<item id="2199" chance="7550" /><!-- garlic necklace -->
+		<item id="2171" chance="7650" /><!-- platinum amulet -->
+		<item id="26199" chance="10590" /><!-- collar of green plasma -->
+		<item id="2174" chance="2640" /><!-- strange symbol -->
+		<item id="2197" chance="2600" /><!-- stone skin amulet -->
+		<item id="15403" chance="1800" /><!-- necklace of the deep -->
+	</loot>
+</monster>

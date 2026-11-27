@@ -1,0 +1,212 @@
+MarketListingRow < TableRow
+  font: verdana-11px-monochrome
+  color: #cccccc
+  height: 30
+  even-background-color: #202832
+  odd-background-color: #26303b
+
+MarketListingColumn < TableColumn
+  font: verdana-11px-monochrome
+  background-color: alpha
+  text-offset: 6 0
+  color: #cccccc
+  width: 80
+
+MarketListingWarningColumn < MarketListingColumn
+  color: #e03d3d
+
+MarketListingHeaderRow < TableHeaderRow
+  font: verdana-11px-monochrome
+  color: #cccccc
+  height: 20
+
+MarketListingHeaderColumn < SortableTableHeaderColumn
+  font: verdana-11px-monochrome
+  text-offset: 2 0
+  color: #cccccc
+
+  $focus:
+    background-color: #294f6d
+    color: #ffffff
+
+Panel
+  background-color: #22283399
+  margin: 1
+
+  Button
+    id: buyButton
+    !text: tr('Buy Now')
+    anchors.right: parent.right
+    anchors.top: parent.top
+    margin-right: 8
+    margin-top: 8
+    width: 100
+    height: 24
+    enabled: false
+
+  Label
+    id: offersTitle
+    !text: tr('Available items')
+    font: verdana-11px-rounded
+    text-offset: 0 2
+    anchors.top: parent.top
+    anchors.left: parent.left
+    margin-top: 13
+    margin-left: 8
+
+  Label
+    id: offersCountLabel
+    color: #99a7b5
+    text-auto-resize: true
+    anchors.left: offersTitle.right
+    anchors.verticalCenter: offersTitle.verticalCenter
+    margin-left: 10
+
+  Table
+    id: sellingTable
+    anchors.top: buyButton.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-top: 8
+    margin-bottom: 8
+    margin-left: 8
+    margin-right: 8
+    padding: 1
+    focusable: false
+    background-color: #222833
+    border-width: 1
+    border-color: #191f27
+    table-data: sellingTableData
+    row-style: MarketListingRow
+    column-style: MarketListingColumn
+    header-column-style: false
+    header-row-style: false
+
+    MarketListingHeaderRow
+      id: header
+      MarketListingHeaderColumn
+        !text: tr('Item')
+        width: 158
+      MarketListingHeaderColumn
+        !text: tr('Rarity')
+        width: 60
+      MarketListingHeaderColumn
+        !text: tr('Seller')
+        width: 76
+      MarketListingHeaderColumn
+        !text: tr('Qty')
+        width: 36
+      MarketListingHeaderColumn
+        !text: tr('Price')
+        !tooltip: tr('Price per item in gold')
+        width: 72
+      MarketListingHeaderColumn
+        !text: tr('Expires')
+        width: 94
+
+  TableData
+    id: sellingTableData
+    anchors.top: sellingTable.top
+    anchors.bottom: sellingTable.bottom
+    anchors.left: sellingTable.left
+    anchors.right: sellingTable.right
+    margin-top: 21
+    margin-right: 10
+    vertical-scrollbar: sellingTableScrollBar
+
+  VerticalScrollBar
+    id: sellingTableScrollBar
+    anchors.top: sellingTable.top
+    anchors.bottom: sellingTable.bottom
+    anchors.right: sellingTable.right
+    step: 28
+    pixels-scroll: true
+
+  Label
+    id: emptyOffersLabel
+    !text: tr('Loading offers...')
+    color: #99a7b5
+    text-align: center
+    text-wrap: true
+    size: 320 50
+    phantom: true
+    anchors.horizontalCenter: sellingTable.horizontalCenter
+    anchors.verticalCenter: sellingTable.verticalCenter
+
+  Button
+    id: sellButton
+    visible: false
+    !text: tr('Sell Now')
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 5
+    margin-right: 6
+    width: 80
+    enabled: false
+
+  Label
+    visible: false
+    !text: tr('Buy Offers')
+    font: verdana-11px-rounded
+    text-offset: 0 2
+    anchors.top: prev.top
+    anchors.left: parent.left
+    margin-top: 9
+    margin-left: 6
+
+  Table
+    id: buyingTable
+    visible: false
+    anchors.top: prev.bottom
+    anchors.left: prev.left
+    anchors.right: parent.right
+    margin-top: 5
+    margin-bottom: 5
+    margin-right: 6
+    height: 115
+    padding: 1
+    focusable: false
+    background-color: #222833
+    border-width: 1
+    border-color: #191f27
+    table-data: buyingTableData
+    row-style: MarketListingRow
+    column-style: MarketListingColumn
+    header-column-style: false
+    header-row-style: false
+
+    MarketListingHeaderRow
+      id: header
+      MarketListingHeaderColumn
+        !text: tr('Seller Name')
+        width: 100
+      MarketListingHeaderColumn
+        !text: tr('Amount')
+        width: 60
+      MarketListingHeaderColumn
+        !text: tr('Total Price')
+        width: 90
+      MarketListingHeaderColumn
+        !text: tr('Piece Price')
+        width: 80
+      MarketListingHeaderColumn
+        !text: tr('Auction End')
+        width: 120
+
+  TableData
+    id: buyingTableData
+    visible: false
+    anchors.bottom: buyingTable.bottom
+    anchors.left: buyingTable.left
+    anchors.right: buyingTable.right
+    vertical-scrollbar: buyingTableScrollBar
+
+  VerticalScrollBar
+    id: buyingTableScrollBar
+    visible: false
+    anchors.top: buyingTable.top
+    anchors.bottom: buyingTable.bottom
+    anchors.right: buyingTable.right
+    step: 28
+    pixels-scroll: true

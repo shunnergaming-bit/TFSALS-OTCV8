@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Gorerilla), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Gorerilla" nameDescription="a gorerilla" race="blood" experience="14160" speed="430">
+	<health now="16850" max="16850" />
+	<look type="1559" head="85" body="1" legs="85" feet="105" addons="3" corpse="44358" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="3" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-950" />
+		<attack name="physical" interval="2200" chance="60" range="7" min="-300" max="-750">
+			<attribute key="shootEffect" value="largerock" />
+		</attack>
+		<attack name="fire" interval="3100" chance="35" range="7" radius="3" target="1" min="-650" max="-850">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="fireattack" />
+		</attack>
+		<attack name="physical" interval="3500" chance="35" radius="3" target="0" min="-600" max="-1000">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="3800" chance="20" radius="3" target="0" min="-600" max="-1000">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="76" defense="76" />
+	<elements>
+		<element physicalPercent="30" />
+		<element firePercent="20" />
+		<element holyPercent="-5" />
+		<element icePercent="-5" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Shwooosh!" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="2" chance="20700" /><!-- crystal coin -->
+		<item id="44423" chance="19890" /><!-- gorerilla mane -->
+		<item id="44424" chance="17060" /><!-- gorerilla tail -->
+		<item id="26029" countmax="3" chance="11210" /><!-- ultimate mana potion -->
+		<item id="2485" chance="5880" /><!-- doublet -->
+		<item id="7899" chance="2440" /><!-- magma coat -->
+		<item id="2144" countmax="2" chance="500" /><!-- black pearl -->
+		<item id="18453" chance="110" /><!-- crystal crossbow -->
+		<item id="8855" chance="30" /><!-- composite hornbow -->
+		<item id="15644" chance="30" /><!-- ornate crossbow -->
+	</loot>
+</monster>

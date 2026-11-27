@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Two-Headed_Turtle), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Two-Headed Turtle" nameDescription="a two-headed turtle" race="blood" experience="3310" speed="340">
+	<health now="5010" max="5010" />
+	<look type="1535" corpse="44243" />
+	<targetchange interval="2000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-300" />
+		<attack name="energy" interval="2500" chance="35" radius="4" target="0" min="-100" max="-300">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="35" radius="3" target="1" min="-100" max="-300">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="3000" chance="45" range="1" radius="1" target="1" min="-100" max="-300">
+			<attribute key="areaEffect" value="explosionarea" />
+		</attack>
+	</attacks>
+	<defenses armor="72" defense="72" />
+	<elements>
+		<element firePercent="50" />
+		<element icePercent="50" />
+		<element energyPercent="10" />
+		<element deathPercent="-10" />
+		<element earthPercent="-20" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Krk! Krk!" />
+		<voice sentence="BONK!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="8" chance="100000" /><!-- platinum coin -->
+		<item id="7591" chance="15701" /><!-- great health potion -->
+		<item id="44440" chance="8700" /><!-- two-headed turtle heads -->
+		<item id="7589" chance="13373" /><!-- strong mana potion -->
+		<item id="44441" chance="11000" /><!-- hydrophytes -->
+		<item id="2230" chance="6388" /><!-- bone -->
+		<item id="7892" chance="4650" /><!-- glacier shoes -->
+		<item id="7632" chance="3582" /><!-- giant shimmering pearl -->
+		<item id="44439" chance="3582" /><!-- small tropical fish -->
+		<item id="27047" chance="2600" /><!-- coral brooch -->
+		<item id="2134" chance="2507" /><!-- silver brooch -->
+		<item id="7901" chance="2110" /><!-- lightning headband -->
+		<item id="2477" chance="2000" /><!-- knight legs -->
+		<item id="27048" chance="2090" /><!-- gemmed figurine -->
+		<item id="2127" chance="1373" /><!-- emerald bangle -->
+		<item id="7887" chance="1373" /><!-- terra amulet -->
+		<item id="2157" chance="1313" /><!-- gold nugget -->
+		<item id="8900" chance="1300" /><!-- spellbook of enlightenment -->
+		<item id="2654" chance="1015" /><!-- cape -->
+		<item id="11339" chance="657" /><!-- clay lump -->
+		<item id="35425" chance="418" /><!-- white gem -->
+	</loot>
+</monster>

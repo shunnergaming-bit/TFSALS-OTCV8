@@ -1,0 +1,184 @@
+<!-- Czary Templara (notes/28-czary-templar.md, lib/core/spells_templar.lua): 30 czarow aktywnych
+     (6 pasywow nie ma wpisu). spellid = 10000 + id w drzewku; czar rzuca sie od 1 punktu w oknie Spells.
+     Czary z celownikiem (Consecrate, totemy, Divine Guardian) maja mana="0" i krotki cooldown:
+     koszt i prawdziwy cooldown schodza dopiero po kliknieciu. Aury: mana="0" (rezerwacja many). -->
+<instant group="attack" spellid="12201" name="Smite" words="smite" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="templar/smite.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12202" name="Holy Armor" words="holy armor" level="1" mana="20" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="templar/holy_armor.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12203" name="Judgment" words="judgment" level="6" mana="20" range="5" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="templar/judgment.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12204" name="Verdict" words="verdict" level="12" mana="22" cooldown="5000" groupcooldown="1000" script="templar/verdict.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12206" name="Consecrate" words="consecrate" level="18" mana="0" cooldown="1000" groupcooldown="1000" script="templar/consecrate.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12207" name="Condemn" words="condemn" level="24" mana="30" cooldown="8000" groupcooldown="1000" script="templar/condemn.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="healing" spellid="12208" name="Absolution" words="absolution" level="24" mana="10" aggressive="0" selftarget="1" cooldown="12000" groupcooldown="1000" script="templar/absolution.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12209" name="Scourge" words="scourge" level="30" mana="30" cooldown="8000" groupcooldown="1000" script="templar/scourge.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12210" name="Inquisition" words="inquisition" level="36" mana="40" aggressive="0" selftarget="1" cooldown="45000" groupcooldown="1000" script="templar/inquisition.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12212" name="Final Judgment" words="final judgment" level="42" mana="80" cooldown="120000" groupcooldown="1000" script="templar/final_judgment.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12301" name="Arcane Bolt" words="arcane bolt" level="1" mana="10" range="6" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="templar/arcane_bolt.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12302" name="Mana Shield" words="mana shield" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="templar/mana_shield.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12303" name="Holy Totem" words="holy totem" level="6" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="templar/holy_totem.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12304" name="Brand of Light" words="brand of light" level="12" mana="25" range="6" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="templar/brand_of_light.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12306" name="Spirit Totem" words="spirit totem" level="18" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="templar/spirit_totem.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12307" name="Outpouring" words="outpouring" level="24" mana="0" cooldown="8000" groupcooldown="1000" script="templar/outpouring.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12308" name="Sigil of Power" words="sigil of power" level="24" mana="30" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="templar/sigil_of_power.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12310" name="Divine Conduit" words="divine conduit" level="36" mana="0" range="6" needtarget="1" blockwalls="1" cooldown="10000" groupcooldown="1000" script="templar/divine_conduit.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12312" name="Grand Hierophant" words="grand hierophant" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="templar/grand_hierophant.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12401" name="Shield Strike" words="shield strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="templar/shield_strike.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12402" name="Guardian Aura" words="guardian aura" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="templar/guardian_aura.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12403" name="Intervene" words="intervene" level="6" mana="20" aggressive="0" selftarget="1" cooldown="12000" groupcooldown="1000" script="templar/intervene.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="attack" spellid="12404" name="Rebuke" words="rebuke" level="12" mana="25" cooldown="6000" groupcooldown="1000" script="templar/rebuke.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12405" name="Aura of Purity" words="aura of purity" level="12" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="templar/aura_of_purity.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12406" name="Refuge" words="refuge" level="18" mana="40" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="templar/refuge.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12407" name="Aura of Vigilance" words="aura of vigilance" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="templar/aura_of_vigilance.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12408" name="Aura of Resolve" words="aura of resolve" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="templar/aura_of_resolve.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12409" name="Divine Guardian" words="divine guardian" level="30" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="templar/divine_guardian.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12410" name="Bastion" words="bastion" level="36" mana="45" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="templar/bastion.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>
+<instant group="support" spellid="12412" name="Unbreakable Faith" words="unbreakable faith" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="templar/unbreakable_faith.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+</instant>

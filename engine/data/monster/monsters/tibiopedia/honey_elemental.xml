@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Honey_Elemental), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Honey Elemental" nameDescription="a honey elemental" race="undead" experience="2400" speed="200">
+	<health now="2560" max="2560" />
+	<look type="1733" corpse="8966" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-260" />
+		<attack name="fire" interval="2000" chance="20" radius="4" target="0" min="-125" max="-235">
+			<attribute key="areaEffect" value="yellowbubble" />
+		</attack>
+	</attacks>
+	<defenses armor="34" defense="20" />
+	<elements>
+		<element deathPercent="30" />
+		<element physicalPercent="30" />
+		<element earthPercent="20" />
+		<element firePercent="20" />
+		<element holyPercent="5" />
+		<element icePercent="-5" />
+		<element energyPercent="-10" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="*Squelch*" />
+		<voice sentence="**Slurp**" />
+	</voices>
+	<loot>
+		<item id="2145" chance="3010" /><!-- small diamond -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2149" countmax="2" chance="3760" /><!-- small emerald -->
+		<item id="2152" countmax="6" chance="85000" /><!-- platinum coin -->
+		<item id="5902" chance="3870" /><!-- honeycomb -->
+		<item id="53244" chance="1180" /><!-- beijinho -->
+		<item id="7891" chance="1070" /><!-- magma boots -->
+		<item id="7894" chance="756" /><!-- magma legs -->
+		<item id="7588" chance="4620" /><!-- strong health potion -->
+		<item id="2392" chance="430" /><!-- fire sword -->
+		<item id="7887" chance="540" /><!-- terra amulet -->
+		<item id="53241" countmax="6" chance="433" /><!-- dark chocolate coin -->
+	</loot>
+</monster>

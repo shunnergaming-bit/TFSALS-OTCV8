@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cobra_Assassin), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Cobra Assassin" nameDescription="a cobra assassin" race="blood" experience="6980" speed="280">
+	<health now="8200" max="8200" />
+	<look type="1217" head="2" body="2" legs="77" feet="19" addons="1" corpse="34203" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450" />
+		<attack name="physical" interval="2000" chance="10" length="7" spread="3" min="-300" max="-380">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" radius="4" target="0" min="-300" max="-500">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="physical" interval="2000" chance="12" length="5" spread="0" min="-300" max="-500">
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+	</attacks>
+	<defenses armor="81" defense="81" />
+	<elements>
+		<element physicalPercent="20" />
+	</elements>
+	<immunities>
+		<immunity earth="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Hey, maybe you want to strike a deal... no?" />
+		<voice sentence="Stand and deliver! Your money... AND your life actually!" />
+		<voice sentence="You will not leave this place breathing!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="3" chance="100000" /><!-- platinum coin -->
+		<item id="2403" chance="10500" /><!-- knife -->
+		<item id="34334" chance="7750" /><!-- cobra crest -->
+		<item id="2419" chance="7750" /><!-- scimitar -->
+		<item id="2200" chance="7500" /><!-- protection amulet -->
+		<item id="2442" chance="6500" /><!-- heavy machete -->
+		<item id="2450" chance="5000" /><!-- bone sword -->
+		<item id="2420" chance="2250" /><!-- machete -->
+		<item id="2395" chance="2250" /><!-- carlin sword -->
+		<item id="26189" chance="1690" /><!-- ring of red plasma -->
+	</loot>
+</monster>

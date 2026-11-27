@@ -1,0 +1,173 @@
+ItemTooltipRow < Panel
+  height: 17
+
+  UIWidget
+    id: icon
+    size: 16 16
+    phantom: true
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+
+  Label
+    id: text
+    font: verdana-11px-antialised
+    color: #a0a0a0
+    text-auto-resize: true
+    anchors.left: prev.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 5
+
+  Label
+    id: value
+    font: verdana-11px-antialised
+    color: #ffffff
+    text-align: right
+    anchors.left: prev.right
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 8
+
+// Linia afiksu. Rodzic (panel "affixes") uzywa verticalBox, wiec bez kotwic -
+// szerokosc na sztywno, jak przy opisie.
+ItemTooltipAffix < Label
+  font: verdana-11px-antialised
+  color: #8ab4ff
+  text-align: left
+  text-wrap: true
+  text-vertical-auto-resize: true
+  width: 246
+
+// Wiersz socketu: ikona gema (albo pustego socketu) i bonus w kolorze kamienia.
+// Rodzic ("sockets") uzywa verticalBox - sam wiersz trzyma dzieci na kotwicach.
+ItemTooltipSocket < Panel
+  height: 18
+
+  // goly UIItem: styl Item dokleja tlo slotu 34x34, ktore przy 16 px zaslania kamien
+  UIItem
+    id: gem
+    size: 16 16
+    virtual: true
+    phantom: true
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+
+  UIWidget
+    id: empty
+    size: 16 16
+    phantom: true
+    image-source: /images/items/sockets/empty
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+
+  Label
+    id: text
+    font: verdana-11px-antialised
+    color: #808080
+    text-auto-resize: true
+    anchors.left: prev.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 6
+
+ItemTooltip < UIWidget
+  id: itemTooltip
+  width: 260
+  visible: false
+  phantom: true
+  focusable: false
+  image-source: /images/ui/panel_flat
+  image-border: 1
+  padding: 7
+
+  layout:
+    type: verticalBox
+    fit-children: true
+
+  Panel
+    id: header
+    height: 34
+
+    // styl Item (data/styles/10-items.otui) daje ramke slotu pod ikona - 34x34
+    Item
+      id: sprite
+      virtual: true
+      phantom: true
+      anchors.left: parent.left
+      anchors.top: parent.top
+
+    // Nazwa z afiksami bywa dluzsza niz okno ("Warded plate armor of the Owl"), wiec
+    // zamiast rosnac w bok (text-auto-resize) zawija sie do prawej krawedzi i rosnie
+    // w dol. Wysokosc naglowka ustawia potem itemtooltip.lua - uklad kotwicowy nie
+    // dopasowuje sie do dzieci sam.
+    Label
+      id: name
+      font: verdana-11px-antialised
+      color: #ffffff
+      text-wrap: true
+      text-vertical-auto-resize: true
+      anchors.left: prev.right
+      anchors.right: parent.right
+      anchors.top: parent.top
+      margin-left: 7
+
+    Label
+      id: category
+      font: verdana-11px-antialised
+      color: #808080
+      text-wrap: true
+      text-vertical-auto-resize: true
+      anchors.left: sprite.right
+      anchors.right: parent.right
+      anchors.top: prev.bottom
+      margin-left: 7
+      margin-top: 2
+
+  HorizontalSeparator
+    id: statsSeparator
+    margin-top: 6
+    margin-bottom: 5
+
+  Panel
+    id: stats
+    layout:
+      type: verticalBox
+      fit-children: true
+
+  HorizontalSeparator
+    id: affixesSeparator
+    margin-top: 5
+    margin-bottom: 5
+
+  Panel
+    id: affixes
+    layout:
+      type: verticalBox
+      fit-children: true
+
+  HorizontalSeparator
+    id: socketsSeparator
+    margin-top: 5
+    margin-bottom: 5
+
+  // Sockety i gemy (serwer: data/lib/core/sockets.lua) - jeden wiersz na socket.
+  Panel
+    id: sockets
+    layout:
+      type: verticalBox
+      fit-children: true
+
+  HorizontalSeparator
+    id: descriptionSeparator
+    margin-top: 5
+    margin-bottom: 5
+
+  // Rodzic uzywa ukladu verticalBox, wiec dziecko NIE MOZE miec kotwic - OTClient
+  // rzuca wtedy "the parent widget doesn't use anchor layout". Stad stala szerokosc
+  // (260 okna minus 2x7 paddingu) i rozciaganie tylko w pionie.
+  Label
+    id: description
+    font: verdana-11px-antialised
+    color: #7f9f7f
+    text-align: left
+    text-wrap: true
+    text-vertical-auto-resize: true
+    width: 246

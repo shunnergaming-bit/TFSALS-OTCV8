@@ -1,0 +1,7 @@
+Font
+  name: avqest-terminus-14px-bold
+  texture: avqest-terminus-14px-bold
+  height: 16
+  glyph-size: 16 16
+  space-width: 6
+  y-offset: 2

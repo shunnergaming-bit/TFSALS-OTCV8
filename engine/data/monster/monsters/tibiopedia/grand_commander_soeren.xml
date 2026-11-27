@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Grand_Commander_Soeren), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Grand Commander Soeren" nameDescription="Grand Commander Soeren" race="blood" experience="12000" speed="210">
+	<health now="17000" max="17000" />
+	<look type="1071" head="57" body="96" legs="76" feet="105" addons="2" corpse="31382" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-150" max="-700" />
+		<attack name="physical" interval="2000" chance="20" range="7" min="-200" max="-720">
+			<attribute key="shootEffect" value="royalspear" />
+		</attack>
+		<attack name="holy" interval="1000" chance="14" length="8" spread="0" min="-500" max="-1000">
+			<attribute key="areaEffect" value="yellowspark" />
+		</attack>
+	</attacks>
+	<defenses armor="82" defense="50">
+		<defense name="healing" interval="2000" chance="20" min="200" max="650">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="60" />
+		<element firePercent="50" />
+		<element energyPercent="50" />
+		<element deathPercent="50" />
+		<element earthPercent="50" />
+		<element icePercent="50" />
+		<element holyPercent="-25" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Flinch even once, and I will crush every fiber within you!" />
+		<voice sentence="The Falcon reigns supreme!" />
+	</voices>
+	<loot>
+		<item id="7762" countmax="3" chance="15000" /><!-- small enchanted amethyst -->
+		<item id="2152" countmax="3" chance="50000" /><!-- platinum coin -->
+		<item id="7591" countmax="3" chance="50000" /><!-- great health potion -->
+		<item id="2147" countmax="3" chance="12700" /><!-- small ruby -->
+		<item id="7365" countmax="3" chance="30000" /><!-- onyx arrow -->
+		<item id="2466" chance="1000" /><!-- golden armor -->
+		<item id="2155" chance="1300" /><!-- green gem -->
+		<item id="31478" countmax="3" chance="1800" /><!-- damaged armor plates -->
+		<item id="31479" countmax="3" chance="400" /><!-- falcon crest -->
+		<item id="31477" chance="2500" /><!-- patch of fine cloth -->
+		<item id="31371" chance="200" /><!-- falcon coif -->
+		<item id="31374" chance="200" /><!-- falcon bow -->
+	</loot>
+</monster>

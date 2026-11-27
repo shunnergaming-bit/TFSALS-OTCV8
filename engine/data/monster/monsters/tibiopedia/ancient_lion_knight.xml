@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Ancient_Lion_Knight), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Ancient Lion Knight" nameDescription="an ancient lion knight" race="blood" experience="8100" speed="260">
+	<health now="9100" max="9100" />
+	<look type="1071" body="78" legs="19" feet="76" addons="1" corpse="31277" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-750" />
+		<attack name="holy" interval="6000" chance="30" length="8" spread="0" min="-450" max="-750">
+			<attribute key="areaEffect" value="holyarea" />
+		</attack>
+		<attack name="death" interval="2750" chance="20" range="7" min="-400" max="-800">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2500" chance="22" radius="3" target="0" min="-400" max="-500">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="ice" interval="3300" chance="24" length="4" spread="0" min="-250" max="-350">
+			<attribute key="areaEffect" value="iceattack" />
+		</attack>
+		<attack name="energy" interval="3000" chance="20" radius="4" target="0" min="-200" max="-500">
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="60">
+		<defense name="speed" interval="1000" chance="10" speedchange="160" duration="4000">
+			<attribute key="areaEffect" value="poff" />
+		</defense>
+	</defenses>
+	<elements>
+		<element icePercent="20" />
+		<element firePercent="10" />
+		<element deathPercent="-30" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="2220" chance="53750" /><!-- dirty fur -->
+		<item id="2245" chance="8300" /><!-- twigs -->
+		<item id="2226" chance="9500" /><!-- fishbone -->
+		<item id="2521" chance="2000" /><!-- dark shield -->
+		<item id="2671" chance="53750" /><!-- ham -->
+		<item id="2237" chance="47500" /><!-- dirty cape -->
+		<item id="2229" chance="28750" /><!-- skull -->
+		<item id="2403" chance="25000" /><!-- knife -->
+		<item id="12409" chance="23750" /><!-- broken helmet -->
+		<item id="2489" chance="18750" /><!-- dark armor -->
+		<item id="27038" chance="12500" /><!-- bug meat -->
+		<item id="2404" chance="8750" /><!-- combat knife -->
+		<item id="2463" chance="7500" /><!-- plate armor -->
+		<item id="2526" chance="7500" /><!-- studded shield -->
+		<item id="2231" chance="5000" /><!-- big bone -->
+		<item id="2654" chance="5000" /><!-- cape -->
+		<item id="20093" chance="3750" /><!-- life preserver -->
+		<item id="2525" chance="1250" /><!-- dwarven shield -->
+		<item id="36812" chance="35" /><!-- lion spangenhelm -->
+		<item id="36813" chance="35" /><!-- lion plate -->
+		<item id="36810" chance="35" /><!-- lion shield -->
+		<item id="36811" chance="35" /><!-- lion longsword -->
+		<item id="36910" chance="35" /><!-- lion hammer -->
+		<item id="36909" chance="35" /><!-- lion axe -->
+		<item id="36806" chance="35" /><!-- lion longbow -->
+		<item id="36809" chance="35" /><!-- lion spellbook -->
+		<item id="36808" chance="35" /><!-- lion wand -->
+		<item id="36814" chance="35" /><!-- lion amulet -->
+		<item id="36807" chance="35" /><!-- lion rod -->
+	</loot>
+</monster>

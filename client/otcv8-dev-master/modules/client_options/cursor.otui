@@ -1,0 +1,93 @@
+OptionPanel
+  // wybor kursora: listy po lewej, podglad wybranego stylu po prawej
+  Panel
+    id: mouseCursorPanel
+    height: 92
+    margin-top: 6
+
+    Panel
+      id: mouseCursorPreviewBox
+      size: 66 66
+      anchors.top: parent.top
+      anchors.right: parent.right
+      margin-right: 2
+      background-color: #1b1b1bcc
+      border-width: 1
+      border-color: #4d4d4d
+
+      // rozmiar ustawiany z Lua na natywny rozmiar kursora, zeby bylo widac
+      // roznice miedzy Small a Large; 66 px ramki miesci najwiekszy wariant
+      UIWidget
+        id: mouseCursorPreview
+        size: 32 32
+        anchors.centerIn: parent
+
+    Label
+      id: mouseCursorLabel
+      height: 16
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: mouseCursorPreviewBox.left
+      margin-right: 8
+      !text: tr("Mouse cursor")
+
+    ComboBox
+      id: mouseCursor
+      height: 23
+      anchors.top: mouseCursorLabel.bottom
+      anchors.left: parent.left
+      anchors.right: mouseCursorPreviewBox.left
+      margin-right: 8
+      margin-top: 3
+      @onOptionChange: modules.client_options.setOption(self:getId(), self.currentIndex)
+      @onSetup: |
+        self:addOption("System")
+        self:addOption("White")
+        self:addOption("Steel")
+        self:addOption("Steel Orb")
+        self:addOption("Steel Ring")
+        self:addOption("Steel Ruby")
+        self:addOption("Parchment")
+        self:addOption("Parchment Orb")
+        self:addOption("Parchment Ring")
+        self:addOption("Parchment Ruby")
+        self:addOption("Crimson")
+        self:addOption("Gold")
+        self:addOption("Gold Ruby")
+        self:addOption("Obsidian")
+        self:addOption("Obsidian Pearl")
+        self:addOption("Emerald")
+        self:addOption("Emerald Orb")
+        self:addOption("Sapphire")
+        self:addOption("Sapphire Orb")
+        self:addOption("Amethyst")
+        self:addOption("Bone")
+        self:addOption("Copper")
+        self:addOption("Steel Emerald")
+        self:addOption("Steel Sapphire")
+        self:addOption("Steel Amber")
+
+    Label
+      id: mouseCursorSizeLabel
+      height: 16
+      anchors.top: mouseCursor.bottom
+      anchors.left: parent.left
+      anchors.right: mouseCursorPreviewBox.left
+      margin-right: 8
+      margin-top: 6
+      !text: tr("Cursor size")
+
+    ComboBox
+      id: mouseCursorSize
+      height: 23
+      anchors.top: mouseCursorSizeLabel.bottom
+      anchors.left: parent.left
+      anchors.right: mouseCursorPreviewBox.left
+      margin-right: 8
+      margin-top: 3
+      @onOptionChange: modules.client_options.setOption(self:getId(), self.currentIndex)
+      @onSetup: |
+        self:addOption("Small")
+        self:addOption("Normal")
+        self:addOption("Medium")
+        self:addOption("Large")

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Condensed_Sin), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Condensed Sin" nameDescription="a condensed sin" race="undead" experience="0" speed="320">
+	<health now="12000" max="12000" />
+	<look type="315" corpse="9960" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-500" />
+		<attack name="manadrain" interval="5000" chance="40" length="3" min="-450" max="-550">
+			<attribute key="areaEffect" value="sleep" />
+		</attack>
+		<attack name="death" interval="2000" chance="30" range="1" min="-250" max="-450">
+			<attribute key="shootEffect" value="death" />
+		</attack>
+		<attack name="earth" interval="2000" chance="30" range="1" min="-250" max="-450">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+		<attack name="earth" interval="4000" chance="50" range="3" radius="2" target="0" min="-600" max="-800">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="10" defense="10" />
+	<immunities>
+		<immunity lifedrain="1" />
+		<immunity invisible="1" />
+	</immunities>
+</monster>

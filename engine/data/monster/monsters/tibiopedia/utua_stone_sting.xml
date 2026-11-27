@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Utua_Stone_Sting), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Utua Stone Sting" nameDescription="Utua Stone Sting" race="undead" experience="5100" speed="220">
+	<health now="6400" max="6400" />
+	<look type="398" corpse="13501" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" poison="1000" />
+		<attack name="earth" interval="2000" chance="30" min="-200" max="-300">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="earth" interval="2000" chance="25" radius="3" length="3" spread="3" target="1" min="-300" max="-450">
+			<attribute key="shootEffect" value="poisonarrow" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="lifedrain" interval="4000" chance="40" length="4" spread="3" min="0" max="-400">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+	</attacks>
+	<defenses armor="42" defense="0">
+		<defense name="healing" interval="2000" chance="10" min="60" max="100">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element energyPercent="15" />
+		<element earthPercent="40" />
+		<element firePercent="25" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2152" countmax="17" chance="100000" /><!-- platinum coin -->
+		<item id="8473" countmax="5" chance="100000" /><!-- ultimate health potion -->
+		<item id="10568" countmax="5" chance="54050" /><!-- scorpion tail -->
+		<item id="2127" chance="10810" /><!-- emerald bangle -->
+		<item id="27047" chance="8650" /><!-- coral brooch -->
+		<item id="7895" chance="7570" /><!-- lightning legs -->
+		<item id="36757" chance="4320" /><!-- Utua's poison -->
+		<item id="27048" chance="3240" /><!-- gemmed figurine -->
+		<item id="5741" chance="3240" /><!-- skull helmet -->
+		<item id="2153" chance="3240" /><!-- violet gem -->
+		<item id="7427" chance="2700" /><!-- chaos mace -->
+		<item id="9971" chance="2700" /><!-- gold ingot -->
+		<item id="2155" chance="2700" /><!-- green gem -->
+		<item id="2445" chance="2160" /><!-- crystal mace -->
+		<item id="7894" chance="2160" /><!-- magma legs -->
+		<item id="7386" chance="2160" /><!-- mercenary sword -->
+		<item id="15451" chance="2160" /><!-- warrior's axe -->
+		<item id="7896" chance="1620" /><!-- glacier kilt -->
+		<item id="7456" chance="1620" /><!-- noble axe -->
+		<item id="7440" chance="1080" /><!-- mastermind potion -->
+		<item id="26187" chance="1080" /><!-- ring of green plasma -->
+		<item id="13535" chance="540" /><!-- fist on a stick -->
+		<item id="15454" chance="540" /><!-- guardian axe -->
+		<item id="2472" chance="540" /><!-- magic plate armor -->
+		<item id="36914" chance="540" /><!-- red silk flower -->
+		<item id="11355" chance="540" /><!-- spellweaver's robe -->
+		<item id="2520" chance="360" /><!-- demon shield -->
+		<item id="7897" chance="360" /><!-- glacier robe -->
+		<item id="36434" chance="360" /><!-- raw watermelon tourmaline -->
+	</loot>
+</monster>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/The_False_God), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="The False God" nameDescription="The False God" race="blood" experience="50000" speed="230">
+	<health now="300000" max="300000" />
+	<look type="984" corpse="6002" />
+	<targetchange interval="5000" chance="30" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="95" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-400" />
+		<attack name="earth" interval="2000" chance="20" range="4" radius="4" target="1" min="0" max="-500">
+			<attribute key="areaEffect" value="stones" />
+		</attack>
+		<attack name="speed" interval="2000" chance="20" radius="5" target="0" speedchange="-650" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30" />
+	<elements>
+		<element deathPercent="50" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="CREEEAK!" yell="1" />
+	</voices>
+	<loot>
+		<item id="7633" chance="26900" /><!-- giant shimmering pearl -->
+		<item id="5904" chance="18920" /><!-- magic sulphur -->
+		<item id="23546" chance="17620" /><!-- mino shield -->
+		<item id="25172" chance="1732" /><!-- silver token -->
+		<item id="25377" chance="1532" /><!-- gold token -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="30" chance="29840" /><!-- platinum coin -->
+		<item id="5888" countmax="9" chance="12370" /><!-- piece of hell steel -->
+		<item id="5911" countmax="6" chance="16370" /><!-- red piece of cloth -->
+		<item id="2154" chance="29460" /><!-- yellow gem -->
+		<item id="2158" chance="21892" /><!-- blue gem -->
+		<item id="8910" chance="100000" /><!-- underworld rod -->
+		<item id="2454" chance="100000" /><!-- war axe -->
+		<item id="20108" chance="9510" /><!-- pair of iron fists -->
+		<item id="26165" chance="100000" /><!-- mysterious remains -->
+		<item id="2145" countmax="10" chance="12760" /><!-- small diamond -->
+		<item id="2150" countmax="10" chance="14700" /><!-- small amethyst -->
+		<item id="9970" countmax="10" chance="11520" /><!-- small topaz -->
+		<item id="2146" countmax="10" chance="13790" /><!-- small sapphire -->
+		<item id="2149" countmax="10" chance="14700" /><!-- small emerald -->
+		<item id="2150" countmax="10" chance="12259" /><!-- small amethyst -->
+		<item id="26191" countmax="3" chance="16872" /><!-- energy bar -->
+		<item id="8473" countmax="10" chance="27652" /><!-- ultimate health potion -->
+		<item id="7590" countmax="10" chance="33721" /><!-- great mana potion -->
+		<item id="8472" countmax="5" chance="25690" /><!-- great spirit potion -->
+		<item id="5887" chance="15890" /><!-- piece of royal steel -->
+		<item id="23547" chance="7890" /><!-- execowtioner axe -->
+		<item id="25418" chance="1890" /><!-- maimer -->
+		<item id="15414" chance="7890" /><!-- ornate mace -->
+		<item id="8868" chance="1890" /><!-- velvet mantle -->
+		<item id="5880" chance="14542" /><!-- iron ore -->
+		<item id="2393" chance="16892" /><!-- giant sword -->
+	</loot>
+</monster>

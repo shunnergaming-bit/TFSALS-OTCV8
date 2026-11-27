@@ -1,0 +1,2488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spells>
+	<!-- Attack Spells -->
+	<instant enabled="0" group="attack" spellid="62" name="Annihilation" words="exori gran ico" level="110" mana="300" premium="1" range="1" needtarget="1" needweapon="1" cooldown="30000" groupcooldown="4000" needlearn="0" script="attack/annihilation.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="169" name="Apprentice's Strike" words="exori min flam" level="8" mana="6" premium="0" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/apprentice's_strike.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="80" name="Berserk (Tibia)" words="exori" level="35" mana="115" premium="1" needweapon="1" cooldown="4000" groupcooldown="2000" needlearn="0" script="attack/berserk.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="61" name="Brutal Strike" words="exori ico" level="16" mana="30" premium="1" range="1" needtarget="1" needweapon="1" cooldown="6000" groupcooldown="2000" needlearn="0" script="attack/brutal_strike.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="177" name="Buzz" words="exori infir vis" level="1" mana="6" premium="0" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/buzz.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="173" name="Chill Out" words="exevo infir frigo hur" level="1" mana="8" direction="1" cooldown="4000" groupcooldown="2000" needlearn="0" script="attack/chill_out.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="139" name="Curse" words="utori mort" level="75" mana="30" premium="1" range="3" casterTargetOrDirection="1" aggressive="1" blockwalls="1" cooldown="40000" groupcooldown="2000" needlearn="0" script="attack/curse.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="87" name="Death Strike" words="exori mort" level="16" mana="20" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/death_strike.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="124" name="Divine Caldera" words="exevo mas san" level="50" mana="160" premium="1" selftarget="1" cooldown="4000" groupcooldown="2000" needlearn="0" script="attack/divine_caldera.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="122" name="Divine Missile" words="exori san" level="40" mana="20" premium="1" range="4" casterTargetOrDirection="1" needlearn="0" blockwalls="1" cooldown="2000" groupcooldown="2000" script="attack/divine_missile.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="140" name="Electrify" words="utori vis" level="34" mana="30" premium="1" range="3" casterTargetOrDirection="1" aggressive="1" blockwalls="1" cooldown="30000" groupcooldown="2000" needlearn="0" script="attack/electrify.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="22" name="Energy Beam" words="exevo vis lux" level="23" mana="40" direction="1" cooldown="4000" groupcooldown="2000" needlearn="0" script="attack/energy_beam.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant group="attack" spellid="88" name="Energy Strike" words="exori vis" level="12" mana="20" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/energy_strike.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="13" name="Energy Wave" words="exevo vis hur" level="38" mana="170" direction="1" cooldown="8000" groupcooldown="2000" needlearn="0" script="attack/energy_wave.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="142" name="Envenom" words="utori pox" level="50" mana="30" premium="1" range="3" casterTargetOrDirection="1" aggressive="1" blockwalls="1" cooldown="40000" groupcooldown="2000" needlearn="0" script="attack/envenom.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="118" name="Eternal Winter" words="exevo gran mas frigo" level="60" mana="1050" premium="1" selftarget="1" cooldown="40000" groupcooldown="4000" needlearn="0" script="attack/eternal_winter.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="111" name="Ethereal Spear" words="exori con" level="23" mana="25" premium="1" range="7" needtarget="1" cooldown="2000" groupcooldown="2000" blockwalls="1" needlearn="0" script="attack/ethereal_spear.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="105" name="Fierce Berserk" words="exori gran" level="90" mana="340" premium="1" needweapon="1" cooldown="6000" groupcooldown="2000" needlearn="0" script="attack/fierce_berserk.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="19" name="Fire Wave" words="exevo flam hur" level="18" mana="25" direction="1" cooldown="4000" groupcooldown="2000" needlearn="0" script="attack/fire_wave.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="89" name="Flame Strike (Tibia)" words="exori flam" level="14" mana="20" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/flame_strike.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="59" name="Front Sweep" words="exori min" level="70" mana="200" premium="1" needweapon="1" direction="1" cooldown="6000" groupcooldown="2000" needlearn="0" script="attack/front_sweep.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="23" name="Great Energy Beam" words="exevo gran vis lux" level="29" mana="110" direction="1" cooldown="6000" groupcooldown="2000" needlearn="0" script="attack/great_energy_beam.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="106" name="Groundshaker" words="exori mas" level="33" mana="160" premium="1" needweapon="1" cooldown="8000" groupcooldown="2000" needlearn="0" script="attack/groundshaker.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="24" name="Hell's Core" words="exevo gran mas flam" level="60" mana="1100" premium="1" cooldown="40000" groupcooldown="4000" selftarget="1" needlearn="0" script="attack/hell's_core.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<!-- Czar przelaczany (data/lib/core/auras.lua): te same slowa wlaczaja i gasza aure.
+	     mana="0", bo koszt schodzi co sekunde w trakcie trwania, nie przy wlaczeniu.
+	     aggressive="0" po to, zeby dalo sie zgasic aure takze w strefie ochronnej. -->
+	<instant group="support" spellid="200" name="Holy Aura" words="holy aura" level="1" mana="0" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/holy_aura.lua" />
+	<!-- Void Orb Spell (test, dla wszystkich): czar przelaczany. Zaklada efekt runiczny 65 (czarna kula
+	     nad postacia) i co sekunde strzela z kuli w najblizszego potwora do 6 kratek. -->
+	<instant group="support" spellid="202" name="Void Orb Spell" words="void orb" level="1" mana="0" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/void_orb.lua" />
+	<!-- Dark Meteor (test, dla wszystkich): celownik jak przy totemach, na wskazana kratke spada meteor
+	     (efekty 2485 + 2484) i rani potwory w kwadracie 8x8 obrazeniami death. -->
+	<instant group="attack" spellid="203" name="Dark Meteor" words="dark meteor" level="1" mana="0" aggressive="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/dark_meteor.lua" />
+	<!-- Meteor Shower Test (test, dla wszystkich; slowa "meteor shower" ma czar Infernalisty 2109): celownik jak przy totemach, w kwadracie 10x10 spada losowo
+	     8 meteorow (efekt 2289), kazdy wybucha (2290) i rani ogniem potwory w 3x3. -->
+	<instant group="attack" spellid="204" name="Meteor Shower Test" words="meteor shower test" level="1" mana="0" aggressive="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/meteor_shower.lua" />
+	<!-- Hammer of Judgement (test, dla wszystkich): celownik jak przy totemach, na wskazana kratke spada
+	     mlot (efekt 1993) i rani potwory w kwadracie 9x9 obrazeniami holy. -->
+	<instant group="attack" spellid="205" name="Hammer of Judgement" words="hammer of judgement" level="1" mana="0" aggressive="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/hammer_of_judgement.lua" />
+	<!-- Smoke Bomb (test, dla wszystkich): slowa "smoke bomb test", bo "smoke bomb" ma czar profesji Shadow.
+	     Chmura 3x3 pod nogami na ok. 12 s (efekty 1922, 1924, 1923); gracz w chmurze jest niewidzialny
+	     dla graczy i potworow (player:setStealthMode). -->
+	<instant group="support" spellid="206" name="Smoke Bomb Test" words="smoke bomb test" level="1" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/smoke_bomb_test.lua" />
+	<!-- Toxic Arrow (test, dla wszystkich): slowa "toxic arrow test", bo "toxic arrow" ma czar profesji Ranger.
+	     Celownik jak przy totemach, obszar 8x8: widmowi lucznicy (efekty 974-977, 979) strzelaja, a na obszar
+	     spadaja zatrute strzaly (978) - od 3 (poziom 1) do calego obszaru (poziom 10), najpierw w potwory.
+	     Poziom: liczba po slowach (toxic arrow test "7) albo punkty Rangera w Toxic Arrow. Obrazenia earth. -->
+	<instant group="attack" spellid="207" name="Toxic Arrow Test" words="toxic arrow test" level="1" mana="0" aggressive="1" params="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/toxic_arrow_test.lua" />
+	<!-- Tornado (test, dla wszystkich): na zaznaczony cel leci wir z czastek (efekt 969 od tylu - rozwija sie
+	     zamiast zwezac), po 1 s gra na celu efekt 968 i obrywaja potwory w 5x5 wokol niego. Obrazenia energy. -->
+	<instant group="attack" spellid="208" name="Tornado" words="tornado" level="1" mana="0" range="7" needtarget="1" blockwalls="1" aggressive="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/tornado_test.lua" />
+	<!-- Rocket Bomb (test, dla wszystkich): celownik jak przy totemach, na wskazana kratke spada z gory
+	     rakieta (efekt 1873) i wybucha (1874), raniac ogniem potwory w kwadracie 5x5. -->
+	<instant group="attack" spellid="209" name="Rocket Bomb Test" words="rocket bomb test" level="1" mana="0" aggressive="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/rocket_bomb.lua" />
+	<!-- Dark Totem (test, dla wszystkich): celownik, na wskazanej kratce wstaje totem (efekt 2551), stoi 15 s
+	     i co sekunde bije najblizszego wroga w 5 kratkach (death), potem chowa sie (efekt 2550).
+	     spellid 214, bo 210-213 maja sztandary. -->
+	<instant group="attack" spellid="214" name="Dark Totem Test" words="dark totem test" level="1" mana="0" aggressive="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/dark_totem.lua" />
+	<!-- Czar testowy: podnosi poziom o jeden, zeby dalo sie obejrzec efekt czastek
+	     "level_up" bez chodzenia po expa. Przed premiera do wyciecia. -->
+	<instant group="support" spellid="201" name="Level Up" words="level up" level="1" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="custom/level_up.lua" />
+	<instant enabled="0" group="attack" spellid="143" name="Holy Flash" words="utori san" level="70" mana="30" premium="1" range="3" casterTargetOrDirection="1" aggressive="1" blockwalls="1" cooldown="40000" groupcooldown="2000" needlearn="0" script="attack/holy_flash.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="112" name="Ice Strike" words="exori frigo" level="15" mana="20" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/ice_strike.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="121" name="Ice Wave" words="exevo frigo hur" level="18" mana="25" direction="1" cooldown="4000" groupcooldown="2000" needlearn="0" script="attack/ice_wave.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="138" name="Ignite" words="utori flam" level="26" mana="30" premium="1" range="3" casterTargetOrDirection="1" aggressive="1" blockwalls="1" cooldown="30000" groupcooldown="2000" needlearn="0" script="attack/ignite.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="141" name="Inflict Wound" words="utori kor" level="40" mana="30" premium="1" range="1" aggressive="1" needtarget="1" cooldown="30000" groupcooldown="2000" needlearn="0" script="attack/inflict_wound.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="attack" secondarygroup="special" spellid="149" name="Lightning" words="exori amp vis" level="55" mana="60" premium="1" range="5" casterTargetOrDirection="1" blockwalls="1" cooldown="8000" groupcooldown="2000" secondarygroupcooldown="8000" needlearn="0" script="attack/lightning.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="172" name="Mud Attack" words="exori infir tera" level="1" mana="6" premium="0" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/mud_attack.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="148" name="Physical Strike" words="exori moe ico" level="16" mana="20" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/physical_strike.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant group="attack" spellid="167" name="Practice Fire Wave" words="exevo dis flam hur" level="1" mana="5" direction="1" cooldown="4000" groupcooldown="2000" needlearn="0" script="attack/practice_fire_wave.lua">
+		<vocation name="None" />
+	</instant>
+	<instant enabled="0" group="attack" spellid="119" name="Rage of the Skies" words="exevo gran mas vis" level="55" mana="600" selftarget="1" premium="1" cooldown="40000" groupcooldown="4000" needlearn="0" script="attack/rage_of_the_skies.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="178" name="Scorch" words="exevo infir flam hur" level="1" mana="8" direction="1" cooldown="4000" groupcooldown="2000" needlearn="0" script="attack/scorch.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" secondarygroup="special" spellid="151" name="Strong Energy Strike" words="exori gran vis" level="80" mana="60" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="8000" groupcooldown="2000" secondarygroupcooldown="8000" needlearn="0" script="attack/strong_energy_strike.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="57" name="Strong Ethereal Spear" words="exori gran con" level="90" mana="55" premium="1" range="7" needtarget="1" cooldown="8000" groupcooldown="2000" blockwalls="1" needlearn="0" script="attack/strong_ethereal_spear.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="attack" secondarygroup="special" spellid="150" name="Strong Flame Strike" words="exori gran flam" level="70" mana="60" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="8000" groupcooldown="2000" secondarygroupcooldown="8000" needlearn="0" script="attack/strong_flame_strike.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" secondarygroup="special" spellid="152" name="Strong Ice Strike" words="exori gran frigo" level="80" mana="60" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="8000" groupcooldown="2000" secondarygroupcooldown="8000" needlearn="0" script="attack/strong_ice_strike.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="43" name="Strong Ice Wave" words="exevo gran frigo hur" level="40" mana="170" premium="1" direction="1" cooldown="8000" groupcooldown="2000" needlearn="0" script="attack/strong_ice_wave.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" secondarygroup="special" spellid="153" name="Strong Terra Strike" words="exori gran tera" level="70" mana="60" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="8000" groupcooldown="2000" secondarygroupcooldown="8000" needlearn="0" script="attack/strong_terra_strike.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="113" name="Terra Strike" words="exori tera" level="13" mana="20" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="attack/terra_strike.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="120" name="Terra Wave" words="exevo tera hur" level="38" mana="210" direction="1" cooldown="4000" groupcooldown="2000" needlearn="0" script="attack/terra_wave.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="155" name="Ultimate Energy Strike" words="exori max vis" level="100" mana="100" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="30000" groupcooldown="4000" needlearn="0" script="attack/ultimate_energy_strike.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="154" name="Ultimate Flame Strike" words="exori max flam" level="90" mana="100" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="30000" groupcooldown="4000" needlearn="0" script="attack/ultimate_flame_strike.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="156" name="Ultimate Ice Strike" words="exori max frigo" level="100" mana="100" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="30000" groupcooldown="4000" needlearn="0" script="attack/ultimate_ice_strike.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="157" name="Ultimate Terra Strike" words="exori max tera" level="90" mana="100" premium="1" range="3" casterTargetOrDirection="1" blockwalls="1" cooldown="30000" groupcooldown="4000" needlearn="0" script="attack/ultimate_terra_strike.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="107" name="Whirlwind Throw" words="exori hur" level="28" mana="40" premium="1" range="5" needtarget="1" blockwalls="1" needweapon="1" cooldown="6000" groupcooldown="2000" needlearn="0" script="attack/whirlwind_throw.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="attack" spellid="56" name="Wrath of Nature" words="exevo gran mas tera" level="55" mana="700" premium="1" selftarget="1" cooldown="40000" groupcooldown="4000" needlearn="0" script="attack/wrath_of_nature.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+
+	<!-- Healing Spells -->
+	<instant enabled="0" group="healing" spellid="175" name="Bruise Bane" words="exura infir ico" level="1" mana="10" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="healing/bruise_bane.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="144" name="Cure Bleeding" words="exana kor" level="45" mana="30" premium="1" aggressive="0" selftarget="1" cooldown="6000" groupcooldown="1000" needlearn="0" script="healing/cure_bleeding.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="145" name="Cure Burning" words="exana flam" level="30" mana="30" premium="1" aggressive="0" selftarget="1" cooldown="6000" groupcooldown="1000" needlearn="0" script="healing/cure_burning.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="147" name="Cure Curse" words="exana mort" level="80" mana="40" premium="1" aggressive="0" selftarget="1" cooldown="6000" groupcooldown="1000" needlearn="0" script="healing/cure_curse.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="146" name="Cure Electrification" words="exana vis" level="22" mana="30" premium="1" aggressive="0" selftarget="1" cooldown="6000" groupcooldown="1000" needlearn="0" script="healing/cure_electrification.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="29" name="Cure Poison" words="exana pox" level="10" mana="30" aggressive="0" selftarget="1" cooldown="6000" groupcooldown="1000" needlearn="0" script="healing/cure_poison.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="125" name="Divine Healing" words="exura san" level="35" mana="160" premium="0" selftarget="1" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="healing/divine_healing.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="84" name="Heal Friend" words="exura sio" level="18" mana="140" premium="1" aggressive="0" blockwalls="1" needtarget="1" playernameparam="1" params="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="healing/heal_friend.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="2" name="Intense Healing" words="exura gran" level="20" mana="70" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="healing/intense_healing.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="160" name="Intense Recovery" words="utura gran" level="100" mana="165" premium="1" aggressive="0" selftarget="1" cooldown="60000" groupcooldown="1000" needlearn="0" script="healing/intense_recovery.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="158" name="Intense Wound Cleansing" words="exura gran ico" level="80" mana="200" premium="1" selftarget="1" aggressive="0" cooldown="600000" groupcooldown="1000" needlearn="0" script="healing/intense_wound_cleansing.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="1" name="Light Healing" words="exura" level="8" mana="20" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="healing/light_healing.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="174" name="Magic Patch" words="exura infir" level="1" mana="6" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="healing/magic_patch.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="82" name="Mass Healing" words="exura gran mas res" level="36" mana="150" premium="1" aggressive="0" cooldown="2000" groupcooldown="1000" needlearn="0" script="healing/mass_healing.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant group="healing" spellid="166" name="Practice Healing" words="exura dis" level="1" mana="5" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="healing/practice_healing.lua">
+		<vocation name="None" />
+	</instant>
+	<instant enabled="0" group="healing" spellid="159" name="Recovery" words="utura" level="50" mana="75" premium="1" aggressive="0" selftarget="1" cooldown="60000" groupcooldown="1000" needlearn="0" script="healing/recovery.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="36" name="Salvation" words="exura gran san" level="60" mana="210" premium="1" selftarget="1" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="healing/salvation.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="3" name="Ultimate Healing" words="exura vita" level="30" mana="160" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="healing/ultimate_healing.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="healing" spellid="123" name="Wound Cleansing" words="exura ico" level="8" mana="40" premium="0" selftarget="1" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="healing/wound_cleansing.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+
+	<!-- Support Spells -->
+	<instant enabled="0" group="support" spellid="133" name="Blood Rage (Tibia)" words="utito tempo" level="60" mana="290" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/blood_rage.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="90" name="Cancel Invisibility" words="exana ina" level="26" mana="200" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/cancel_invisibility.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="93" name="Challenge" words="exeta res" level="20" mana="30" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/challenge.lua">
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="131" name="Charge" words="utani tempo hur" level="25" mana="100" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/charge.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="38" name="Creature Illusion" words="utevo res ina" level="23" mana="100" aggressive="0" params="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/creature_illusion.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="20" name="Find Person" words="exiva" level="8" mana="20" aggressive="0" playernameparam="1" params="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/find_person.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="42" name="Food" words="exevo pan" level="14" mana="120" soul="1" cooldown="2000" groupcooldown="2000" aggressive="0" needlearn="0" script="support/food.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="11" name="Great Light" words="utevo gran lux" level="13" mana="60" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/great_light.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="6" name="Haste" words="utani hur" level="14" mana="60" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/haste.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="45" name="Invisibility" words="utana vid" level="35" mana="440" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/invisible.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="81" name="Levitate" words="exani hur" level="12" mana="50" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" params="1" needlearn="0" script="support/levitate.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="10" name="Light" words="utevo lux" level="8" mana="20" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/light.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="76" name="Magic Rope" words="exani tera" level="9" mana="20" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/magic_rope.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="44" name="Magic Shield" words="utamo vita" level="14" mana="50" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/magic_shield.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="132" name="Protector" words="utamo tempo" level="55" mana="200" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/protector.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+	<instant enabled="0" group="support" secondarygroup="healing" spellid="135" name="Sharpshooter" words="utito tempo san" level="60" mana="450" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="10000" secondarygroupcooldown="10000" needlearn="0" script="support/sharpshooter.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="39" name="Strong Haste" words="utani gran hur" level="20" mana="100" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/strong_haste.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="9" name="Summon Creature" words="utevo res" level="25" params="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/summon_creature.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="134" name="Swift Foot" words="utamo tempo san" level="55" mana="400" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/swift_foot.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="75" name="Ultimate Light" words="utevo vis lux" level="26" mana="140" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="support/ultimate_light.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+
+	<!-- Party Spells -->
+	<instant enabled="0" group="support" spellid="129" name="Enchant Party" words="utori mas sio" level="32" mana="0" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="party/enchant_party.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="128" name="Heal Party" words="utura mas sio" level="32" mana="0" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="party/heal_party.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="127" name="Protect Party" words="utamo mas sio" level="32" mana="0" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="party/protect_party.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="126" name="Train Party" words="utito mas sio" level="32" mana="0" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="party/train_party.lua">
+		<!-- <vocation name="Knight" /> -->
+		<!-- <vocation name="Elite Knight" /> -->
+	</instant>
+
+	<!-- Attack Runes -->
+	<rune group="attack" spellid="115" name="Avalanche Rune" id="2274" allowfaruse="1" charges="4" level="30" magiclevel="4" cooldown="2000" groupcooldown="2000" script="attack/avalanche_rune.lua" />
+	<rune group="attack" spellid="55" name="Energy Bomb Rune" id="2262" allowfaruse="1" charges="2" level="37" magiclevel="10" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/energy_bomb_rune.lua" />
+	<rune group="attack" spellid="27" name="Energy Field Rune" id="2277" allowfaruse="1" charges="3" level="18" magiclevel="3" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/energy_field_rune.lua" />
+	<rune group="attack" spellid="33" name="Energy Wall Rune" id="2279" allowfaruse="1" charges="4" level="41" magiclevel="9" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/energy_wall_rune.lua" />
+	<rune group="attack" spellid="18" name="Explosion Rune" id="2313" allowfaruse="1" charges="6" level="31" magiclevel="6" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/explosion_rune.lua" />
+	<rune group="attack" spellid="17" name="Fire Bomb Rune" id="2305" allowfaruse="1" charges="2" level="27" magiclevel="5" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/fire_bomb_rune.lua" />
+	<rune group="attack" spellid="25" name="Fire Field Rune" id="2301" allowfaruse="1" charges="3" level="15" magiclevel="1" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/fire_field_rune.lua" />
+	<rune group="attack" spellid="28" name="Fire Wall Rune" id="2303" allowfaruse="1" charges="4" level="33" magiclevel="6" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/fire_wall_rune.lua" />
+	<rune group="attack" spellid="15" name="Fireball Rune" id="2302" allowfaruse="1" charges="5" level="27" magiclevel="4" cooldown="2000" groupcooldown="2000" needtarget="1" blocktype="solid" script="attack/fireball_rune.lua" />
+	<rune group="attack" spellid="16" name="Great Fireball Rune" id="2304" allowfaruse="1" charges="4" level="30" magiclevel="4" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/great_fireball_rune.lua" />
+	<rune group="attack" spellid="8" name="Heavy Magic Missile Rune" id="2311" allowfaruse="1" charges="10" level="25" cooldown="2000" groupcooldown="2000" magiclevel="3" needtarget="1" blocktype="solid" script="attack/heavy_magic_missile_rune.lua" />
+	<rune enabled="0" group="attack" spellid="130" name="Holy Missile Rune" id="2295" allowfaruse="1" charges="5" level="27" magiclevel="4" cooldown="2000" groupcooldown="2000" needtarget="1" blocktype="solid" script="attack/holy_missile_rune.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" showInDescription="0" /> -->
+	</rune>
+	<rune group="attack" spellid="114" name="Icicle Rune" id="2271" allowfaruse="1" charges="5" level="28" magiclevel="4" cooldown="2000" groupcooldown="2000" needtarget="1" script="attack/icicle_rune.lua" />
+	<rune group="attack" spellid="7" name="Light Magic Missile Rune" id="2287" allowfaruse="1" charges="10" level="15" cooldown="2000" groupcooldown="2000" magiclevel="0" needtarget="1" blocktype="solid" script="attack/light_magic_missile_rune.lua" />
+	<rune group="attack" spellid="116" name="Light Stone Shower Rune" id="23722" allowfaruse="1" charges="4" level="1" magiclevel="0" cooldown="2000" groupcooldown="2000" script="attack/light_stone_shower_rune.lua" />
+	<rune group="attack" spellid="7" name="Lightest Magic Missile Rune" id="19392" allowfaruse="1" charges="10" level="1" cooldown="2000" groupcooldown="2000" magiclevel="0" needtarget="1" blocktype="solid" script="attack/lightest_magic_missile_rune.lua" />
+	<rune group="attack" spellid="7" name="Lightest Missile Rune" id="23723" allowfaruse="1" charges="10" level="1" cooldown="2000" groupcooldown="2000" magiclevel="0" needtarget="1" blocktype="solid" script="attack/lightest_missile_rune.lua" />
+	<rune group="attack" spellid="86" name="Magic Wall Rune" id="2293" allowfaruse="1" charges="3" level="32" magiclevel="9" cooldown="2000" groupcooldown="2000" blocktype="all" script="attack/magic_wall_rune.lua" />
+	<rune group="attack" spellid="91" name="Poison Bomb Rune" id="2286" allowfaruse="1" charges="2" level="25" magiclevel="4" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/poison_bomb_rune.lua" />
+	<rune group="attack" spellid="26" name="Poison Field Rune" id="2285" allowfaruse="1" charges="3" level="14" magiclevel="0" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/poison_field_rune.lua" />
+	<rune group="attack" spellid="32" name="Poison Wall Rune" id="2289" allowfaruse="1" charges="4" level="29" magiclevel="5" cooldown="2000" groupcooldown="2000" blocktype="solid" script="attack/poison_wall_rune.lua" />
+	<rune group="attack" spellid="50" name="Soulfire Rune" id="2308" allowfaruse="1" charges="3" level="27" magiclevel="7" cooldown="2000" groupcooldown="2000" needtarget="1" blocktype="solid" script="attack/soulfire_rune.lua" />
+	<rune group="attack" spellid="77" name="Stalagmite Rune" id="2292" allowfaruse="1" charges="10" level="24" magiclevel="3" cooldown="2000" groupcooldown="2000" needtarget="1" script="attack/stalagmite_rune.lua" />
+	<rune group="attack" spellid="116" name="Stone Shower Rune" id="2288" allowfaruse="1" charges="4" level="28" magiclevel="4" cooldown="2000" groupcooldown="2000" script="attack/stone_shower_rune.lua" />
+	<rune group="attack" spellid="21" name="Sudden Death Rune" id="2268" allowfaruse="1" charges="3" level="45" magiclevel="15" cooldown="2000" groupcooldown="2000" needtarget="1" blocktype="solid" script="attack/sudden_death_rune.lua" />
+	<rune group="attack" spellid="117" name="Thunderstorm Rune" id="2315" allowfaruse="1" charges="4" level="28" magiclevel="4" cooldown="2000" groupcooldown="2000" script="attack/thunderstorm_rune.lua" />
+	<rune enabled="0" group="attack" spellid="54" name="Paralyze Rune" id="2278" allowfaruse="1" charges="1" level="54" magiclevel="18" pzlock="1" cooldown="2000" groupcooldown="2000" mana="1400" needtarget="1" blocktype="solid" script="attack/paralyze_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" showInDescription="0" /> -->
+	</rune>
+	<rune enabled="0" group="attack" spellid="94" name="Wild Growth Rune" id="2269" allowfaruse="1" charges="2" level="27" magiclevel="8" cooldown="2000" groupcooldown="2000" blocktype="all" script="attack/wild_growth_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" showInDescription="0" /> -->
+	</rune>
+
+	<!-- Healing Runes -->
+	<rune group="healing" spellid="31" name="Cure Poison Rune" id="2266" allowfaruse="1" charges="1" level="15" magiclevel="0" cooldown="2000" groupcooldown="2000" aggressive="0" needtarget="1" blocktype="solid" script="healing/cure_poison_rune.lua" />
+	<rune group="healing" spellid="4" name="Intense Healing Rune" id="2265" allowfaruse="1" charges="1" level="15" magiclevel="1" cooldown="2000" groupcooldown="2000" aggressive="0" needtarget="1" blocktype="solid" script="healing/intense_healing_rune.lua" />
+	<rune group="healing" spellid="5" name="Ultimate Healing Rune" id="2273" allowfaruse="1" charges="1" level="24" magiclevel="4" cooldown="2000" groupcooldown="2000" aggressive="0" needtarget="1" blocktype="solid" script="healing/ultimate_healing_rune.lua" />
+
+	<!-- Summon Runes -->
+	<rune group="support" spellid="83" name="Animate Dead Rune" id="2316" allowfaruse="1" charges="1" level="27" magiclevel="4" cooldown="2000" groupcooldown="2000" blocktype="solid" script="support/animate_dead_rune.lua" />
+	<rune group="support" spellid="12" name="Convince Creature Rune" id="2290" allowfaruse="1" charges="1" level="16" magiclevel="5" cooldown="2000" groupcooldown="2000" needtarget="1" blocktype="solid" script="support/convince_creature.lua" />
+
+	<!-- Support Runes -->
+	<rune group="support" spellid="14" name="Chameleon Rune" id="2291" allowfaruse="1" charges="1" level="27" magiclevel="4" cooldown="2000" groupcooldown="2000" aggressive="0" selftarget="1" blocktype="solid" script="support/chameleon.lua" />
+	<rune group="support" spellid="78" name="Disintegrate Rune" id="2310" allowfaruse="0" charges="3" level="21" magiclevel="4" cooldown="2000" groupcooldown="2000" range="1" script="support/disintegrate_rune.lua" />
+	<rune group="support" spellid="30" name="Destroy Field Rune" id="2261" allowfaruse="1" charges="3" level="17" magiclevel="3" cooldown="2000" groupcooldown="2000" aggressive="0" range="5" script="support/destroy_field_rune.lua" />
+
+	<!-- Conjuring Spells -->
+	<instant enabled="0" group="support" name="Animate Dead Rune" words="adana mort" level="27" mana="600" soul="5" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/animate_dead_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="176" name="Arrow Call" words="exevo infir con" level="1" mana="10" soul="1" premium="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/arrow_call.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Avalanche Rune" words="adori mas frigo" level="30" mana="530" soul="3" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/avalanche_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Blank Rune" words="adori blank" level="20" mana="50" soul="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/blank_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Chameleon Rune" words="adevo ina" level="27" mana="600" soul="2" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/chameleon_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="51" name="Conjure Arrow" words="exevo con" level="13" mana="100" soul="1" premium="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/conjure_arrow.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="79" name="Conjure Bolt" words="exevo con mort" level="17" mana="140" soul="2" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/conjure_bolt.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="49" name="Conjure Explosive Arrow" words="exevo con flam" level="25" mana="290" soul="3" premium="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/conjure_explosive_arrow.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="109" name="Conjure Piercing Bolt" words="exevo con grav" level="33" mana="180" soul="3" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/conjure_piercing_bolt.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="48" name="Conjure Poisoned Arrow" words="exevo con pox" level="16" mana="130" soul="2" premium="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/conjure_poisoned_arrow.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="95" name="Conjure Power Bolt" words="exevo con vis" level="59" mana="700" soul="4" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/conjure_power_bolt.lua">
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="108" name="Conjure Sniper Arrow" words="exevo con hur" level="24" mana="160" soul="3" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/conjure_sniper_arrow.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Convince Creature Rune" words="adeta sio" level="16" mana="200" soul="3" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/convince_creature_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Cure Poison Rune" words="adana pox" level="15" mana="200" soul="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/cure_poison_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Destroy Field Rune" words="adito grav" level="17" mana="120" soul="2" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/destroy_field_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Disintegrate Rune" words="adito tera" level="21" mana="200" soul="3" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/disintegrate_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="110" name="Enchant Spear" words="exeta con" level="45" mana="350" soul="3" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/enchant_spear.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" spellid="92" name="Enchant Staff" words="exeta vis" level="41" mana="80" premium="1" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/enchant_staff.lua">
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Energy Bomb Rune" words="adevo mas vis" level="37" mana="880" soul="5" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/energy_bomb_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Energy Field Rune" words="adevo grav vis" level="18" mana="320" soul="2" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/energy_field_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Energy Wall Rune" words="adevo mas grav vis" level="41" mana="1000" soul="5" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/energy_wall_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Explosion Rune" words="adevo mas hur" level="31" mana="570" soul="4" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/explosion_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Fire Field Rune" words="adevo grav flam" level="15" mana="240" soul="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/fire_field_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Fire Bomb Rune" words="adevo mas flam" level="27" mana="600" soul="4" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/fire_bomb_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Fire Wall Rune" words="adevo mas grav flam" level="33" mana="780" soul="4" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/fire_wall_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Fireball Rune" words="adori flam" level="27" mana="460" soul="3" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/fireball_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Great Fireball Rune" words="adori mas flam" level="30" mana="530" soul="3" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/great_fireball_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Heavy Magic Missile Rune" words="adori vis" level="25" mana="350" soul="2" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/heavy_magic_missile_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Holy Missile Rune" words="adori san" level="27" mana="300" soul="3" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/holy_missile_rune.lua">
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Icicle Rune" words="adori frigo" level="28" mana="460" soul="3" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/icicle_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Intense Healing Rune" words="adura gran" level="15" mana="120" soul="2" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/intense_healing_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Light Magic Missile Rune" words="adori min vis" level="15" mana="120" soul="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/light_magic_missile_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Light Stone Shower Rune" words="adori infir mas tera" level="1" mana="6" soul="3" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/light_stone_shower_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Lightest Missile Rune" words="adori infir vis" level="1" mana="6" soul="0" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/lightest_missile_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Paladin" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+		<!-- <vocation name="Royal Paladin" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Magic Wall Rune" words="adevo grav tera" level="32" mana="750" soul="5" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/magic_wall_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Paralyze Rune" words="adana ani" level="54" mana="1400" soul="3" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/paralyze_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Poison Bomb Rune" words="adevo mas pox" level="25" mana="520" soul="2" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/poison_bomb_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Poison Field Rune" words="adevo grav pox" level="14" mana="200" soul="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/poison_field_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Poison Wall Rune" words="adevo mas grav pox" level="29" mana="640" soul="3" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/poison_wall_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant group="support" name="Practice Magic Missile Rune" words="adori dis min vis" level="1" mana="5" soul="0" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/practice_magic_missile_rune.lua">
+		<vocation name="None" />
+	</instant>
+	<instant enabled="0" group="support" name="Soulfire Rune" words="adevo res flam" level="27" mana="420" soul="3" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/soulfire_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Stalagmite Rune" words="adori tera" level="24" mana="350" soul="2" premium="0" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/stalagmite_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Stone Shower Rune" words="adori mas tera" level="28" mana="430" soul="3" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/stone_shower_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Sudden Death Rune" words="adori gran mort" level="45" mana="985" soul="5" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/sudden_death_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Thunderstorm Rune" words="adori mas vis" level="28" mana="430" soul="3" premium="1" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/thunderstorm_rune.lua">
+		<!-- <vocation name="Sorcerer" /> -->
+		<!-- <vocation name="Master Sorcerer" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Ultimate Healing Rune" words="adura vita" level="24" mana="400" soul="3" aggressive="0" cooldown="2000" groupcooldown="2000" needlearn="0" script="conjuring/ultimate_healing_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+	<instant enabled="0" group="support" name="Wild Growth Rune" words="adevo grav vita" level="27" mana="600" soul="5" premium="1" aggressive="0" needlearn="0" script="conjuring/wild_growth_rune.lua">
+		<!-- <vocation name="Druid" /> -->
+		<!-- <vocation name="Elder Druid" /> -->
+	</instant>
+
+	<!-- House Spells -->
+	<instant name="Edit Door" words="aleta grav" aggressive="0" script="house/edit_door.lua" />
+	<instant name="Invite Guests" words="aleta sio" aggressive="0" script="house/invite_guests.lua" />
+	<instant name="Kick Guest" words="alana sio" aggressive="0" playernameparam="1" params="1" script="house/kick_guest.lua" />
+	<instant name="Invite Subowners" words="aleta som" aggressive="0" script="house/invite_subowners.lua" />
+
+	<!-- Monster Spells -->
+	<instant name="ghastly dragon curse" words="###1" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/ghastly_dragon_curse.lua" />
+	<instant name="djinn electrify" words="###2" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/djinn_electrify.lua" />
+	<instant name="energy elemental electrify" words="###3" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/energy_elemental_electrify.lua" />
+	<instant name="massive energy elemental electrify" words="###4" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/massive_energy_elemental_electrify.lua" />
+	<instant name="massive fire elemental soulfire" words="###5" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/massive_fire_elemental_soulfire.lua" />
+	<instant name="hellfire fighter soulfire" words="###6" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/hellfire_fighter_soulfire.lua" />
+	<instant name="hellspawn soulfire" words="###7" aggressive="1" blockwalls="1" range="7" needtarget="1" needlearn="1" script="monster/hellspawn_soulfire.lua" />
+	<instant name="spectre drown" words="###8" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/spectre_drown.lua" />
+	<instant name="phantasm drown" words="###9" direction="1" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/phantasm_drown.lua" />
+	<instant name="undead dragon curse" words="###10" direction="1" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/undead_dragon_curse.lua" />
+	<instant name="draken abomination curse" words="###11" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/draken_abomination_curse.lua" />
+	<instant name="lancer beetle curse" words="###12" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/lancer_beetle_curse.lua" />
+	<instant name="lizard magistratus curse" words="###13" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/lizard_magistratus_curse.lua" />
+	<instant name="death blob curse" words="###14" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/death_blob_curse.lua" />
+	<instant name="choking fear drown" words="###15" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/choking_fear_drown.lua" />
+	<instant name="blightwalker curse" words="###16" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/blightwalker_curse.lua" />
+	<instant name="sea serpent drown" words="###17" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/sea_serpent_drown.lua" />
+	<instant name="young sea serpent drown" words="###18" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/young_sea_serpent_drown.lua" />
+	<instant name="quara constrictor freeze" words="###19" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/quara_constrictor_freeze.lua" />
+	<instant name="quara constrictor electrify" words="###20" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/quara_constrictor_electrify.lua" />
+	<instant name="cliff strider electrify" words="###21" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/cliff_strider_electrify.lua" />
+	<instant name="war golem electrify" words="###22" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/war_golem_electrify.lua" />
+	<instant name="souleater drown" words="###23" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/souleater_drown.lua" />
+	<instant name="mutated bat curse" words="###24" direction="1" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/mutated_bat_curse.lua" />
+	<instant name="vulcongra soulfire" words="###25" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/vulcongra_soulfire.lua" />
+	<instant name="lava golem soulfire" words="###26" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/lava_golem_soulfire.lua" />
+	<instant name="magma crawler soulfire" words="###27" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/magma_crawler_soulfire.lua" />
+	<instant name="war golem skill reducer" words="###28" direction="1" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/war_golem_skill_reducer.lua" />
+	<instant name="silencer skill reducer" words="###29" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/silencer_skill_reducer.lua" />
+	<instant name="warlock skill reducer" words="###30" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/warlock_skill_reducer.lua" />
+	<instant name="cliff strider skill reducer" words="###31" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/cliff_strider_skill_reducer.lua" />
+	<instant name="stampor skill reducer" words="###32" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/stampor_skill_reducer.lua" />
+	<instant name="diabolic imp skill reducer" words="###33" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/diabolic_imp_skill_reducer.lua" />
+	<instant name="dark torturer skill reducer" words="###34" direction="1" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/dark_torturer_skill_reducer.lua" />
+	<instant name="forest fury skill reducer" words="###35" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/forest_fury_skill_reducer.lua" />
+	<instant name="demon outcast skill reducer" words="###36" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/demon_outcast_skill_reducer.lua" />
+	<instant name="fury skill reducer" words="###37" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/fury_skill_reducer.lua" />
+	<instant name="barbarian brutetamer skill reducer" words="###38" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/barbarian_brutetamer_skill_reducer.lua" />
+	<instant name="deepling spellsinger skill reducer" words="###39" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/deepling_spellsinger_skill_reducer.lua" />
+	<instant name="werewolf skill reducer" words="###40" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/werewolf_skill_reducer.lua" />
+	<instant name="ice golem skill reducer" words="###41" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/ice_golem_skill_reducer.lua" />
+	<instant name="feversleep skill reducer" words="###42" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/feversleep_skill_reducer.lua" />
+	<instant name="shock head skill reducer 1" words="###43" aggressive="1" blockwalls="1" needtarget="1" needlearn="1" script="monster/shock_head_skill_reducer_1.lua" />
+	<instant name="shock head skill reducer 2" words="###44" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/shock_head_skill_reducer_2.lua" />
+	<instant name="enslaved dwarf skill reducer 1" words="###45" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/enslaved_dwarf_skill_reducer_1.lua" />
+	<instant name="enslaved dwarf skill reducer 2" words="###46" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/enslaved_dwarf_skill_reducer_2.lua" />
+	<instant name="djinn cancel invisibility" words="###47" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/djinn_cancel_invisibility.lua" />
+	<instant name="betrayed wraith skill reducer" words="###48" direction="1" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/betrayed_wraith_skill_reducer.lua" />
+	<instant name="pirate corsair skill reducer" words="###49" direction="1" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/pirate_corsair_skill_reducer.lua" />
+	<instant name="monster soulfire" words="###50" aggressive="1" blockwalls="1" range="7" needtarget="1" needlearn="1" script="monster/monster_soulfire.lua" />
+	<instant name="dipthrah skill reducer" words="###51" aggressive="1" blockwalls="1" needtarget="0" needlearn="1" script="monster/dipthrah_skill_reducer.lua" />
+	<instant name="root branchy" words="###53" blockwalls="1" needtarget="1" needlearn="1" script="monster/root_branchy.lua" />
+	<!-- Sztandary (notes/24-efekty-runiczne.md, lib/core/banners.lua). Mana i wlasciwy cooldown
+	     schodza dopiero przy postawieniu sztandaru (po wskazaniu kratki), nie przy wypowiedzeniu slow.
+	     O dostepie decyduja punkty w drzewku czarow, nie lista wokacji. -->
+	<instant group="support" spellid="210" name="War Banner" words="war banner" level="1" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="support/war_banner.lua" />
+	<instant group="support" spellid="211" name="Iron Banner" words="iron banner" level="1" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="support/iron_banner.lua" />
+	<instant group="support" spellid="212" name="Banner of Valor" words="banner of valor" level="1" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="support/banner_of_valor.lua" />
+	<instant group="support" spellid="213" name="Dread Banner" words="dread banner" level="1" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" needlearn="0" script="support/dread_banner.lua" />
+	<!-- === PRIEST BEGIN (tylko sesja czary-priest; notes/28-czary-profesji.md, "Kontrakt wdrazania czarow") === -->
+	<!-- Czary Priesta (notes/28-czary-priest.md, lib/core/spells_priest.lua): 32 czary aktywne, pasywy
+	     (Angelic Grace, Clairvoyance, Prescience, Conviction) bez wpisu. spellid = 10000 + id w drzewku.
+	     Rzuca sie od 1 punktu w drzewku (PROFESSION_SPELLS.checkCast). mana="0" i cooldown 1000 przy
+	     czarach z celownikiem/klikiem: mane i dlugi cooldown nakladaja skrypty dopiero po kliknieciu
+	     (anulowanie nic nie kosztuje); aury (Blessing, Time Ward, Fervor) placa rezerwacja many. -->
+	<instant group="attack" spellid="12501" name="Holy Light" words="holy light" level="1" mana="12" range="6" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" needlearn="0" script="priest/holy_light.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12502" name="Blessing" words="blessing" level="1" mana="0" aggressive="0" cooldown="3000" groupcooldown="1000" needlearn="0" script="priest/blessing.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12503" name="Mercy" words="mercy" level="6" mana="0" aggressive="0" cooldown="3000" groupcooldown="1000" needlearn="0" script="priest/mercy.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12504" name="Radiance" words="radiance" level="12" mana="30" range="6" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" needlearn="0" script="priest/radiance.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12505" name="Divine Shield" words="divine shield" level="12" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/divine_shield.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12506" name="Light Wings" words="light wings" level="18" mana="30" aggressive="0" cooldown="25000" groupcooldown="1000" needlearn="0" script="priest/light_wings.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12507" name="Sacred Nova" words="sacred nova" level="24" mana="45" cooldown="10000" groupcooldown="1000" needlearn="0" script="priest/sacred_nova.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12508" name="Renewal" words="renewal" level="24" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/renewal.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12510" name="Resurrection" words="resurrection" level="36" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/resurrection.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12511" name="Healing Totem" words="healing totem" level="36" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/healing_totem.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12512" name="Seraphic Ascension" words="seraphic ascension" level="42" mana="80" aggressive="0" cooldown="120000" groupcooldown="1000" needlearn="0" script="priest/seraphic_ascension.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12601" name="Omen Bolt" words="omen bolt" level="1" mana="12" range="6" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" needlearn="0" script="priest/omen_bolt.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12602" name="Time Ward" words="time ward" level="1" mana="0" aggressive="0" cooldown="3000" groupcooldown="1000" needlearn="0" script="priest/time_ward.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12603" name="Prophecy" words="prophecy" level="6" mana="25" aggressive="0" cooldown="15000" groupcooldown="1000" needlearn="0" script="priest/prophecy.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12604" name="Slow Time" words="slow time" level="12" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/slow_time.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12605" name="Stasis" words="stasis" level="12" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/stasis.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12606" name="Mind Blast" words="mind blast" level="18" mana="30" range="6" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" needlearn="0" script="priest/mind_blast.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12607" name="Temporal Shift" words="temporal shift" level="24" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/temporal_shift.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12609" name="Rewind" words="rewind" level="30" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/rewind.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12610" name="Time Stop" words="time stop" level="36" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/time_stop.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12612" name="Eye of Eternity" words="eye of eternity" level="42" mana="80" aggressive="0" cooldown="120000" groupcooldown="1000" needlearn="0" script="priest/eye_of_eternity.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12701" name="Zealous Strike" words="zealous strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" needlearn="0" script="priest/zealous_strike.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12702" name="Fervor" words="fervor" level="1" mana="0" aggressive="0" cooldown="3000" groupcooldown="1000" needlearn="0" script="priest/fervor.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12703" name="Retribution" words="retribution" level="6" mana="20" cooldown="5000" groupcooldown="1000" needlearn="0" script="priest/retribution.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12704" name="Holy Fire" words="holy fire" level="12" mana="20" range="6" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" needlearn="0" script="priest/holy_fire.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12705" name="Martyrdom" words="martyrdom" level="12" mana="10" aggressive="0" cooldown="8000" groupcooldown="1000" needlearn="0" script="priest/martyrdom.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12706" name="Crusade" words="crusade" level="18" mana="35" aggressive="0" cooldown="30000" groupcooldown="1000" needlearn="0" script="priest/crusade.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="attack" spellid="12707" name="Wrath" words="wrath" level="24" mana="30" cooldown="12000" groupcooldown="1000" needlearn="0" script="priest/wrath.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12708" name="Fanaticism" words="fanaticism" level="24" mana="25" aggressive="0" cooldown="30000" groupcooldown="1000" needlearn="0" script="priest/fanaticism.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="healing" spellid="12709" name="Penance" words="penance" level="30" mana="20" aggressive="0" cooldown="15000" groupcooldown="1000" needlearn="0" script="priest/penance.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12710" name="Holy War" words="holy war" level="36" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" needlearn="0" script="priest/holy_war.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<instant group="support" spellid="12712" name="Burning Saint" words="burning saint" level="42" mana="80" aggressive="0" cooldown="120000" groupcooldown="1000" needlearn="0" script="priest/burning_saint.lua">
+		<vocation name="Priest" />
+		<vocation name="Seraph" />
+		<vocation name="Oracle" />
+		<vocation name="Zealot" />
+	</instant>
+	<!-- === PRIEST END === -->
+	<!-- === MARAUDER BEGIN (sesja glowna) === -->
+	<!-- Czary Maraudera (notes/28-czary-marauder.md, lib/core/spells_marauder.lua): rzucane od 1 punktu
+	     w drzewku (PROFESSION_SPELLS.checkCast); spellid = 10000 + id czaru w drzewku. Czary z celownikiem
+	     (Earthquake, totemy) maja mana="0" - mana i cooldown schodza po wskazaniu kratki (MARAUDER.aimed). -->
+	<instant group="attack" spellid="10101" name="Crushing Blow" words="crushing blow" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="marauder/crushing_blow.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10102" name="Iron Skin" words="iron skin" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="marauder/iron_skin.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10201" name="Flame Strike" words="flame strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="marauder/flame_strike.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10202" name="Ancestral Ward" words="ancestral ward" level="1" mana="20" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="marauder/ancestral_ward.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10301" name="Rage Strike" words="rage strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="marauder/rage_strike.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10302" name="Blood Rage" words="blood rage" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="marauder/blood_rage.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10103" name="Shield Bash" words="shield bash" level="6" mana="15" range="1" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" script="marauder/shield_bash.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10104" name="Ground Slam" words="ground slam" level="12" mana="25" direction="1" cooldown="5000" groupcooldown="1000" script="marauder/ground_slam.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10106" name="Immovable" words="immovable" level="18" mana="30" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="marauder/immovable.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10107" name="Earthquake" words="earthquake" level="24" mana="0" cooldown="1000" groupcooldown="1000" script="marauder/earthquake.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10110" name="Unstoppable Charge" words="unstoppable charge" level="36" mana="40" range="5" needtarget="1" blockwalls="1" cooldown="12000" groupcooldown="1000" script="marauder/unstoppable_charge.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10112" name="Colossus" words="colossus" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="marauder/colossus.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10203" name="Molten Strike" words="molten strike" level="6" mana="20" range="1" needtarget="1" blockwalls="1" cooldown="4000" groupcooldown="1000" script="marauder/molten_strike.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10204" name="Searing Totem" words="searing totem" level="12" mana="0" cooldown="1000" groupcooldown="1000" script="marauder/searing_totem.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10206" name="Infernal Cry" words="infernal cry" level="18" mana="25" cooldown="15000" groupcooldown="1000" script="marauder/infernal_cry.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10207" name="Warchief Totem" words="warchief totem" level="24" mana="0" cooldown="1000" groupcooldown="1000" script="marauder/warchief_totem.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10209" name="Blazing Fury" words="blazing fury" level="30" mana="35" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="marauder/blazing_fury.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10210" name="Volcanic Fissure" words="volcanic fissure" level="36" mana="50" direction="1" cooldown="12000" groupcooldown="1000" script="marauder/volcanic_fissure.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10212" name="Living Volcano" words="living volcano" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="marauder/living_volcano.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10303" name="Frenzy" words="frenzy" level="6" mana="12" range="1" needtarget="1" blockwalls="1" cooldown="1000" groupcooldown="1000" script="marauder/frenzy.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10304" name="Cleave" words="cleave" level="12" mana="18" direction="1" cooldown="3000" groupcooldown="1000" script="marauder/cleave.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10305" name="Battle Cry" words="battle cry" level="12" mana="20" cooldown="15000" groupcooldown="1000" script="marauder/battle_cry.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="attack" spellid="10307" name="Whirlwind" words="whirlwind" level="24" mana="35" cooldown="8000" groupcooldown="1000" script="marauder/whirlwind.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="healing" spellid="10309" name="Blood Frenzy" words="blood frenzy" level="30" mana="20" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="marauder/blood_frenzy.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10310" name="Rampage" words="rampage" level="36" mana="40" aggressive="0" selftarget="1" cooldown="60000" groupcooldown="1000" script="marauder/rampage.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<instant group="support" spellid="10312" name="Berserk" words="berserk" level="42" mana="60" aggressive="0" selftarget="1" cooldown="90000" groupcooldown="1000" script="marauder/berserk.lua" needlearn="0">
+		<vocation name="Marauder" />
+		<vocation name="Juggernaut" />
+		<vocation name="Berserker" />
+		<vocation name="Chieftain" />
+	</instant>
+	<!-- === MARAUDER END === -->
+	<!-- === WARRIOR BEGIN (tylko sesja czary-warrior) === -->
+	<!-- Czary Warriora (notes/28-czary-warrior.md, lib/core/spells_warrior.lua): spellid = 10000 + id
+	     w drzewku, nauka z drzewka w onSpellCheck (needlearn="0"). Pasywy (405, 411, 505, 511, 611) nie maja
+	     wpisu; sztandary 602/605/608 to wpisy 210/211/213 poza blokiem. Czary z celownikiem: mana="0" i
+	     cooldown="1000" - koszt i prawdziwy cooldown schodza przy skutku (WARRIOR.aim). -->
+	<instant group="attack" spellid="10401" name="Heavy Slam" words="heavy slam" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="warrior/heavy_slam.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10402" name="Titanic Hide" words="titanic hide" level="1" mana="20" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="warrior/titanic_hide.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10403" name="Repelling Stomp" words="repelling stomp" level="6" mana="15" cooldown="6000" groupcooldown="1000" script="warrior/repelling_stomp.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10404" name="Boulder Toss" words="boulder toss" level="12" mana="0" cooldown="1000" groupcooldown="1000" script="warrior/boulder_toss.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10406" name="Wrecking Blow" words="wrecking blow" level="18" mana="30" range="1" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="warrior/wrecking_blow.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10407" name="Upheaval" words="upheaval" level="24" mana="35" cooldown="8000" groupcooldown="1000" script="warrior/upheaval.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10408" name="Mountain Stance" words="mountain stance" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="warrior/mountain_stance.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10409" name="Giant's Grip" words="giant's grip" level="30" mana="0" cooldown="1000" groupcooldown="1000" script="warrior/giants_grip.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10410" name="Avalanche" words="avalanche" level="36" mana="50" cooldown="12000" groupcooldown="1000" script="warrior/avalanche.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10412" name="Wrath of the Titan" words="wrath of the titan" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="warrior/wrath_of_the_titan.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10501" name="War Cry" words="war cry" level="1" mana="15" cooldown="6000" groupcooldown="1000" script="warrior/war_cry.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10502" name="Jade Totem" words="jade totem" level="1" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="warrior/jade_totem.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10503" name="Deafening Shout" words="deafening shout" level="6" mana="20" cooldown="15000" groupcooldown="1000" script="warrior/deafening_shout.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10504" name="Bellow" words="bellow" level="12" mana="20" aggressive="0" selftarget="1" cooldown="8000" groupcooldown="1000" script="warrior/bellow.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10506" name="Defiant Roar" words="defiant roar" level="18" mana="25" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="warrior/defiant_roar.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10507" name="Earthbound Totem" words="earthbound totem" level="24" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="warrior/earthbound_totem.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10508" name="Battle Hymn" words="battle hymn" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="warrior/battle_hymn.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10509" name="Shattering Cry" words="shattering cry" level="30" mana="30" cooldown="10000" groupcooldown="1000" script="warrior/shattering_cry.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10510" name="Warbringer's Call" words="warbringer's call" level="36" mana="40" aggressive="0" selftarget="1" cooldown="15000" groupcooldown="1000" script="warrior/warbringers_call.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10512" name="Herald of War" words="herald of war" level="42" mana="80" cooldown="120000" groupcooldown="1000" script="warrior/herald_of_war.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10601" name="Command Strike" words="command strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="warrior/command_strike.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10603" name="Shield Wall" words="shield wall" level="6" mana="25" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="warrior/shield_wall.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10604" name="Flank Attack" words="flank attack" level="12" mana="12" range="1" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="warrior/flank_attack.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10606" name="Battle Orders" words="battle orders" level="18" mana="30" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="warrior/battle_orders.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10607" name="Phalanx" words="phalanx" level="24" mana="35" cooldown="8000" groupcooldown="1000" script="warrior/phalanx.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10609" name="Tactical Retreat" words="tactical retreat" level="30" mana="25" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="warrior/tactical_retreat.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="attack" spellid="10610" name="Warlord's Charge" words="warlord's charge" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="warrior/warlords_charge.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<instant group="support" spellid="10612" name="Supreme Commander" words="supreme commander" level="42" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="warrior/supreme_commander.lua" needlearn="0">
+	<vocation name="Warrior" />
+	<vocation name="Titan" />
+	<vocation name="Warbringer" />
+	<vocation name="Warlord" />
+	</instant>
+	<!-- === WARRIOR END === -->
+	<!-- === DUELIST BEGIN (tylko sesja czary-duelist) === -->
+	<!-- Czary Duelista (notes/28-czary-duelist.md, lib/core/spells_duelist.lua): rzucane od 1 punktu
+	     w drzewku (PROFESSION_SPELLS.checkCast); spellid = 10000 + id czaru w drzewku. Pasywy nie maja wpisu.
+	     Aury (Blood Leech, Arena Stance, Goading Presence) placa rezerwacja many - mana="0". Heroic Leap ma
+	     mana="0": mana i cooldown schodza przy skoku (DUELIST.leap). Banner of Valor (908) zostaje
+	     sztandarem pod spellid 212 (support/banner_of_valor.lua) - czeka na decyzje usera. -->
+	<instant group="attack" spellid="10701" name="Slash" words="slash" level="1" mana="8" range="1" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="duelist/slash.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="support" spellid="10702" name="Blood Leech" words="blood leech" level="1" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="duelist/blood_leech.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10703" name="Culling Strike" words="culling strike" level="6" mana="12" range="1" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="duelist/culling_strike.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10704" name="Sever" words="sever" level="12" mana="18" range="1" needtarget="1" blockwalls="1" cooldown="4000" groupcooldown="1000" script="duelist/sever.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10705" name="Vital Drain" words="vital drain" level="12" mana="25" cooldown="8000" groupcooldown="1000" script="duelist/vital_drain.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10710" name="Massacre" words="massacre" level="36" mana="45" range="1" needtarget="1" blockwalls="1" cooldown="12000" groupcooldown="1000" script="duelist/massacre.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="support" spellid="10712" name="Death Dealer" words="death dealer" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="duelist/death_dealer.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10801" name="Riposte" words="riposte" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="duelist/riposte.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="support" spellid="10802" name="Parry" words="parry" level="1" mana="15" aggressive="0" selftarget="1" cooldown="12000" groupcooldown="1000" script="duelist/parry.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10803" name="Sand Toss" words="sand toss" level="6" mana="15" direction="1" cooldown="8000" groupcooldown="1000" script="duelist/sand_toss.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10804" name="Dragnet" words="dragnet" level="12" mana="20" range="4" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="duelist/dragnet.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="support" spellid="10805" name="Arena Stance" words="arena stance" level="12" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="duelist/arena_stance.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10807" name="Shield Toss" words="shield toss" level="24" mana="30" direction="1" cooldown="8000" groupcooldown="1000" script="duelist/shield_toss.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="support" spellid="10808" name="Blade Wall" words="blade wall" level="24" mana="25" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="duelist/blade_wall.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10809" name="Salute the Crowd" words="salute the crowd" level="30" mana="20" cooldown="15000" groupcooldown="1000" script="duelist/salute_the_crowd.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10810" name="Colosseum" words="colosseum" level="36" mana="60" cooldown="40000" groupcooldown="1000" script="duelist/colosseum.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="support" spellid="10812" name="Undefeated" words="undefeated" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="duelist/undefeated.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10901" name="Valiant Strike" words="valiant strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="duelist/valiant_strike.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="healing" spellid="10902" name="Fortitude" words="fortitude" level="1" mana="20" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="duelist/fortitude.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="support" spellid="10903" name="Taunt" words="taunt" level="6" mana="20" cooldown="10000" groupcooldown="1000" script="duelist/taunt.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10904" name="Impale" words="impale" level="12" mana="18" range="1" needtarget="1" blockwalls="1" cooldown="5000" groupcooldown="1000" script="duelist/impale.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="support" spellid="10905" name="Goading Presence" words="goading presence" level="12" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="duelist/goading_presence.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10907" name="Heroic Leap" words="heroic leap" level="24" mana="0" cooldown="1000" groupcooldown="1000" script="duelist/heroic_leap.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="attack" spellid="10910" name="Crowning Blow" words="crowning blow" level="36" mana="40" range="1" needtarget="1" blockwalls="1" cooldown="10000" groupcooldown="1000" script="duelist/crowning_blow.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<instant group="support" spellid="10912" name="Living Legend" words="living legend" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="duelist/living_legend.lua" needlearn="0">
+	<vocation name="Duelist" />
+	<vocation name="Slayer" />
+	<vocation name="Gladiator" />
+	<vocation name="Champion" />
+	</instant>
+	<!-- === DUELIST END === -->
+	<!-- === RANGER BEGIN (tylko sesja czary-ranger) === -->
+	<!-- Czary Rangera (notes/28-czary-ranger.md, lib/core/spells_ranger.lua). spellid = 10000 + id w drzewku;
+	     rzuca sie od 1 punktu w drzewku (PROFESSION_SPELLS.checkCast). Pasywy (Far Shot, Fletcher's Craft, Primal
+	     Growth, Deep Roots, Trailblazer, Virulence) nie maja wpisu. Aury maja mana="0" (rezerwacja many albo Flask
+	     Charges), czary z celownikiem mana="0" i cooldown 1 s - koszt i prawdziwy cooldown schodza po kliknieciu. -->
+	<instant group="attack" spellid="11001" name="Power Shot" words="power shot" level="1" mana="8" range="7" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="ranger/power_shot.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="support" spellid="11002" name="Hunter's Mark" words="hunter's mark" level="1" mana="12" range="7" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="ranger/hunters_mark.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11003" name="Split Arrow" words="split arrow" level="6" mana="14" range="7" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="ranger/split_arrow.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11004" name="Piercing Shot" words="piercing shot" level="12" mana="18" range="7" needtarget="1" blockwalls="1" cooldown="4000" groupcooldown="1000" script="ranger/piercing_shot.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="support" spellid="11005" name="Eagle Eye" words="eagle eye" level="12" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="ranger/eagle_eye.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11006" name="Ricochet" words="ricochet" level="18" mana="22" range="7" needtarget="1" blockwalls="1" cooldown="5000" groupcooldown="1000" script="ranger/ricochet.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11007" name="Barrage" words="barrage" level="24" mana="30" range="7" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" script="ranger/barrage.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11009" name="Rocket Bomb" words="rocket bomb" level="30" mana="0" cooldown="1000" groupcooldown="1000" script="ranger/rocket_bomb.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11010" name="Rain of Arrows" words="rain of arrows" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="ranger/rain_of_arrows.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="support" spellid="11012" name="Perfect Aim" words="perfect aim" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="ranger/perfect_aim.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11101" name="Thorn Shot" words="thorn shot" level="1" mana="8" range="7" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="ranger/thorn_shot.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="support" spellid="11102" name="Call of the Wild" words="call of the wild" level="1" mana="40" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="ranger/call_of_the_wild.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11103" name="Entangle" words="entangle" level="6" mana="0" cooldown="1000" groupcooldown="1000" script="ranger/entangle.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11104" name="Pounce" words="pounce" level="12" mana="20" range="7" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" script="ranger/pounce.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="healing" spellid="11105" name="Healing Grove" words="healing grove" level="12" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="ranger/healing_grove.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11107" name="Strangling Briars" words="strangling briars" level="24" mana="35" cooldown="10000" groupcooldown="1000" script="ranger/strangling_briars.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="support" spellid="11108" name="Nature's Ward" words="nature's ward" level="24" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="ranger/natures_ward.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="support" spellid="11109" name="Spirit Bear" words="spirit bear" level="30" mana="50" aggressive="0" selftarget="1" cooldown="60000" groupcooldown="1000" script="ranger/spirit_bear.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="support" spellid="11110" name="Wild Fury" words="wild fury" level="36" mana="40" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="ranger/wild_fury.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="support" spellid="11112" name="Heart of the Forest" words="heart of the forest" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="ranger/heart_of_the_forest.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11201" name="Toxic Arrow" words="toxic arrow" level="1" mana="8" range="7" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="ranger/toxic_arrow.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="support" spellid="11202" name="Herbal Draught" words="herbal draught" level="1" mana="15" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="ranger/herbal_draught.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="support" spellid="11203" name="Venom Coat" words="venom coat" level="6" mana="0" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="ranger/venom_coat.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11204" name="Swift Stride" words="swift stride" level="12" mana="14" range="7" needtarget="1" blockwalls="1" cooldown="5000" groupcooldown="1000" script="ranger/swift_stride.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="healing" spellid="11205" name="Alchemist's Flask" words="alchemist's flask" level="12" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="ranger/alchemists_flask.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11206" name="Caustic Cloud" words="caustic cloud" level="18" mana="0" cooldown="1000" groupcooldown="1000" script="ranger/caustic_cloud.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11207" name="Poison Spray" words="poison spray" level="24" mana="28" cooldown="5000" groupcooldown="1000" script="ranger/poison_spray.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11209" name="Plague Arrow" words="plague arrow" level="30" mana="30" range="7" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="ranger/plague_arrow.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11210" name="Hail of Vials" words="hail of vials" level="36" mana="40" cooldown="10000" groupcooldown="1000" script="ranger/hail_of_vials.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<instant group="attack" spellid="11212" name="Rain of Toxic Arrows" words="rain of toxic arrows" level="42" mana="0" cooldown="1000" groupcooldown="1000" script="ranger/rain_of_toxic_arrows.lua" needlearn="0">
+	<vocation name="Ranger" />
+	<vocation name="Deadeye" />
+	<vocation name="Warden" />
+	<vocation name="Pathfinder" />
+	</instant>
+	<!-- === RANGER END === -->
+	<!-- === SHADOW BEGIN (tylko sesja czary-shadow) === -->
+	<!-- Czary Shadowa: Assassin, Saboteur, Trickster (notes/28-czary-shadow.md, lib/core/spells_shadow.lua).
+	     spellid = 10000 + id czaru w drzewku; rzucic da sie od 1 punktu w oknie Spells (onSpellCheck).
+	     Czary z celownikiem maja mana="0" i krotki cooldown: koszt i prawdziwy cooldown schodza po kliknieciu
+	     kratki (SHADOW.aimed). Pasywy (Deadly Precision, Opportunist, Chain Reaction, Escape Artist,
+	     Untouchable) nie maja wpisu. -->
+	<instant group="attack" spellid="11301" name="Backstab" words="backstab" level="1" mana="10" range="3" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="shadow/backstab.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11302" name="Nightcloak" words="nightcloak" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="shadow/nightcloak.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11303" name="Twin Fangs" words="twin fangs" level="6" mana="14" range="3" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="shadow/twin_fangs.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11304" name="Ambush" words="ambush" level="12" mana="20" range="3" needtarget="1" blockwalls="1" cooldown="6000" groupcooldown="1000" script="shadow/ambush.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11305" name="Vanish" words="vanish" level="12" mana="25" aggressive="0" selftarget="1" cooldown="24000" groupcooldown="1000" script="shadow/vanish.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11306" name="Contract" words="contract" level="18" mana="15" range="7" needtarget="1" blockwalls="1" cooldown="10000" groupcooldown="1000" script="shadow/contract.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11308" name="Smoke Bomb" words="smoke bomb" level="24" mana="30" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="shadow/smoke_bomb.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11309" name="Cut Throat" words="cut throat" level="30" mana="20" range="3" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="shadow/cut_throat.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11310" name="Death Blossom" words="death blossom" level="36" mana="35" cooldown="8000" groupcooldown="1000" script="shadow/death_blossom.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11312" name="Silent Death" words="silent death" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="shadow/silent_death.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11401" name="Blade Trap" words="blade trap" level="1" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/blade_trap.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11402" name="Bear Trap" words="bear trap" level="1" mana="15" aggressive="0" cooldown="6000" groupcooldown="1000" script="shadow/bear_trap.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11403" name="Fire Trap" words="fire trap" level="6" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/fire_trap.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11404" name="Tripwire" words="tripwire" level="12" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/tripwire.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11405" name="Remote Mine" words="remote mine" level="12" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/remote_mine.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11406" name="Detonation" words="detonation" level="18" mana="10" cooldown="2000" groupcooldown="1000" script="shadow/detonation.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11407" name="Shrapnel Charge" words="shrapnel charge" level="24" mana="30" cooldown="6000" groupcooldown="1000" script="shadow/shrapnel_charge.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11408" name="Concussion Mine" words="concussion mine" level="24" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/concussion_mine.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11410" name="Explosive Arsenal" words="explosive arsenal" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/explosive_arsenal.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11411" name="Field Workshop" words="field workshop" level="36" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="shadow/field_workshop.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11412" name="Demolition" words="demolition" level="42" mana="0" cooldown="1000" groupcooldown="1000" script="shadow/demolition.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11501" name="Feint" words="feint" level="1" mana="10" range="3" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="shadow/feint.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11502" name="Mirror Image" words="mirror image" level="1" mana="25" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="shadow/mirror_image.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11503" name="Blink" words="blink" level="6" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="shadow/blink.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11504" name="Cheap Shot" words="cheap shot" level="12" mana="15" range="3" needtarget="1" blockwalls="1" cooldown="4000" groupcooldown="1000" script="shadow/cheap_shot.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11505" name="Blur" words="blur" level="12" mana="20" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="shadow/blur.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11506" name="Misdirection" words="misdirection" level="18" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="shadow/misdirection.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11507" name="Shadow Clone" words="shadow clone" level="24" mana="40" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="shadow/shadow_clone.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11508" name="Distortion" words="distortion" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="shadow/distortion.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="attack" spellid="11510" name="Grand Illusion" words="grand illusion" level="36" mana="60" cooldown="30000" groupcooldown="1000" script="shadow/grand_illusion.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<instant group="support" spellid="11512" name="Master of Tricks" words="master of tricks" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="shadow/master_of_tricks.lua" needlearn="0">
+		<vocation name="Shadow" />
+		<vocation name="Assassin" />
+		<vocation name="Saboteur" />
+		<vocation name="Trickster" />
+	</instant>
+	<!-- === SHADOW END === -->
+	<!-- === WITCH BEGIN (tylko sesja czary-witch) === -->
+	<!-- Czary Witch (notes/28-czary-witch.md, lib/core/spells_witch.lua): spellid = 10000 + id w drzewku,
+	     rzucane od 1 punktu w oknie Spells. Czary z celownikiem maja mana="0" i krotki cooldown - koszt i
+	     wlasciwy cooldown schodza po kliknieciu (WITCH.casts). Pasywy (1606, 1611, 1705, 1708, 1711, 1805,
+	     1811) nie maja wpisu. -->
+	<!-- Necromancer -->
+	<instant group="support" spellid="11601" name="Raise Skeleton" words="raise skeleton" level="1" mana="15" aggressive="0" selftarget="1" cooldown="1000" groupcooldown="1000" script="witch/raise_skeleton.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="support" spellid="11602" name="Bone Armor" words="bone armor" level="1" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="witch/bone_armor.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11603" name="Corpse Explosion" words="corpse explosion" level="6" mana="0" cooldown="1000" groupcooldown="1000" script="witch/corpse_explosion.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="support" spellid="11604" name="Raise Zombie" words="raise zombie" level="12" mana="30" aggressive="0" selftarget="1" cooldown="6000" groupcooldown="1000" script="witch/raise_zombie.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11605" name="Bone Spear" words="bone spear" level="12" mana="18" selftarget="1" cooldown="3000" groupcooldown="1000" script="witch/bone_spear.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="support" spellid="11607" name="Skeletal Mage" words="skeletal mage" level="24" mana="30" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="witch/skeletal_mage.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11608" name="Bone Prison" words="bone prison" level="24" mana="30" range="6" needtarget="1" blockwalls="1" cooldown="15000" groupcooldown="1000" script="witch/bone_prison.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="support" spellid="11609" name="Army of the Dead" words="army of the dead" level="30" mana="60" aggressive="0" selftarget="1" cooldown="45000" groupcooldown="1000" script="witch/army_of_the_dead.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11610" name="Desecrate" words="desecrate" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="witch/desecrate.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="support" spellid="11612" name="Lord of the Dead" words="lord of the dead" level="42" mana="90" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="witch/lord_of_the_dead.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<!-- Occultist -->
+	<instant group="attack" spellid="11701" name="Chaos Bolt" words="chaos bolt" level="1" mana="10" range="7" needtarget="1" blockwalls="1" cooldown="1000" groupcooldown="1000" script="witch/chaos_bolt.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="support" spellid="11702" name="Dark Shroud" words="dark shroud" level="1" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="witch/dark_shroud.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11703" name="Hex" words="hex" level="6" mana="0" cooldown="1000" groupcooldown="1000" script="witch/hex.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11704" name="Vulnerability" words="vulnerability" level="12" mana="0" cooldown="1000" groupcooldown="1000" script="witch/vulnerability.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11706" name="Dark Totem" words="dark totem" level="18" mana="0" cooldown="1000" groupcooldown="1000" script="witch/dark_totem.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11707" name="Void Sphere" words="void sphere" level="24" mana="0" cooldown="1000" groupcooldown="1000" script="witch/void_sphere.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11709" name="Bond of Agony" words="bond of agony" level="30" mana="35" selftarget="1" cooldown="15000" groupcooldown="1000" script="witch/bond_of_agony.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11710" name="Malediction" words="malediction" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="witch/malediction.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="support" spellid="11712" name="Void Gaze" words="void gaze" level="42" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="witch/void_gaze.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<!-- Lich -->
+	<instant group="attack" spellid="11801" name="Frost Bolt" words="frost bolt" level="1" mana="10" range="7" needtarget="1" blockwalls="1" cooldown="1000" groupcooldown="1000" script="witch/frost_bolt.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="support" spellid="11802" name="Soul Ward" words="soul ward" level="1" mana="15" aggressive="0" selftarget="1" cooldown="18000" groupcooldown="1000" script="witch/soul_ward.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11803" name="Chilling Touch" words="chilling touch" level="6" mana="15" range="1" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="witch/chilling_touch.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11804" name="Wailing Soul" words="wailing soul" level="12" mana="20" range="7" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="witch/wailing_soul.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="healing" spellid="11806" name="Frozen Soul" words="frozen soul" level="18" mana="20" aggressive="0" selftarget="1" cooldown="12000" groupcooldown="1000" script="witch/frozen_soul.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11807" name="Death Coil" words="death coil" level="24" mana="30" range="7" needtarget="1" blockwalls="1" cooldown="5000" groupcooldown="1000" script="witch/death_coil.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="support" spellid="11808" name="Deathly Chill" words="deathly chill" level="24" mana="0" aggressive="0" selftarget="1" cooldown="2000" groupcooldown="1000" script="witch/deathly_chill.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11809" name="Soul Harvest" words="soul harvest" level="30" mana="35" selftarget="1" cooldown="12000" groupcooldown="1000" script="witch/soul_harvest.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="attack" spellid="11810" name="Glacial Tomb" words="glacial tomb" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="witch/glacial_tomb.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<instant group="support" spellid="11812" name="Eternal Lich" words="eternal lich" level="42" mana="90" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="witch/eternal_lich.lua" needlearn="0">
+	<vocation name="Witch" />
+	<vocation name="Necromancer" />
+	<vocation name="Occultist" />
+	<vocation name="Lich" />
+	</instant>
+	<!-- === WITCH END === -->
+	<!-- === SORCERER BEGIN (tylko sesja czary-sorcerer) === -->
+	<!-- Czary Sorcerera (notes/28-czary-sorcerer.md, lib/core/spells_sorcerer.lua): rzucane od 1 punktu
+	     w drzewku (PROFESSION_SPELLS.checkCast); spellid = 10000 + id czaru w drzewku. Pasywy (Cascade, Golemsmith,
+	     Eye of the Storm, Hellblood) nie maja wpisu. Infernalist placi zyciem (mana="0", koszt w skrypcie).
+	     Czary z celownikiem (Confluence, Tempest, Flame Wall, Meteor) maja mana="0" i cooldown 1 s - koszt i cooldown
+	     schodza po wskazaniu kratki i ladowaniu (SORCERER.aimed). -->
+	<instant group="attack" spellid="11901" name="Prismatic Bolt" words="prismatic bolt" level="1" mana="10" range="5" needtarget="1" blockwalls="1" cooldown="1000" groupcooldown="1000" script="sorcerer/prismatic_bolt.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11902" name="Elemental Ward" words="elemental ward" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="sorcerer/elemental_ward.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11903" name="Flame Golem" words="flame golem" level="6" mana="40" aggressive="0" selftarget="1" cooldown="10000" groupcooldown="1000" script="sorcerer/flame_golem.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="11904" name="Earthen Wave" words="earthen wave" level="12" mana="25" direction="1" cooldown="5000" groupcooldown="1000" script="sorcerer/earthen_wave.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11905" name="Stone Golem" words="stone golem" level="12" mana="40" aggressive="0" selftarget="1" cooldown="10000" groupcooldown="1000" script="sorcerer/stone_golem.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11907" name="Lightning Golem" words="lightning golem" level="24" mana="40" aggressive="0" selftarget="1" cooldown="10000" groupcooldown="1000" script="sorcerer/lightning_golem.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11908" name="Prismatic Shield" words="prismatic shield" level="24" mana="30" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="sorcerer/prismatic_shield.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="11909" name="Confluence" words="confluence" level="30" mana="0" cooldown="1000" groupcooldown="1000" script="sorcerer/confluence.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="11910" name="Golem Onslaught" words="golem onslaught" level="36" mana="35" range="5" needtarget="1" blockwalls="1" cooldown="12000" groupcooldown="1000" script="sorcerer/golem_onslaught.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="11912" name="Elemental Avatar" words="elemental avatar" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="sorcerer/elemental_avatar.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12001" name="Spark" words="spark" level="1" mana="8" range="5" needtarget="1" blockwalls="1" cooldown="1000" groupcooldown="1000" script="sorcerer/spark.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12002" name="Static Field" words="static field" level="1" mana="20" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="sorcerer/static_field.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12003" name="Chain Lightning" words="chain lightning" level="6" mana="18" range="5" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="sorcerer/chain_lightning.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12004" name="Thunderhead" words="thunderhead" level="12" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="sorcerer/thunderhead.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12005" name="Storm Shield" words="storm shield" level="12" mana="30" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="sorcerer/storm_shield.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12006" name="Ball Lightning" words="ball lightning" level="18" mana="30" direction="1" cooldown="6000" groupcooldown="1000" script="sorcerer/ball_lightning.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12007" name="Lightning Nova" words="lightning nova" level="24" mana="35" cooldown="8000" groupcooldown="1000" script="sorcerer/lightning_nova.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12009" name="Thunderstorm" words="thunderstorm" level="30" mana="40" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="sorcerer/thunderstorm.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12010" name="Tempest" words="tempest" level="36" mana="0" cooldown="1000" groupcooldown="1000" script="sorcerer/tempest.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12012" name="Storm Incarnate" words="storm incarnate" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="sorcerer/storm_incarnate.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12101" name="Fireball" words="fireball" level="1" mana="0" range="5" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="sorcerer/fireball.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12102" name="Ember Skin" words="ember skin" level="1" mana="0" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="sorcerer/ember_skin.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12103" name="Flame Wall" words="flame wall" level="6" mana="0" cooldown="1000" groupcooldown="1000" script="sorcerer/flame_wall.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12104" name="Summon Imp" words="summon imp" level="12" mana="0" aggressive="0" selftarget="1" cooldown="4000" groupcooldown="1000" script="sorcerer/summon_imp.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12105" name="Infernal Shield" words="infernal shield" level="12" mana="0" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="sorcerer/infernal_shield.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12106" name="Meteor" words="meteor" level="18" mana="0" cooldown="1000" groupcooldown="1000" script="sorcerer/meteor.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12107" name="Demonic Pact" words="demonic pact" level="24" mana="0" aggressive="0" selftarget="1" cooldown="45000" groupcooldown="1000" script="sorcerer/demonic_pact.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12108" name="Pact of Embers" words="pact of embers" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="sorcerer/pact_of_embers.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="attack" spellid="12109" name="Meteor Shower" words="meteor shower" level="30" mana="0" cooldown="1000" groupcooldown="1000" script="sorcerer/meteor_shower.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12110" name="Summon Demon" words="summon demon" level="36" mana="0" aggressive="0" selftarget="1" cooldown="60000" groupcooldown="1000" script="sorcerer/summon_demon.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12112" name="Archfiend" words="archfiend" level="42" mana="0" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="sorcerer/archfiend.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<instant group="support" spellid="12011" name="Summon Lightning Golem" words="summon lightning golem" level="36" mana="40" aggressive="0" selftarget="1" cooldown="10000" groupcooldown="1000" script="sorcerer/summon_lightning_golem.lua" needlearn="0">
+		<vocation name="Sorcerer" />
+		<vocation name="Elementalist" />
+		<vocation name="Stormweaver" />
+		<vocation name="Infernalist" />
+	</instant>
+	<!-- === SORCERER END === -->
+	<!-- === TEMPLAR BEGIN (tylko sesja czary-templar) === -->
+	<!-- Czary Templara (notes/28-czary-templar.md, lib/core/spells_templar.lua): 30 czarow aktywnych
+	     (6 pasywow nie ma wpisu). spellid = 10000 + id w drzewku; czar rzuca sie od 1 punktu w oknie Spells.
+	     Czary z celownikiem (Consecrate, totemy, Divine Guardian) maja mana="0" i krotki cooldown:
+	     koszt i prawdziwy cooldown schodza dopiero po kliknieciu. Aury: mana="0" (rezerwacja many). -->
+	<instant group="attack" spellid="12201" name="Smite" words="smite" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="templar/smite.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12202" name="Holy Armor" words="holy armor" level="1" mana="20" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="templar/holy_armor.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12203" name="Judgment" words="judgment" level="6" mana="20" range="5" needtarget="1" blockwalls="1" cooldown="8000" groupcooldown="1000" script="templar/judgment.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12204" name="Verdict" words="verdict" level="12" mana="22" cooldown="5000" groupcooldown="1000" script="templar/verdict.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12206" name="Consecrate" words="consecrate" level="18" mana="0" cooldown="1000" groupcooldown="1000" script="templar/consecrate.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12207" name="Condemn" words="condemn" level="24" mana="30" cooldown="8000" groupcooldown="1000" script="templar/condemn.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="healing" spellid="12208" name="Absolution" words="absolution" level="24" mana="10" aggressive="0" selftarget="1" cooldown="12000" groupcooldown="1000" script="templar/absolution.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12209" name="Scourge" words="scourge" level="30" mana="30" cooldown="8000" groupcooldown="1000" script="templar/scourge.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12210" name="Inquisition" words="inquisition" level="36" mana="40" aggressive="0" selftarget="1" cooldown="45000" groupcooldown="1000" script="templar/inquisition.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12212" name="Final Judgment" words="final judgment" level="42" mana="80" cooldown="120000" groupcooldown="1000" script="templar/final_judgment.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12301" name="Arcane Bolt" words="arcane bolt" level="1" mana="10" range="6" needtarget="1" blockwalls="1" cooldown="1500" groupcooldown="1000" script="templar/arcane_bolt.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12302" name="Mana Shield" words="mana shield" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="templar/mana_shield.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12303" name="Holy Totem" words="holy totem" level="6" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="templar/holy_totem.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12304" name="Brand of Light" words="brand of light" level="12" mana="25" range="6" needtarget="1" blockwalls="1" cooldown="3000" groupcooldown="1000" script="templar/brand_of_light.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12306" name="Spirit Totem" words="spirit totem" level="18" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="templar/spirit_totem.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12307" name="Outpouring" words="outpouring" level="24" mana="0" cooldown="8000" groupcooldown="1000" script="templar/outpouring.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12308" name="Sigil of Power" words="sigil of power" level="24" mana="30" aggressive="0" selftarget="1" cooldown="20000" groupcooldown="1000" script="templar/sigil_of_power.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12310" name="Divine Conduit" words="divine conduit" level="36" mana="0" range="6" needtarget="1" blockwalls="1" cooldown="10000" groupcooldown="1000" script="templar/divine_conduit.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12312" name="Grand Hierophant" words="grand hierophant" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="templar/grand_hierophant.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12401" name="Shield Strike" words="shield strike" level="1" mana="10" range="1" needtarget="1" blockwalls="1" cooldown="2000" groupcooldown="1000" script="templar/shield_strike.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12402" name="Guardian Aura" words="guardian aura" level="1" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="templar/guardian_aura.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12403" name="Intervene" words="intervene" level="6" mana="20" aggressive="0" selftarget="1" cooldown="12000" groupcooldown="1000" script="templar/intervene.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="attack" spellid="12404" name="Rebuke" words="rebuke" level="12" mana="25" cooldown="6000" groupcooldown="1000" script="templar/rebuke.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12405" name="Aura of Purity" words="aura of purity" level="12" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="templar/aura_of_purity.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12406" name="Refuge" words="refuge" level="18" mana="40" aggressive="0" selftarget="1" cooldown="25000" groupcooldown="1000" script="templar/refuge.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12407" name="Aura of Vigilance" words="aura of vigilance" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="templar/aura_of_vigilance.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12408" name="Aura of Resolve" words="aura of resolve" level="24" mana="0" aggressive="0" selftarget="1" cooldown="3000" groupcooldown="1000" script="templar/aura_of_resolve.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12409" name="Divine Guardian" words="divine guardian" level="30" mana="0" aggressive="0" cooldown="1000" groupcooldown="1000" script="templar/divine_guardian.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12410" name="Bastion" words="bastion" level="36" mana="45" aggressive="0" selftarget="1" cooldown="30000" groupcooldown="1000" script="templar/bastion.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<instant group="support" spellid="12412" name="Unbreakable Faith" words="unbreakable faith" level="42" mana="80" aggressive="0" selftarget="1" cooldown="120000" groupcooldown="1000" script="templar/unbreakable_faith.lua" needlearn="0">
+	<vocation name="Templar" />
+	<vocation name="Inquisitor" />
+	<vocation name="Hierophant" />
+	<vocation name="Guardian" />
+	</instant>
+	<!-- === TEMPLAR END === -->
+</spells>

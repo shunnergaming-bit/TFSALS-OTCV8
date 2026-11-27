@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Liodile), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Liodile" nameDescription="a liodile" race="blood" experience="6310" speed="330">
+	<health now="8600" max="8600" />
+	<look type="1602" corpse="47205" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-500" />
+		<attack name="earth" interval="2000" chance="50" range="7" min="-325" max="-400">
+			<attribute key="shootEffect" value="poisonarrow" />
+		</attack>
+		<attack name="physical" interval="2000" chance="34" range="2" min="-300" max="-400">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="71" defense="50" />
+	<elements>
+		<element earthPercent="30" />
+		<element energyPercent="25" />
+		<element deathPercent="5" />
+		<element icePercent="-5" />
+		<element firePercent="-10" />
+		<element physicalPercent="-10" />
+		<element holyPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Growl!" />
+		<voice sentence="Meat!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="23" chance="80540" /><!-- platinum coin -->
+		<item id="2146" countmax="4" chance="9790" /><!-- small sapphire -->
+		<item id="18415" chance="5360" /><!-- green crystal shard -->
+		<item id="45574" countmax="3" chance="4030" /><!-- liodile fang -->
+		<item id="2154" chance="3720" /><!-- yellow gem -->
+		<item id="7404" chance="2600" /><!-- assassin dagger -->
+		<item id="7885" chance="2420" /><!-- terra legs -->
+		<item id="8912" chance="1610" /><!-- springsprout rod -->
+		<item id="10219" chance="830" /><!-- sacred tree amulet -->
+		<item id="10220" chance="720" /><!-- leviathan's amulet -->
+	</loot>
+</monster>

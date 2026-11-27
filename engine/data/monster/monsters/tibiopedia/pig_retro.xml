@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Pig_(Retro)), zrodla: tibiopedia. Wartosci armor/defense w starej skali. -->
+<monster name="Pig (Retro)" nameDescription="a pig (retro)" race="blood" experience="0" speed="220">
+	<health now="25" max="25" />
+	<look type="921" corpse="2935" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="0" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<defenses armor="2" defense="2" />
+</monster>

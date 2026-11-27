@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Katex_Blood_Tongue), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Katex Blood Tongue" nameDescription="Katex Blood Tongue" race="blood" experience="5000" speed="200">
+	<health now="6300" max="6300" />
+	<look type="1300" head="76" body="57" legs="113" feet="113" corpse="36845" />
+	<targetchange interval="5000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-300" />
+		<attack name="earth" interval="2000" chance="30" range="5" radius="3" length="3" spread="3" target="1" min="-350" max="-500">
+			<attribute key="shootEffect" value="largerock" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="death" interval="2000" chance="40" radius="5" target="0" min="-300" max="-400">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="30" radius="3" target="0" min="-250" max="-350">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="0">
+		<defense name="speed" interval="2000" chance="15" speedchange="200" duration="5000">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="40" />
+		<element firePercent="10" />
+	</elements>
+	<immunities>
+		<immunity bleed="1" />
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="werehyaena" interval="5000" chance="50" max="1" />
+	</summons>
+	<loot>
+		<item id="2152" countmax="17" chance="100000" /><!-- platinum coin -->
+		<item id="8473" countmax="5" chance="100000" /><!-- ultimate health potion -->
+		<item id="9971" chance="25000" /><!-- gold ingot -->
+		<item id="36599" chance="21110" /><!-- werehyaena nose -->
+		<item id="2153" chance="5000" /><!-- violet gem -->
+		<item id="36756" chance="4440" /><!-- Katex' blood -->
+		<item id="36600" chance="4440" /><!-- werehyaena talisman -->
+		<item id="36875" chance="3890" /><!-- werehyaena trophy -->
+		<item id="5741" chance="3330" /><!-- skull helmet -->
+		<item id="2158" chance="3330" /><!-- blue gem -->
+		<item id="2520" chance="1670" /><!-- demon shield -->
+		<item id="2393" chance="1670" /><!-- giant sword -->
+		<item id="15644" chance="1670" /><!-- ornate crossbow -->
+		<item id="2179" chance="1670" /><!-- gold ring -->
+		<item id="2472" chance="1110" /><!-- magic plate armor -->
+		<item id="7404" chance="1110" /><!-- assassin dagger -->
+		<item id="7440" chance="1110" /><!-- mastermind potion -->
+		<item id="24739" chance="1110" /><!-- moonlight crystals -->
+		<item id="26187" chance="1110" /><!-- ring of green plasma -->
+		<item id="7422" chance="1110" /><!-- jade hammer -->
+		<item id="2454" chance="1000" /><!-- war axe -->
+		<item id="23539" chance="1000" /><!-- alloy legs -->
+		<item id="36914" chance="560" /><!-- red silk flower -->
+		<item id="7382" chance="560" /><!-- demonrage sword -->
+		<item id="2466" chance="560" /><!-- golden armor -->
+		<item id="36434" chance="360" /><!-- raw watermelon tourmaline -->
+		<item id="7633" chance="140" /><!-- giant shimmering pearl -->
+	</loot>
+</monster>

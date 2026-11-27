@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Reflection_of_a_Mage), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Reflection of a Mage" nameDescription="Reflection of a Mage" race="blood" experience="3250" speed="220">
+	<health now="3500" max="3500" />
+	<look type="416" corpse="13834" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="manadrain" interval="2000" chance="15" range="7" min="-100" max="-200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</attack>
+		<attack name="energy" interval="2000" chance="15" radius="3" target="0" min="-100" max="-200">
+			<attribute key="areaEffect" value="energyarea" />
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="30" />
+	<elements>
+		<element deathPercent="15" />
+		<element physicalPercent="-25" />
+	</elements>
+	<immunities>
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" chance="60000" /><!-- gold coin -->
+		<item id="2152" countmax="20" chance="98190" /><!-- platinum coin -->
+		<item id="2792" countmax="2" chance="6020" /><!-- dark mushroom -->
+		<item id="2146" countmax="7" chance="15660" /><!-- small sapphire -->
+		<item id="7591" countmax="9" chance="22290" /><!-- great health potion -->
+		<item id="7590" countmax="8" chance="29520" /><!-- great mana potion -->
+		<item id="2178" chance="18670" /><!-- mind stone -->
+		<item id="2165" chance="4220" /><!-- stealth ring -->
+		<item id="7368" countmax="19" chance="30720" /><!-- assassin star -->
+		<item id="7443" chance="15660" /><!-- bullseye potion -->
+		<item id="2124" chance="20000" /><!-- crystal ring -->
+		<item id="2197" chance="20000" /><!-- stone skin amulet -->
+		<item id="5911" chance="20000" /><!-- red piece of cloth -->
+		<item id="12410" chance="6630" /><!-- luminous orb -->
+		<item id="2114" chance="19280" /><!-- piggy bank -->
+		<item id="2123" chance="5000" /><!-- ring of the sky -->
+		<item id="9958" chance="5000" /><!-- royal tapestry -->
+		<item id="8871" chance="20000" /><!-- focus cape -->
+		<item id="9980" chance="20000" /><!-- crystal of power -->
+		<item id="2195" chance="1000" /><!-- boots of haste -->
+		<item id="5741" chance="1000" /><!-- skull helmet -->
+		<item id="8902" chance="1000" /><!-- spellbook of mind control -->
+		<item id="13940" chance="1000" /><!-- elemental spikes -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="13" chance="100000" /><!-- gold coin -->
+	</loot>
+</monster>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Oozing_Corpus), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Oozing Corpus" nameDescription="an oozing corpus" race="undead" experience="20600" speed="440">
+	<health now="28700" max="28700" />
+	<look type="1625" corpse="48566" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="4" />
+		<flag lightcolor="143" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1600" />
+		<attack name="physical" interval="2500" chance="20" radius="5" target="1" min="-1300" max="-1700">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="physical" interval="2000" chance="20" length="8" spread="3" min="-1400" max="-1550">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" length="8" spread="3" min="-1100" max="-1550">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="death" interval="3000" chance="15" range="7" min="-900" max="-1300">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="107" defense="100" />
+	<elements>
+		<element earthPercent="40" />
+		<element physicalPercent="30" />
+		<element firePercent="25" />
+		<element icePercent="-10" />
+		<element holyPercent="-10" />
+		<element energyPercent="-15" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity outfit="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="HRRRNHAH!!!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" chance="9000" /><!-- crystal coin -->
+		<item id="7886" chance="12369" /><!-- terra boots -->
+		<item id="2150" chance="12859" /><!-- small amethyst -->
+		<item id="48840" chance="13133" /><!-- rotten roots -->
+		<item id="2158" chance="9808" /><!-- blue gem -->
+		<item id="7430" chance="6964" /><!-- dragonbone staff -->
+		<item id="48839" chance="7270" /><!-- worm sponge -->
+		<item id="2153" chance="5084" /><!-- violet gem -->
+		<item id="7422" chance="3073" /><!-- jade hammer -->
+	</loot>
+</monster>

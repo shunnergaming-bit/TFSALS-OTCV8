@@ -1,0 +1,165 @@
+ExperienceBar < ProgressBar
+  id: experienceBar
+  background-color: #B6E866
+  anchors.top: prev.bottom
+  anchors.left: parent.left
+  anchors.right: parent.right
+  margin: 1
+  margin-top: 3
+
+SoulLabel < GameLabel
+  id: soulLabel
+  text-align: right
+  color: white
+  font: verdana-11px-rounded
+  anchors.bottom: parent.bottom
+  anchors.right: parent.right
+  anchors.left: parent.horizontalCenter
+  margin-top: 5
+  margin-right: 3
+  on: true
+
+  $!on:
+    visible: false
+    margin-top: 0
+    height: 0
+
+CapLabel < GameLabel
+  id: capLabel
+  color: white
+  font: verdana-11px-rounded
+  anchors.bottom: parent.bottom
+  anchors.left: parent.left
+  anchors.right: parent.horizontalCenter
+  margin-top: 5
+  margin-left: 3
+  on: true
+
+  $!on:
+    visible: false
+    margin-top: 0
+    height: 0
+
+ConditionWidget < UIWidget
+  size: 18 18
+
+  $!first:
+    margin-left: 2
+      
+HealthOverlay < UIWidget
+  id: healthOverlay
+  anchors.fill: parent
+  phantom: true
+  
+  HealthBar
+    id: topHealthBar
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.horizontalCenter
+    phantom: true
+
+    // Energy shield i napis hp sa dziecmi paska, wiec znikaja razem z nim. Kolejnosc
+    // rysowania: pasek -> biala nakladka -> napis, dzieki czemu nakladka nie zakrywa
+    // liczb, a napis nie musi byc powielany.
+    UIWidget
+      id: topHealthShield
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      anchors.left: parent.left
+      margin: 1
+      width: 1
+      background-color: #dff4ffcc
+      visible: false
+      phantom: true
+
+    UIWidget
+      id: topHealthLabel
+      anchors.fill: parent
+      text-align: center
+      text-offset: 0 2
+      font: verdana-11px-rounded
+      color: white
+      phantom: true
+
+  ManaBar
+    id: topManaBar
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.left: parent.horizontalCenter
+    phantom: true
+    
+  UIProgressBar
+    id: healthCircle
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.verticalCenter: parent.verticalCenter
+    image-source: /images/game/circle/left_empty
+    margin-right: 169
+    margin-bottom: 16
+    opacity: 0.5
+    phantom: true
+
+  UIProgressBar
+    id: healthCircleFront
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.verticalCenter: parent.verticalCenter
+    image-source: /images/game/circle/left_full
+    margin-right: 169
+    margin-bottom: 16
+    opacity: 0.5
+    phantom: true
+
+  UIProgressBar
+    id: manaCircle
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.verticalCenter: parent.verticalCenter
+    image-source: /images/game/circle/right_empty    
+    margin-left: 130
+    margin-bottom: 16
+    opacity: 0.5
+    phantom: true
+
+  UIProgressBar
+    id: manaCircleFront
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.verticalCenter: parent.verticalCenter
+    image-source: /images/game/circle/right_full
+    margin-left: 130
+    margin-bottom: 16    
+    opacity: 0.4
+    image-color: #0000FFFF
+    phantom: true
+
+  // Energy shield. Rysowany na koncu nakladki, wiec lezy nad paskiem hp i nad
+  // lewym pierscieniem. Rozmiary ustawia game_healthinfo.
+  UIProgressBar
+    id: healthCircleShield
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.verticalCenter: parent.verticalCenter
+    image-source: /images/game/circle/left_full
+    image-color: #e2f7ffff
+    margin-right: 169
+    margin-bottom: 16
+    opacity: 0.65
+    visible: false
+    phantom: true
+
+  
+HealthInfoWindow < HeadlessMiniWindow
+  icon: 
+  text:
+  height: 38
+  &forceOpen: true
+  icon: /images/topbuttons/healthinfo
+  !text: tr('Health Info')  
+
+  MiniWindowContents
+    margin-top: 2
+
+    // Paski hp i many wyciete - zycie i mane pokazuja kule (orby) i paski na gorze
+    // ekranu. ExperienceBar musi tu dostac wlasna kotwice, bo w swoim stylu wisi na
+    // prev.bottom, a jest teraz pierwszym dzieckiem.
+    ExperienceBar
+      anchors.top: parent.top
+    SoulLabel
+    CapLabel
+

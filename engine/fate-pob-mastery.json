@@ -1,0 +1,4204 @@
+{
+ "nodes": [
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 15
+      }
+     },
+     "icon": "liferegen",
+     "info": "+15 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    45608
+   ],
+   "name": "Mine Mastery",
+   "pobId": 89,
+   "x": 5373.1,
+   "y": -4318.71
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToLightning": 40
+      }
+     },
+     "icon": "lightning",
+     "info": "40% of physical damage converted to lightning.",
+     "name": "Lightning Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 9
+      }
+     },
+     "icon": "critchance",
+     "info": "+9% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    7555
+   ],
+   "name": "Lightning Mastery",
+   "pobId": 240,
+   "x": -2201.7,
+   "y": -6675.31
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    7263
+   ],
+   "name": "Poison Mastery",
+   "pobId": 1205,
+   "x": 7145.53,
+   "y": 3423.75
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 10
+      }
+     },
+     "icon": "critdamage",
+     "info": "+10% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    25970
+   ],
+   "name": "Damage Over Time Mastery",
+   "pobId": 2828,
+   "x": -3160.96,
+   "y": -6684.88
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 30
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 30% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    }
+   ],
+   "links": [
+    52090
+   ],
+   "name": "Axe Mastery",
+   "pobId": 4424,
+   "x": -3294.84,
+   "y": 7723.0
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      }
+     },
+     "icon": "physical",
+     "info": "60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "lifeLeechAmount": 5,
+       "lifeLeechChance": 5
+      }
+     },
+     "icon": "lifeleech",
+     "info": "+5% life leech chance. +5% life leech amount.",
+     "name": "Life Leech"
+    }
+   ],
+   "links": [
+    529
+   ],
+   "name": "Claw Mastery",
+   "pobId": 4788,
+   "x": 5739.58,
+   "y": 3785.17
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 60
+      }
+     },
+     "icon": "critdamage",
+     "info": "+60% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 30
+      }
+     },
+     "icon": "armour",
+     "info": "30% increased armour.",
+     "name": "Armour"
+    }
+   ],
+   "links": [
+    22702
+   ],
+   "name": "Staff Mastery",
+   "pobId": 5230,
+   "x": -4119.19,
+   "y": -5843.48
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 15
+      }
+     },
+     "icon": "critchance",
+     "info": "+15% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    49459,
+    51881
+   ],
+   "name": "Bow Mastery",
+   "pobId": 6427,
+   "x": 8533.09,
+   "y": 2149.06
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 20
+      }
+     },
+     "icon": "physical",
+     "info": "20% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    22535
+   ],
+   "name": "Curse Mastery",
+   "pobId": 6570,
+   "x": 5485.88,
+   "y": -7160.88
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 150
+      }
+     },
+     "icon": "armour",
+     "info": "150% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 50
+      }
+     },
+     "icon": "critdamage",
+     "info": "+50% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    45945
+   ],
+   "name": "Stun Mastery",
+   "pobId": 6588,
+   "x": 3987.22,
+   "y": -5763.84
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      },
+      "stats": {
+       "Attack Speed": 3
+      }
+     },
+     "icon": "physical",
+     "info": "+3 Attack Speed. 60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 8
+      }
+     },
+     "icon": "armour",
+     "info": "8% increased armour.",
+     "name": "Armour"
+    }
+   ],
+   "links": [
+    27301
+   ],
+   "name": "Two Hand Mastery",
+   "pobId": 6912,
+   "x": -2688.66,
+   "y": 3779.86
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 60
+      }
+     },
+     "icon": "critdamage",
+     "info": "+60% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 30
+      }
+     },
+     "icon": "armour",
+     "info": "30% increased armour.",
+     "name": "Armour"
+    }
+   ],
+   "links": [
+    36859
+   ],
+   "name": "Staff Mastery",
+   "pobId": 6968,
+   "x": -5264.32,
+   "y": -1040.84
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToCold": 40
+      }
+     },
+     "icon": "cold",
+     "info": "40% of physical damage converted to cold.",
+     "name": "Cold Conversion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 10
+      }
+     },
+     "icon": "spell",
+     "info": "10% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 3,
+       "spellIncrease": 3
+      }
+     },
+     "icon": "physical",
+     "info": "3% increased physical damage. 3% increased spell damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    57199
+   ],
+   "name": "Cold Mastery",
+   "pobId": 7023,
+   "x": 4260.04,
+   "y": 6936.23
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 100
+      }
+     },
+     "icon": "critdamage",
+     "info": "+100% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "evasionIncrease": 10
+      }
+     },
+     "icon": "movement",
+     "info": "10% increased evasion.",
+     "name": "Evasion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 8
+      }
+     },
+     "icon": "spell",
+     "info": "8% increased spell damage.",
+     "name": "Spell Damage"
+    }
+   ],
+   "links": [
+    8920,
+    36490
+   ],
+   "name": "Dagger Mastery",
+   "pobId": 7634,
+   "x": 8153.54,
+   "y": -2692.15
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      }
+     },
+     "icon": "physical",
+     "info": "60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "blockChance": 10
+      }
+     },
+     "icon": "armour",
+     "info": "+10% chance to block.",
+     "name": "Block Chance"
+    }
+   ],
+   "links": [
+    6
+   ],
+   "name": "Dual Wielding Mastery",
+   "pobId": 8872,
+   "x": 5684.5,
+   "y": 6907.0
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 50
+      }
+     },
+     "icon": "spell",
+     "info": "50% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 15
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 15% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 25
+      }
+     },
+     "icon": "critdamage",
+     "info": "+25% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 23
+      }
+     },
+     "icon": "critchance",
+     "info": "+23% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    47306
+   ],
+   "name": "Critical Mastery",
+   "pobId": 9586,
+   "x": 3345.06,
+   "y": -6591.0
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 15
+      }
+     },
+     "icon": "liferegen",
+     "info": "+15 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    6233
+   ],
+   "name": "Mine Mastery",
+   "pobId": 10166,
+   "x": 4219.9,
+   "y": -3837.32
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critChance": 18,
+       "critDamage": -20
+      }
+     },
+     "icon": "critchance",
+     "info": "+18% critical hit chance. -20% critical hit damage.",
+     "name": "Critical Strike Chance"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "blockChance": 25
+      }
+     },
+     "icon": "armour",
+     "info": "+25% chance to block.",
+     "name": "Block Chance"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 20
+      }
+     },
+     "icon": "physical",
+     "info": "20% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    65093
+   ],
+   "name": "Sword Mastery",
+   "pobId": 10204,
+   "x": 3793.25,
+   "y": 7205.75
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 100
+      }
+     },
+     "icon": "spell",
+     "info": "100% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physToFire": 40
+      }
+     },
+     "icon": "fire",
+     "info": "40% of physical damage converted to fire.",
+     "name": "Fire Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 6
+      }
+     },
+     "icon": "liferegen",
+     "info": "+6 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    29049
+   ],
+   "name": "Fire Mastery",
+   "pobId": 11505,
+   "x": -6704.71,
+   "y": -6037.94
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 25
+      }
+     },
+     "icon": "armour",
+     "info": "25% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 12
+      }
+     },
+     "icon": "physical",
+     "info": "12% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    24721
+   ],
+   "name": "Mace Mastery",
+   "pobId": 11596,
+   "x": -1499.71,
+   "y": 7200.25
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 50
+      }
+     },
+     "icon": "physical",
+     "info": "50% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 6
+      }
+     },
+     "icon": "critdamage",
+     "info": "+6% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    65107
+   ],
+   "name": "Physical Mastery",
+   "pobId": 12169,
+   "x": -3103.98,
+   "y": 7114.86
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 50
+      }
+     },
+     "icon": "physical",
+     "info": "50% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 6
+      }
+     },
+     "icon": "critdamage",
+     "info": "+6% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    28878,
+    45803
+   ],
+   "name": "Physical Mastery",
+   "pobId": 12239,
+   "x": -1903.4,
+   "y": -634.955
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      }
+     },
+     "icon": "physical",
+     "info": "60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "lifeLeechAmount": 5,
+       "lifeLeechChance": 5
+      }
+     },
+     "icon": "lifeleech",
+     "info": "+5% life leech chance. +5% life leech amount.",
+     "name": "Life Leech"
+    }
+   ],
+   "links": [
+    28503
+   ],
+   "name": "Claw Mastery",
+   "pobId": 12518,
+   "x": 5539.65,
+   "y": -793.395
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "castSpeed": 6
+      }
+     },
+     "icon": "attackspeed",
+     "info": "6% increased cast speed.",
+     "name": "Cast Speed"
+    }
+   ],
+   "links": [
+    53573
+   ],
+   "name": "Caster Mastery",
+   "pobId": 14113,
+   "x": 3503.29,
+   "y": -5410.9
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToLightning": 40
+      }
+     },
+     "icon": "lightning",
+     "info": "40% of physical damage converted to lightning.",
+     "name": "Lightning Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 9
+      }
+     },
+     "icon": "critchance",
+     "info": "+9% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    58168
+   ],
+   "name": "Lightning Mastery",
+   "pobId": 14122,
+   "x": 4798.76,
+   "y": -7267.94
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 25
+      }
+     },
+     "icon": "armour",
+     "info": "25% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 12
+      }
+     },
+     "icon": "physical",
+     "info": "12% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    16703,
+    40645
+   ],
+   "name": "Mace Mastery",
+   "pobId": 14832,
+   "x": -8112.84,
+   "y": 1342.17
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 100
+      }
+     },
+     "icon": "critdamage",
+     "info": "+100% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "evasionIncrease": 10
+      }
+     },
+     "icon": "movement",
+     "info": "10% increased evasion.",
+     "name": "Evasion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 8
+      }
+     },
+     "icon": "spell",
+     "info": "8% increased spell damage.",
+     "name": "Spell Damage"
+    }
+   ],
+   "links": [
+    56276
+   ],
+   "name": "Dagger Mastery",
+   "pobId": 15409,
+   "x": 4742.38,
+   "y": -3686.89
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 50
+      }
+     },
+     "icon": "spell",
+     "info": "50% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 15
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 15% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 25
+      }
+     },
+     "icon": "critdamage",
+     "info": "+25% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 23
+      }
+     },
+     "icon": "critchance",
+     "info": "+23% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    46842
+   ],
+   "name": "Critical Mastery",
+   "pobId": 16123,
+   "x": -5850.88,
+   "y": -5700.01
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToCold": 40
+      }
+     },
+     "icon": "cold",
+     "info": "40% of physical damage converted to cold.",
+     "name": "Cold Conversion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 10
+      }
+     },
+     "icon": "spell",
+     "info": "10% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 3,
+       "spellIncrease": 3
+      }
+     },
+     "icon": "physical",
+     "info": "3% increased physical damage. 3% increased spell damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    58198
+   ],
+   "name": "Cold Mastery",
+   "pobId": 17380,
+   "x": 2529.85,
+   "y": -5467.4
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "castSpeed": 6
+      }
+     },
+     "icon": "attackspeed",
+     "info": "6% increased cast speed.",
+     "name": "Cast Speed"
+    }
+   ],
+   "links": [
+    44824
+   ],
+   "name": "Caster Mastery",
+   "pobId": 17411,
+   "x": 4808.28,
+   "y": -6363.58
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 10
+      }
+     },
+     "icon": "critdamage",
+     "info": "+10% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    52742
+   ],
+   "name": "Damage Over Time Mastery",
+   "pobId": 17945,
+   "x": -3037.77,
+   "y": -4544.11
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      }
+     },
+     "icon": "physical",
+     "info": "60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "lifeLeechAmount": 5,
+       "lifeLeechChance": 5
+      }
+     },
+     "icon": "lifeleech",
+     "info": "+5% life leech chance. +5% life leech amount.",
+     "name": "Life Leech"
+    }
+   ],
+   "links": [
+    15614,
+    54791
+   ],
+   "name": "Claw Mastery",
+   "pobId": 19050,
+   "x": 8153.54,
+   "y": -1747.19
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 150
+      }
+     },
+     "icon": "armour",
+     "info": "150% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 50
+      }
+     },
+     "icon": "critdamage",
+     "info": "+50% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    18707
+   ],
+   "name": "Stun Mastery",
+   "pobId": 19725,
+   "x": 6293.55,
+   "y": 245.085
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 100
+      }
+     },
+     "icon": "spell",
+     "info": "100% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physToFire": 40
+      }
+     },
+     "icon": "fire",
+     "info": "40% of physical damage converted to fire.",
+     "name": "Fire Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 6
+      }
+     },
+     "icon": "liferegen",
+     "info": "+6 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    36736
+   ],
+   "name": "Fire Mastery",
+   "pobId": 19749,
+   "x": 2343.57,
+   "y": 4936.94
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 40
+      }
+     },
+     "icon": "armour",
+     "info": "40% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "evasionIncrease": 5
+      }
+     },
+     "icon": "movement",
+     "info": "5% increased evasion.",
+     "name": "Evasion"
+    }
+   ],
+   "links": [
+    21435
+   ],
+   "name": "Armour and Evasion Mastery",
+   "pobId": 19750,
+   "x": -568.365,
+   "y": 6699.85
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 50
+      }
+     },
+     "icon": "physical",
+     "info": "50% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 6
+      }
+     },
+     "icon": "critdamage",
+     "info": "+6% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    47065
+   ],
+   "name": "Physical Mastery",
+   "pobId": 20675,
+   "x": 6292.06,
+   "y": -778.435
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToDeath": 40
+      }
+     },
+     "icon": "chaos",
+     "info": "40% of physical damage converted to death.",
+     "name": "Death Conversion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 5,
+       "spellIncrease": 5
+      }
+     },
+     "icon": "physical",
+     "info": "5% increased physical damage. 5% increased spell damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    44988
+   ],
+   "name": "Chaos Mastery",
+   "pobId": 21801,
+   "x": 3948.22,
+   "y": -741.835
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 10
+      }
+     },
+     "icon": "critdamage",
+     "info": "+10% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    49645
+   ],
+   "name": "Damage Over Time Mastery",
+   "pobId": 22067,
+   "x": -5127.19,
+   "y": 3807.59
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 20
+      }
+     },
+     "icon": "physical",
+     "info": "20% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    15400
+   ],
+   "name": "Curse Mastery",
+   "pobId": 22959,
+   "x": -1274.4,
+   "y": -49.185
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToDeath": 40
+      }
+     },
+     "icon": "chaos",
+     "info": "40% of physical damage converted to death.",
+     "name": "Death Conversion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 5,
+       "spellIncrease": 5
+      }
+     },
+     "icon": "physical",
+     "info": "5% increased physical damage. 5% increased spell damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    26620,
+    48556
+   ],
+   "name": "Chaos Mastery",
+   "pobId": 23547,
+   "x": -2567.55,
+   "y": -8128.6
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 20
+      }
+     },
+     "icon": "physical",
+     "info": "20% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    34591
+   ],
+   "name": "Curse Mastery",
+   "pobId": 23796,
+   "x": 1063.6,
+   "y": -7049.3
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 30
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 30% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    }
+   ],
+   "links": [
+    4940,
+    23038
+   ],
+   "name": "Axe Mastery",
+   "pobId": 24224,
+   "x": -8285.5,
+   "y": 2423.75
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 15
+      }
+     },
+     "icon": "critchance",
+     "info": "+15% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    42720,
+    48823
+   ],
+   "name": "Bow Mastery",
+   "pobId": 24552,
+   "x": 1708.76,
+   "y": 5471.17
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "castSpeed": 6
+      }
+     },
+     "icon": "attackspeed",
+     "info": "6% increased cast speed.",
+     "name": "Cast Speed"
+    }
+   ],
+   "links": [
+    55381
+   ],
+   "name": "Caster Mastery",
+   "pobId": 25313,
+   "x": -5156.17,
+   "y": -5460.56
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 15
+      }
+     },
+     "icon": "critchance",
+     "info": "+15% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    36687
+   ],
+   "name": "Bow Mastery",
+   "pobId": 25349,
+   "x": 2446.13,
+   "y": 3673.31
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      },
+      "stats": {
+       "Attack Speed": 3
+      }
+     },
+     "icon": "physical",
+     "info": "+3 Attack Speed. 60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 8
+      }
+     },
+     "icon": "armour",
+     "info": "8% increased armour.",
+     "name": "Armour"
+    }
+   ],
+   "links": [
+    35436
+   ],
+   "name": "Two Hand Mastery",
+   "pobId": 25934,
+   "x": -4213.85,
+   "y": 3944.28
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 6
+      }
+     },
+     "icon": "critchance",
+     "info": "+6% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    44562
+   ],
+   "name": "Totem Mastery",
+   "pobId": 26608,
+   "x": -2065.84,
+   "y": -5674.58
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critChance": 18,
+       "critDamage": -20
+      }
+     },
+     "icon": "critchance",
+     "info": "+18% critical hit chance. -20% critical hit damage.",
+     "name": "Critical Strike Chance"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "blockChance": 25
+      }
+     },
+     "icon": "armour",
+     "info": "+25% chance to block.",
+     "name": "Block Chance"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 20
+      }
+     },
+     "icon": "physical",
+     "info": "20% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    57839
+   ],
+   "name": "Sword Mastery",
+   "pobId": 26697,
+   "x": -3751.33,
+   "y": 7723.0
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "castSpeed": 6
+      }
+     },
+     "icon": "attackspeed",
+     "info": "6% increased cast speed.",
+     "name": "Cast Speed"
+    }
+   ],
+   "links": [
+    46904
+   ],
+   "name": "Caster Mastery",
+   "pobId": 27733,
+   "x": -1653.82,
+   "y": -7186.59
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 15
+      }
+     },
+     "icon": "critchance",
+     "info": "+15% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    9535
+   ],
+   "name": "Bow Mastery",
+   "pobId": 27865,
+   "x": 6292.06,
+   "y": -278.035
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 15
+      }
+     },
+     "icon": "liferegen",
+     "info": "+15 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    9055,
+    33777,
+    61689
+   ],
+   "name": "Mine Mastery",
+   "pobId": 27872,
+   "x": 7797.69,
+   "y": -4559.48
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 25
+      }
+     },
+     "icon": "armour",
+     "info": "25% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 12
+      }
+     },
+     "icon": "physical",
+     "info": "12% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    5126
+   ],
+   "name": "Mace Mastery",
+   "pobId": 27931,
+   "x": -5460.9,
+   "y": 5527.0
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 30
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 30% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    }
+   ],
+   "links": [
+    26096
+   ],
+   "name": "Axe Mastery",
+   "pobId": 28039,
+   "x": 2524.35,
+   "y": 7767.05
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "castSpeed": 6
+      }
+     },
+     "icon": "attackspeed",
+     "info": "6% increased cast speed.",
+     "name": "Cast Speed"
+    }
+   ],
+   "links": [
+    9432
+   ],
+   "name": "Caster Mastery",
+   "pobId": 28680,
+   "x": -1637.17,
+   "y": -6342.73
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    31359
+   ],
+   "name": "Poison Mastery",
+   "pobId": 28903,
+   "x": 8172.15,
+   "y": -588.985
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 50
+      }
+     },
+     "icon": "spell",
+     "info": "50% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 15
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 15% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 25
+      }
+     },
+     "icon": "critdamage",
+     "info": "+25% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 23
+      }
+     },
+     "icon": "critchance",
+     "info": "+23% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    65502
+   ],
+   "name": "Critical Mastery",
+   "pobId": 31039,
+   "x": 7267.19,
+   "y": 1791.65
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 100
+      }
+     },
+     "icon": "critdamage",
+     "info": "+100% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "evasionIncrease": 10
+      }
+     },
+     "icon": "movement",
+     "info": "10% increased evasion.",
+     "name": "Evasion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 8
+      }
+     },
+     "icon": "spell",
+     "info": "8% increased spell damage.",
+     "name": "Spell Damage"
+    }
+   ],
+   "links": [
+    1405
+   ],
+   "name": "Dagger Mastery",
+   "pobId": 31197,
+   "x": 7286.55,
+   "y": -769.775
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critChance": 18,
+       "critDamage": -20
+      }
+     },
+     "icon": "critchance",
+     "info": "+18% critical hit chance. -20% critical hit damage.",
+     "name": "Critical Strike Chance"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "blockChance": 25
+      }
+     },
+     "icon": "armour",
+     "info": "+25% chance to block.",
+     "name": "Block Chance"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 20
+      }
+     },
+     "icon": "physical",
+     "info": "20% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    1568,
+    59151
+   ],
+   "name": "Sword Mastery",
+   "pobId": 31291,
+   "x": 8291.0,
+   "y": 3504.79
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 25
+      }
+     },
+     "icon": "armour",
+     "info": "25% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 12
+      }
+     },
+     "icon": "physical",
+     "info": "12% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    39657,
+    60619
+   ],
+   "name": "Mace Mastery",
+   "pobId": 31292,
+   "x": -7386.21,
+   "y": -5366.31
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "castSpeed": 6
+      }
+     },
+     "icon": "attackspeed",
+     "info": "6% increased cast speed.",
+     "name": "Cast Speed"
+    }
+   ],
+   "links": [
+    7918
+   ],
+   "name": "Caster Mastery",
+   "pobId": 32509,
+   "x": -419.445,
+   "y": -6345.12
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 50
+      }
+     },
+     "icon": "spell",
+     "info": "50% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 15
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 15% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 25
+      }
+     },
+     "icon": "critdamage",
+     "info": "+25% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 23
+      }
+     },
+     "icon": "critchance",
+     "info": "+23% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    58831
+   ],
+   "name": "Critical Mastery",
+   "pobId": 33823,
+   "x": -7250.82,
+   "y": 892.555
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 6
+      }
+     },
+     "icon": "critchance",
+     "info": "+6% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    63635
+   ],
+   "name": "Totem Mastery",
+   "pobId": 34487,
+   "x": -7196.51,
+   "y": -4864.57
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 100
+      }
+     },
+     "icon": "spell",
+     "info": "100% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physToFire": 40
+      }
+     },
+     "icon": "fire",
+     "info": "40% of physical damage converted to fire.",
+     "name": "Fire Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 6
+      }
+     },
+     "icon": "liferegen",
+     "info": "+6 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    11924,
+    60501
+   ],
+   "name": "Fire Mastery",
+   "pobId": 34927,
+   "x": -742.375,
+   "y": -8082.92
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 50
+      }
+     },
+     "icon": "spell",
+     "info": "50% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 15
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 15% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 25
+      }
+     },
+     "icon": "critdamage",
+     "info": "+25% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 23
+      }
+     },
+     "icon": "critchance",
+     "info": "+23% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    30471
+   ],
+   "name": "Critical Mastery",
+   "pobId": 35085,
+   "x": 1871.28,
+   "y": -603.265
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      },
+      "stats": {
+       "Attack Speed": 3
+      }
+     },
+     "icon": "physical",
+     "info": "+3 Attack Speed. 60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 8
+      }
+     },
+     "icon": "armour",
+     "info": "8% increased armour.",
+     "name": "Armour"
+    }
+   ],
+   "links": [
+    10016,
+    49318
+   ],
+   "name": "Two Hand Mastery",
+   "pobId": 35118,
+   "x": -2783.94,
+   "y": 8219.25
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 15
+      }
+     },
+     "icon": "critchance",
+     "info": "+15% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    47743
+   ],
+   "name": "Bow Mastery",
+   "pobId": 37502,
+   "x": 3956.96,
+   "y": 4676.27
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToLightning": 40
+      }
+     },
+     "icon": "lightning",
+     "info": "40% of physical damage converted to lightning.",
+     "name": "Lightning Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 9
+      }
+     },
+     "icon": "critchance",
+     "info": "+9% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    6615
+   ],
+   "name": "Lightning Mastery",
+   "pobId": 37532,
+   "x": 7120.69,
+   "y": -4006.48
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 150
+      }
+     },
+     "icon": "armour",
+     "info": "150% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 50
+      }
+     },
+     "icon": "critdamage",
+     "info": "+50% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    45657
+   ],
+   "name": "Stun Mastery",
+   "pobId": 37698,
+   "x": -4886.51,
+   "y": -4619.33
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 100
+      }
+     },
+     "icon": "spell",
+     "info": "100% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physToFire": 40
+      }
+     },
+     "icon": "fire",
+     "info": "40% of physical damage converted to fire.",
+     "name": "Fire Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 6
+      }
+     },
+     "icon": "liferegen",
+     "info": "+6 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    22133
+   ],
+   "name": "Fire Mastery",
+   "pobId": 37911,
+   "x": -3923.35,
+   "y": 6271.4
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToCold": 40
+      }
+     },
+     "icon": "cold",
+     "info": "40% of physical damage converted to cold.",
+     "name": "Cold Conversion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 10
+      }
+     },
+     "icon": "spell",
+     "info": "10% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 3,
+       "spellIncrease": 3
+      }
+     },
+     "icon": "physical",
+     "info": "3% increased physical damage. 3% increased spell damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    41870,
+    62849
+   ],
+   "name": "Cold Mastery",
+   "pobId": 38207,
+   "x": 3379.59,
+   "y": -7182.02
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 100
+      }
+     },
+     "icon": "spell",
+     "info": "100% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physToFire": 40
+      }
+     },
+     "icon": "fire",
+     "info": "40% of physical damage converted to fire.",
+     "name": "Fire Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 6
+      }
+     },
+     "icon": "liferegen",
+     "info": "+6 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    19794,
+    30439,
+    55194
+   ],
+   "name": "Fire Mastery",
+   "pobId": 38320,
+   "x": -7335.75,
+   "y": 4904.96
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 6
+      }
+     },
+     "icon": "critchance",
+     "info": "+6% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    53757,
+    63150
+   ],
+   "name": "Totem Mastery",
+   "pobId": 38377,
+   "x": -7313.92,
+   "y": -311.685
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    16236
+   ],
+   "name": "Poison Mastery",
+   "pobId": 38579,
+   "x": 5309.23,
+   "y": 4658.6
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 60
+      }
+     },
+     "icon": "critdamage",
+     "info": "+60% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 30
+      }
+     },
+     "icon": "armour",
+     "info": "30% increased armour.",
+     "name": "Armour"
+    }
+   ],
+   "links": [
+    65273
+   ],
+   "name": "Staff Mastery",
+   "pobId": 39332,
+   "x": -3667.95,
+   "y": -7117.4
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      },
+      "stats": {
+       "Attack Speed": 3
+      }
+     },
+     "icon": "physical",
+     "info": "+3 Attack Speed. 60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 8
+      }
+     },
+     "icon": "armour",
+     "info": "8% increased armour.",
+     "name": "Armour"
+    }
+   ],
+   "links": [
+    32059
+   ],
+   "name": "Two Hand Mastery",
+   "pobId": 39338,
+   "x": 1030.04,
+   "y": 6528.03
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "castSpeed": 6
+      }
+     },
+     "icon": "attackspeed",
+     "info": "6% increased cast speed.",
+     "name": "Cast Speed"
+    }
+   ],
+   "links": [
+    9788
+   ],
+   "name": "Caster Mastery",
+   "pobId": 40196,
+   "x": 2324.51,
+   "y": -4517.73
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 100
+      }
+     },
+     "icon": "spell",
+     "info": "100% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physToFire": 40
+      }
+     },
+     "icon": "fire",
+     "info": "40% of physical damage converted to fire.",
+     "name": "Fire Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 6
+      }
+     },
+     "icon": "liferegen",
+     "info": "+6 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    38849
+   ],
+   "name": "Fire Mastery",
+   "pobId": 40271,
+   "x": 2860.54,
+   "y": -6834.73
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 10
+      }
+     },
+     "icon": "critdamage",
+     "info": "+10% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    27623
+   ],
+   "name": "Damage Over Time Mastery",
+   "pobId": 41273,
+   "x": 2007.62,
+   "y": -5502.27
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToDeath": 40
+      }
+     },
+     "icon": "chaos",
+     "info": "40% of physical damage converted to death.",
+     "name": "Death Conversion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 5,
+       "spellIncrease": 5
+      }
+     },
+     "icon": "physical",
+     "info": "5% increased physical damage. 5% increased spell damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    53013
+   ],
+   "name": "Chaos Mastery",
+   "pobId": 42361,
+   "x": 6609.3,
+   "y": -6224.5
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToCold": 40
+      }
+     },
+     "icon": "cold",
+     "info": "40% of physical damage converted to cold.",
+     "name": "Cold Conversion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 10
+      }
+     },
+     "icon": "spell",
+     "info": "10% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 3,
+       "spellIncrease": 3
+      }
+     },
+     "icon": "physical",
+     "info": "3% increased physical damage. 3% increased spell damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    17171,
+    43385
+   ],
+   "name": "Cold Mastery",
+   "pobId": 44179,
+   "x": 6504.09,
+   "y": 3271.25
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 10
+      }
+     },
+     "icon": "critdamage",
+     "info": "+10% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    9864
+   ],
+   "name": "Damage Over Time Mastery",
+   "pobId": 47294,
+   "x": 6161.55,
+   "y": -4159.59
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 100
+      }
+     },
+     "icon": "spell",
+     "info": "100% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physToFire": 40
+      }
+     },
+     "icon": "fire",
+     "info": "40% of physical damage converted to fire.",
+     "name": "Fire Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 6
+      }
+     },
+     "icon": "liferegen",
+     "info": "+6 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    2550,
+    5430
+   ],
+   "name": "Fire Mastery",
+   "pobId": 48267,
+   "x": -5241.52,
+   "y": 546.555
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 60
+      }
+     },
+     "icon": "critdamage",
+     "info": "+60% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 30
+      }
+     },
+     "icon": "armour",
+     "info": "30% increased armour.",
+     "name": "Armour"
+    }
+   ],
+   "links": [
+    56094,
+    64395
+   ],
+   "name": "Staff Mastery",
+   "pobId": 48349,
+   "x": -6150.77,
+   "y": -6644.11
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 6
+      }
+     },
+     "icon": "critchance",
+     "info": "+6% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    15290
+   ],
+   "name": "Totem Mastery",
+   "pobId": 48508,
+   "x": 7684.0,
+   "y": 4234.94
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      }
+     },
+     "icon": "physical",
+     "info": "60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "blockChance": 10
+      }
+     },
+     "icon": "armour",
+     "info": "+10% chance to block.",
+     "name": "Block Chance"
+    }
+   ],
+   "links": [
+    39743
+   ],
+   "name": "Dual Wielding Mastery",
+   "pobId": 50071,
+   "x": 2983.07,
+   "y": -4559.5
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 20
+      }
+     },
+     "icon": "physical",
+     "info": "20% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    39986
+   ],
+   "name": "Curse Mastery",
+   "pobId": 50540,
+   "x": -3878.75,
+   "y": -7968.17
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 50
+      }
+     },
+     "icon": "spell",
+     "info": "50% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 15
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 15% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 25
+      }
+     },
+     "icon": "critdamage",
+     "info": "+25% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 23
+      }
+     },
+     "icon": "critchance",
+     "info": "+23% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    37647
+   ],
+   "name": "Critical Mastery",
+   "pobId": 51583,
+   "x": -2635.19,
+   "y": 6935.25
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      }
+     },
+     "icon": "physical",
+     "info": "60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "blockChance": 10
+      }
+     },
+     "icon": "armour",
+     "info": "+10% chance to block.",
+     "name": "Block Chance"
+    }
+   ],
+   "links": [
+    15085,
+    54268
+   ],
+   "name": "Dual Wielding Mastery",
+   "pobId": 51761,
+   "x": 595.755,
+   "y": 8005.26
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      }
+     },
+     "icon": "physical",
+     "info": "60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "blockChance": 10
+      }
+     },
+     "icon": "armour",
+     "info": "+10% chance to block.",
+     "name": "Block Chance"
+    }
+   ],
+   "links": [
+    18357
+   ],
+   "name": "Dual Wielding Mastery",
+   "pobId": 52018,
+   "x": 1653.19,
+   "y": 4745.61
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 50
+      }
+     },
+     "icon": "physical",
+     "info": "50% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 6
+      }
+     },
+     "icon": "critdamage",
+     "info": "+6% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    26564
+   ],
+   "name": "Physical Mastery",
+   "pobId": 52220,
+   "x": -6748.04,
+   "y": 469.705
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 150
+      }
+     },
+     "icon": "armour",
+     "info": "150% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 50
+      }
+     },
+     "icon": "critdamage",
+     "info": "+50% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    14001
+   ],
+   "name": "Stun Mastery",
+   "pobId": 53216,
+   "x": -4251.69,
+   "y": 5410.96
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 60
+      }
+     },
+     "icon": "physical",
+     "info": "60% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "lifeLeechAmount": 5,
+       "lifeLeechChance": 5
+      }
+     },
+     "icon": "lifeleech",
+     "info": "+5% life leech chance. +5% life leech amount.",
+     "name": "Life Leech"
+    }
+   ],
+   "links": [
+    56648
+   ],
+   "name": "Claw Mastery",
+   "pobId": 53365,
+   "x": 5473.85,
+   "y": -3627.79
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 15
+      }
+     },
+     "icon": "liferegen",
+     "info": "+15 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    44102
+   ],
+   "name": "Mine Mastery",
+   "pobId": 53738,
+   "x": 4216.21,
+   "y": -6723.62
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToCold": 40
+      }
+     },
+     "icon": "cold",
+     "info": "40% of physical damage converted to cold.",
+     "name": "Cold Conversion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 10
+      }
+     },
+     "icon": "spell",
+     "info": "10% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 3,
+       "spellIncrease": 3
+      }
+     },
+     "icon": "physical",
+     "info": "3% increased physical damage. 3% increased spell damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    2959
+   ],
+   "name": "Cold Mastery",
+   "pobId": 54887,
+   "x": 7202.4,
+   "y": -5285.82
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 6
+      }
+     },
+     "icon": "critchance",
+     "info": "+6% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    544
+   ],
+   "name": "Totem Mastery",
+   "pobId": 55152,
+   "x": 3103.76,
+   "y": 7767.05
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 10
+      }
+     },
+     "icon": "critdamage",
+     "info": "+10% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    59766
+   ],
+   "name": "Damage Over Time Mastery",
+   "pobId": 57949,
+   "x": 490.135,
+   "y": 7237.6
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 30
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 30% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    }
+   ],
+   "links": [
+    7440
+   ],
+   "name": "Axe Mastery",
+   "pobId": 58540,
+   "x": -5125.15,
+   "y": 4488.44
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToLightning": 40
+      }
+     },
+     "icon": "lightning",
+     "info": "40% of physical damage converted to lightning.",
+     "name": "Lightning Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 9
+      }
+     },
+     "icon": "critchance",
+     "info": "+9% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    11645,
+    56716
+   ],
+   "name": "Lightning Mastery",
+   "pobId": 58816,
+   "x": -4.175,
+   "y": -8121.6
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 25
+      }
+     },
+     "icon": "armour",
+     "info": "25% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 12
+      }
+     },
+     "icon": "physical",
+     "info": "12% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    55772
+   ],
+   "name": "Mace Mastery",
+   "pobId": 59013,
+   "x": -5241.52,
+   "y": 1023.92
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 15
+      }
+     },
+     "icon": "liferegen",
+     "info": "+15 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    21602
+   ],
+   "name": "Mine Mastery",
+   "pobId": 59926,
+   "x": 1464.21,
+   "y": -1815.14
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToCold": 40
+      }
+     },
+     "icon": "cold",
+     "info": "40% of physical damage converted to cold.",
+     "name": "Cold Conversion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 10
+      }
+     },
+     "icon": "spell",
+     "info": "10% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 3,
+       "spellIncrease": 3
+      }
+     },
+     "icon": "physical",
+     "info": "3% increased physical damage. 3% increased spell damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    8833,
+    21460
+   ],
+   "name": "Cold Mastery",
+   "pobId": 60170,
+   "x": 722.345,
+   "y": -8082.92
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 20
+      }
+     },
+     "icon": "spell",
+     "info": "20% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    58032
+   ],
+   "name": "Poison Mastery",
+   "pobId": 60210,
+   "x": 5741.38,
+   "y": -6061.34
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "castSpeed": 6
+      }
+     },
+     "icon": "attackspeed",
+     "info": "6% increased cast speed.",
+     "name": "Cast Speed"
+    }
+   ],
+   "links": [
+    60085
+   ],
+   "name": "Caster Mastery",
+   "pobId": 60512,
+   "x": 1892.09,
+   "y": -6532.62
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 10
+      }
+     },
+     "icon": "critdamage",
+     "info": "+10% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    9015
+   ],
+   "name": "Damage Over Time Mastery",
+   "pobId": 60834,
+   "x": 3950.84,
+   "y": -251.485
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 20
+      }
+     },
+     "icon": "physical",
+     "info": "20% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    51748
+   ],
+   "name": "Curse Mastery",
+   "pobId": 61785,
+   "x": -2562.75,
+   "y": -6027.56
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 150
+      }
+     },
+     "icon": "armour",
+     "info": "150% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 50
+      }
+     },
+     "icon": "critdamage",
+     "info": "+50% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    38922
+   ],
+   "name": "Stun Mastery",
+   "pobId": 62023,
+   "x": -4853.15,
+   "y": 4880.85
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 40
+      }
+     },
+     "icon": "armour",
+     "info": "40% increased armour.",
+     "name": "Armour"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "evasionIncrease": 5
+      }
+     },
+     "icon": "movement",
+     "info": "5% increased evasion.",
+     "name": "Evasion"
+    }
+   ],
+   "links": [
+    18703,
+    49969
+   ],
+   "name": "Armour and Evasion Mastery",
+   "pobId": 62235,
+   "x": 2692.79,
+   "y": 6264.12
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 60
+      }
+     },
+     "icon": "critdamage",
+     "info": "+60% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "armourIncrease": 30
+      }
+     },
+     "icon": "armour",
+     "info": "30% increased armour.",
+     "name": "Armour"
+    }
+   ],
+   "links": [
+    39761,
+    42917,
+    51559
+   ],
+   "name": "Staff Mastery",
+   "pobId": 62416,
+   "x": -8133.71,
+   "y": -1435.31
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 40
+      }
+     },
+     "icon": "spell",
+     "info": "40% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 20
+      }
+     },
+     "icon": "physical",
+     "info": "20% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    53652
+   ],
+   "name": "Curse Mastery",
+   "pobId": 62506,
+   "x": 2432.77,
+   "y": -5024.78
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 100
+      }
+     },
+     "icon": "critdamage",
+     "info": "+100% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "evasionIncrease": 10
+      }
+     },
+     "icon": "movement",
+     "info": "10% increased evasion.",
+     "name": "Evasion"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 8
+      }
+     },
+     "icon": "spell",
+     "info": "8% increased spell damage.",
+     "name": "Spell Damage"
+    }
+   ],
+   "links": [
+    32227
+   ],
+   "name": "Dagger Mastery",
+   "pobId": 62853,
+   "x": 4647.34,
+   "y": -793.395
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "special": {
+       "critChance": 18,
+       "critDamage": -20
+      }
+     },
+     "icon": "critchance",
+     "info": "+18% critical hit chance. -20% critical hit damage.",
+     "name": "Critical Strike Chance"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "blockChance": 25
+      }
+     },
+     "icon": "armour",
+     "info": "+25% chance to block.",
+     "name": "Block Chance"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 20
+      }
+     },
+     "icon": "physical",
+     "info": "20% increased physical damage.",
+     "name": "Physical Damage"
+    }
+   ],
+   "links": [
+    25367,
+    33082
+   ],
+   "name": "Sword Mastery",
+   "pobId": 63184,
+   "x": -8289.29,
+   "y": 3504.75
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 100
+      }
+     },
+     "icon": "spell",
+     "info": "100% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physToFire": 40
+      }
+     },
+     "icon": "fire",
+     "info": "40% of physical damage converted to fire.",
+     "name": "Fire Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 12
+      }
+     },
+     "icon": "critdamage",
+     "info": "+12% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "lifeRegen": 6
+      }
+     },
+     "icon": "liferegen",
+     "info": "+6 health regenerated per second.",
+     "name": "Life Regeneration"
+    }
+   ],
+   "links": [
+    24324
+   ],
+   "name": "Fire Mastery",
+   "pobId": 63268,
+   "x": -5515.19,
+   "y": -5096.28
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physToLightning": 40
+      }
+     },
+     "icon": "lightning",
+     "info": "40% of physical damage converted to lightning.",
+     "name": "Lightning Conversion"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 9
+      }
+     },
+     "icon": "critchance",
+     "info": "+9% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    26557
+   ],
+   "name": "Lightning Mastery",
+   "pobId": 63482,
+   "x": 2089.86,
+   "y": -7229.07
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 50
+      }
+     },
+     "icon": "spell",
+     "info": "50% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 15,
+       "spellIncrease": 15
+      }
+     },
+     "icon": "physical",
+     "info": "15% increased physical damage. 15% increased spell damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 25
+      }
+     },
+     "icon": "critdamage",
+     "info": "+25% critical hit damage.",
+     "name": "Critical Strike Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 23
+      }
+     },
+     "icon": "critchance",
+     "info": "+23% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    61981
+   ],
+   "name": "Critical Mastery",
+   "pobId": 63861,
+   "x": 6711.3,
+   "y": -5042.82
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "physicalIncrease": 50
+      }
+     },
+     "icon": "physical",
+     "info": "50% increased physical damage.",
+     "name": "Physical Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critDamage": 6
+      }
+     },
+     "icon": "critdamage",
+     "info": "+6% critical hit damage.",
+     "name": "Critical Strike Damage"
+    }
+   ],
+   "links": [
+    54713
+   ],
+   "name": "Physical Mastery",
+   "pobId": 64042,
+   "x": 7133.0,
+   "y": -5923.23
+  },
+  {
+   "effects": [
+    {
+     "bonus": {
+      "mods": {
+       "spellIncrease": 30
+      }
+     },
+     "icon": "spell",
+     "info": "30% increased spell damage.",
+     "name": "Spell Damage"
+    },
+    {
+     "bonus": {
+      "special": {
+       "critChance": 6
+      }
+     },
+     "icon": "critchance",
+     "info": "+6% critical hit chance.",
+     "name": "Critical Strike Chance"
+    }
+   ],
+   "links": [
+    63933
+   ],
+   "name": "Totem Mastery",
+   "pobId": 65154,
+   "x": -591.635,
+   "y": 1260.79
+  }
+ ],
+ "source": {
+  "file": "tree.lua",
+  "name": "Path of Building Community",
+  "sha256": "5138c2c84f0bff4ec3061383d08263079c346f8345d40fb70d25ea8689f8cd74",
+  "tree": "3_29"
+ }
+}

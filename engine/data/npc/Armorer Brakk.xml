@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Armorer Brakk" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="131" head="95" body="19" legs="57" feet="114" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Welcome, |PLAYERNAME|. Good armor keeps you alive. Ask me for a {trade}." />
+		<parameter key="message_farewell" value="Keep your guard up, |PLAYERNAME|." />
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="chain helmet,2458,52;chain legs,2648,80;brass helmet,2460,120;brass armor,2465,450;brass legs,2478,195;scale armor,2483,260;steel helmet,2457,580;plate legs,2647,900;plate shield,2510,125;steel shield,2509,240" />
+		<parameter key="shop_sellable" value="chain helmet,2458,17;chain legs,2648,25;brass helmet,2460,30;brass armor,2465,150;brass legs,2478,49;scale armor,2483,75;steel helmet,2457,190;plate legs,2647,115;plate shield,2510,45;steel shield,2509,80" />
+	</parameters>
+</npc>

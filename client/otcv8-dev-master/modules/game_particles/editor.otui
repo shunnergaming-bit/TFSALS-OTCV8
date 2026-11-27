@@ -1,0 +1,372 @@
+// Edytor czastek (Ctrl+Alt+P). Wiersze wlasciwosci sa budowane w editor.lua z
+// opisu PROPERTIES - tutaj sa tylko style, z ktorych powstaja.
+
+ParticleListLabel < Label
+  font: verdana-11px-monochrome
+  background-color: alpha
+  text-offset: 2 0
+  focusable: true
+  phantom: false
+  height: 16
+
+  $focus:
+    background-color: #ffffff22
+    color: #ffffff
+
+ParticleSectionLabel < Label
+  font: verdana-11px-rounded
+  color: #55b4ff
+  height: 18
+  text-offset: 0 4
+  margin-top: 6
+
+ParticleRow < Panel
+  height: 20
+  margin-bottom: 2
+
+  Label
+    id: title
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    width: 150
+    text-align: left
+
+ParticleNumberRow < ParticleRow
+  Button
+    id: up
+    size: 18 18
+    text: +
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+
+  Button
+    id: down
+    size: 18 18
+    text: -
+    anchors.right: up.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 2
+
+  TextEdit
+    id: field
+    height: 20
+    anchors.left: parent.left
+    anchors.right: down.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 152
+    margin-right: 3
+
+ParticleTextRow < ParticleRow
+  TextEdit
+    id: field
+    height: 20
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 152
+
+ParticleColorRow < ParticleRow
+  UIWidget
+    id: swatch
+    size: 18 18
+    phantom: true
+    border-width: 1
+    border-color: #00000080
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+
+  TextEdit
+    id: field
+    height: 20
+    anchors.left: parent.left
+    anchors.right: swatch.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 152
+    margin-right: 3
+
+ParticleChoiceRow < ParticleRow
+  ComboBox
+    id: field
+    height: 20
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 152
+
+ParticleBoolRow < ParticleRow
+  CheckBox
+    id: field
+    height: 18
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 152
+
+// Okno jest instancja, nie stylem - g_ui.displayUI('editor') tworzy tylko te
+// wezly pliku, ktore nie sa deklaracja stylu ("X < Y").
+MainWindow
+  id: particleEditorWindow
+  !text: tr('Particle Editor')
+  // Wysokosc dobrana tak, zeby obie kolumny zmiescily sie BEZ przewijania -
+  // patrz komentarz przy kolumnach nizej.
+  size: 1010 690
+  // przez okno ma byc widac efekt na postaci; "See-through" schodzi jeszcze nizej
+  opacity: 0.88
+  @onEscape: modules.game_particles.toggleEditor()
+
+  // ---------------------------------------------------------------
+  // lewa kolumna: lista efektow i lista emiterow
+  // ---------------------------------------------------------------
+  Label
+    id: effectsTitle
+    !text: tr('Effects')
+    anchors.top: parent.top
+    anchors.left: parent.left
+    width: 200
+
+  TextList
+    id: effectList
+    vertical-scrollbar: effectScroll
+    anchors.top: effectsTitle.bottom
+    anchors.left: parent.left
+    width: 200
+    height: 206
+    margin-top: 2
+    focusable: false
+
+  VerticalScrollBar
+    id: effectScroll
+    anchors.top: effectList.top
+    anchors.bottom: effectList.bottom
+    anchors.right: effectList.right
+    step: 16
+    pixels-scroll: true
+
+  Button
+    id: newEffectButton
+    !text: tr('New')
+    width: 64
+    height: 22
+    anchors.top: effectList.bottom
+    anchors.left: effectList.left
+    margin-top: 4
+
+  Button
+    id: cloneEffectButton
+    !text: tr('Clone')
+    width: 64
+    height: 22
+    anchors.top: newEffectButton.top
+    anchors.left: newEffectButton.right
+    margin-left: 4
+
+  Button
+    id: revertEffectButton
+    !text: tr('Revert')
+    width: 64
+    height: 22
+    anchors.top: newEffectButton.top
+    anchors.left: cloneEffectButton.right
+    margin-left: 4
+
+  Label
+    id: emittersTitle
+    !text: tr('Emitters')
+    anchors.top: newEffectButton.bottom
+    anchors.left: parent.left
+    width: 200
+    margin-top: 8
+
+  TextList
+    id: emitterList
+    vertical-scrollbar: emitterScroll
+    anchors.top: emittersTitle.bottom
+    anchors.left: parent.left
+    anchors.bottom: addEmitterButton.top
+    width: 200
+    margin-top: 2
+    margin-bottom: 4
+    focusable: false
+
+  VerticalScrollBar
+    id: emitterScroll
+    anchors.top: emitterList.top
+    anchors.bottom: emitterList.bottom
+    anchors.right: emitterList.right
+    step: 16
+    pixels-scroll: true
+
+  Button
+    id: addEmitterButton
+    !text: tr('Add')
+    width: 64
+    height: 22
+    anchors.bottom: bottomBar.top
+    anchors.left: parent.left
+    margin-bottom: 6
+
+  Button
+    id: cloneEmitterButton
+    !text: tr('Copy')
+    width: 64
+    height: 22
+    anchors.bottom: addEmitterButton.bottom
+    anchors.left: addEmitterButton.right
+    margin-left: 4
+
+  Button
+    id: removeEmitterButton
+    !text: tr('Remove')
+    width: 64
+    height: 22
+    anchors.bottom: addEmitterButton.bottom
+    anchors.left: cloneEmitterButton.right
+    margin-left: 4
+
+  // ---------------------------------------------------------------
+  // dwie kolumny wlasciwosci
+  // ---------------------------------------------------------------
+  // Zwykly Panel, NIE ScrollablePanel. UIScrollArea po kazdej zmianie layoutu
+  // przelicza suwak (onLayoutUpdate -> updateScrollBars -> setMaximum), a zmiana
+  // wartosci suwaka wola setVirtualOffset, ktore znow rusza layout - w srodku
+  // trwajacego update. UILayout::update widzi m_updating i odklada sie przez
+  // updateLater, wiec para "updateLater + setRect" lata w kolko po kolejce
+  // zdarzen i klient zglasza "the event list is not getting empty".
+  // Wszystkie wiersze mieszcza sie w oknie, wiec przewijanie nie jest potrzebne.
+  Panel
+    id: columnA
+    layout: verticalBox
+    anchors.top: parent.top
+    anchors.left: effectList.right
+    anchors.bottom: bottomBar.top
+    width: 372
+    margin-left: 10
+    margin-bottom: 6
+    padding-right: 4
+
+  Panel
+    id: columnB
+    layout: verticalBox
+    anchors.top: parent.top
+    anchors.left: columnA.right
+    anchors.right: parent.right
+    anchors.bottom: bottomBar.top
+    margin-left: 10
+    margin-bottom: 6
+    padding-right: 4
+
+  // ---------------------------------------------------------------
+  // pasek narzedzi na dole
+  // ---------------------------------------------------------------
+  Panel
+    id: bottomBar
+    height: 56
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+
+    CheckBox
+      id: liveApply
+      !text: tr('Apply while editing')
+      width: 150
+      height: 18
+      anchors.top: parent.top
+      anchors.left: parent.left
+      checked: true
+
+    CheckBox
+      id: loopPreview
+      !text: tr('Loop preview')
+      width: 110
+      height: 18
+      anchors.top: parent.top
+      anchors.left: liveApply.right
+      margin-left: 6
+
+    CheckBox
+      id: seeThrough
+      !text: tr('See-through')
+      width: 110
+      height: 18
+      anchors.top: parent.top
+      anchors.left: loopPreview.right
+      margin-left: 6
+
+    Label
+      id: targetLabel
+      !text: tr('Target')
+      width: 44
+      height: 18
+      text-align: right
+      anchors.top: parent.top
+      anchors.left: seeThrough.right
+      margin-left: 6
+
+    ComboBox
+      id: targetBox
+      width: 140
+      height: 20
+      anchors.verticalCenter: targetLabel.verticalCenter
+      anchors.left: targetLabel.right
+      margin-left: 4
+
+    Label
+      id: statsLabel
+      height: 18
+      text-align: right
+      anchors.top: parent.top
+      anchors.left: targetBox.right
+      anchors.right: parent.right
+      margin-left: 10
+
+    Button
+      id: playButton
+      !text: tr('Test')
+      width: 80
+      height: 24
+      anchors.bottom: parent.bottom
+      anchors.left: parent.left
+
+    Button
+      id: stopButton
+      !text: tr('Stop')
+      width: 80
+      height: 24
+      anchors.bottom: parent.bottom
+      anchors.left: playButton.right
+      margin-left: 6
+
+    Button
+      id: saveButton
+      !text: tr('Save')
+      width: 80
+      height: 24
+      anchors.bottom: parent.bottom
+      anchors.left: stopButton.right
+      margin-left: 6
+
+    Button
+      id: copyButton
+      !text: tr('Copy Lua')
+      width: 90
+      height: 24
+      anchors.bottom: parent.bottom
+      anchors.left: saveButton.right
+      margin-left: 6
+
+    Button
+      id: pasteButton
+      !text: tr('Paste JSON')
+      width: 90
+      height: 24
+      anchors.bottom: parent.bottom
+      anchors.left: copyButton.right
+      margin-left: 6
+
+    Button
+      id: closeButton
+      !text: tr('Close')
+      width: 80
+      height: 24
+      anchors.bottom: parent.bottom
+      anchors.right: parent.right

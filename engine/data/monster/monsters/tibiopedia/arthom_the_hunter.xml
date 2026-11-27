@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Arthom_the_Hunter), zrodla: tibiopedia-ataki. Wartosci armor/defense w starej skali. -->
+<monster name="Arthom the Hunter" nameDescription="Arthom the Hunter" race="blood" experience="550" speed="220">
+	<health now="500" max="500" />
+	<look type="129" head="96" body="97" legs="100" feet="122" corpse="20419" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-57" />
+		<attack name="physical" interval="2000" chance="40" range="7" min="0" max="-147">
+			<attribute key="shootEffect" value="arrow" />
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="25" />
+	<elements>
+		<element holyPercent="20" />
+		<element physicalPercent="-10" />
+	</elements>
+	<loot>
+		<item id="2152" chance="20000" /><!-- platinum coin -->
+		<item id="2145" chance="20000" /><!-- small diamond -->
+		<item id="2147" chance="20000" /><!-- small ruby -->
+		<item id="2151" chance="20000" /><!-- talon -->
+		<item id="2456" chance="20000" /><!-- bow -->
+		<item id="12425" chance="20000" /><!-- hunter's quiver -->
+		<item id="2649" chance="20000" /><!-- leather legs -->
+		<item id="2544" chance="20000" /><!-- arrow -->
+		<item id="7364" chance="20000" /><!-- sniper arrow -->
+		<item id="2546" chance="20000" /><!-- burst arrow -->
+		<item id="2545" chance="20000" /><!-- poison arrow -->
+		<item id="7903" chance="20000" /><!-- terra hood -->
+		<item id="2201" chance="20000" /><!-- dragon necklace -->
+		<item id="2489" chance="20000" /><!-- dark armor -->
+		<item id="5875" chance="20000" /><!-- sniper gloves -->
+		<item id="7400" chance="1000" /><!-- lion trophy -->
+		<item id="5907" chance="20000" /><!-- slingshot -->
+	</loot>
+</monster>

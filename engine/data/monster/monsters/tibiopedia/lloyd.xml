@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Lloyd), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Lloyd" nameDescription="Lloyd" race="venom" experience="50000" speed="400">
+	<health now="65000" max="65000" />
+	<look type="940" corpse="26969" />
+	<targetchange interval="4000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="1" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-200" max="-1400" />
+		<attack name="energy" interval="2000" chance="12" length="6" spread="0" min="-330" max="-660">
+			<attribute key="areaEffect" value="purpleenergy" />
+		</attack>
+		<attack name="physical" interval="2000" chance="12" length="7" spread="3" min="-430" max="-560">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="2000" chance="12" length="7" spread="3" min="-230" max="-460">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+		<attack name="physical" interval="2000" chance="12" length="7" spread="3" min="-430" max="-660">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="55">
+		<defense name="healing" interval="2000" chance="15" min="180" max="250">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element deathPercent="50" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2148" countmax="29" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="35" chance="100000" /><!-- platinum coin -->
+		<item id="2216" chance="100000" /><!-- ring of healing -->
+		<item id="8920" chance="100000" /><!-- wand of starstorm -->
+		<item id="7440" chance="100000" /><!-- mastermind potion -->
+		<item id="18414" countmax="5" chance="71790" /><!-- violet crystal shard -->
+		<item id="18413" countmax="5" chance="69230" /><!-- blue crystal shard -->
+		<item id="8472" countmax="10" chance="61540" /><!-- great spirit potion -->
+		<item id="8473" countmax="10" chance="56410" /><!-- ultimate health potion -->
+		<item id="18415" countmax="5" chance="56410" /><!-- green crystal shard -->
+		<item id="7590" countmax="10" chance="46150" /><!-- great mana potion -->
+		<item id="12410" chance="41030" /><!-- luminous orb -->
+		<item id="26198" chance="38460" /><!-- collar of blue plasma -->
+		<item id="25377" chance="30770" /><!-- gold token -->
+		<item id="7633" chance="30770" /><!-- giant shimmering pearl -->
+		<item id="2156" chance="28210" /><!-- red gem -->
+		<item id="2149" countmax="10" chance="25640" /><!-- small emerald -->
+		<item id="2150" countmax="12" chance="25640" /><!-- small amethyst -->
+		<item id="25172" chance="25640" /><!-- silver token -->
+		<item id="9970" countmax="10" chance="20510" /><!-- small topaz -->
+		<item id="2147" countmax="18" chance="17950" /><!-- small ruby -->
+		<item id="8901" chance="15380" /><!-- spellbook of warding -->
+		<item id="2154" chance="12820" /><!-- yellow gem -->
+		<item id="2145" countmax="10" chance="10260" /><!-- small diamond -->
+		<item id="5909" countmax="3" chance="10260" /><!-- white piece of cloth -->
+		<item id="5888" countmax="3" chance="10260" /><!-- piece of hell steel -->
+		<item id="2158" chance="10260" /><!-- blue gem -->
+		<item id="2155" chance="10260" /><!-- green gem -->
+		<item id="7895" chance="7690" /><!-- lightning legs -->
+		<item id="2153" chance="7690" /><!-- violet gem -->
+		<item id="11355" chance="5130" /><!-- spellweaver's robe -->
+		<item id="2493" chance="5130" /><!-- demon helmet -->
+		<item id="2195" chance="2560" /><!-- boots of haste -->
+		<item id="27615" chance="500" /><!-- part of a rune -->
+		<item id="27049" chance="256" /><!-- pillow backpack -->
+	</loot>
+</monster>

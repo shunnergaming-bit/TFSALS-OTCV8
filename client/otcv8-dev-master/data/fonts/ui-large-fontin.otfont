@@ -1,0 +1,6 @@
+Font
+  name: ui-large-fontin
+  texture: ui-large-fontin
+  height: 16
+  glyph-size: 15 16
+  space-width: 4

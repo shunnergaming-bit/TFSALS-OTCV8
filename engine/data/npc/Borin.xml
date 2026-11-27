@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Borin" script="default.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="160" head="76" body="113" legs="95" feet="114" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Welcome to my forge, |PLAYERNAME|. Ask me for a {trade} if you need steel." />
+		<parameter key="message_farewell" value="May your blade stay sharp, |PLAYERNAME|." />
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="dagger,2379,5;sword,2376,85;axe,2386,20;mace,2398,90;bow,2456,400;arrow,2544,3;wooden shield,2512,15;brass shield,2511,65;leather helmet,2461,12;leather armor,2467,35;leather legs,2649,10;leather boots,2643,10;studded armor,2484,90;chain armor,2464,200" />
+		<parameter key="shop_sellable" value="dagger,2379,2;sword,2376,25;axe,2386,7;mace,2398,30;wooden shield,2512,5;brass shield,2511,25;leather helmet,2461,4;leather armor,2467,12;leather legs,2649,9;leather boots,2643,2;studded armor,2484,25;chain armor,2464,70" />
+	</parameters>
+</npc>

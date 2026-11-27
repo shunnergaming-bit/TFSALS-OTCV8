@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Chagorz), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Chagorz" nameDescription="Chagorz" race="undead" experience="3250000" speed="500">
+	<health now="350000" max="350000" />
+	<look type="1666" corpse="49015" />
+	<targetchange interval="10000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="98" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-1300" max="-2250" />
+		<attack name="earth" interval="2000" chance="20" radius="4" target="0" min="-500" max="-900">
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="death" interval="2000" chance="20" range="4" radius="4" target="1" min="-500" max="-900" />
+		<attack name="earth" interval="2000" chance="20" length="10" spread="0" min="-1000" max="-1200">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="20" length="10" spread="0" min="-1500" max="-1900" />
+		<attack name="speed" interval="2000" chance="20" radius="7" target="0" speedchange="-600" duration="20000">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="105" defense="105">
+		<defense name="healing" interval="3000" chance="10" min="700" max="1500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="The light... that... drains!" />
+		<voice sentence="RAAAR!" />
+		<voice sentence="WILL ... PUNISH ... YOU!" />
+		<voice sentence="Darkness ... devours!" />
+	</voices>
+	<loot>
+		<item id="2160" countmax="100" chance="5441" /><!-- crystal coin -->
+		<item id="2160" countmax="8" chance="5441" /><!-- crystal coin -->
+		<item id="7440" countmax="28" chance="5530" /><!-- mastermind potion -->
+		<item id="26031" countmax="100" chance="5044" /><!-- supreme health potion -->
+		<item id="26031" countmax="54" chance="5044" /><!-- supreme health potion -->
+		<item id="32717" chance="10546" /><!-- giant sapphire -->
+		<item id="26029" countmax="100" chance="5752" /><!-- ultimate mana potion -->
+		<item id="26029" countmax="7" chance="5752" /><!-- ultimate mana potion -->
+		<item id="2153" countmax="4" chance="13217" /><!-- violet gem -->
+		<item id="2156" chance="13465" /><!-- red gem -->
+		<item id="2154" chance="14071" /><!-- yellow gem -->
+		<item id="2158" countmax="3" chance="11156" /><!-- blue gem -->
+		<item id="7443" countmax="21" chance="6792" /><!-- bullseye potion -->
+		<item id="35278" chance="11603" /><!-- giant amethyst -->
+		<item id="35279" chance="12280" /><!-- giant topaz -->
+		<item id="2155" chance="8348" /><!-- green gem -->
+		<item id="26030" countmax="18" chance="10934" /><!-- ultimate spirit potion -->
+		<item id="35425" countmax="3" chance="9600" /><!-- white gem -->
+	</loot>
+</monster>

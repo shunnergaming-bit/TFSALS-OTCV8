@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Cursed_Ape), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Cursed Ape" nameDescription="a cursed ape" race="blood" experience="2000" speed="216">
+	<health now="1700" max="1700" />
+	<look type="1592" corpse="47064" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-498" />
+		<attack name="death" interval="2000" chance="30" radius="2" target="0" min="-210" max="-225">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="38" defense="25" />
+	<elements>
+		<element deathPercent="40" />
+		<element firePercent="20" />
+		<element earthPercent="10" />
+		<element energyPercent="5" />
+		<element icePercent="-5" />
+		<element holyPercent="-25" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<loot>
+		<item id="2148" countmax="68" chance="96120" /><!-- gold coin -->
+		<item id="2152" countmax="2" chance="96120" /><!-- platinum coin -->
+		<item id="12427" chance="13890" /><!-- kongra's shoulderpad -->
+		<item id="2150" chance="8140" /><!-- small amethyst -->
+		<item id="2200" chance="2750" /><!-- protection amulet -->
+		<item id="2463" chance="1630" /><!-- plate armor -->
+		<item id="5883" chance="1250" /><!-- ape fur -->
+		<item id="7618" chance="500" /><!-- health potion -->
+		<item id="2166" chance="380" /><!-- power ring -->
+		<item id="2209" chance="250" /><!-- club ring -->
+	</loot>
+</monster>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Goshnar's_Megalomania), zrodla: ataki-syntetyczne. Wartosci armor/defense w starej skali. -->
+<monster name="Goshnar's Megalomania" nameDescription="Goshnar's Megalomania" race="undead" experience="0" speed="220">
+	<health now="100" max="100" />
+	<look type="1308" corpse="6028" />
+	<targetchange interval="2000" chance="20" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonpoison="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-35" />
+		<attack name="death" interval="2000" chance="15" range="7" min="-8" max="-16">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="death" interval="2000" chance="10" radius="3" target="0" min="-10" max="-20">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+	</attacks>
+	<defenses armor="8" defense="8">
+		<defense name="healing" interval="2000" chance="10" min="10" max="20">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="YOU HAVE NOT A CHANCE AGAINST MY POWERS!" yell="1" />
+	</voices>
+	<loot>
+		<item id="2160" chance="20000" /><!-- crystal coin -->
+		<item id="7632" chance="20000" /><!-- giant shimmering pearl -->
+		<item id="9971" chance="20000" /><!-- gold ingot -->
+		<item id="2158" chance="20000" /><!-- blue gem -->
+		<item id="2155" chance="20000" /><!-- green gem -->
+		<item id="2156" chance="20000" /><!-- red gem -->
+		<item id="2154" chance="20000" /><!-- yellow gem -->
+		<item id="2153" chance="20000" /><!-- violet gem -->
+		<item id="32717" chance="20000" /><!-- giant sapphire -->
+		<item id="32715" chance="20000" /><!-- giant ruby -->
+		<item id="32716" chance="20000" /><!-- giant emerald -->
+		<item id="35279" chance="20000" /><!-- giant topaz -->
+		<item id="35278" chance="20000" /><!-- giant amethyst -->
+		<item id="7443" chance="20000" /><!-- bullseye potion -->
+		<item id="7440" chance="20000" /><!-- mastermind potion -->
+		<item id="7439" chance="20000" /><!-- berserk potion -->
+		<item id="26029" chance="20000" /><!-- ultimate mana potion -->
+		<item id="26030" chance="20000" /><!-- ultimate spirit potion -->
+		<item id="26031" chance="20000" /><!-- supreme health potion -->
+		<item id="36584" chance="20000" /><!-- Megalomania's essence -->
+		<item id="36581" chance="20000" /><!-- Megalomania's skull -->
+		<item id="36677" chance="20000" /><!-- figurine of Greed -->
+		<item id="36674" chance="20000" /><!-- figurine of malice -->
+		<item id="36675" chance="20000" /><!-- figurine of cruelty -->
+		<item id="36608" chance="20000" /><!-- figurine of spite -->
+		<item id="36676" chance="20000" /><!-- figurine of hatred -->
+		<item id="36609" chance="20000" /><!-- figurine of megalomania -->
+		<item id="36765" chance="20000" /><!-- bag you desire -->
+	</loot>
+</monster>

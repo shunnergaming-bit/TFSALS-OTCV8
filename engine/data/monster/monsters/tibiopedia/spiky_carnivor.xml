@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wygenerowane z Tibiopedii (https://tibiopedia.pl/monsters/Spiky_Carnivor), zrodla: canary. Wartosci armor/defense w starej skali. -->
+<monster name="Spiky Carnivor" nameDescription="a spiky carnivor" race="blood" experience="1650" speed="320">
+	<health now="2800" max="2800" />
+	<look type="1139" head="79" body="121" legs="23" feet="86" addons="1" corpse="32755" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonpoison="1" />
+		<flag lightlevel="4" />
+		<flag lightcolor="32" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-200" max="-400" />
+		<attack name="physical" interval="2000" chance="10" radius="4" target="0" min="-230" max="-380">
+			<attribute key="areaEffect" value="groundshaker" />
+		</attack>
+	</attacks>
+	<defenses armor="71" defense="20">
+		<defense name="healing" interval="2000" chance="10" min="150" max="200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="40" />
+		<element firePercent="-30" />
+	</elements>
+	<immunities>
+		<immunity invisible="1" />
+		<immunity paralyze="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Zuumsh" />
+		<voice sentence="The lumbering fortress!" />
+	</voices>
+	<loot>
+		<item id="2152" countmax="6" chance="66230" /><!-- platinum coin -->
+		<item id="2489" chance="13870" /><!-- dark armor -->
+		<item id="32002" countmax="2" chance="10490" /><!-- green glass plate -->
+		<item id="18418" chance="7590" /><!-- blue crystal splinter -->
+		<item id="18417" chance="7330" /><!-- brown crystal splinter -->
+		<item id="2515" chance="5010" /><!-- guardian shield -->
+		<item id="2475" chance="2980" /><!-- warrior helmet -->
+		<item id="28393" countmax="2" chance="2540" /><!-- rainbow quartz -->
+		<item id="2151" chance="2000" /><!-- talon -->
+		<item id="7888" chance="1920" /><!-- glacier amulet -->
+		<item id="7887" chance="1920" /><!-- terra amulet -->
+		<item id="2656" chance="1670" /><!-- blue robe -->
+		<item id="27618" chance="1380" /><!-- prismatic quartz -->
+		<item id="7889" chance="1270" /><!-- lightning pendant -->
+		<item id="2485" chance="360" /><!-- doublet -->
+		<item id="7884" chance="330" /><!-- terra mantle -->
+		<item id="20109" chance="180" /><!-- buckle -->
+		<item id="10221" chance="150" /><!-- shockwave amulet -->
+	</loot>
+</monster>

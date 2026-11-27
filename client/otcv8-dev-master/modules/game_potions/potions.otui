@@ -1,0 +1,9 @@
+// Zegar cooldownu na polu na mikstury: ciemny wycinek, ktory znika zgodnie ze
+// wskazowkami zegara (UIProgressRect rysuje tylko to, co jeszcze zostalo).
+PotionCooldown < UIProgressRect
+  id: potionCooldown
+  anchors.fill: parent
+  phantom: true
+  focusable: false
+  background: #000000b0
+  percent: 0

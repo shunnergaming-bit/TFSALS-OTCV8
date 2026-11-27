@@ -1,0 +1,944 @@
+// Polaczenia konstelacji sa obracane; Spells zachowuje polaczenia prostokatne.
+CreedLink < UIWidget
+  background-color: #3a3a3a
+  phantom: true
+
+// Small atlas clips batch with node images, without per-link rotations.
+FateLink < UIWidget
+  phantom: true
+  image-smooth: true
+
+FateChunk < UIWidget
+  phantom: true
+  focusable: false
+  visible: false
+
+// Wezel. Stany rysuje sam styl: $disabled to wezel jeszcze nieosiagalny, $on kupiony,
+// brak obu - osiagalny. Dzieki temu zmiana stanu to setOn/setEnabled, bez tworzenia
+// widgetu od nowa. Rozmiar ustawia fate.lua (zalezy od zoomu i rangi wezla), wartosc
+// nizej jest tylko startowa.
+//
+// Ksztalt I kolor mowia, z ktorej puli punktow wezel jest platny:
+//   **kolo, chlodna stal**     = pula "passive" (korona),
+//   **kwadrat, cieply bursztyn** = pula "talent" (galezie podklas).
+// Sam ksztalt nie wystarczal: przy zoomie 0.25 wezel ma 8 px i kola od kwadratu nie
+// sposob odroznic. Ranga wezla (maly / notable / brama) siedzi w jasnosci tego samego
+// odcienia, a nie w osobnym kolorze - inaczej oba podzialy walczylyby o te sama cecha.
+CreedNodeBase < UIButton
+  size: 34 34
+
+  $hover:
+    image-color: #ffffff
+
+// --- pula "passive": kola ---
+CreedNode < CreedNodeBase
+  image-source: /images/ui/creed_node_round
+  image-smooth: true
+  image-color: #8792a3
+
+  $disabled:
+    image-color: #454a52
+
+  $on:
+    image-color: #7fb0dc
+
+  // Podswietlanie wezla, ktorego i tak nie mozna kupic, tylko mylilo - hover dziala
+  // niezaleznie od tego, czy widget jest wlaczony. Musi byc PO $hover, zeby wygralo.
+  $disabled hover:
+    image-color: #454a52
+
+CreedNodeNotable < CreedNode
+  size: 48 48
+  image-color: #a2b4cc
+
+CreedNodeRoot < CreedNode
+  size: 58 58
+  image-color: #ebca78
+
+  $on:
+    image-color: #ebca78
+
+// Matte branch hues; hover and ownership retain the same hue instead of white.
+FateBranchOrange < CreedNode
+  image-color: #bd906e
+
+  $hover:
+    image-color: #c19a7c
+
+  $disabled:
+    image-color: #bd906e
+
+  $disabled hover:
+    image-color: #bd906e
+
+  $on:
+    image-color: #c5a489
+
+  $on hover:
+    image-color: #c5a489
+
+FateBranchYellow < CreedNode
+  image-color: #b8ac6b
+
+  $hover:
+    image-color: #bdb279
+
+  $disabled:
+    image-color: #b8ac6b
+
+  $disabled hover:
+    image-color: #b8ac6b
+
+  $on:
+    image-color: #c2b787
+
+  $on hover:
+    image-color: #c2b787
+
+FateBranchLime < CreedNode
+  image-color: #9daa70
+
+  $hover:
+    image-color: #a6b07d
+
+  $disabled:
+    image-color: #9daa70
+
+  $disabled hover:
+    image-color: #9daa70
+
+  $on:
+    image-color: #afb68b
+
+  $on hover:
+    image-color: #afb68b
+
+FateBranchGreen < CreedNode
+  image-color: #78a17e
+
+  $hover:
+    image-color: #87a889
+
+  $disabled:
+    image-color: #78a17e
+
+  $disabled hover:
+    image-color: #78a17e
+
+  $on:
+    image-color: #96b094
+
+  $on hover:
+    image-color: #96b094
+
+FateBranchTeal < CreedNode
+  image-color: #6ca399
+
+  $hover:
+    image-color: #7daaa0
+
+  $disabled:
+    image-color: #6ca399
+
+  $disabled hover:
+    image-color: #6ca399
+
+  $on:
+    image-color: #8eb1a6
+
+  $on hover:
+    image-color: #8eb1a6
+
+FateBranchCyan < CreedNode
+  image-color: #719eae
+
+  $hover:
+    image-color: #81a6b1
+
+  $disabled:
+    image-color: #719eae
+
+  $disabled hover:
+    image-color: #719eae
+
+  $on:
+    image-color: #91aeb5
+
+  $on hover:
+    image-color: #91aeb5
+
+FateBranchBlue < CreedNode
+  image-color: #7797b5
+
+  $hover:
+    image-color: #86a0b7
+
+  $disabled:
+    image-color: #7797b5
+
+  $disabled hover:
+    image-color: #7797b5
+
+  $on:
+    image-color: #95a9b9
+
+  $on hover:
+    image-color: #95a9b9
+
+FateBranchIndigo < CreedNode
+  image-color: #8a80ac
+
+  $hover:
+    image-color: #968db0
+
+  $disabled:
+    image-color: #8a80ac
+
+  $disabled hover:
+    image-color: #8a80ac
+
+  $on:
+    image-color: #a299b3
+
+  $on hover:
+    image-color: #a299b3
+
+FateBranchViolet < CreedNode
+  image-color: #a17ca3
+
+  $hover:
+    image-color: #a989a8
+
+  $disabled:
+    image-color: #a17ca3
+
+  $disabled hover:
+    image-color: #a17ca3
+
+  $on:
+    image-color: #b297ad
+
+  $on hover:
+    image-color: #b297ad
+
+FateBranchMagenta < CreedNode
+  image-color: #ae7898
+
+  $hover:
+    image-color: #b4869f
+
+  $disabled:
+    image-color: #ae7898
+
+  $disabled hover:
+    image-color: #ae7898
+
+  $on:
+    image-color: #bb94a6
+
+  $on hover:
+    image-color: #bb94a6
+
+FateBranchRose < CreedNode
+  image-color: #b87e95
+
+  $hover:
+    image-color: #bd8b9c
+
+  $disabled:
+    image-color: #b87e95
+
+  $disabled hover:
+    image-color: #b87e95
+
+  $on:
+    image-color: #c298a4
+
+  $on hover:
+    image-color: #c298a4
+
+FateBranchRed < CreedNode
+  image-color: #b77d76
+
+  $hover:
+    image-color: #bc8a82
+
+  $disabled:
+    image-color: #b77d76
+
+  $disabled hover:
+    image-color: #b77d76
+
+  $on:
+    image-color: #c1978f
+
+  $on hover:
+    image-color: #c1978f
+
+// --- pula "talent": kwadraty ---
+// panel_flat jest ciety na dziewiec kawalkow (image-border), wiec ramka zostaje ostra
+// przy kazdym rozmiarze.
+CreedNodeRound < CreedNodeBase
+  image-source: /images/ui/panel_flat
+  image-border: 2
+  image-color: #a3906f
+
+  $disabled:
+    image-color: #524a3f
+
+  $on:
+    image-color: #e0b158
+
+  $disabled hover:
+    image-color: #524a3f
+
+CreedNodeRoundNotable < CreedNodeRound
+  size: 48 48
+  image-color: #c4a878
+
+CreedNodeGate < CreedNodeRound
+  size: 58 58
+  image-color: #e8c65a
+
+// Wygenerowane, kolorowe przyklady ikon pasywnych. Obraz sam zawiera okragla ramke,
+// dlatego styl nie dziedziczy image-source z podstawowego noda passive.
+CreedNodeIcon < CreedNodeBase
+  image-smooth: true
+  image-color: #d8e3f0
+
+  $disabled:
+    image-color: #4f5660
+
+  $on:
+    image-color: #ffffff
+
+  $disabled hover:
+    image-color: #4f5660
+
+// Podpis pod wezlem - tylko notable i bramy podklas. Male wezly maja sama nazwe
+// w dymku, bo przy 400 wezlach podpisy zlewaja sie w kasze. Jedna linia i 14 px
+// wysokosci: tyle wchodzi miedzy wezel a nastepny rzad siatki, bez zachodzenia.
+CreedNodeLabel < Label
+  font: verdana-11px-antialised
+  color: #b0b0b0
+  text-align: center
+  height: 14
+  phantom: true
+
+CreedWindow < MainWindow
+  id: creedWindow
+  !text: tr('Fate')
+  size: 860 600
+
+  // Przyciski paska tytulu. init() w fate.lua zeruje gorne i prawe wypelnienie
+  // okna (inaczej silnik nie liczy trafien myszy w pasku) i wylicza margin-top,
+  // bo wysokosc paska rozni sie miedzy layoutami. Grafika jak w MiniWindow.
+  UIButton
+    id: closeButton
+    !tooltip: tr('Close')
+    anchors.top: parent.top
+    anchors.right: parent.right
+    margin-right: 8
+    size: 14 14
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+
+    $hover:
+      image-clip: 28 14 14 14
+
+    $pressed:
+      image-clip: 28 28 14 14
+
+  UIButton
+    id: minimizeButton
+    !tooltip: tr('Minimize')
+    anchors.top: closeButton.top
+    anchors.right: closeButton.left
+    margin-right: 3
+    size: 14 14
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 0 0 14 14
+
+    $hover:
+      image-clip: 0 14 14 14
+
+    $pressed:
+      image-clip: 0 28 14 14
+
+    $on:
+      image-clip: 14 0 14 14
+
+    $on hover:
+      image-clip: 14 14 14 14
+
+    $on pressed:
+      image-clip: 14 28 14 14
+
+  UIButton
+    id: lockButton
+    !tooltip: tr('Lock position')
+    anchors.top: minimizeButton.top
+    anchors.right: minimizeButton.left
+    margin-right: 2
+    size: 14 14
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 98 0 14 14
+
+    $hover:
+      image-clip: 98 14 14 14
+
+    $pressed:
+      image-clip: 98 28 14 14
+
+    $on:
+      image-clip: 84 0 14 14
+
+    $on hover:
+      image-clip: 84 14 14 14
+
+    $on pressed:
+      image-clip: 84 28 14 14
+
+  UIWidget
+    id: viewport
+    clipping: true
+    draggable: true
+    background-color: #10151e
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footer.top
+    margin-bottom: 8
+
+    UIWidget
+      id: canvas
+      // Draw before rotated links. The enclosing viewport clip must start
+      // before the first rotation, otherwise OTCv8 keeps that rotation active
+      // for the rest of the canvas (draw-queue conditions share a start index).
+      background-color: #10151e
+      phantom: true
+      size: 400 400
+      anchors.centerIn: parent
+
+    Label
+      id: message
+      font: verdana-11px-antialised
+      color: #909090
+      text-align: center
+      text-auto-resize: true
+      visible: false
+      anchors.centerIn: parent
+
+  Panel
+    id: footer
+    height: 22
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+
+    Label
+      id: points
+      font: verdana-11px-antialised
+      text-auto-resize: true
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+
+    Button
+      id: resetButton
+      !text: tr('Reset')
+      width: 70
+      anchors.right: parent.right
+      anchors.verticalCenter: parent.verticalCenter
+
+    Button
+      id: centerButton
+      !text: tr('Center')
+      width: 70
+      anchors.right: prev.left
+      anchors.verticalCenter: parent.verticalCenter
+      margin-right: 6
+
+// Wybor efektu mastery. Wezel sam nic nie daje - dopiero wybrany efekt, i to on
+// trafia do storage jako numer na liscie.
+FateMasteryEffect < UIButton
+  height: 44
+  margin-bottom: 4
+  image-source: /images/ui/panel_flat
+  image-border: 2
+  image-color: #8a8378
+
+  $hover:
+    image-color: #c1ac80
+
+  Label
+    id: effectName
+    color: #ddc689
+    font: verdana-11px-antialised
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin: 6 8 0 8
+    phantom: true
+
+  Label
+    id: effectInfo
+    color: #bfbab0
+    font: verdana-11px-antialised
+    text-wrap: true
+    text-align: topLeft
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin: 2 8 4 8
+    phantom: true
+
+FateMasteryWindow < MainWindow
+  id: fateMasteryWindow
+  !text: tr('Choose an effect')
+  size: 320 300
+  anchors.centerIn: parent
+
+  Label
+    id: masteryName
+    color: #cfb77c
+    font: verdana-11px-antialised
+    height: 20
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+
+  Panel
+    id: effects
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: cancelButton.top
+    margin-top: 6
+    margin-bottom: 8
+    layout:
+      type: verticalBox
+
+  Button
+    id: cancelButton
+    !text: tr('Cancel')
+    width: 90
+    anchors.bottom: parent.bottom
+    anchors.right: parent.right
+
+// Frames and background copied unchanged from the supplied PoB source archive.
+FatePobNode < UIButton
+  size: 32 32
+  focusable: false
+  image-source: pob/PSSkillFrame
+  image-smooth: true
+
+FateDecoration < UIWidget
+  phantom: true
+  focusable: false
+  image-smooth: true
+  image-color: #837a63
+
+// Pierscien wokol trafienia wyszukiwarki - dziecko wezla, wiekszy od niego i wysrodkowany.
+// Obrazek jest bialy (client/make-fate-search-ring.py), kolor i rozmiar ustawia fate.lua.
+FateSearchRing < UIWidget
+  phantom: true
+  focusable: false
+  anchors.centerIn: parent
+  image-source: search_ring
+  image-smooth: true
+  image-color: #ff4136
+
+FateWindow < MainWindow
+  id: creedWindow
+  !text: tr('Fate')
+  size: 1120 720
+  // Przyciski paska tytulu. init() w fate.lua zeruje gorne i prawe wypelnienie
+  // okna (inaczej silnik nie liczy trafien myszy w pasku) i wylicza margin-top,
+  // bo wysokosc paska rozni sie miedzy layoutami. Grafika jak w MiniWindow.
+  UIButton
+    id: closeButton
+    !tooltip: tr('Close')
+    anchors.top: parent.top
+    anchors.right: parent.right
+    margin-right: 8
+    size: 14 14
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+
+    $hover:
+      image-clip: 28 14 14 14
+
+    $pressed:
+      image-clip: 28 28 14 14
+
+  UIButton
+    id: minimizeButton
+    !tooltip: tr('Minimize')
+    anchors.top: closeButton.top
+    anchors.right: closeButton.left
+    margin-right: 3
+    size: 14 14
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 0 0 14 14
+
+    $hover:
+      image-clip: 0 14 14 14
+
+    $pressed:
+      image-clip: 0 28 14 14
+
+    $on:
+      image-clip: 14 0 14 14
+
+    $on hover:
+      image-clip: 14 14 14 14
+
+    $on pressed:
+      image-clip: 14 28 14 14
+
+  UIButton
+    id: lockButton
+    !tooltip: tr('Lock position')
+    anchors.top: minimizeButton.top
+    anchors.right: minimizeButton.left
+    margin-right: 2
+    size: 14 14
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 98 0 14 14
+
+    $hover:
+      image-clip: 98 14 14 14
+
+    $pressed:
+      image-clip: 98 28 14 14
+
+    $on:
+      image-clip: 84 0 14 14
+
+    $on hover:
+      image-clip: 84 14 14 14
+
+    $on pressed:
+      image-clip: 84 28 14 14
+
+
+  Panel
+    id: toolbar
+    height: 30
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-right: 12
+    background-color: #191c1c
+
+    Label
+      text: PASSIVE TREE
+      color: #c1ac80
+      font: verdana-11px-antialised
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 12
+      width: 190
+
+    TextEdit
+      id: search
+      placeholder: Search nodes or bonuses...
+      width: 250
+      anchors.left: prev.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 12
+
+    Label
+      id: searchCount
+      text: 0 matches
+      color: #9d9b95
+      width: 95
+      anchors.left: prev.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 10
+
+    Button
+      id: searchNext
+      text: Next
+      width: 52
+      anchors.left: prev.right
+      anchors.verticalCenter: parent.verticalCenter
+
+    Label
+      id: zoomLabel
+      text: 35%
+      color: #c1ac80
+      width: 55
+      text-align: right
+      anchors.right: parent.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-right: 12
+
+  Panel
+    id: plannerPanel
+    width: 214
+    anchors.top: toolbar.bottom
+    anchors.left: parent.left
+    anchors.bottom: footer.top
+    margin-top: 8
+    margin-bottom: 8
+    background-color: #161a1b
+    padding: 12
+
+    Label
+      id: bonusesTitle
+      text: BONUSES
+      color: #cfb77c
+      font: verdana-11px-antialised
+      height: 22
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+
+    // Lista rosnie razem z planem, wiec musi sie przewijac. Przy stalej wysokosci
+    // duzy plan urywal sie w polowie linii i nie bylo jak zobaczyc reszty.
+    ScrollablePanel
+      id: bonusesPanel
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: detailsSeparator.top
+      margin-right: 10
+      margin-bottom: 8
+      vertical-scrollbar: bonusesScroll
+
+      // Gorna lista to bonusy juz kupione; szkic dopisuje sie do nich w nawiasie.
+      Label
+        id: allocated
+        color: #c7bfa4
+        text-wrap: true
+        text-align: topLeft
+        text-auto-resize: true
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+
+      // Dolna lista i jej naglowek pokazuja sie dopiero, gdy szkic wnosi cos nowego.
+      HorizontalSeparator
+        id: plannedSeparator
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 8
+
+      Label
+        id: plannedTitle
+        text: PLANNED
+        color: #cfb77c
+        font: verdana-11px-antialised
+        height: 20
+        text-align: topLeft
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 6
+
+      Label
+        id: bonuses
+        color: #b6acd1
+        text-wrap: true
+        text-align: topLeft
+        text-auto-resize: true
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+
+    // Suwak znika, gdy lista miesci sie w panelu ($on ustawia sam UIScrollBar, gdy
+    // jest co przewijac). Odstep na niego zostaje zarezerwowany zawsze, wiec tekst
+    // nie przeskakuje w chwili, gdy suwak sie pojawia.
+    VerticalScrollBar
+      id: bonusesScroll
+      anchors.top: bonusesPanel.top
+      anchors.bottom: bonusesPanel.bottom
+      anchors.right: parent.right
+      step: 14
+      pixels-scroll: true
+
+      $!on:
+        width: 0
+
+    HorizontalSeparator
+      id: detailsSeparator
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: nodeDetails.top
+      margin-bottom: 8
+
+    // Opis wezla pod kursorem siedzi przy samej stopce, tuz nad licznikami punktow.
+    Label
+      id: nodeDetails
+      color: #c7c1b4
+      text-wrap: true
+      text-align: topLeft
+      height: 110
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      !text: tr('Hover a node to see its path and cost.\n\nClick to plan, click again to remove.\nPoints are spent only with Apply points.')
+
+  UIWidget
+    id: viewport
+    clipping: true
+    draggable: true
+    background-color: #0b1010
+    anchors.top: toolbar.bottom
+    anchors.left: plannerPanel.right
+    anchors.right: parent.right
+    anchors.bottom: planControls.top
+    margin-top: 8
+    margin-left: 8
+    margin-bottom: 8
+
+    // This opaque primer must precede the canvas in the draw queue. It keeps
+    // the viewport clip outside all fallback link rotations (OTCv8 stack bug).
+    UIWidget
+      id: treeBackground
+      anchors.fill: parent
+      background-color: #0b1010
+      image-source: pob/Background2
+      image-repeated: true
+      phantom: true
+
+    UIWidget
+      id: canvas
+      phantom: true
+      size: 400 400
+      anchors.centerIn: parent
+
+    Label
+      id: message
+      font: verdana-11px-antialised
+      color: #b8b0a0
+      text-align: center
+      text-auto-resize: true
+      visible: false
+      anchors.centerIn: parent
+
+  Panel
+    id: planControls
+    height: 28
+    anchors.left: plannerPanel.right
+    anchors.right: parent.right
+    anchors.bottom: footer.top
+    margin-left: 8
+    margin-right: 12
+    margin-bottom: 8
+
+    Button
+      id: undoButton
+      text: Undo
+      tooltip: Undo (Ctrl+Z)
+      width: 65
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+
+    Button
+      id: redoButton
+      text: Redo
+      tooltip: Redo (Ctrl+Y)
+      width: 65
+      anchors.left: prev.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 6
+
+    Button
+      id: clearButton
+      text: Clear plan
+      width: 82
+      anchors.left: prev.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 6
+
+    // Status szkicu czyta sie tuz przed nacisnieciem przycisku, wiec stoi obok niego.
+    Label
+      id: planStatus
+      color: #a8b7b8
+      font: verdana-11px-antialised
+      text-align: right
+      anchors.left: prev.right
+      anchors.right: applyButton.left
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 12
+      margin-right: 12
+
+    Button
+      id: applyButton
+      text: Apply points
+      tooltip: Buy all planned nodes together.
+      width: 120
+      anchors.right: parent.right
+      anchors.verticalCenter: parent.verticalCenter
+
+  Panel
+    id: footer
+    height: 24
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+
+    // Liczniki punktow stoja w jednym rzedzie w lewym dolnym rogu: wydane, wolne
+    // i to, co pochlonie szkic. Wczesniej zabieraly gore lewego panelu, ktora
+    // przydaje sie liscie bonusow.
+    Label
+      id: points
+      color: #b8ac91
+      font: verdana-11px-antialised
+      text-auto-resize: true
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+
+    Label
+      id: balance
+      color: #bfbab0
+      font: verdana-11px-antialised
+      text-auto-resize: true
+      anchors.left: prev.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 18
+
+    Label
+      id: planCount
+      color: #bfbab0
+      font: verdana-11px-antialised
+      text-auto-resize: true
+      anchors.left: prev.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 18
+
+    Label
+      id: planCost
+      color: #ddc689
+      font: verdana-11px-antialised
+      text-auto-resize: true
+      anchors.left: prev.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 18
+
+    Button
+      id: resetButton
+      text: Reset spent
+      width: 90
+      anchors.right: parent.right
+      anchors.verticalCenter: parent.verticalCenter
+
+    Button
+      id: centerButton
+      text: Center
+      width: 66
+      anchors.right: prev.left
+      anchors.verticalCenter: parent.verticalCenter
+      margin-right: 6
+
+    Button
+      id: fitButton
+      text: Full tree
+      width: 75
+      anchors.right: prev.left
+      anchors.verticalCenter: parent.verticalCenter
+      margin-right: 6
